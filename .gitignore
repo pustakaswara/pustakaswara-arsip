@@ -1,28 +1,55 @@
-# Pustakaswara Arsip — Whitelist .gitignore
-# Only track archives/, the web-scrap-archive skill, and documentation.
-# Everything else (Next.js app, node_modules, .env, logs) is ignored.
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
 
-# Ignore everything by default
-*
+# dependencies
+node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
 
-# --- Whitelist: archives ---
-!/archives/
-!/archives/**
+# testing
+/coverage
 
-# --- Whitelist: web-scrap-archive skill (the tool that generates archives) ---
-!/skills/
-!/skills/web-scrap-archive/
-!/skills/web-scrap-archive/**
+# next.js
+/.next/
+/out/
 
-# --- Whitelist: documentation ---
-!/README.md
-!/WORKFLOW.md
-!/.gitignore
+# production
+/build
 
-# --- Hard exclusions (never track these, even inside whitelisted dirs) ---
-node_modules/
-*.log
-.env*
+# misc
 .DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env files (can opt-in for committing if needed)
+.env*
+
+# vercel
+.vercel
+
+
+# typescript
 *.tsbuildinfo
 next-env.d.ts
+local-*
+.claude
+.z-ai-config
+*.log
+dev.log
+dev.out.log
+test
+prompt
+
+server.log
+# Skills directory (legacy ignore — now whitelisted above, kept for compat)
+/skills/*
+!/skills/web-scrap-archive/
