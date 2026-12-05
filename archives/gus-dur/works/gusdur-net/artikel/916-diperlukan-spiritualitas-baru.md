@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:25:21.124Z'
+scraped_at: '2026-12-05T17:00:03.507Z'
 scraper_version: '1.0'
 content_hash: 'sha256:ee4d90986a1f2297'
 word_count: 870
 entry_number: 916
+year: 2002
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.830Z'
+  Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.556Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Pada minggu terakhir bulan September 2002, penulis diminta hadir pada sebuah pertemuan untuk membentuk sebuah Dewan Agama, yang akan menjadi organisasi penasehat bagi Perserikatan Bangsa-Bangsa (PBB) di New York. Penulis yang seharusnya tidak berangkat, karena situasi di tanah air yang sangat sensitif, menganggap pertemuan tersebut sangat penting, hingga penulis datang ke New York untuk hadir, walaupun tidak untuk seluruh pertemuan tersebut. Dalam pertemuan itu, penulis mendapat peluang waktu untuk berbicara selama tujuh menit saja, di hadapan begitu banyak negarawan, orang pandai dan para pemimpin berbagai negara serta bermacam-macam corak organisasi.
 

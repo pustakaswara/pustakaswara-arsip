@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:22:12.053Z'
+scraped_at: '2026-12-05T16:58:10.187Z'
 scraper_version: '1.0'
 content_hash: 'sha256:8c2a77020a4f9502'
 word_count: 886
 entry_number: 16923
+year: 2003
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.681Z'
+  Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.464Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Dalam persinggahannya selama beberapa jam di pulau Bali, Presiden A.S George Walter Bush Junior telah “memanggil” Kepala Negara kita dan bertemu dengan sejumlah pemimpin agama. Kedua pertemuan itu terjadi di sebuah resort pantai, mungkin karena ia tidak percaya kepada kemampuan kita untuk melindungi dirinya dari tindakan terorisme, yang dapat saja terjadi di pulau Dewata itu. Sebuah kontradiksi yang terasa aneh: Kalau ia tidak merasa aman di sini, mengapa ia singgah kemari? Berarti kunjungan itu bersifat terpaksa, dengan pertimbangan kalau tidak singgah di sini akan merasa lebih aneh, karena Indonesia adalah Negara besar dengan penduduk lebih dari 200 juta jiwa. Walau kunjungan yang serba “terpaksa” itu, dilakukan karena pertimbangan Bush yang serba geopolitis. Tetapi sama sekali tidak menimbulkan rasa hormat kita, karena tampak jelas i di dalamnya, bagaimana negara adikuasa itu mempertahankan kepentingannya dengan menginjak-injak perasaan orang lain. Seolah-olah kita adalah bangsa jajahan negara itu, yang “terpaksa” disinggahi agar tidak terlepas dari status jajahan tersebut. Bush “melupakan” perkembangan politik di Indonesia dan hanya merasa penting adanya “pebenaran sikapnya” dalam masalah terorisme yang sampai hari ini masih terjadi di beberapa tempat. Namun ia tidak mempersoalkan sebab-sebab dan asal-usul hal-hal terorisme itu. Pertanyaan besar muncul dari pernyataan Panglima TNI dan Kasad baru-baru ini, bahwa alat negara itu tidak akan mundur dari sikap menyelesaikan kejadian di Poso. Pernyataan ini menimbulkan pertanyaan: siapa yang mereka maksudkan, atau lebih tepat lagi, apakah peledakan bom di daerah Poso itu “dibuat” oleh orang luar? Luar kawasan itukah, jadi masih di dalam negeri ataukah luar negeri?
 

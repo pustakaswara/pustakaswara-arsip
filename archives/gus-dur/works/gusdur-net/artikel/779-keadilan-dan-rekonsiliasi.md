@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:16:42.562Z'
+scraped_at: '2026-12-05T16:54:55.089Z'
 scraper_version: '1.0'
 content_hash: 'sha256:93115e46e29770b8'
 word_count: 1162
 entry_number: 779
+year: 2004
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.795Z'
+  Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.551Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Minggu lalu, di bilangan Kramat V, Jakarta, penulis me­resmikan sebuah panti jompo milik sebuah yayasan yang dipimpin orang­-orang eks Tapol (Tahanan Politik) dan Napol (Narapidana Politik), kasarnya orang­-orang PKI (Partai Komunis Indonesia) yang sudah dibubarkan. Mereka mendirikan sebuah panti jompo di gedung bekas kantor Gerwani (Gerakan Wanita Indonesia), yang dianggap sebagai organisasi perempuan PKI. Peresmian yang diminta mereka secara apa adanya pada pagi yang cerah itu, disaksikan antara lain oleh SK Trimurti [1], salah seorang pejuang kemerdekaan kita. Ini penulis lakukan karena solidaritas terhadap nasib mereka, yang sampai sekarang pun masih mengalami tekanan­-tekanan dan kehilang­an segala­-galanya. Puluhan ribu, mungkin ratusan ribu orang dipenjarakan, karena dituduh “terlibat” dan bahkan memimpin PKI. Banyak yang meninggal dunia dalam keadaan sangat me­nyedihkan, sedangkan yang masih hidup banyak yang tidak me­miliki hak­-hak politik sama sekali, termasuk hak memilih dalam pemilu. Rumah­-rumah dan harta benda mereka yang dirampas. Dan stigma (cap) pengkhianat bangsa, tetap melekat pada diri mereka hingga saat ini.
 

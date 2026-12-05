@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:16:10.448Z'
+scraped_at: '2026-12-05T16:54:34.356Z'
 scraper_version: '1.0'
 content_hash: 'sha256:bfc5a60c97df0c85'
 word_count: 1025
 entry_number: 13019
+year: 2004
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.642Z'
+  Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.420Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 SAAT mengirim tulisan ini, penulis sedang berada di Beijing, Ibukota Republik Rakyat Tiongkok karena diundang oleh lembaga keagamaan yang tidak bersifat struktural, yang ada di negara itu. Dari Indonesia, datang tokoh-tokoh NU, Majelis Ulama Indonesia (MUI), Persekutuan Gereja-Gereja Indonesia (PGI), Konferensi Wali Gereja Indonesia (KWI), Konferensi Agung Sangha Indonesia (KASI) Majelis Tao Indonesia (MTI), pengurus Multicultural Society Indonesia, Asosiasi Pendeta Seluruh Indonesia serta berbagai badan di lingkungan Departemen Agama, juga tidak lupa seorang tokoh, yaitu Master Chin Kung dari Brisbane di kawasan utara Australia. Rombongan ini bertemu dengan banyak lembaga-lembaga keagamaan Tiongkok. Kesemua lembaga keagamaan itu ada di bawah lembaga KPAT (Komisi Politik Agama Tiongkok). Badan itu adalah pelaksana dari sebuah lembaga yang berkaitan dengan musyawarah politik antar agama di negeri itu.
 

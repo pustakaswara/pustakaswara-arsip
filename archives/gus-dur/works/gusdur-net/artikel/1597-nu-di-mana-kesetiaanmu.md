@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:23:07.345Z'
+scraped_at: '2026-12-05T16:58:40.384Z'
 scraper_version: '1.0'
 content_hash: 'sha256:5b6b5acea07edbc9'
 word_count: 1009
 entry_number: 1597
+year: 2003
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.677Z'
+  Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.460Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Begitu pemilihan Gubernur Jawa Timur diumumkan hasilnya, segera beberapa orang tokoh Nahdlatul Ulama (NU) mengutus para pengikut mereka untuk berdemonstrasi ke kantor Dewan Pimpinan Wilayah (DPW) Partai Kebangkitan Bangsa (PKB) Jawa Timur, menuntut pengunduran diri Ketua Dewan Tanfidz DPW PKB Jatim. Dalam demonstrasi itu mereka menyatakan kemarahan atas kegagalan PKB dalam pemilihan Gubernur Jatim tanggal 17 Juli 2003 lalu. Dalam hal ini, tidak dilihat apa sebab-sebab sampai terjadi hasil seperti itu. Dua hal sangat mencolok segera tampak di permukaan fraksi PDI-Perjuangan (PDI-P) dalam DPRD Jatim, ternyata mengalami intimidasi di satu pihak, sedangkan di pihak lain cukup banyak anggota fraksi PKB yang “membelot”. Sebagian karena mengikuti sejumlah tokoh yang sudah termakan money politic, sebagian lagi karena merasa tidak akan bisa menjadi calon lagi dalam pemilu yang akan datang.
 

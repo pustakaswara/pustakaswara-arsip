@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:25:15.837Z'
+scraped_at: '2026-12-05T16:59:59.576Z'
 scraper_version: '1.0'
 content_hash: 'sha256:b360cc66960f3348'
 word_count: 720
 entry_number: 4768
+year: 2002
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.774Z'
+  Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.536Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Kata “demokrasi” memiliki arti yang berbeda-beda bagi bangsa-bangsa yang berlainan pada masa yang tidak sama. Bagi para pemikir di negara-negara yang maju (advanced countries) dalam teknologi, kata itu dianggap bermakna demokrasi liberal. Ada yang bersifat negara kesatuan, dengan kekuasaan pemerintahan pusat yang besar, seperti di Perancis maupun yang bersifat federatif, seperti di Amerika Serikat dan Australia. Tetapi, ada pula yang menggunakan kata itu dalam arti berbeda, yaitu dengan adanya kekuatan-kekuatan politik yang tidak bertentangan, melainkan berbeda pandangan saja, seperti di Israel.
 

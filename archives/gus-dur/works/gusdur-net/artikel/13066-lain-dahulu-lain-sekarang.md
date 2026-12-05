@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:14:56.163Z'
+scraped_at: '2026-12-05T16:53:47.976Z'
 scraper_version: '1.0'
 content_hash: 'sha256:436748d0d141999c'
 word_count: 1187
 entry_number: 13066
+year: 2005
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.645Z'
+  Tulisan tahun 2005 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.427Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2005 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 DALAM kunjungan ke Republik Rakyat Tiongkok (RRT), penulis datang dengan rombongan. Kedatangan penulis, adalah sebagai ketua Delegasi Indonesia yang terdiri dari para tokoh berbagai agama. Di Tiongkok, dijamu oleh berbagai para tokoh berbagai agama juga yang di seluruhnya menjadi anggota Majelis Permusyawaratan Politik Rakyat Tingkat Nasional (MPPRM) yang merupakan badan politik tertinggi di negeri itu. Tapi, yang sebenarnya menjadi tuan rumah adalah biro nasional agama-agama di Tiongkok, sebagai birokrasi pelaksana yang mempersiapkan bahan-bahan yang nantinya akan diputuskan oleh MPPRM, dan memiliki kekuatan mengikat. Ia juga merupakan biro pelaksana kerja harian berbagai organisasi agama, dan dengan demikian mengatur anggaran belanja mereka. Jadi, kegiatan agama selalu dalam kendali nasional, dan tidak menyimpang dari kehidupan bangsa dan negara secara utuh. Hal inilah yang harus diingat terus-menerus oleh siapapun yang menjadi para pemerhati masalah-masalah Tiongkok. Tanpa berpegang pada hasil pengamatan ini, maka para pemerhati itu akan tersesat dalam memahami perkembangan.
 

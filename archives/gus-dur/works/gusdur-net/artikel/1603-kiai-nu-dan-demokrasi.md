@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:22:02.322Z'
+scraped_at: '2026-12-05T16:58:05.465Z'
 scraper_version: '1.0'
 content_hash: 'sha256:9ebbf8afadcd4839'
 word_count: 1078
 entry_number: 1603
+year: 2003
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.677Z'
+  Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.461Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Menjelang bulan puasa tahun ini, penulis diminta menutup konferensi NU cabang Kudus yang menghasilkan pergantian pengurus PCNU (Pengurus Cabang Nahdlatul Ulama) kabupaten tersebut, setelah selama 3 (tiga) periode (15 tahun) ketua tanfidziyahnya dijabat seorang teman yang juga adalah direktur SMU Al-Ma’ruf. Teman itu merasa, bahwa tiga periode ini sudah terlalu lama, hingga ia menyusun kekuatan di belakang orang yang kini menggantikannya. Ini adalah tradisi yang umum terjadi di kalangan dewan pelaksana (tanfidziyah) NU. Tapi hal itu tak berlaku bagi pemimpin dewan agama (syuriah), yang jarang diganti dan selalu dipilih kembali sampai mereka meninggal dunia. KH. Hasyim Asy’ari menjadi Ra’is Akbar, sejak didirikan tahun 1926 hingga tahun 1947. KH. A. Wahab Hasbullah menjadi Ra’is ‘Aam dari tahun 1947 hingga 1972, dan KH. Bisri Syansuri dipilih dalam kedudukan yang sama dari tahun 1972 hingga meninggalnya tahun 1980.
 

@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:20:19.950Z'
+scraped_at: '2026-12-05T16:57:09.507Z'
 scraper_version: '1.0'
 content_hash: 'sha256:ac34f99e404b1cd8'
 word_count: 933
 entry_number: 16931
+year: 2003
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.682Z'
+  Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.465Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Doktor Nurcholish Madjid, akrab disebut Cak-Nur, telah membuat pernyataan untuk menarik diri dari bursa pencalonan Presiden RI mewakili Partai Golkar (PG). Pengumuman itu tentu mengejutkan bagi mereka yang tadinya menginginkan Cak-Nur menjadi Presiden RI tetapi bagi penulis, pengumuman itu tidak mengejutkan sama sekali, karena ia mengenal dengan baik kedua bidang kehidupan politik dan kepemimpinan umat Islam. Penulis lahir ditengah-tengah kancah perjuangan politik, terutama yang menimpa Nahdlatul ‘Ulama (NU). Jadi ia memahami benar, bahwa umat yang beragama Islam atau Non Islam, sebenarnya menginginkan Cak-Nur menjadi pemimpin mereka termasuk penulis sendiri. Tetapi, pada tahun-tahun belakangan ini terdapat kecenderungan untuk menyamakan kepemimpinan dan jabatan.
 

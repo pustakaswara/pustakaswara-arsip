@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:24:22.739Z'
+scraped_at: '2026-12-05T16:59:25.370Z'
 scraper_version: '1.0'
 content_hash: 'sha256:77c78b9a9eea3fe5'
 word_count: 888
 entry_number: 567
+year: 2002
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.781Z'
+  Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.542Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Dalam kitab suci al-Qur’ân disebutkan: “masuklah kalian ke dalam Islam (kedamaian) secara penuh” (udkhulû fi al-silmi kâffah) (QS al-Baqarah (2): 128). Di sinilah terletak perbedaan pendapat sangat fundamental di antara kaum muslimin. Kalau kata “al-silmi” diterjemahkan menjadi kata Islam, dengan sendirinya harus ada sebuah entitas Islam formal, dengan keharusan menciptakan sistem yang islami. Sedangkan mereka yang menerjemahkan kata tersebut dengan kata sifat kedamaian, menunjuk pada sebuah entitas universal, yang tidak perlu dijabarkan oleh sebuah sistem tertentu, termasuk sistem islami.
 

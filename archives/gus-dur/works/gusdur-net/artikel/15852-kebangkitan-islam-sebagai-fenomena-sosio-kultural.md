@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:40:30.905Z'
+scraped_at: '2026-12-05T17:09:44.150Z'
 scraper_version: '1.0'
 content_hash: 'sha256:df814cd6d962a9d6'
 word_count: 1639
 entry_number: 15852
+year: 1981
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.676Z'
+  Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.459Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 KEBANGKITAN Islam sebagai wilayah kajian menjadi semakin menarik untuk diamati, dengan perkembangan masa. Apa yang dahulunya hanya menjadi semacam slogan yang dikeluarkan satu dua orang saja, dengan cepat berkembang menjadi semacam kesadaran tersendiri dalam pemikiran kaum muslimin. Lebih dari itu, tersebarnya kesadaran akan sebuah kebangkitan tidak hanya mengalami pemekaran kuantitatif belaka, melainkan juga semakin banyak memiliki kedalaman yang tidak diperkirakan sebelumnya yang menghubungkan kebangkitan Islam dengan perubahan mendasar dalam tata kehidupan internasional secara konsepsional, pendalaman metodologis untuk mengembangkan etos sosial baru di kalangan kaum muslimin guna memecahkan masalah kemiskinan, penjajakan sebuah kerangka teori ilmu pengetahuan yang baru (yang ditundukkan kepada kebutuhan untuk menempatkan kembali pengetahuan ke bawah kedaulatan manusia, dan bukan sebaliknya), dan seterusnya.
 

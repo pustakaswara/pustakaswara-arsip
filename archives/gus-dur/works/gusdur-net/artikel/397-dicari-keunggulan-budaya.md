@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:20:36.486Z'
+scraped_at: '2026-12-05T16:57:18.943Z'
 scraper_version: '1.0'
 content_hash: 'sha256:a4a0fadf8ad0c599'
 word_count: 970
 entry_number: 397
+year: 2003
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.754Z'
+  Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.502Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Ada sebuah prinsip yang selalu dikumandangkan oleh mereka yang meneriakkan kebesaran Islam: “Islam itu unggul, dan tidak dapat diungguli“ (Al-Islam Ya’iu wala Yu’la Alahi). Dengan pemahaman mereka sendiri, lalu mereka menolak apa yang dianggap sebagai “kekerdilan” Islam dan kejayaan orang lain. Mereka lalu menolak peradaban-peradaban lain dan menyerukan sikap “mengunggulkan“ Islam secara doktriner. Pendekatan doktriner seperti itu berarti pemujaan Islam terhadap “keunggulan” teknis peradaban-peradaban lain. Dari sinilah lahir semacam klaim kebesaran Islam dan kerendahan peradaban lain, karena memandang Islam secara berlebihan dan memandang peradaban lain lebih rendah.
 

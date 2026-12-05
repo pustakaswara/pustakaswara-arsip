@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:16:19.083Z'
+scraped_at: '2026-12-05T16:54:39.097Z'
 scraper_version: '1.0'
 content_hash: 'sha256:f2ef245e93380e2b'
 word_count: 1167
 entry_number: 13038
+year: 2004
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.644Z'
+  Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.425Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 PENULIS dan rombongan mengunjungi Gereja Katolik di sebelah Timur Beijing. Di sana penulis disambut oleh ketua pengurusnya, seorang wanita. Walaupun seorang uskup ‘di perkenankan’ memberikan sambutan-sambutan, tetapi terlihat bahwa sang wanita itulah penguasa tertinggi di gereja itu. Ada puluhan orang membawakan koor lagu-lagu gereja (dan karena ini musim Natal), lagu-lagunya adalah versi Mandarin dari nyanyian seperti ‘Malam Sunyi’. Pidato demi pidato berlalu, kerapian dan pengorganisasian yang baik, semuanya memperlihatkan ciri utama Gereja Katolik di mana-mana. Belakangan di hotel tempat kami menginap seorang kawan pastor menyatakan bahwa Gereja Katolik di Tiongkok lebih merupakan lembaga orang awam ketimbang dikuasai oleh hirarki/struktur organisatoris Vatikan. Tetapi tidak dijelaskan apakah gereja awam’ itu dikuasai oleh paroki (orang awam terorganisir).
 

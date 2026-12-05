@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:26:44.556Z'
+scraped_at: '2026-12-05T17:01:01.618Z'
 scraper_version: '1.0'
 content_hash: 'sha256:2a77420a5a27746c'
 word_count: 802
 entry_number: 673
+year: 2002
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.788Z'
+  Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.546Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Charles Torrey menyatakan dalam disertasinya,[1] kitab suci al-Qurân sangat menarik bila dibandingkan dengan kitab suci agama lain. Kenapa ia menyatakan demikian? Karena, seperti dikatakannya, kitab suci tersebut menggunakan peristilah­an profesional untuk menyatakan hal­-hal yang paling dalam dari lubuk hati manusia. Dengan demikian, al-Qurân memberikan penghormatan yang sangat tinggi kepada profesi yang kita anut. “Barang siapa mengikuti selain Islam sebagai agama maka amal perbuatannya tidak akan diterima (menurut Islam) dan di akhirat kelak ia akan merugi (wa man yabtaghi ghaira al-Islâmi dînan falan yuqbala minhu wahuwa fî al-âkhirati min al-khâsirîn)” (QS Ali ­Imran [3]: 85). Bukankah istilah merugi merupakan isti­lah profesional dalam dunia perdagangan. Walaupun dalam ayat ini, kata merugi dimaksudkan untuk menunjuk hal yang paling dalam di hati manusia, yaitu tidak memperoleh pahala?
 

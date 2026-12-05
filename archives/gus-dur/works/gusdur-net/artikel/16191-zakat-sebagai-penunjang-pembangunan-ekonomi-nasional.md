@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:41:58.422Z'
+scraped_at: '2026-12-05T17:10:38.173Z'
 scraper_version: '1.0'
 content_hash: 'sha256:87f76f102c6f6b23'
 word_count: 1704
 entry_number: 16191
+year: 1981
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.678Z'
+  Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.461Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 JUDUL di atas mengandaikan satu hal penting yang harus dibuktikan dahulu, sebelum diskusi yang bertanggung jawab dapat berlangsung dengan baik: bahwa zakat memang benar-benar memiliki peranan dalam kehidupan perekonomian. Untuk mengetahuinya, kita harus melihat permasalahannya dari dua sudut pandangan yang sama sekali berlainan. Dari sudut motivatif, zakat mendorong kepada pengambilan sikap hidup tertentu, yang cukup besar nampaknya bagi kehidupan ekonomi sesuatu bangsa atau masyarakat. Zakat tidak hanya memotivasi kaum Muslimin untuk mengeluarkan jumlah tertentu dari hartanya untuk dibagikan kepada mereka yang berhak memperoleh zakat (ashabul asna) melainkan juga mendorong etik ekonomi yang lebih mementingkan karitas bagi mereka yang kurang beruntung nasibnya dan lebih memberikan tekanan untuk memenuhi kebutuhan finansial usaha-usaha keagamaan (pembeayaan pendidikan agama secara swadaya dan seterusnya).
 

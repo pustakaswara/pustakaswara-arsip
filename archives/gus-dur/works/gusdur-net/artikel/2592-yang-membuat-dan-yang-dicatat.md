@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:41:56.028Z'
+scraped_at: '2026-12-05T17:10:36.543Z'
 scraper_version: '1.0'
 content_hash: 'sha256:60241b51bb3ed15d'
 word_count: 685
 entry_number: 2592
+year: 1981
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.691Z'
+  Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.476Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 DUNIA politik Amerika Serikat mempunyai kisah unik yang sering diulang-ulang. Seorang muda berbakat dan memiliki kepemimpinan potensial berhasil meraih kedudukan sebagai anggota Kongres. Atau menjadi senator negara bagian. Kemudian, menanjak menjadi senator nasional Setelah cukup lama, menjadi eksekutif dalam jabatan gubemur negara bagiannya. Pola lokal, nasional, kemudian kembali ke daerah mematangkan kepribadiannya. Hingga, akhirnya, ia dipandang potensial menjadi presiden.
 

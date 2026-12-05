@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:30:23.923Z'
+scraped_at: '2026-12-05T17:03:28.452Z'
 scraper_version: '1.0'
 content_hash: 'sha256:2dc01ebd40fc0dae'
 word_count: 737
 entry_number: 4648
+year: 2001
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.769Z'
+  Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.532Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Di waktu akhir-akhir ini, penulis mengajukan gagasan agar kita kembali pada ekonomi rakyat (people’s economy). Sebab dari timbulnya gagasan ini adalah sebuah kenyataan, yang menunjukkan tanggungan luar negeri kita berjumlah lebih dari 700 milyar dollar AS. Tanggungan sebesar itu, hanya akan terbayar lunas oleh anak cucu kita sendiri,– kalau pun lebih diperbesar lagi cicit kita yang harus bayar. Ini berarti, empat generasi manusia Indonesia harus membayar apa yang kita makan dan pakai serta diami dalam beberapa dasa warsa ini.
 

@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:17:57.550Z'
+scraped_at: '2026-12-05T16:55:42.701Z'
 scraper_version: '1.0'
 content_hash: 'sha256:8531fb207de6c8d8'
 word_count: 897
 entry_number: 1624
+year: 2004
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.679Z'
+  Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.462Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Pada suatu hari, penulis diundang ke sebuah tempat yang didirikan dengan maksud untuk menjadi tempat bagi kegiatan khalawah (mengasingkan diri, atau nyepi dari dunia ramai). Ritus khalwah itu berlangsung selama 40 hari dan dilakukan setahun sekali saja, selebihnya tempat itu digunakan untuk pengajian yang melayani seminggu sekali. Penulis lalu jadi ingat, ia dahulu melakukan hal yang sama di pemakaman seorang syekh di Desa Candi Mulyo. Ada semacam kepercayaan, bahwa syekh tersebut dapat memberikan barokah (berkat) bagi seseorang yang menuntut ilmu-ilmu keagamaan. Di tempat itu, penulis dan beberapa orang teman menyelesaikan bacaan kitab suci Al-Qur’an dari waktu Maghrib malam Jum’at hingga Ashar hari Jum’atnya, ritus yang dinamai khataman.
 

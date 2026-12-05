@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:29:30.303Z'
+scraped_at: '2026-12-05T17:02:53.610Z'
 scraper_version: '1.0'
 content_hash: 'sha256:ab0c0843c09a980a'
 word_count: 754
 entry_number: 4780
+year: 2002
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.774Z'
+  Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.536Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Kata “Ulama” memiliki arti bermacam-macam pada zaman yang berbeda-beda, juga oleh pihak yang berlain-lainan. Dalam bahasa Arab modern, kata “Ulama” digunakan untuk menunjuk kepada para ahli, seperti ulama ath-thib (ahli kedokteran, seorang dokter) dan Ulama an-nawawi (ahli nuklir). Di negara kita, hingga saat ini, kata tersebut digunakan untuk menunjukkan pada seorang ahli agama, dan di kalangan NU kata tersebut berarti seorang ahli agama yang memiliki atau memimpin pondok pesantren. Dalam sepuluh tahun terakhir ini, kata tersebut di lingkungan NU juga berarti para pemimpin pondok pesantren, baik yang menguasai ilmu-ilmu keagamaan maupun tidak.
 

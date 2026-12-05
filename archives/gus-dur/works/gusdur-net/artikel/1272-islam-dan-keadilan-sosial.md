@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:21:03.069Z'
+scraped_at: '2026-12-05T16:57:34.211Z'
 scraper_version: '1.0'
 content_hash: 'sha256:5a99c463ccc59240'
 word_count: 1105
 entry_number: 1272
+year: 2003
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.635Z'
+  Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.410Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Salah satu ketentuan dasar yang dibawakan Islam adalah keadilan, baik yang bersifat perorangan maupun dalam kehidupan politik. Keadilan adalah tuntutan mutlak dalam Islam, baik rumusan “hendaklah kalian bertindak adil” (an ta’dilû) maupun keharusan “menegakkan keadilan” (kûnû qawwâmîna bi al-qisthi), berkali-kali dikemukakan dalam kitab suci al-Qurân. Dengan meminjam dua buah kata sangat populer dalam peristilahan kaum muslimin di atas, UUD 45 mengemukakan tujuan bernegara: menegakkan keadilan dan mencapai kemakmuran. Masyarakat adil dan makmur merupakan tujuan bernegara Kesatuan Republik Indonesia (NKRI). Kalau negara lain mengemukakan kemakmuran dan kemerdekaan (prosperity and liberty) sebagai tujuan, maka negara kita lebih menekankan prinsip keadilan daripada prinsip kemerdekaan itu.
 

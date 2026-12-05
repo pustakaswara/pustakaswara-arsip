@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:20:41.979Z'
+scraped_at: '2026-12-05T16:57:22.016Z'
 scraper_version: '1.0'
 content_hash: 'sha256:9e4b9fd5b1816f6d'
 word_count: 824
 entry_number: 1284
+year: 2003
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.636Z'
+  Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.411Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Sejak kemerdekaan di tahun 1945, orientasi ekonomi kita banyak ditekankan pada kepentingan para pengusaha besar dan modern. Di tahun 1950-an, dilakukan kebijakan Benteng, dengan para pengusaha pribumi atau nasional memperoleh hampir seluruh lisensi, kredit dan pelayanan pemerintah untuk “mengangkat” mereka. Hasilnya adalah lahirnya perusahaan “Ali-Baba” , yaitu dengan mayoritas pemilikan ada di tangan para pengusaha keturunan Tionghoa dan pelaksana perusahaan seperti itu dipimpin oleh “pengusaha pribumi”. Ternyata, kebijakan itu gagal. ‘Si Baba’ atau pengusaha keturunan Tionghoa, karena ketekunan dan kesungguhannya mulai menguasai dunia usaha, baik yang bersifat peredaran/perdagangan barang-barang maupun pembuatan/produksinya, walau adanya pembatasan ruang gerak warga negara keturunan Tionghoa, untuk tidak aktif/memimpin di bidang-bidang selain perdagangan.
 

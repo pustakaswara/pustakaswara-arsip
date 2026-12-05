@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:31:08.629Z'
+scraped_at: '2026-12-05T17:03:56.187Z'
 scraper_version: '1.0'
 content_hash: 'sha256:88d6ee077ae33602'
 word_count: 545
 entry_number: 4130
+year: 1998
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.757Z'
+  Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.504Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Hadis Nabi Muhammad Saw. mengatakan: “fitnah itu lebih kejam dari pembunuhan (al-fitnatu as syaddu minal qathli)”. Hadis ini dimaksudkan untuk menghindarkan masyarakat dari kebiasaan buruk memfitnah. Karena akibat dari kebiasaan memfitnah akan merenggangkan hubungan dalam waktu berkepanjangan? Apalagi akibatnya tidak hanya terbatas pada pelakunya saja, melainkan juga pada keturunan dan handai taulannya bahkan kelompok atau golongan? Contoh yang klasik adalah gagasan saya yang menyatakan, apakah benar saya menjadi budak Israel dan pecinta orang Kristen?
 

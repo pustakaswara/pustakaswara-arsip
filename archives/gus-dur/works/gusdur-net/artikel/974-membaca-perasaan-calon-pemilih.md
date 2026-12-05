@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:13:11.878Z'
+scraped_at: '2026-12-05T16:52:39.583Z'
 scraper_version: '1.0'
 content_hash: 'sha256:cb237f47cbab5bb6'
 word_count: 1139
 entry_number: 974
+year: 2025
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.831Z'
+  Tulisan tahun 2025 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.556Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2025 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Pada saat penulis berpergian ke Amuntai di Kalimantan Selatan, di hampir seluruh perjalanan darat lebih dari 200 km itu (Bandara Syamsudin Noor ke Amuntai), para penduduk berbondong-bondong mendatangi tempat-tempat yang akan penulis lalui. Ini tentu sesuai dengan “kekuatan” NU di propinsi tersebut, yang selama ini merupakan pangkalan utama organisasi sosial keagamaan tersebut di luar Jawa. Hal yang sama juga penulis dapat dari seorang kawan yang pada hari itu juga “mengisi” acara PKB di empat tempat sepanjang sungai Barito, termasuk kabupaten Barito Utara. Kalau melihat dari berbondong-bodongnya para calon pemilih ke tempat-tempat yang akan dilalui anggota DPP PKB itu, jelas bahwa tidak perlu dikhawatirkan perolehan suara parpol itu dalam pemilu di daerah tersebut. Namun merasakan pola sikap para calon pemilih itu, ada sesuatu “kelainan” yang perlu diperhatikan DPP PKB secara keseluruhan, untuk memperkirakan pola pemberian suara dalam pemilu yang akan datang.
 

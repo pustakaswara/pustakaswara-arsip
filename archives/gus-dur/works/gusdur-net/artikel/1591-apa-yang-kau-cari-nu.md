@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:19:18.754Z'
+scraped_at: '2026-12-05T16:56:34.680Z'
 scraper_version: '1.0'
 content_hash: 'sha256:592f300bd3d1a3ca'
 word_count: 897
 entry_number: 1591
+year: 2003
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.676Z'
+  Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.460Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Judul di atas penulis ambil dari sebuah karya Asrul Sani –judul aslinya Apa yang Kau Cari Adinda?– yang notabene adalah pendiri LESBUMI (Lembaga Seni Budaya Muslimin Indonesia) bersama Almarhum Usmar Ismail, yang merupakan salah satu organisasi dalam lingkungan NU (Nahdlatul Ulama) menjelang munculnya Orde Baru. Mengapakah judul tersebut digunakan penulis untuk menuliskan artikel ini? Mengapakah penulis sampai pada kesimpulan tersebut? Pertanyaan-pertanyaan di atas memang harus dikemukakan saat ini, karena perkembangan politik kita sampai pada hal-hal tadi. Karena demokrasi kita sampai hari ini baru menghasilkan tegaknya beberapa institusi/lembaga, namun tradisi berdemokrasi belum tumbuh. Padahal kedua hal itu -institusi dan tradisi-, sama-sama diperlukan dalam keseimbangan untuk mengatur berbagai aspek pemerintahan dan aspek kehidupan masyarakat.
 

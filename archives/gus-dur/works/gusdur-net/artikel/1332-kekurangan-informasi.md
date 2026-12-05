@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:14:17.877Z'
+scraped_at: '2026-12-05T16:53:21.665Z'
 scraper_version: '1.0'
 content_hash: 'sha256:0c9e938f52394225'
 word_count: 1126
 entry_number: 1332
+year: 2006
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.653Z'
+  Tulisan tahun 2006 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.432Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2006 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Pertemuan itu diadakan di sebuah kuil/gereja milik sebuah agama baru di Jepang, pecahan dari agama Buddha. Dari pihak penulis, hadir Konsul Jenderal Republik Indonesia (Konjen Rl) untuk daerah Kansai, Hupudio Supaidi. Dari pihak Jepang datang berpuluh-puluh agamawan dari berbagai agama, termasuk tokoh-tokoh Kristen Protestan-Katolik serta seorang peserta wanita dari Partai Komunis Jepang. Ia juga termasuk seorang legislator lokal yang menjadi anggota dewan kota (town consellor) dari Sakai, yang berpenduduk sekitar 800 ribu jiwa. Sakai adalah kota satelit di Osaka, Jepang, yang sekarang sedang berusaha menjadi sebuah provinsi/prefectures sendiri, lepas dari Osaka.
 

@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:35:51.808Z'
+scraped_at: '2026-12-05T17:07:00.075Z'
 scraper_version: '1.0'
 content_hash: 'sha256:ac0c4148a97a9d0a'
 word_count: 1109
 entry_number: 1215
+year: 1988
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.634Z'
+  Tulisan tahun 1988 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.409Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 1988 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Penulis pernah menonton tayangan video berjudul sword of gideon, cerita tentang sebuah regu pemandu yang disiapkan dinas rahasia Israel, Mossad. Regu pemandu itu melakukan pengejaran dan pembasmian sejumlah orang Palestina, yang dinyatakan sebagai otak pembunuhan terhadap para atlet Israel di Olimpiade Munich. Semangatnya adalah pembalasan dendam terhadap kekejian para teroris Palestina itu, tetapi dengan cara yang sama kejinya. Tujuannya adalah menciptakan rasa takut sedemikian rupa sehingga para teroris lain tidak akan berani melakukan pembantaian terhadap orang-orang Yahudi di mana pun.
 

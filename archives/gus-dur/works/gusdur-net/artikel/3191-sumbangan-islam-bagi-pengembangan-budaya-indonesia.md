@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:36:48.854Z'
+scraped_at: '2026-12-05T17:07:31.988Z'
 scraper_version: '1.0'
 content_hash: 'sha256:70643417d465f00c'
 word_count: 1946
 entry_number: 3191
+year: 1987
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.705Z'
+  Tulisan tahun 1987 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.492Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 1987 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Topik yang dibahas kali ini memerlukan terlebih dahulu kejelasan akan arti kata “budaya” dan “budaya Indonesia”. Banyak pengertian yang diambil dari kata “budaya”, dari yang paling luas hingga yang tersempit. Dalam arti luas, budaya adalah keseluruhan pola perilaku sosial dan individual manusia di suatu kawasan. Dalam arti sempit, budaya adalah proses aktif untuk merumuskan kehidupan suatu kelompok manusia. Yang pertama berarti semua hal dapat dimasukkan dalam kategori kebudayaan, yang sebenarnya lebih tepat untuk diserahkan pada peradaban (civilization, tamaddun). Jelas pengertian seperti ini berada dari kata-kata budi-daya. Dalam artian lebih sempit ini, budaya (culture, tsiqafah). Pengertian ini menunjuk hanya kepada pengembangan pemikiran, sikap, kesadaran, dan pandangan suatu masyarakat. Ini jelas tidak meliputi keseluruhan teknologi, perekonomian, pertanian, dan lain-lain bidang kehidupan masyarakat yang bersangkutan.
 

@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:13:29.479Z'
+scraped_at: '2026-12-05T16:52:50.569Z'
 scraper_version: '1.0'
 content_hash: 'sha256:c75c485455dac9bd'
 word_count: 1061
 entry_number: 13548
+year: 2025
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.656Z'
+  Tulisan tahun 2025 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.439Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2025 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Dalam kehidupan rumah tangga, pintu masuk merupakan tempat kita masuk atau keluar dari ruang tamu. Bisa berupa pintu masuk biasa, ataupun pintu masuk yang punya lambang tertentu dalam kehidupan kita. Seperti pintu masuk yang memisahkan ruang luar/balai pertemuan dan ruang dalam, seperti dalam Istana/pemisah antara berbagai ruang kraton. Di sini tiap pintu mempunyai arti sendiri-sendiri. Dalam berbagai rumah feodal, kita memasuki sebuah lorong yang pada pinggir permukaannya ada dua buah payung yang tujuannya “mengelu-elukan” orang yang lewat di lorong itu. Terkadang lorong itu tertutup, terkadang ia hanya memiliki tembok setengah badan. Karenanya, kalau hujan maka lorong itupun akan menjadi basah. Seorang teman memiliki lorong seperti itu, mungkin ia masih berpikir bahwa masuk ke rumahnya berarti masuk ke dalam Kraton. Sindrom menjadi raja.
 

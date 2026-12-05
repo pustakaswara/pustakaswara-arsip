@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:39:39.794Z'
+scraped_at: '2026-12-05T17:09:18.833Z'
 scraper_version: '1.0'
 content_hash: 'sha256:c4dda3d13b699a54'
 word_count: 347
 entry_number: 11242
+year: 1982
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.626Z'
+  Tulisan tahun 1982 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.401Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 1982 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Kasus pengunduran diri Pak Idham, yang cukup “mengguncangkan” warga NU itu, masalahnya kompleks sekali. Tidak bisa dilihat semata-mata dari personalia yang terlibat. Kita tak bisa menarik kesimpulan hanya dari letupan peristiwa sekarang ini. Sebab hal itu menyangkut soal mekanisme dan watak organisasi NU sendiri, dalam konteksnya dengan perjuangan politik. Tapi, itulah politik. Seperti kata pepatah, politik adalah “seni dari segala yang mungkin”. Nah, wajah NU sekarang ini pun, tak terlepas dari hal ini. Sedihnya, NU sekarang ini masih saja getol menggumuli politik.
 

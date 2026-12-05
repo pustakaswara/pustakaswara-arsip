@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:32:06.456Z'
+scraped_at: '2026-12-05T17:04:33.152Z'
 scraper_version: '1.0'
 content_hash: 'sha256:6a3466f61b4b2f0d'
 word_count: 994
 entry_number: 4231
+year: 1998
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.762Z'
+  Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.528Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Pada saat ini, disadari, strategi perjuangan umat Islam di Indonesia tampak kabur. Ditekankannya kata “umat” Islam, karena kata “umat” cakupannya lebih luas daripada kata “gerakan”. Di antara pembuktiannya, seperti kita ketahui, dalam gerakan Islam tampak lebih menetapkan pilihannya terhadap dukungan pada Sidang Istimewa (SI) MPR. Padahal, kita semua tahu, jika mengikuti pengertian kata “umat” di atas berarti juga sudah mencakup mereka yang menentang forum tersebut seperti kelompok Barisan Nasional (Barnas). Bukankah semua yang mengaku beragama Islam, semuanya termasuk umat Islam? Tetapi, tidak semua mereka yang beragama Islam adalah serta merta anggota gerakan Islam.
 

@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:27:27.000Z'
+scraped_at: '2026-12-05T17:01:31.631Z'
 scraper_version: '1.0'
 content_hash: 'sha256:fc90ca96aae81335'
 word_count: 817
 entry_number: 4820
+year: 2002
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.775Z'
+  Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.537Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Oleh M. Yamin kita dibuat terlena akan kebesaran Majapahit, dengan deskripsinya mengenai kebesaran laut kerajaan tersebut– dari Madagaskar di Afrika Timur hingga pulau Tahiti di lautan Pasifik. Penulis sendiri terpana oleh uraian Yamin itu, apalagi ia mengungkapkannya dengan gaya berapi-api dan menggunakan ungkapan-ungkapan bahasa yang faktual. Bahkan, ada sejarawan yang mengungkapkan bahwa sang merah-putih telah berkibar di kedua lautan itu sejak 6000 tahun yang lalu.
 

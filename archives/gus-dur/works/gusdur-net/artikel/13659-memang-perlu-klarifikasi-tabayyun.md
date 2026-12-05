@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:27:03.332Z'
+scraped_at: '2026-12-05T17:01:14.629Z'
 scraper_version: '1.0'
 content_hash: 'sha256:641810f20c689e75'
 word_count: 1010
 entry_number: 13659
+year: 2002
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.660Z'
+  Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.443Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Beberapa hari menjelang Lebaran Idul Fitri tahun ini, penulis ditanya oleh watawan bila datangnya waktu berlebaran? Penulis menjawab, jika dilihat almanak ada yang mengatakan bulan sabit/ hilal sudah mencapai ketinggian enam derajat pada akhir bulan Ramadhan/ puasa. Tentu saja, ada almanak yang justru menyebutkan ketinggian bulan sabit/ hilal itu sebagai 1 persen. Kalau yang pertama memang benar, tentu saja pada waktu itu rukyah/ bulan tampak akan terjadi. Dan dengan demikian, lebaran Idul Fitri akan terjadi keesokan harinya, yaitu Kamis tanggal 5 Desember 2002. Sebaliknya, disimpulkan kalau bulan sabit/ hilal tidak tampak, dengan sendirinya lebaran Idul Fitri akan jatuh pada hari berikutnya, Jumat 6 Desember 2002. Penyimpulan seperti ini adalah apa yang dinamakan Mafhum Mukhalafah (kesimpulan berkebalikan) menurut study/ kajian Islam.
 

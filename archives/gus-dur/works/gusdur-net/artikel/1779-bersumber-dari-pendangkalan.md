@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:24:43.311Z'
+scraped_at: '2026-12-05T16:59:39.240Z'
 scraper_version: '1.0'
 content_hash: 'sha256:6685f53d075511d7'
 word_count: 954
 entry_number: 1779
+year: 2002
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.684Z'
+  Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.467Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Pada sebuah diskusi beberapa tahun yang lalu di Masjid Sunda Kelapa, Jakarta, penulis dikritik oleh Dr. Yusril Ihza Mahendra, sekarang Menteri Kehakiman dan HAM. Kata bang Yusril, ia kecewa dengan penulis karena bergaul terlalu erat dengan umat Yahudi dan Nasrani. Bukankah kitab suci Al-Qur’an menyatakan salah satu tanda-tanda seorang muslim yang baik adalah “bersikap keras terhadap orang kafir dan bersikap lembut terhadap sesama muslim (Asyidda a’la al-kuffar ruhama baynahum)? Menanggapi hal itu, penulis menjawab, sebaiknya bang Yusril mempelajari kembali ajaran Islam, dengan mondok di pesantren. Karena ia tidak tahu, bahwa yang dimaksud Al-Qur’an dalam kata “kafir” atau “kuffar” adalah orang-orang musyrik (polytheis) yang ada di Mekkah, waktu itu. Kalau hal ini saja, bang Yusril tidak tahu, bagaimana ia berani menjadi mubaligh?
 

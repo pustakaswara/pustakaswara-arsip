@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:37:59.932Z'
+scraped_at: '2026-12-05T17:08:17.065Z'
 scraper_version: '1.0'
 content_hash: 'sha256:0bdc4c77f541228c'
 word_count: 980
 entry_number: 2922
+year: 1985
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.703Z'
+  Tulisan tahun 1985 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.490Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 1985 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Kecenderungan untuk memanifestasikan kebudayaan Islam dalam kehidupan bangsa saat ini terbagi antara dua buah kecenderungan. Pertama, kecenderungan untuk formalisasi ajaran Islam dalam seluruh manifestasi kebudayaan bangsa. Kedua, adalah kecenderungan untuk menjauhi sedapat mungkin formalisasi ajaran Islam dalam manifestasi kebudayaan bangsa. Masih belum dapat diramalkan mana yang akhirnya menjadi kecenderungan umum di kalangan kaum muslimin, karena pergulatan budaya selalu memakan jangka waktu panjang dan sulit diukur. Namun ada baiknya untuk menelusuri beberapa aspek terpenting dari pergumulan tersebut, karena hasilnya akan sangat menentukan bagi kehadiran Islam sebagai agama di bumi nusantara. Dengan demikian, juga berarti besar bagi kehidupan berbangsa kita di kemudian hari.
 

@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:19:38.910Z'
+scraped_at: '2026-12-05T16:56:48.241Z'
 scraper_version: '1.0'
 content_hash: 'sha256:67e114d6327cff5e'
 word_count: 980
 entry_number: 1286
+year: 2003
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.636Z'
+  Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.411Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Pertanyaan di atas haruslah diajukan kepada pemerintahan sekarang ini, yang tampaknya tidak memiliki konsep apa pun dalam menangani krisis multidimensi yang menghinggapi bangsa kita saat ini. Sebab kenyataannya, pemerintah tidak memiliki keberanian untuk mengambil satu sikap saja dalam setiap persoalan. Karena konsistensi pandangan yang diambil tidak diperhatikan, maka orientasi permasalahan tidak pernah memiliki kejelasan. Bukti yang paling jelas adalah, inkonsistensi dalam orientasi ekonomi kita. Di satu pihak, kita merasakan adanya kecenderungan untuk membiarkan optimalisasi keuntungan, yaitu perusahaan mendiktekan “keharusan-keharusan” yang kemudian diikuti pemerintah. Di antaranya adalah dihilangkannya bentuk-bentuk subsidi bagi kebutuhan masyarakat, untuk menghilangkan “kerugian-kerugian” setiap usaha.
 

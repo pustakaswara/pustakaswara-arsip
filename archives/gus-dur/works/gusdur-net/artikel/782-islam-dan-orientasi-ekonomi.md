@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:21:05.509Z'
+scraped_at: '2026-12-05T16:57:35.694Z'
 scraper_version: '1.0'
 content_hash: 'sha256:eeaab67934a83ebd'
 word_count: 795
 entry_number: 782
+year: 2003
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.795Z'
+  Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.551Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Dalam pandangan Islam, tujuan hidup perorangan adalah mencari kebahagian dunia dan akhirat yang dicapai me­lalui kerangka peribadatan kepada Allah Swt. Terkenal dalam hal ini firman Allah melalui kitab suci al-Qurân: “Tidak Aku ciptakan jin dan manusia kecuali untuk menyembah kepada-Ku (wa mâ khalaqtu al-jinna wa al-insâ illâ liya’budûni)” (QS. adz-Dzâriyât [51]:56). Dengan adanya konteks ini, manusia se­lalu merasakan kebutuhan akan Tuhan, dan dengan demikian ia tidak berbuat sesuka hati. Karena itulah, akan ada kendali atas perilakunya selama hidup, dalam hal ini adalah pencarian pa­hala/kebaikan untuk akhirat, dan pencegahan sesuatu yang se­cara moral dinilai buruk atau baik di dunia. Karena itulah do’a seorang muslim yang paling tepat adalah “Wahai Tuhan, berikan kepada kami kebaikan di dunia dan kebaikan di akhirat (rabbanâ âtinâ fî ad-dunya hasanatan wa fî al-âkhirati hasanatan)” (QS. al­-Baqarah [2]:201).
 

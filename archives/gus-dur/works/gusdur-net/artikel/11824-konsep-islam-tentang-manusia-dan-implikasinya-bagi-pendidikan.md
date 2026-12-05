@@ -14,22 +14,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:36:28.190Z'
+scraped_at: '2026-12-05T17:07:19.544Z'
 scraper_version: '1.0'
 content_hash: 'sha256:a874259dd9f043ad'
 word_count: 1013
 entry_number: 11824
+year: 1986
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.633Z'
+  Tulisan tahun 1986 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.408Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 1986 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Islam memperlakukan manusia sebagai kesatuan yang utuh. Ada persambungan yang jelas antara sisi keduniaan dan sisi keakhiratan dalam konseptualisasinya tentang kehidupan dalam kaitan yang jelas, Kenyataan mutlak yang tidak bisa ditawar lagi adalah kebahagiaan atau kesengsaraan di akhirat. Sehingga akhirat adalah kehidupan yang lebih baik dan lebih langgeng (khair wa abqa).
 

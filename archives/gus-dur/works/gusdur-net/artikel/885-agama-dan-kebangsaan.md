@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:37:12.631Z'
+scraped_at: '2026-12-05T17:07:45.260Z'
 scraper_version: '1.0'
 content_hash: 'sha256:64bcdc748e888a51'
 word_count: 577
 entry_number: 885
+year: 1983
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.828Z'
+  Tulisan tahun 1983 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.555Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 1983 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Tiga orang intelektual muslim kita mengalami persamaan nasib di negeri orang. Intelektual pertama adalah penganut pandangan pluralistis dalam soal-soal keagamaan: mengakui pentingnya perbedaan pandangan antarkelompok yang begitu banyak ragamnya. Yang kedua penganut ortodoksi agama dalam artian yang tulen: tidak keberatan orang menyatakan pendapat berbeda, tapi ia sendiri tidak pernah mempertanyakan ajaran-ajaran formal agamanya. Katakanlah “intelektual kelas orang baik-baik”. Yang ketiga adalah orang yang dulunya penganjur pembaharuan dan kini berubah identitas karena kebutuhan politis. Lebih tepat dinamai pluralistis-kultural dan monolitik-politis.
 

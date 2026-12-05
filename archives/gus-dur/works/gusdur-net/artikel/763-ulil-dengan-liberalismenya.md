@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:24:59.658Z'
+scraped_at: '2026-12-05T16:59:49.904Z'
 scraper_version: '1.0'
 content_hash: 'sha256:bd8f13e036320013'
 word_count: 1212
 entry_number: 763
+year: 2003
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.794Z'
+  Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.550Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Ulil Abshar Abdalla adalah seorang muda Nahdlatul Ulama (NU) yang berasal dari lingkungan “orang santri”. Istrinya pun dari kalangan santri, yaitu putri budayawan Muslim Mustofa Bisri, sehingga kredibilitasnya sebagai seorang santri tidak pernah dipertanyakan orang. Mungkin juga cara hidupnya masih bersifat santri. Tetapi ada hal yang membedakan Ulil dari orang-­orang pesantren lainnya, yaitu profesinya bukanlah profesi lingkungan pesantren. Rupanya hal itulah yang akhirnya membuat ia dimaki­-maki sebagai seorang yang “menghina” Islam, sementara oleh banyak kalangan lain ia dianggap “abangan”. Dan di lingkungan NU, cukup banyak yang mempertanyakan jalan pikirannya yang memang dianggap “aneh” bagi kalangan santri, baik dari pesantren maupun bukan.
 

@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:20:08.040Z'
+scraped_at: '2026-12-05T16:57:02.590Z'
 scraper_version: '1.0'
 content_hash: 'sha256:7465e3d4491ef2ef'
 word_count: 1067
 entry_number: 12906
+year: 2004
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.640Z'
+  Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.415Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 TANGGAL 25 Oktober 2004 malam DPP PKB (Dewan Pengurus Pusat Partai Kebangkitan Bangsa) mengadakan rapat pleno yang dihadiri oleh 2/3 anggota. Tanpa dinyana-nyana, masuknya Prof DR Alwi Shihab dan Drs Syaifullah Yusuf ke dalam kabinet Susilo Bambang Yudhoyono (SBY) mendapat reaksi sangat besar dari para peserta rapat. Dirumuskan oleh media massa, bahwa profesor kita itu mewakili PKB dalam kabinet itu sebagai Menko Kesra. Padahal, hal ini tidak pernah dibicarakan oleh forum formal manapun di lingkungan DPP PKB. Walaupun penulis tidak mengeluarkan reaksi apa-pun dalam rapat itu kecuali pada pembukaan menguraikan kedatangannya ke tempat penulis untuk menyampaikan bahwa ia ditelepon oleh M Jusuf Kalla dan diminta menjadi menteri. Sedangkan Syaifullah Yusuf belum pernah datang sekalipun untuk membicarakan penunjukannya itu.
 

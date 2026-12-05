@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:17:27.610Z'
+scraped_at: '2026-12-05T16:55:23.138Z'
 scraper_version: '1.0'
 content_hash: 'sha256:15264c5cdf86894d'
 word_count: 1003
 entry_number: 7382
+year: 2004
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.792Z'
+  Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.549Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 DI NEGERI ini dahulu ada film yang terkenal berjudul Apa yang Kau Cari Palupi? karya sineas Asrul Sani, sementara di Amerika Serikat tahun-tahun 50-an terbit novel sangat laris karya Budd Schulberg What Makes Sammy Run?, yang kemudian dijadikan film. Maka pembentukan kabinet Susilo Bambang Yudhoyono, dengan nama Kabinet Indonesia Bersatu juga menimbulkan pertanyaan seperti pada judul tulisan ini. Mengapakah ada pertanyaan seperti itu? Karena begitu hebat pertentangan yang terjadi dalam pembentukannya, yang dalam beberapa hari saja sudah diketahui oleh kalangan pers dan sebagainya. Bahkan, orang-orang seperti penulis pun akhirnya juga tahu dalam beberapa hari saja. Tahu, bahwa ada pertentangan hebat dalam pembentukannya yang tidak berjalan mulus. Kita lalu tahu, bahwa SBY ternyata ‘kalah gertak’ dari Muhammad Jusuf Kalla (MJK).
 

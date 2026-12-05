@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:24:38.641Z'
+scraped_at: '2026-12-05T16:59:36.209Z'
 scraper_version: '1.0'
 content_hash: 'sha256:f4db04fa78e77966'
 word_count: 1009
 entry_number: 1316
+year: 2002
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.651Z'
+  Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.431Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Beberapa waktu yang lalu, penulis diwawancarai oleh wartawan dari Televisi SBS (Special Broadcasting System) dari Melbourne, Australia di lapangan terbang Cengkareng, sekitar jam 5.30 WIB. Ada tiga buah pertanyaan mendasar yang diajukan pada penulis. Pertanyaan pertama berkisar pada masalah mengapa penulis menganggap Abu Bakar Ba’asyir sebagai teroris? Penulis menjawab, bahwa laporan intelijen dari lima negara menyebutkan hal tersebut. Termasuk di dalamnya intelijen Malaysia dan Amerika Serikat, yang sejak dahulu tidak pernah ada kecocokan antara keduanya. Karena itu penulis mengacu hadis Nabi Saw menyatakan: “Kalau suatu masalah tidak diserahkan pada ahlinya, tunggulah datangnya kiamat” (idzâ wushida al ‘amru ilâ ghairi ahlihî fa intadziri al-sâ’ah). Jadi, sikap penulis itu sudah benar menurut ketentuan agama, dan kalau terbukti ada masalah lain akan diperiksa di kemudian hari.
 

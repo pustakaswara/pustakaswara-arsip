@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:22:35.586Z'
+scraped_at: '2026-12-05T16:58:22.942Z'
 scraper_version: '1.0'
 content_hash: 'sha256:8aafa87e2d850c5d'
 word_count: 1026
 entry_number: 14420
+year: 2003
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.665Z'
+  Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.449Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Penulis merasa belum pernah sesibuk minggu pertama bulan Oktober 2003. Mulanya pada tanggal 10 September, penulis didatangi Duta Besar Prancis di Jakarta, yang menyampaikan undangan Kementerian Luar Negeri Prancis, agar menghadiri sebuah simposium di Paris Perancis tanggal 2-4 Oktober. Penulis menerima undangan itu karena Presiden Jacques Chiraq mengusulkan agar penulis menyampaikan makalah dalam acara itu, dan waktu presentasi penulis jatuh pada tanggal 2 Oktober. Ini adalah suatu kehormatan, karena berarti apa yang dikemukakan penulis akan menjadi pertimbangan bagi kebijakan luar negeri bangsa itu di masa depan. Tema simposium itu sendiri, yaitu “Agama-agama, Terorisme dan Toleransi” harus ditinjau oleh penulis dari pandangan agama Islam. Suatu kehormatan pula, bahwa pandangan penulis yang dianggap mewakili pandangan kaum Muslimin di Indonesia, dinilai pantas menjadi masukan simposium itu. Kesempatan ini juga menunjukkan peranan negeri kita yang semakin bertambah besar, karena memiliki kaum Muslimin moderat di seluruh dunia.
 

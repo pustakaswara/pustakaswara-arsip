@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:41:23.758Z'
+scraped_at: '2026-12-05T17:10:17.905Z'
 scraper_version: '1.0'
 content_hash: 'sha256:9b4bffebe22ee4f9'
 word_count: 588
 entry_number: 2357
+year: 1980
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.686Z'
+  Tulisan tahun 1980 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.469Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 1980 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 KIAI Khasbullah Salim almarhum memang orang luar biasa. Orang Sedan (Rembang) yang kemudian tinggal di Jombang ini senang dengan keterusterangan sikap dan ucapan. Lugas dalam berbicara, teguh dalam sikap, berani melawan yang dianggapnya tidak benar. Sering kali hanya pakai “celana kiai” (celana dalam “midi” sampai sedikit di bawah lutut, biasanya dibuat dari kain belacu) sonder kaus dalam, kiai yang satu ini menganggap penegakan hukum agama sebagai inti perjuangan hidupnya. Keseluruhan hidupnya diabadikan kepada mengajar orang banyak di kampungnya akan banyak aspek kehidupan individual dan masyarakat yang belum sesuai dengan perintah Islam.
 

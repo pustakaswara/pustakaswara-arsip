@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:36:24.968Z'
+scraped_at: '2026-12-05T17:07:18.034Z'
 scraper_version: '1.0'
 content_hash: 'sha256:1521888febaa5fdb'
 word_count: 626
 entry_number: 7997
+year: 1987
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.797Z'
+  Tulisan tahun 1987 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.552Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 1987 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Kalau kita tonton film-film komedi kita, terasa kesan adanya sikap umum tidak memperhatikan aturan pembuatan film yang baik. Kecuali beberapa komedi yang matang (Tiga Dara, Tamu Agung dan Kejarlah Daku Kau Kutangkap), film-film komedi kita umumnya dibuat untuk memenuhi apa yang dianggap sebagai kesenangan penonton. Sebagaimana semua penonton di dunia, para penonton kita juga senang dengan slapstick, seperti saling berlemparan kue dan barang-barang lain yang membuat muka menjadi cemot. Dengan kata lain, kekonyolan adalah kesukaan universal manusia yang normal. Normal dalam arti masih bisa merasakan humor.
 

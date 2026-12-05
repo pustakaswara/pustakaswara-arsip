@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:15:39.516Z'
+scraped_at: '2026-12-05T16:54:15.342Z'
 scraper_version: '1.0'
 content_hash: 'sha256:6d64e2ffb0c3c2d2'
 word_count: 1194
 entry_number: 13055
+year: 2004
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.645Z'
+  Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.427Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 KETIKA Chiang Che Min menjadi Presiden RRT, ia dihadapkan kepada sebuah masalah besar. Sebagaimana halnya para pemimpin Tiongkok lainnya, ia terobsesi oleh kesatuan Tiongkok. Karena itu ketika para mahasiswa menuntut negara federal, tuntutan itu sangat mempengaruhi obsesinya dan menganggap sebagai pertanda akan terpecah-belahnya Tiongkok ke dalam beberapa negara. Oleh sebab itu, ia dan kawan-kawannya menolak gagasan tersebut. Ketika kemudian para mahasiswa berkeras mengajukan tuntutan tersebut, Chiang Che Min dan kawan-kawan memutuskan menghadapi para mahasiswa dengan tegas, termasuk menggunakan alat-alat militer untuk menumpas mereka. Terjadilah peristiwa itu terkenal di seluruh dunia dengan gambar seorang mahasiswa Tiongkok yang merentangkan kedua belah tangan, menghadang di depan sebuah tank militer. Foto peristiwa tersebut tersebar ke seluruh dunia, dan dinyatakanlah oleh seluruh media bahwa tidak ada demokrasi di Tiongkok. Padahal ia dan kawan-kawan sebagai pengikut Deng Xiaoping baru memulai reformasi di berbagai bidang.
 

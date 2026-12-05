@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:16:55.310Z'
+scraped_at: '2026-12-05T16:55:03.327Z'
 scraper_version: '1.0'
 content_hash: 'sha256:41fde505662dd688'
 word_count: 988
 entry_number: 5957
+year: 2004
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.784Z'
+  Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.544Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Semasa mengikuti pendidikan SMEP di Growongan Lor (Yogyakarta), penulis ‘indekost’ di rumah H. Djunaidi di Kauman Jogyakarta untuk 3 tahun lamanya. Tokoh yang kemudian menjadi anggota Majelis Tarjih Pimpinan Pusat (PP) Muhammadiyah itu adalah penjahit terkenal di kotanya. Penulis sendiri yang baru berusia belasan tahun waktu itu, pada pertengahan 1954 hingga pertengahan 1957, sering kali “menimba ilmu” fiqh dari beliau. Juga cara hidup beliau yang penuh dengan kesederhanaan, di samping penghormatan tulus kepada para ulama baik dari lingkungan organisasinya, maupun dari Nahdlatul Ulama (NU), terasa sangat mengesankan bagi penulis pada usia formatif (pembentukan kepribadian) tersebut. Salah satu ‘kegemaran’ beliau adalah memperdengarkan rekaman radio dari pagelaran Ketoprak, yang disiarkan Radio Republik Indonesia (RRI) stasiun Yogyakarta.
 

@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:34:23.034Z'
+scraped_at: '2026-12-05T17:06:00.066Z'
 scraper_version: '1.0'
 content_hash: 'sha256:555b4f331ef6b6d7'
 word_count: 1130
 entry_number: 2965
+year: 1991
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.704Z'
+  Tulisan tahun 1991 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.490Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 1991 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Sudah sejak beberapa bulan sejumlah ulama berfirasat tajam mengingatkan penulis; bahwa NU akan kehilangan lagi seorang ulama besar. Bahkan Kiai Dahlan Trenggalek agak eksplisit: NU jangan bergantung hanya kepada satu orang, siapapun orangnya. Bahkan Kiai seampuh Kiai Ahmad Siddiq pun hanya seorang manusia belaka, yang dapat dipanggil Tuhan sewaktu-waktu. Kiai Hamin Jazuli Ploso (Kediri), alias Gus Miek, memberi isyarat tanggal 16 Desember yang lalu, agar NU mempersiapkan calon Rais Aam baru.
 

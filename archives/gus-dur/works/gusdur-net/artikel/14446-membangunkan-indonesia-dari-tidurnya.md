@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:22:29.885Z'
+scraped_at: '2026-12-05T16:58:19.946Z'
 scraper_version: '1.0'
 content_hash: 'sha256:90ce32103297c8ce'
 word_count: 995
 entry_number: 14446
+year: 2003
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.665Z'
+  Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.449Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Krisis multi dimensi yang sedang kita alami sebagai bangsa sudah berjalan bertahun-tahun. Pengangguran semakin bertambah, sudah puluhan juta orang tidak punya pekerjaan, padahal ukuran pengangguran itu sendiri sudah dibuat demikian rupa oleh Biro Pusat statistik (BPS), sehingga orang yang bekerja menggunakan waktu dengan minimal atau memperoleh hasil sangat sedikit dari pekerjaannya dapat disebut menggangur. Penulis tidak tahu, mengapa ukuran demikian sederhana mengenai orang bekerja atau menganggur, dijadikan ukuran oleh BPS. Padahal saat ini, banyak orang yang bekerja dengan waktu minimal tapi penghasilannya dapat lebih tinggi. Mungkin ini sebagai bagian dari penipuan masyarakat oleh sistem Orde Baru di bidang ekonomi, seperti halnya penggunaan bahasa semu: diamankan untuk ditangkap, disesuaikan untuk kenaikan harga dan sebagainya.
 

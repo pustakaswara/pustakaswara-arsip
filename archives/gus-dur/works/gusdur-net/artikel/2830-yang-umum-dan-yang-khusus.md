@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:38:56.922Z'
+scraped_at: '2026-12-05T17:08:53.427Z'
 scraper_version: '1.0'
 content_hash: 'sha256:3541bf8384315d1b'
 word_count: 602
 entry_number: 2830
+year: 1983
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.699Z'
+  Tulisan tahun 1983 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.482Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 1983 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 SEBAGAIMANA umumnya dosen angkatan lama, Pak Hasan lemah lembut dalam segala hal. Ketika berbicara suaranya tidak begitu keras, nadanya datar. Kalau mengemukakan sesuatu, tidak menggebu-gebu, melainkan teratur dan sistematis. Istilah yang digunakan sudah baku dan dipahami sama oleh para pendengarnya, karena jelas yang dimaksud. Tidak banyak memerlukan ilustrasi deskriptif, apalagi yang bersifat gambaran fisik. Prinsip-prinsip dan kategori-kategori lebih penting dari deskripsinya sendiri.
 

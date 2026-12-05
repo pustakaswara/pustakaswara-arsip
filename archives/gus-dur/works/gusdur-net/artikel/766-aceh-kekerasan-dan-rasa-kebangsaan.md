@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:19:11.576Z'
+scraped_at: '2026-12-05T16:56:29.809Z'
 scraper_version: '1.0'
 content_hash: 'sha256:7a75ebbb2aae7f85'
 word_count: 915
 entry_number: 766
+year: 2003
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.794Z'
+  Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.550Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Dalam berbagai pernyataan, sejumlah pejabat pemerintah pekan lalu menyatakan, sikap pihak Gerakan Aceh Merdeka (GAM) [1] menunjukkan tidak mau berunding dengan RI. Dengan demikian GAM harus dianggap sebagai musuh bersenjata dan harus diserang. Kapolri bahkan menyatakan, Polri akan menambah personil di kawasan itu guna menghadapi setiap kemungkinan. Bentuk-bentuk lain tindakan fisik yang akan dilakukan terhadap GAM disuarakan secara bergantian, umumnya oleh para pejabat tinggi kita. Ini merupakan pertanda ketidaksabaran mereka untuk berunding dan akan kembalinya penyelesaian konflik di Aceh ke arena perjuangan bersenjata melawan GAM. Konsekuensi dari pandangan tersebut, jelas tidak hanya menyangkut pemerintah saja, melainkan seluruh bangsa.
 

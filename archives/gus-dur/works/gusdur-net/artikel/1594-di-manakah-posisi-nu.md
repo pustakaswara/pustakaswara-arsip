@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:20:34.847Z'
+scraped_at: '2026-12-05T16:57:17.447Z'
 scraper_version: '1.0'
 content_hash: 'sha256:50fcb57e4b76c2b0'
 word_count: 1116
 entry_number: 1594
+year: 2003
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.677Z'
+  Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.460Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Dalam pertemuan warga NU–PKB di Hotel Sahid Jaya beberapa bulan yang lalu, diajukan sebuah pertanyaan kepada penulis: bagaimanakah pandangan penulis tentang peranan politik NU saat ini? Penulis menjawab, persoalannya sangat berkaitan dengan pandangan mereka tentang proses demokratisasi. Jika mereka mengerti benar persoalannya, tentunya bisa memahami adanya pembagian tugas antara NU sebagai lembaga keagamaan dan PKB sebagai lembaga politik yang mewadahi tujuan dan sasaran NU dalam kehidupan bernegara dapat diwujudkan. Ini berarti, PKB harus “merebut” jabatan-jabatan kenegaraan, di samping memengaruhi pendapat umum. Inilah terutama kegunaan partai politik, dan mereka harus menyusun strategi untuk mencapainya.
 

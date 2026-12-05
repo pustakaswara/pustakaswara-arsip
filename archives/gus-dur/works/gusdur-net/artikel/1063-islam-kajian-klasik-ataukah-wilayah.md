@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:26:30.111Z'
+scraped_at: '2026-12-05T17:00:52.143Z'
 scraper_version: '1.0'
 content_hash: 'sha256:9005d3f2ce299673'
 word_count: 679
 entry_number: 1063
+year: 2002
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.617Z'
+  Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.396Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Pada waktu mendiang Dr. Soedjatmoko masih menjabat sebagai Rektor Universitas Perserikatan Bangsa-Bangsa (PBB) di Tokyo, penulis diundang ke sana untuk mengemukakan pandangan tertulis mengenai kajian Islam. Undangan tersebut ternyata membawa kepada sebuah pengembaraan yang sangat menarik hati penulis. Di samping bertemu Dr. Hassan Hanafi, yang sangat dihormati penulis, penulis juga bersama Dr. Soedjatmoko menonton film Gandhi di salah sebuah bioskop di Tokyo. Di situlah penulis mendapatkan gambaran yang sangat hidup tentang diri tokoh pejuang anti-kekerasan tersebut, yang selama ini hanya penulis kenal dari buku-buku belaka.
 

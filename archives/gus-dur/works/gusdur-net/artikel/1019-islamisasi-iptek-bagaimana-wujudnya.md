@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:21:23.628Z'
+scraped_at: '2026-12-05T16:57:46.819Z'
 scraper_version: '1.0'
 content_hash: 'sha256:8a5ab2a7189fd756'
 word_count: 819
 entry_number: 1019
+year: 2003
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.605Z'
+  Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.390Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Dalam beberapa puluh tahun terakhir ini, banyak orang berbicara tentang proses “mengislamkan” ilmu pengetahuan dan teknologi. Pembahasan mengenai hal itu selalu berbarengan dengan penuturan bahwa Iptek modern atau “buatan barat” bersifat sangat materialistis dan tidak mengandung spirit/jiwa agama. Karena ini dianggap salah, maka Islam datang sebagai “koreksi” atas kesalahan tersebut. Ini berkesesuaian dengan fungsi Islam sebagai agama terakhir yang diturunkan Allah untuk melakukan ‘koreksi’ atas agama-agama terdahulu.
 

@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:37:27.549Z'
+scraped_at: '2026-12-05T17:07:56.526Z'
 scraper_version: '1.0'
 content_hash: 'sha256:6259d94e13bac5af'
 word_count: 726
 entry_number: 15824
+year: 1983
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.676Z'
+  Tulisan tahun 1983 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.459Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 1983 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Dalam dialog antara tradisi dan modernisasi agama menunjukkan pola interaksi yang tidak sama dengan lingkungan sekitarnya dari satu ke lain tempat. Peter Berger membagi reaksi yang dapat dikemukakan oleh tradisi agama terhadap tantangan modernisasi, yaitu (1) menegaskan kembali otoritas tradisi dengan menolak kenyataan yang berlangsung; (2) melakukan proses sekularisasi tradisi itu sendiri, dan (3) merasakan kembali penghayatan tradisi semula (Berger, 1980, xi). Menurut pendapatnya, modernitas telah membawa agama kepada sebuah krisis yang sangat spesifik, ditandai oleh sekularitas dan lebih penting lagi oleh pluralisme. Otoritas tradisi agama mendapatkan tantangan keras dari ilmu pengetahuan. Ketiga jenis respon di atas untuk kepentingan sosiologis dikategorikan oleh Berger menjadi deduksi, reduksi dan induksi.
 

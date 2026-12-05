@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:28:09.154Z'
+scraped_at: '2026-12-05T17:02:00.509Z'
 scraper_version: '1.0'
 content_hash: 'sha256:2c80940645f514d6'
 word_count: 945
 entry_number: 1451
+year: 2002
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.669Z'
+  Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.451Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Kitab suci Al-Qur’an menggunakan sebuah rumusan yang sangat pendek mengenai orientasi kehidupan sebuah masyarakat. Dalam pandangan Islam, rumusan itu adalah: “berjihadlah dengan harta-benda-mu” (jaahiduu bi amwaalikum) yang selalu didahulukan dari kata: “dan berjihadlah dengan nyawa-mu” (wa jaahiduu bi anfusikum) dan ungkapan-ungkapan lain yang sejenis. Ini menunjukkan, bahwa dalam pandangan sumber-sumber tertulis (adillah naqliyyah) Islam, orientasi kehidupan sebuah masyarakat dianggap sangat penting. Karena akan menentukan arah masyarakat tersebut. Segala jenis kegiatan harus berpandu pada orientasi itu, dan berhasil tidaknya tujuan yang terkandung dalam orientasi kehidupan masyarakat tersebut, akan diukur berhasil tidaknya ia diraih.
 

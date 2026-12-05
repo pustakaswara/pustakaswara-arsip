@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:15:32.663Z'
+scraped_at: '2026-12-05T16:54:11.016Z'
 scraper_version: '1.0'
 content_hash: 'sha256:2e27e78c68cfefa3'
 word_count: 1045
 entry_number: 13005
+year: 2004
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.642Z'
+  Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.417Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 SEBUAH pertanyaan yang selalu dihadapi penulis dalam diskusi tentang keadaan ekonomi adalah: tidakkah asimilasi antara golongan Tionghoa dan golongan-golongan lain di Indonesia, berarti hilangnya pluralitas dalam jangka panjang? Kegairahan menjadi sebuah bangsa, akan menghilangkan perbedaan-perbedaan antargolongan, yang biasa disebut asimilasi? Tetapi, kalau tidak terjadi hal itu, kita akan menyaksikan golongan Tionghoa, menguasai perekonomian kita, seperti yang kita lihat saat ini? Keseluruhan pertanyaan-pertanyaan itu memang benar, dan itu berarti kita harus berhati-hati mengembangan pandangan mengenai pluralitas dan asimilasi, khususnya di bidang bisnis. Langkah yang baik di bidang tersebut, dapat menjadi ‘racun’ bagi pengembangan ekonomi kita sebagai bangsa di kemudian hari. Karena itu penulis berpandangan kita harus menghindari asimilasi sebagai sebuah rekayasa.
 

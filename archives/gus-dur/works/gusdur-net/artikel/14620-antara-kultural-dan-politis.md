@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:14:36.219Z'
+scraped_at: '2026-12-05T16:53:34.162Z'
 scraper_version: '1.0'
 content_hash: 'sha256:1810c8cec46da995'
 word_count: 974
 entry_number: 14620
+year: 2004
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.671Z'
+  Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.455Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Keputusan Majelis Kasasi yang dibentuk Mahkamah Agung (MA) untuk membebaskan Ir. Akbar Tandjung, menunjukkan dengan jelas kepada kita, bahwa sebuah kejadian politik dapat saja mengakibatkan perubahan jalanya sebuah proses kultural. Proses kultural/budaya dalam kasus ini, berupa pemberian hukuman atas sebuah kesalahan yang diambil sebuah Pengadilan Negeri dan dikokohkan oleh sebuah Pengadilan Tinggi, dianulir begitu saja oleh Mahkamah Agung atas dasar pertimbangan-pertimbangan politik. Kita terpaksa menyimpulkan sendiri adanya pertimbangan politis dalam kasus ini, karena alasan-alasan hukum yang dikeluarkan Majelis Kasasi tidak meyakinkan siapapun. Bukan hanya materinya saja, tetapi prosedur penundaan pengumuman berkali-kali oleh Majelis itu, menunjukkan kenyataan demikian.
 

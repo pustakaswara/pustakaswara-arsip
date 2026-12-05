@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:14:08.090Z'
+scraped_at: '2026-12-05T16:53:15.433Z'
 scraper_version: '1.0'
 content_hash: 'sha256:298808f6ee4e7707'
 word_count: 1119
 entry_number: 1338
+year: 2006
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.654Z'
+  Tulisan tahun 2006 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.433Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2006 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Peperangan di Irak telah terjadi, dengan pelemparan ratusan buah peluru kendali dari sejumlah alat perang Amerika Serikat (AS) dan sekutunya. Bagi sementara orang, perang itu disebut sebagai penyerbuan (invasi), karena kekuatan militer yang sangat tidak berimbang antara kedua belah pihak. Pada waktu penulis berada di Ann Arbor, di kalangan kampus Universitas Michigan, seorang hadirin bertanya; —mengenai terjadinya penyerbuan AS ke Irak, seorang peserta lain segera melakukan koreksi; —bukan penyerbuan AS, melainkan penyerbuan George W. Bush Junior. Ini menunjukkan bahwa penentangan terhadap perang itu berjumlah sangat besar, termasuk oleh pemerintah kita. Bahkan tiga negara anggota tetap Dewan Keamanan (DK) Perserikatan Bangsa-Bangsa (PBB) –yakni, Prancis, Rusia, dan RRT menentangnya. Dan karenanya Bush melakukan penyerbuan dengan tidak ada izin dari DK-PBB, yang membawa krisisnya sendiri -minimal krisis kredibilitas bagi PBB.
 

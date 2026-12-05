@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:38:23.571Z'
+scraped_at: '2026-12-05T17:08:31.475Z'
 scraper_version: '1.0'
 content_hash: 'sha256:e0e31d18f7a0196b'
 word_count: 570
 entry_number: 2813
+year: 1983
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.698Z'
+  Tulisan tahun 1983 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.479Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 1983 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 BUNG Hatta seorang idealis tulen. Jauh semasa ia masih inlander, mahasiswa negara jajahan yang belajar di “negeri induk” Nederland itu sudah bermimpi tentang kemerdekaan. Perjuangan kemerdekaan adalah panggilan hidupnya, tanpa memperhitungkan suatu kali akan “tertinggal kereta api” oleh teman-temannya yang hanya memikirkan karir pribadi. Juga menjadi seorang pemimpin demokrasi, ketika masyarakat membiarkan konstitusi diinjak-injak teman sejawatnya sesama proklamator, Bung Karno. Bahkan, lebih jauh, bersedia mengundurkan diri dari jabatan nomor dua di republik ini sebagai wakil presiden ketika ia melihat demokrasi disalahi secara mendasar. Mengidealisasikan kemerdekaan di kala kaum penjajah sedang berada di puncak kekuasaan dan menolak menerima tindakan menginjak-injak demokrasi hanya mungkin diperbuat seorang idealis tulen. Namun, kedua tindakan di atas ternyata masih jauh lebih sehat dan masuk akal ketimbang impian idealistisnya yang satu lagi: membangun ekonomi yang bersendikan koperasi di bumi nusantara Atau, menggunakan ungkapan zaman sekarang, menjadikan koperasi saka guru perekonomian nasional.
 

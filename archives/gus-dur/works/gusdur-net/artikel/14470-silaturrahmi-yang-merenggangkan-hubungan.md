@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:24:05.899Z'
+scraped_at: '2026-12-05T16:59:15.467Z'
 scraper_version: '1.0'
 content_hash: 'sha256:50875f92323566aa'
 word_count: 847
 entry_number: 14470
+year: 2003
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.667Z'
+  Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.449Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Allah berfirman: Dan tiadalah-ku utus engkau (ya Muhammad) kecuali sebagai pembawa rahmat bagi seluruh isi alam (wama arshalnaka illa rahmatan li al ‘alamin). Sebagian ahli tafsir mengartikan kata “rahmatan” sebagai “pengekal” tali persaudaraan. Sebagian lagi mengartikannya, sebagai pembawa persaudaraan antar manusia karena sama-sama berasal dari kandungan (rahim) yang sama, yaitu kandungan Siti Hawa. Demikian juga kata “al-alamin” oleh mereka ada yang diartikan dengan seluruh cipataan Allah atau diartikan antar umat manusia saja, mengingat bahwa tali persaudaraan hanya ada antara sesama manusia belaka. Penafsiran seperti ini, menunjukkan bahwa memelihara silahturahmi adalah kewajiban agama yang tidak boleh ditinggalkan oleh muslim manapun. Ini adalah sebuah kewajiban agama yang menunjukkan kualitas muslimin.
 

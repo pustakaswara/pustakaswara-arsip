@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:39:51.902Z'
+scraped_at: '2026-12-05T17:09:25.094Z'
 scraper_version: '1.0'
 content_hash: 'sha256:08a1b4735dbc77cd'
 word_count: 824
 entry_number: 1774
+year: 1982
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.683Z'
+  Tulisan tahun 1982 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.466Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 1982 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Catatan harian Ahmad Wahib (alm) ternyata menimbulkan heboh juga. Mula-mula beberapa tinjauan buku menerima kehadiran buku harian tersebut sebagai positif, menyegarkan kehidupan pemikiran kaum muslimin. Bahkan sejumlah pemikir non-muslim menerimanya sebagai pemikiran keagamaan yang tidak hanya dapat dibatasi kegunaannya bagi kaum muslimin belaka. Mereka menganggapnya sebagai model pencarian kebenaran Islam yang dapat mereka ajak berdialog dengan sehat. Dengan kata lain, Ahmad Wahib yang telah tiada itu lalu menjadi milik bersama, bukannya milik orang Islam saja.
 

@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:27:41.069Z'
+scraped_at: '2026-12-05T17:01:42.908Z'
 scraper_version: '1.0'
 content_hash: 'sha256:7f6e328e7ceac7cb'
 word_count: 1067
 entry_number: 868
+year: 2002
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.827Z'
+  Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.554Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Pada pertengahan Desember tahun 2002 ini, penulis bertemu sutradara Garin Nugroho di Bandara Adisucipto, Yogyakarta. Sambil menunggu pesawat terbang yang akan membawa kami ke Jakarta, Garin Nugroho dan penulis terlibat dalam pembicaraan mengenai cara mengatasi krisis multidimensi yang kita hadapi saat ini. Sebagai seorang yang melakukan referensi terus menerus atas kitab suci al-Qur’ân, penulis mengemukakan analogi dari para kiai. Mereka berpendapat krisis multidimensi yang kita hadapi saat ini adalah seperti krisis Mesir di zaman Nabi Yusuf dahulu. Krisis itu memakan waktu tujuh tahun, menurut kitab suci tersebut. Kalau ini kita analogikan kepada keadaan sekarang, maka era tujuh tahun itu akan berakhir pada tahun 2003 (1997 hingga 2003). Memang, sekarang kalangan atas mulai dapat mengatasi krisis ekonomi, terbukti dari penuhnya jalan dengan kendaraan dan lapangan terbang, tetapi kalangan bawah masih saja mengeluh dan kesusahan karena memang mereka masih dilanda krisis.
 

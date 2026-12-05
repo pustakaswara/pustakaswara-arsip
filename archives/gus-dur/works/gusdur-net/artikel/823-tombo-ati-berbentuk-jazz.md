@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:24:52.699Z'
+scraped_at: '2026-12-05T16:59:45.392Z'
 scraper_version: '1.0'
 content_hash: 'sha256:6bf60102efee8d79'
 word_count: 957
 entry_number: 823
+year: 2003
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.799Z'
+  Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.553Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Sebagaimana diketahui “Tombo Ati” adalah nama sebuah sajak berbahasa Arab ciptaan Sayyidina Ali, yang oleh KH. Bisri Mustofa dari Rembang (ayah KH. A. Mustofa Bisri) diterjemahkan ke dalam bahasa Jawa dengan menggunakan judul tersebut. Dalam sajak itu, disebutkan 5 buah hal yang seharusnya dilakukan oleh seorang muslim yang ingin mendekatkan diri kepada Allah Swt. Kelima hal itu dianggap sebagai obat (tombo) bagi seorang muslim yang tingkahnya menunjukkan bukan muslim “yang baik”. Dengan melaksanakan secara teratur kelima hal yang disebutkan dalam sajak tersebut, dijanjikan orang itu akan menjadi muslim “yang baik”, dianggap demikian karena ia melaksanakan amalan agama secara tuntas. Sajak ini sangat populer di kalangan para santri di Pulau Jawa, terutama di lingkungan pesantren.
 

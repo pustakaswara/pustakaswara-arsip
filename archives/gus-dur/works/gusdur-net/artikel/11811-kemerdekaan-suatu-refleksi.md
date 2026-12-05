@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:34:35.412Z'
+scraped_at: '2026-12-05T17:06:08.594Z'
 scraper_version: '1.0'
 content_hash: 'sha256:172e7c538cf75f3d'
 word_count: 1229
 entry_number: 11811
+year: 1991
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.632Z'
+  Tulisan tahun 1991 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.408Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 1991 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Kemerdekaan adalah suatu pengertian yang perumusannya tidak pernah disangsikan. Apalagi ditempatkan dalam situasi nyata dalam kehidupan masyarakat yang tengah sibuk memenuhi kebutuhan kesejahteraannya, dalam waktu sesingkat mungkin. Dalam masyarakat itu, untuk mencapai kemajuan dibutuhkan pengaturan, pemantapan, pengerahan, organisasi, sistem yang menempa, mendorong, dan menggerakkan, kekuasaan dan pimpinan yang kuat, serta mengutamakan efisiensi produksi masyarakat.
 

@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:36:04.478Z'
+scraped_at: '2026-12-05T17:07:05.083Z'
 scraper_version: '1.0'
 content_hash: 'sha256:91657c8107c8435f'
 word_count: 551
 entry_number: 3299
+year: 1988
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.706Z'
+  Tulisan tahun 1988 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.493Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 1988 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Dr. Muhammad Al-Bahy adalah salah seorang tokoh pemikir Islam terkemuka di abad ini. Kajiannya tentang aliran-aliran pemikiran dalam Islam, sangat mempengaruhi pemikiran cendikiawan muslim di seluruh dunia. Al-Janibul Ilahi Minat Tafkiril Islami (Sisi-sisi Ketuhanan Dalam Pemikiran Islam) adalah karya utamanya yang sangat mengagumkan. Pantaslah kalau ia kemudian diserahi beberapa jabatan penting secara berturut-turut di lingkungan Al-Azhar di Mesir. Termasuk saya sendiri adalah pengagum karya utamanya di atas.
 

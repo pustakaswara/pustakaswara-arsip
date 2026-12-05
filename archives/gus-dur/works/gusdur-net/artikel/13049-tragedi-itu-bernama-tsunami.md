@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:20:05.090Z'
+scraped_at: '2026-12-05T16:57:01.064Z'
 scraper_version: '1.0'
 content_hash: 'sha256:4293113fb82c2b5c'
 word_count: 1275
 entry_number: 13049
+year: 2004
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.644Z'
+  Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.425Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 PADA saat tulisan ini dikirimkan pada redaksi Harian Proaksi, korban di Meulaboh (Aceh Barat) belum diketahui, apalagi di desa-desa sebelah selatan dan utaranya. Demikian juga Pulau Simeulue dan Pulau Nias yang dikabarkan hanya sedikit yang meninggal, tetapi kira-kira jauh lebih banyak lagi yang hilang terbawa air lautan Samudera Indonesia. Di kota Banda Aceh sendiri, titik yang terletak paling dekat dengan pantai sejauh delapan kilometer dan terjauh 14 kilometer, menurut cerita seseorang, air mencapai ketinggian tujuh meter. Kebetulan pada minggu pagi itu ada perlombaan lari sejauh sepuluh kilometer, dan ribuan orang turut juga menyaksikan perlombaan itu. Juga sedang ada serah terima jabatan di lingkungan Brimob Polri yang dihadiri oleh 300 orang. Di kawasan itu juga ada sebuah satuan TNI, dengan sekitar 300 orang berada di asrama mereka. Semuanya itu turut “disapu bersih” oleh banjir tsunami dan hilang tidak karuan paran-nya, termasuk Komandan Resimen (Danrem) Panglima Daerah militer Aceh sendiri yang kehilangan anak-istri dan hingga tulisan ini dibuat belum ada kabar beritanya.
 

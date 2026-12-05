@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:25:18.691Z'
+scraped_at: '2026-12-05T17:00:01.298Z'
 scraper_version: '1.0'
 content_hash: 'sha256:56633407d4becddd'
 word_count: 972
 entry_number: 13600
+year: 2002
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.657Z'
+  Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.440Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Ada klaim Islam memiliki konsep tentang negara. Benarkah pengajuan klaim seperti itu? yang dengan sendirinya berarti penetapan secara sepihak, bahwa klaim-klaim lain menjadi tidak benar di mata para pendukung pandangan ini. Kalau memang benar, tentu dugaan semacam itu dapat diterima oleh bangsa kita yang mayoritas penduduknya beragama Islam. Lebih jauh lagi dengan pengajuan klaim itu, ada semacam pendapat bahwa seluruh penduduk Indonesia yang beragama Islam memiliki derajat kepekaan yang sama dalam masalah ibadah, pelaksanaan hukum agama dalam kehidupan dan keyakinan akan kebenaran ajaran-ajaran agama Islam. Ini belum lagi kita hubungkan dengan sikap Islam terhadap kelompok-kelompok minoritas etnis dan keyakinan yang ada di negara kita.
 

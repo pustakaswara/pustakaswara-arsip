@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:26:39.614Z'
+scraped_at: '2026-12-05T17:00:58.318Z'
 scraper_version: '1.0'
 content_hash: 'sha256:a387f467379acb5d'
 word_count: 843
 entry_number: 724
+year: 2002
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.791Z'
+  Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.548Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Dalam dua sumber tekstual kitab suci al-Qurân mengenai keadilan, tampak terlihat dengan jelas bagaimana keadilan dapat ditegakkan, baik dari masalah prinsip hingga prosedurnya. Dari sudut prinsip, kitab suci al-Qurân menyatakan; “Wahai orang-­orang yang beriman, tegakkan keadilan dan jadilah saksi-­saksi bagi Allah, walaupun mengenai diri kalian sendiri (yâ ayyuha alladzîna âmanû kûnû qawwâmîna bi al-qisthi syuhadâ’a li Allâhi walau ‘alâ anfusikum)” (QS al-­Nisa [4]:135). Dari ayat ini tampak jelas bahwa, rasa keadilan menjadi titik sentral dalam Islam.
 

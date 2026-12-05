@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:18:36.875Z'
+scraped_at: '2026-12-05T16:56:06.936Z'
 scraper_version: '1.0'
 content_hash: 'sha256:06c78d2a91944e13'
 word_count: 926
 entry_number: 7321
+year: 2004
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.791Z'
+  Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.548Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 BEBERAPA orang, termasuk para Duta Besar negara-negara sahabat yang ada di Jakarta, bertanya kepada penulis: Apakah lingkup dari pembangunan ekonomi yang Anda ingini? Kemudian penulis mengemukakan beberapa hal yang akan menjadi paramater konsep pembangunan ekonomi yang ada dalam benak penulis. Dengan ‘melemparkannya’ kepada khalayak melalui tulisan ini, penulis berharap akan memulai sebuah alur dialog panjang oleh masyarakat luas. Dari dialog tersebut, penulis berharap sebagai bangsa kita akan merasa perlu mencapai kesepakatan tentang liputan pembangunan ekonomi yang diinginkan bangsa ini. Tentu saja, kesimpulan akhir belum dapat kita rumuskan secara final pada saat ini.
 

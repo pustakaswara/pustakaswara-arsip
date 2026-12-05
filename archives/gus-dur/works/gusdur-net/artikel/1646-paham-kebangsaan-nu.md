@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:16:20.597Z'
+scraped_at: '2026-12-05T16:54:40.773Z'
 scraper_version: '1.0'
 content_hash: 'sha256:acbc4fa481150cad'
 word_count: 1012
 entry_number: 1646
+year: 2004
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.680Z'
+  Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.463Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Pada pertengahan minggu yang lalu, Ikatan Pelajar Putri Nahdlatul Ulama (IPPNU) menyelenggarakan pertemuan pra-Rakernas, yang berlangsung di Gedung Kantor PBNU. Penulis diminta berceramah tentang paham kebangsaan di kalangan warga NU. Dalam sambutan sebelumnya, Prof. Cecep Syarifudin, salah seorang Ketua PBNU periode ini, menceritakan bagaimana KH. M Hasyim As’yari dalam tahun 1943, menyampaikan kepada Laksamana Maeda dari pemerintahan kependudukan Jepang bahwa, mendiang Soekarno adalah pilihan NU untuk melakukan negosiasi tentang kemerdekaan Indonesia dari tangan Jepang. Ini sebenarnya adalah bagian dari perjanjian lisan secara diam-diam antara pemerintah pendudukan Jepang di satu pihak, dengan para pemimpin Indonesia, di pihak lain. Mereka berjanji, jika tentara Sekutu mendarat ke Kepulauan Jepang, tanah-tanah jajahannya akan memperoleh kemerdekaan.
 

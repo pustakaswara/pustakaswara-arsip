@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:31:56.812Z'
+scraped_at: '2026-12-05T17:04:28.214Z'
 scraper_version: '1.0'
 content_hash: 'sha256:fa0f2d42cd3b58c2'
 word_count: 662
 entry_number: 4275
+year: 1998
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.764Z'
+  Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.529Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Ketika M. Fajrul Falaakh, MA maupun K.H. Musthafa Bisri, kedua-duanya dari Pengurus Besar Nahdlatul Ulama (PBNU), tidak bisa datang ke Pati untuk berceramah di hadapan massa Partai Kebangkitan Bangsa (PKB) dan Partai Demokrasi Idonesia (PDI) beberapa waktu lalu, maka penggantinya adalah “juru dakwah Tiban” K.H. Nu’man Thahir (ketua Jam’iyatul Qurra’ Wal Khuffadh) yang mengisi kegiatan tersebut. PDI sendiri diwakili oleh Drs. Kwik Kian Gie, ketua Badan Litbang PDI, yang tentu saja diterima dengan antusias oleh warga PDI di kabupaten itu.
 

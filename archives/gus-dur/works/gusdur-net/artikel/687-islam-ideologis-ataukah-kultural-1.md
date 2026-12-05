@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:26:20.081Z'
+scraped_at: '2026-12-05T17:00:44.052Z'
 scraper_version: '1.0'
 content_hash: 'sha256:c1eaadb665eba1bd'
 word_count: 902
 entry_number: 687
+year: 2002
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.789Z'
+  Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.547Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Dalam acara NU (Nahdlatul Ulama)/PKB (Partai Kebangkitan Bangsa) dan beberapa pesantren di Kalimantan Se­latan, serta orasi budaya dalam Konferensi Besar Ikatan Pelajar Putri Nahdlatul Ulama (IPPNU) di Samarinda, Penulis melihat sebuah fenomena yang sangat menarik. Di tiap tempat, penulis selalu disuguhi pagelaran qasidah shalawat badar, bahkan di acara lainnya justru orang-­orang non­muslim yang membawakannya. Ini berarti, sajak Arab ciptaan KH. Ali Mansyur dari Tuban, di Banyuwangi tahun 1962 itu, telah menjadi kha­zanah budaya nasional, minimal budaya NU/PKB. Terlepas dari penyerahan Bintang NU kepada keluarga almarhum pencipta sajak tersebut di Muktamar Krapyak, Yogyakarta tahun 1989, fakta lainnya adalah penyebaran sajak yang ditembangkan dalam birama (bahr) tradisional tersebut, tampak jelas telah dianggap sebagai fenomena budaya nasional tanpa disadari.
 

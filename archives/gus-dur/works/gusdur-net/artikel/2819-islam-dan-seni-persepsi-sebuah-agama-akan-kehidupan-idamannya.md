@@ -14,22 +14,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:37:31.800Z'
+scraped_at: '2026-12-05T17:07:59.559Z'
 scraper_version: '1.0'
 content_hash: 'sha256:a03f704a4ed1e735'
 word_count: 1326
 entry_number: 2819
+year: 1983
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.699Z'
+  Tulisan tahun 1983 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.479Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 1983 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Sebenarnya, telah banyak dibicarakan tentang kaitan langsung antara Islam dan dunia seni, seperti dapat ditelaah dari buku-buku sejarah kesenian, beberapa ensiklopedia utama dan pengantar berbagai pameran dan pertunjukan kesenian Islam. Dalam telaahan seperti itu, dapat dijumpai inventarisasi jenis-jenis kesenian yang berkembang dalam masyarakat-masyarakat muslim di seluruh penjuru dunia, kesenian mana yang sulit berkembang, dan apa yang menghalangi perkembangannya. Namun, dirasa tetap ada keperluan akan sebuah pembahasan kembali hubungan antara Islam dan seni, guna memungkinkan penyorotan secara tajam atas dua aspek penting yang selama ini kurang diperhatikan. Diharapkan, dengan pembahasan yang diarahkan seperti ini, guna memperoleh ketegasan secara tuntas atas kedua aspek tersebut, akan diperoleh pengertian lebih mendalam akan kaitan sebenarnya antara Islam dan seni, di balik gambaran sepintas dan masih bergerak di permukaan, yang kita miliki selama ini. Kedua aspek yang dimaksudkan di atas adalah:
 

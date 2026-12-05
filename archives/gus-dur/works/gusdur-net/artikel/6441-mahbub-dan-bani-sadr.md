@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:40:39.790Z'
+scraped_at: '2026-12-05T17:09:48.805Z'
 scraper_version: '1.0'
 content_hash: 'sha256:310634a3f3c3886c'
 word_count: 953
 entry_number: 6441
+year: 1981
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.787Z'
+  Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.545Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 BAYANGKAN kalau Mahbub Djunaedi menjadi presiden. Sudah tentu lebih menarik daripada Aboulhassan Bani Sadr, itu bekas presiden Iran yang sekarang tidak diketahui jejaknya. Mengapa tidak dapat dibayangkan terjadinya hal itu? Mereka sama-sama kolumnis, sama-sama orang koran tulen, yang koran masing-masing juga sama-sama ditutup pemerintah. Yang berbeda yang menutup: kalau korannya Bani Sadr ditutup pemerintah theokratis dari para mullah Iran, maka korannya Djunaedi (dikenal dengan nama Duta Masyarakat semasa masih terbit) ditutup justru oleh pemerintah yang ketakutan kepada theokrasi. Kalau dibiarkan hidup terus mungkin juga sama-sama kecil jumlah oplahnya, entah di mana gerangan kesalahan pengaturannya.
 

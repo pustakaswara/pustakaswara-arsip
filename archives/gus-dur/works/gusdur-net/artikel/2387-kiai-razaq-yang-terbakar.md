@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:41:29.113Z'
+scraped_at: '2026-12-05T17:10:21.112Z'
 scraper_version: '1.0'
 content_hash: 'sha256:73a2208a507c91cc'
 word_count: 671
 entry_number: 2387
+year: 1980
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.686Z'
+  Tulisan tahun 1980 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.469Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 1980 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 KIAI Abdul Razaq Makmun adalah profil tersendiri di antara “barisan” kiai di kalangan kaum Betawi. Kalau para kiai lain getol melancarkan serangan gencar pada hal-hal yang modern, kiai dari “Golongan Tegalparang” ini justru memakai pendekatan serba ringan. Kalau para kiai lain menunjukkan kata-kata tajam, Kiai Razaq justru tidak pernah menyinggung-nyinggung perbedaan agama. Kalau para kiai lain sibuk mengutuk berbagai penyimpangan dari ajaran agama, seperti kasus judi beberapa tahun yang lalu, Kiai Razaq justru jarang menyoroti soal-soal hangat seperti itu.
 

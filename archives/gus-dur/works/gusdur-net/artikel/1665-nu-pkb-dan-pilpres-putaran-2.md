@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:18:10.905Z'
+scraped_at: '2026-12-05T16:55:50.576Z'
 scraper_version: '1.0'
 content_hash: 'sha256:46d38230694a128b'
 word_count: 941
 entry_number: 1665
+year: 2004
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.681Z'
+  Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.464Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Sebagaimana kita ketahui, pelaksanaan Pemilu 2004 diserahkan sepenuhnya kepada Komisi Pemilihan Umum (KPU) berdasarkan Undang-Undang (UU) No.12/2003. Dalam melaksanakan hal itu, KPU ternyata memandang dirinya secara arogan hanya berpegang pada UU tersebut, yang selanjutnya “dijabarkan” menjadi surat-surat keputusan (SK) KPU yang dirumuskan dan diterapkan secara sangat arogan. Dalam hal ini, memang nyata bahwa sikap arogan itu “sangat dibutuhkan” oleh KPU sendiri, agar ia dapat melaksanakan pemilu untuk tujuan yang dirumuskan sendiri: memelihara status quo, dan menolak atau menghalangi berkembangnya demokratisasi sistem politik yang kita miliki. Untuk itu, ia harus “sanggup” untuk bersikap ceroboh, curang, dan manipulatif. Ceroboh dalam pekerjaan, curang dalam pelaksanaan pemilu dan manipulatif dalam penghitungan suara.
 

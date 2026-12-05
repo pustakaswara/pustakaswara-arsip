@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:40:27.534Z'
+scraped_at: '2026-12-05T17:09:42.550Z'
 scraper_version: '1.0'
 content_hash: 'sha256:092e8d82ba595bdb'
 word_count: 872
 entry_number: 2602
+year: 1981
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.692Z'
+  Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.476Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Front Nasional Progresif di Mesir, sebenarnya tulang punggung perlawanan kaum kiri terhadap pemerintahan yang tiap hari tampak semakin teknokratis. Walau dipermukaan kelihatannya Partai Kerja Sosialis di bawah Ibrahim Shukri memiliki pengikut lebih banyak, ia tidak memiliki kohesi mantap seperti front tersebut. Gerakan di bawah pimpinan Khalid Muhyiddin itu jelas unsur-unsurnya – semuanya berasal dari kelompok-kelompok yang ‘jaya’ di masa pemerintahan mendiang Nasser.
 

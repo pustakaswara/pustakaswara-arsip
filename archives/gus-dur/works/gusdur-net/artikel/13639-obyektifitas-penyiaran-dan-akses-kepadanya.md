@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:28:06.311Z'
+scraped_at: '2026-12-05T17:01:59.019Z'
 scraper_version: '1.0'
 content_hash: 'sha256:7a2e5d567a9776d1'
 word_count: 931
 entry_number: 13639
+year: 2002
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.659Z'
+  Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.441Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Megawati Soekarnoputri menyatakan RUU Penyiaran dalam bentuknya yang ada sekarang, akan segera diundangkan. Sebaliknya Ir. Akbar Tandjung menyatakan keberatan atas besarnya kekuasaan sebuah badan yang mengatur penyiaran dalam RUU sekarang. Ketika Dr. Amien Rais didatangi masyarakat penyiaran, dia menyatakan akan membawa keberatan mereka kepada PAN Partainya, yang tentunya keberatan itu akan disampaikan kepada fraksi Reformasi di DPR-RI. Hal ini tentu berkaitan dengan besarnya roh desentralisasi yang “menyemangati” RUU Penyiaran yang ada saat ini. Karenanya masyarakat penyiaran kita meminta pengundangannya diundurkan, sesuatu yang wajar saja bagi penulis. Lebih baik diundangkan setelah RUU tesrsebut diperbaiki. Siapapun yang berpengalaman tentu mengetahui perbaikan sebuah undang-undang baru, kalau malah tidak lebih sulit.
 

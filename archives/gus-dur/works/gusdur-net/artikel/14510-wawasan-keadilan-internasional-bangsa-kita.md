@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:25:09.236Z'
+scraped_at: '2026-12-05T16:59:54.566Z'
 scraper_version: '1.0'
 content_hash: 'sha256:650cca6da0d08434'
 word_count: 837
 entry_number: 14510
+year: 2003
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.669Z'
+  Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.451Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Pegangan utama kita dalam hubungan internasional adalah sikap bertindak multilateral. Karena itu, kita menentang tindakan-tindakan unilateral seperti yang diambil oleh A.S atas Iraq dengan melakukan penyerbuan. Memang benar pemerintahan Saddam Husein dapat dikalahkan dan sekarang bersembunyi entah dimana, namun belum berarti kemenangan terakhir telah dicapai oleh negara adikuasa dan sekutunya tersebut. Dalam bulan Februari 2003, penulis menyatakan dalam sebuah konfrensi internasional, bahwa jika dalam waktu 3 bulan Saddam Husein tidak tertangkap maka rakyat A.S akan begitu rupa marahnya, sehingga Presiden Bush mau tidak mau harus menarik sebagian besar tentara yang tadinya ia perintahkan untuk menduduki Iraq. Dan Pemerintah Irak pasca Saddam Hussein akan dipandang sebagai pemerintahan Boneka A.S dan tidak ditunduki oleh semua warga negara di kawasan tersebut.
 

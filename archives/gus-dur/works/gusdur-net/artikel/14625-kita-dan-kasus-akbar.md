@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:17:10.537Z'
+scraped_at: '2026-12-05T16:55:11.118Z'
 scraper_version: '1.0'
 content_hash: 'sha256:18737f19ec5f6ba1'
 word_count: 1109
 entry_number: 14625
+year: 2004
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.672Z'
+  Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.455Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Mahkamah Agung (MA) yang menurut sistem hukum nasional kita sebagai pengambil keputusan terakhir, dalam kasus korupsi uang Bulog sebesar 40 milyar rupiah telah mengeluarkan keputusan Akbar Tanjung bebas dari hukuman, dengan perbandingan suara 4 :1. Walaupun sebelumnya, keputusan Pengadilan Negeri dan Pengadilan Tinggi telah menyatakan ia bersalah atas tuduhan itu. Keputusan MA itu banyak menimbulkan reaksi di masyarakat. Pendukung Golkar, dengan sendirinya bergembira atas keputusan yang berbau politik, sedangkan mereka yang meminta keadilan, menganggap keputusan itu tidak tepat. Beberapa orang pengamat mengatakan, bahwa reaksi menentang keputusan MA itu hanya akan berusia beberapa minggu saja. Setelah itu keadaan akan menjadi adem-ayem, dan kasus itu tidak lagi dibicarakan secara meluas.
 

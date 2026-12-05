@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:33:21.240Z'
+scraped_at: '2026-12-05T17:05:21.874Z'
 scraper_version: '1.0'
 content_hash: 'sha256:f7cc71d70e527306'
 word_count: 820
 entry_number: 13591
+year: 1992
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.656Z'
+  Tulisan tahun 1992 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.440Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 1992 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 DIPERKIRAKAN, gubernur negara bagian Arkansas, Bill Clinton, akan memenangkan pemilihan Presiden AS pada 3 November mendatang. Hanya keajaiban dapat menyelamatkan Presiden bush, yang sudah begitu melorot popularitasnya. Calon Partai Republik itu sudah kehilangan inisiatif sama sekali, sangat terdesak oleh program ekonomi yang ditawarkan oleh Clinton sebagai calon Partai Demokrat maupun Ross Perot sebagai calon independen.
 

@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:41:31.762Z'
+scraped_at: '2026-12-05T17:10:22.804Z'
 scraper_version: '1.0'
 content_hash: 'sha256:09d1986c9a845383'
 word_count: 2085
 entry_number: 11697
+year: 1981
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.630Z'
+  Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.405Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Mengapakah perlu diberikan perhatian kepada masalah pengajian kitab di lingkungan pesantren? Jawaban terhadap pertanyaan yang demikian sederhana, ternyata tidak semudah yang disangka untuk dirumuskan dengan baik. Masalah pengajian kitab di pondok pesantren ternyata menyangkut hal-hal lain yang cukup mendasar bagi kehidupan pondok pesantren. Dapatkah sebuah pondok pesantren yang tidak mengajarkan kitab-kitab konvensional (al-kutub al-qadimah yang dikenal dengan sebutan kitab kuning) masih dapat dianggap pondok pesantren? Kalau dapat, lalu di manakah pentingnya kedudukan pengajaran kitab-kitab di lingkungan pondok pesantren, karena ternyata tokoh dengan kitab-kitab baru yang nonkonvensional, ia masih dianggap pondok pesantren juga? Kalau memang sudah didapatkan kejelasan di mana urgensi pengajaran kitab-kitab konvensional itu, akan timbul pertanyaan lain: mengapakah ia perlu dikembangkan? Sudah tidak memadaikah apa yang diajarkan selama ini? Mengapa sampai terjadi demikian? Dan sekian banyak pertanyaan lagi, yang semuanya sulit dijawab.
 

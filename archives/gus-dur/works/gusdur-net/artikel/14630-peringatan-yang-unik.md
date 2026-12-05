@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:18:51.434Z'
+scraped_at: '2026-12-05T16:56:16.634Z'
 scraper_version: '1.0'
 content_hash: 'sha256:88cf3999bb36da93'
 word_count: 1070
 entry_number: 14630
+year: 2004
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.672Z'
+  Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.455Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Kata peringatan dapat diartikan sebagai rangkaian kalimat untuk mengingatkan orang agar tidak melakukan sesuatu hal. Seperti peringatan: jangan memegang kabel listrik yang tidak terbungkus/telanjang. Tetapi kata peringatan dapat juga diartikan sebagai upacara memperingati sesuatu hal di masa lampau, yang penting untuk diketahui orang sekarang. Arti kedua inilah yang digunakan dalam tulisan ini, yaitu peringatan hari tertembaknya Mahatma Gandhi di Raj Ghat, New Delhi. Puncak peringatan itu menghadirkan ratusan ribu manusia untuk memperingati kebesaran sang Mahatma. Karena diberi petunjuk oleh mendiang Ibu Gedong Oka, penulis menjadi pengikut ajaran Gandhi sejak tahun 70-an dan sejak dahulu memproklamirkan diri sebagai Muslim pengikut Gandhi. Karena ajaran-ajarannya, sangat bersesuaian dengan keyakinan Islam yang disandang oleh penulis.
 

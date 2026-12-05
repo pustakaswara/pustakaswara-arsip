@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:15:59.393Z'
+scraped_at: '2026-12-05T16:54:27.999Z'
 scraper_version: '1.0'
 content_hash: 'sha256:d9d0b9becee81227'
 word_count: 1148
 entry_number: 1037
+year: 2004
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.613Z'
+  Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.392Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Pada suatu pagi penulis naik kendaraan ke Surabaya, untuk menghadiri rapat umum “perkenalan” Partai Pelopor, yang dipimpin Rahmawati Soekarnoputri. Ternyata, penulis tidak dapat menemukan di mana tempat pertemuan itu berlangsung. Dalam perjalanan ke Cengkareng itu, penulis mendengarkan siaran sebuah stasiun radio FM dari Tangerang, yang menamakan diri Bandar Dangdut Indonesia. Dengan cermat, penulis mula-mula mendengarkan sebuah lagu yang bernada nasehat moral untuk tidak ikut “masyarakat yang sudah gila”. Ini disusul oleh sebuah gambaran sepasang pengantin yang duduk di pelaminan. Kemudian disusul dengan penceritaan tentang keadaan kini yang penuh dengan “pemberontakan anak muda”. Akhirnya, sebelum dibacakan warta berita, disodorkan sebuah lagu lama dari masa ketika Oma Irama baru mulai “menyimpang” ke dunia dangdut. Penulis lalu teringat, bahwa Oma Irama berangkat dari dunia musik pop Indonesia. Entah karena apa, ia lalu meyimpang ke dunia dangdut, di mana ia menjadi raja, relatif hingga saat ini. Namanya ditambah dengan singkatan Raden Haji sehingga lengkapnya berbunyi Rhoma Irama.
 

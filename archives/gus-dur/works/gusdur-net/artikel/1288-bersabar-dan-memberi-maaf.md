@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:20:14.009Z'
+scraped_at: '2026-12-05T16:57:06.392Z'
 scraper_version: '1.0'
 content_hash: 'sha256:08e5ab0de4ac36db'
 word_count: 621
 entry_number: 1288
+year: 2003
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.636Z'
+  Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.413Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Dalam kitab suci al-Qur’ân dinyatakan: “Demi masa, manusia selalu merugi, kecuali mereka yang beriman, beramal shaleh, berpegang kepada kebenaran dan berpegang kepada kesabaran” (Wa al ‘ashri inna al–insâna la fî khusrin illâ al-ladzîna ‘âmanû wa ‘amillu al-shâlihâthi wa tawâshau bi al-haqqi wa tawâshau bi al-shab) (QS al-Ashr (103):1-3). Ayat tersebut mengharuskan kita senantiasa menyerukan kebenaran namun tanpa kehilangan kesabaran. Dengan kata lain, kebenaran barulah ada artinya, kalau kita juga memiliki kesabaran. Kadang kala kebenaran itu baru dapat ditegakkan secara bertahap, seperti halnya demokrasi. Di sinilah rasa pentingnya arti kesabaran.
 

@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:18:03.124Z'
+scraped_at: '2026-12-05T16:55:45.959Z'
 scraper_version: '1.0'
 content_hash: 'sha256:6b92f3ee88fce834'
 word_count: 1111
 entry_number: 1661
+year: 2004
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.680Z'
+  Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.463Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Dalam mendalami Al-Qur’an kita harus selalu menggunakan berbagai kitab tafsir. Ada Tafsir Thabari, sebanyak 30 juz yang dibuat dalam abad ke 2-3 Hijriah, berisi uraian lengkap mengenai kandungan kitab suci tersebut. Kemudian Kitab Tafsir Al-Maraghi, yang ditolak oleh Rais ‘Aam Nahdlatul Ulama (NU) almarhum KH. A Wahab Chasbullah dari Tambak Beras, Jombang, dalam Muktamar NU ke-26 di Surabaya pada penghujung tahun 1971, karena dianggap ‘barang baru’ yang belum pernah disahkan (mu’tabar) di kalangan para ulama. Juga kitab Tafsir Al-Azhar yang ditulis oleh almarhum Syekh Al-Azhar yang terbit pada tahun 1935 itu, dalam pandangan beliau tidak termasuk dalam jajaran kitab-kitab NU yang mu’tabar (diakui) oleh para ulama, sehingga tidak dapat dipakai sebagai rujukan dalam sebuah Muktamar NU, entah hingga kapan. Dan bagaimana dapat mencapai ‘status’ diakui tersebut, juga tidak diterangkan lebih lanjut. Maka, seharusnyalah Pengurus Besar Syuriah Nahdlatul Ulama (NU) membuat daftar rujukan tersebut.
 

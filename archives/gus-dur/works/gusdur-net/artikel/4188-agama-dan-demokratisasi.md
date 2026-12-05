@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:29:41.981Z'
+scraped_at: '2026-12-05T17:03:00.667Z'
 scraper_version: '1.0'
 content_hash: 'sha256:d97544c3c9afd365'
 word_count: 990
 entry_number: 4188
+year: 1998
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.760Z'
+  Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.505Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Banyak yang bertanya kepada saya, mengapa begitu banyak orang yang menjadi Katolik Dengan demikian, bukankah dalam beberapa tahun saja, seluruh Indonesia akan beragama Katolik? Atau paling tidak, mayoritas umat yang beragama Islam di Indonesia akan hilang berganti dengan Katolik dan Protestan. Tingkat kemajuan yang luar biasa dari Kristenisasi ini, sangatlah mengerikan bagi yang meyakininya, dan sepertinya telah menjadi kenyataan (sejarah) yang harus diyakini. Tapi, yang tidak ikut-ikutan yakin seperti saya ini, malah dianggap sebagai pengkhianat Islam.
 

@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:24:08.270Z'
+scraped_at: '2026-12-05T16:59:17.031Z'
 scraper_version: '1.0'
 content_hash: 'sha256:59fca4bf70cb5f1a'
 word_count: 815
 entry_number: 14365
+year: 2003
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.663Z'
+  Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.447Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Ketika peluncuran buku biografi dan situs pribadi versi Inggris penulis di hotel Borobudur baru-baru ini, ada tanggapan yang dikemukakan dari kalangan intern TNI (Tentara Nasional Indonesia) maupun dari luar. Dalam sambutannya atas biografi penulis yang ditulis oleh Greg Barton, Letjen (purn) TNI Agus Widjojo mengemukakan adanya informasi, bahwa penulis sebagai Presiden pada waktu itu akan mengangkat Agus Wirahadikusumah sebagai KASAD, ini menimbulkan reaksi di kalangan TNI-AD. Kemudian penulis dalam sambutannya menyatakan, hal itu sebagai missinformasi. Dalam kenyataan, memang Presiden justru mengangkat bapak Tyasno Sudarto sebagai KSAD. Karena penulis beranggapan, Agus Wirahadikusumah memang berpikiran maju, tetapi “terlalu maju” bagi kawan-kawannya dalam TNI-AD.
 

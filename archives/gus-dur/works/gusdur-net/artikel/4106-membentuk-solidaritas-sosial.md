@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:31:41.711Z'
+scraped_at: '2026-12-05T17:04:17.142Z'
 scraper_version: '1.0'
 content_hash: 'sha256:82f723f884ebdb14'
 word_count: 555
 entry_number: 4106
+year: 1997
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.757Z'
+  Tulisan tahun 1997 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.503Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 1997 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Solidaritas sosial atau solidaritas antar-sesama manusia pada akhimya akan membentuk masyarakat-masyarakat dan pada gilirannya akan membentuk bangunan-bangunan sosial yang tangguh yang dapat mengayomi manusia. Solidaritas ini kadang kala datang dari pemberian apresiasi seni dan budaya secara benar. Demikian juga dengan ilmu pengetahuan dan teknologi, akan membentuk pula apresiasi seni dan budaya. Sekarang ini kita kesulitan untuk mengikuti “tembang lama” yang terlalu lamban, karena—antara lain—irama hidup kita sudah didera teknologi televisi. Teknologi ini merupakan percepatan dari apresiasi kita terhadap kehidupan. Melalui teknologi kita dikotak-kotakkan dalam waktu yang sudah pas. Akan tetapi teknologi televisi ini juga membentuk sesuatu yang lain, yakni melakukan percepatan pada bagaimana kita memahami kehidupan.
 

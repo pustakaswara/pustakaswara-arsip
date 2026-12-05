@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:34:25.923Z'
+scraped_at: '2026-12-05T17:06:01.919Z'
 scraper_version: '1.0'
 content_hash: 'sha256:37554191c1ce9b6c'
 word_count: 687
 entry_number: 3163
+year: 1991
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.705Z'
+  Tulisan tahun 1991 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.491Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 1991 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 KITA masih dalam perang. Perang ekonomi melawan Amerika dan Israel. Karena itu, rakyat harus mendukung Presiden Rafsanjani dalam kebijaksanaan ekonominya,” kata Hujjatul Islam Ahmad Khomeini dalam pidato di hadapan sekitar seribu orang itu. Hal itu saya saksikan bulan lalu, sewaktu organisasi bekas tawanan perang (Azadegan) merayakan ulang tahun kedua pembebasan diri mereka dari penjara-penjara Irak. Peringatan dilakukan di makam almarhum Ayatullah Khomeini — dan itulah sebabnya putra beliau yang memberi sambutan.
 

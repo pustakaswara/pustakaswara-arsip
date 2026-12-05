@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:14:53.763Z'
+scraped_at: '2026-12-05T16:53:46.428Z'
 scraper_version: '1.0'
 content_hash: 'sha256:9a5e4e4715b24223'
 word_count: 818
 entry_number: 13097
+year: 2005
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.646Z'
+  Tulisan tahun 2005 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.429Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2005 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 KITA semua tentu tahu, bahwa bencana alam di Provinsi Nanggroe Aceh Darussalam (NAD) dapat ditafsirkan sesuai dengan kecenderungan orang yang melakukannya. Karena itu orang sebenarnya merdeka saja untuk melakukan penafsiran yang dikehendaki. Apakah masyarakat dapat menerimanya adalah urusan lain. Karenanya, penulis hanya akan ‘membatasi diri’ pada beberapa hal saja dan sedapat mungkin artikel ini berbicara tentang fakta-fakta belaka. Kalau ada pendapat satu atau dua dari penulis, tentu hal itu memang memerlukan penafsiran karena kalau tidak kita akan menjauhi hal-hal yang sebenarnya penting untuk kita. Contohnya, adanya gagasan untuk mendirikan pangkalan militer asing di Sabang. Ada seseorang yang memiliki gagasan itu, karenanya harus ada responsi/tanggapan serius mengenai hal itu. Ia bermula dari anggapan, bahwa tentara asing yang datang ke sini bermaksud untuk menduduki secara permanen provinsi tersebut, yang jelas merupakan kejadian luar biasa dalam struktur kenegaraan kita.
 

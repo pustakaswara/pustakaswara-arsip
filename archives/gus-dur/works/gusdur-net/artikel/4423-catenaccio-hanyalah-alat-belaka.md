@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:29:48.022Z'
+scraped_at: '2026-12-05T17:03:04.741Z'
 scraper_version: '1.0'
 content_hash: 'sha256:f25e6775432b9097'
 word_count: 762
 entry_number: 4423
+year: 2000
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.767Z'
+  Tulisan tahun 2000 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.530Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2000 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Sindhunata telah menguaraikan pendapatnya mengenai jalannya pemerintahan dalam dalam harian Kompas, beberapa hari yang lalu. Inti pendapatnya, sistem bertahan (catenaccio) saja di dalam persepakbolaan Italia sulit untuk dikembangkan di Indonesia dalam perkembangan terakhir ini. Ia mengemukakan, pemerintah dengan sadar haruslah menegakkan demokrasi secara menyeluruh, dan untuk itu sistem bertahan saja tidaklah cukup. Haruslah digunakan sistem menyerang dalam persepakbolaan walaupun tidak jelas strategi mana yang digunakan. Total football-kah atau yang lain?
 

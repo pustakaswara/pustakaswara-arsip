@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:29:22.930Z'
+scraped_at: '2026-12-05T17:02:48.218Z'
 scraper_version: '1.0'
 content_hash: 'sha256:40c48b34b284e670'
 word_count: 849
 entry_number: 4684
+year: 2001
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.770Z'
+  Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.533Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Kerajaan Banten lama merupakan lahan menarik bagi sebuah kajian mendalam. Di satu sisi, Banten telah memiliki Dubes di Eropa Barat (Inggris) pada abad ke-17. Ia benar-benar menjadi pusat perdagangan Internasional. Ini tentu hanya dapat terjadi jika ia memiliki Angkatan Laut yang kuat–setelah hancurnya Angkatan Laut China, sebagai akibat dibakarnya kapal-kapal angkatan laut mereka di pantai-pantai daratan China dalam abad ke-16 sampai dengan 17 Masehi, segera kekosongan itu diisi oleh pelaut-pelaut Eropa dalam abad ke-10 Masehi. Perkecualiannya adalah Banten, yang melakukan internasionalisasi atas pelabuhan-pelabuhannya. Sahbandar pelabuhan Banten lama adalah seorang China, yang menunjukkan adanya internasionalisasi tersebut.
 

@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:17:52.501Z'
+scraped_at: '2026-12-05T16:55:39.567Z'
 scraper_version: '1.0'
 content_hash: 'sha256:ee8354aee4f5c8de'
 word_count: 915
 entry_number: 14542
+year: 2004
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.670Z'
+  Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.453Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Semenjak tahun 1945 usaha kecil dan menengah (UKM) tidak pernah secara sungguh-sungguh di bantu oleh pemerintah. Bahkan sebaliknya, terjadi apa yang dinamakan “kucuran kredit” bagi mereka, tidak pernah terjadi dalam jumlah yang cukup signifikan. Sektor yang dinamai dengan berbagai sebutan itu, sering kali kekurangan modal. Penulis pernah mendengar pada Radio El-Shinta, seorang pengusaha pakaian di Teluk Belanga yang menyatakan mengekspor lebih kurang 30.000 lembar pakaian jadi ke Malaysia. Ditanya, apakah hanya itu permintaan yang datang dari negeri jiran tersebut? Ia menjawab hanya dapat membuat pakaian jadi sejumlah itu, walaupun permintaan datang 10 kali lipatnya. Mengapa? ia menjawab mesin jahitnya sudah terlalu tua dan hanya dapat menjahit sejumlah itu. Mengapa ia tidak mengambil kredit pada sebuah bank, mungkin Bank pemerintah? Dijawabnya, tidak mampu membayar, karena labanya hanya 10%, sementara bunga Bank yang harus dibayar 19%. Karena itu tidak saya perluas usaha ini sampai datang pertolongan, katanya.
 

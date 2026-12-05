@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:13:37.764Z'
+scraped_at: '2026-12-05T16:52:56.195Z'
 scraper_version: '1.0'
 content_hash: 'sha256:9658875eb7837ae9'
 word_count: 964
 entry_number: 920
+year: 2006
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.830Z'
+  Tulisan tahun 2006 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.556Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2006 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Kata “Raja” di Maluku, terutama Ambon, berarti kepala kampung/desa. Ada yang perempuan, ada pula yang laki-laki; berfungsi sebagai pemimpin masyarakat dan sangat berpengaruh secara adat di lingkungan masyarakat mereka. Pergaulan mereka dengan rakyat yang dipimpin sangatlah erat, dan boleh dikata merekalah yang menjadi penentu (decision maker). Kalau para Raja dan berbagai dusun/desa setuju tentang sesuatu, biasanya itulah yang menjadi konsensus bersama yang diikuti rakyat. Salah satu cara yang ditempuh untuk mencari penyelesaian bagi kasus konflik antaragama dan antaretnis pada saat-saat seperti sekarang ini adalah dengan cara Baku Bae. Dalam konsep adat mereka berfungsi seperti ini, hingga pemerintah daerah/pusat sangat terbantu oleh para pemuka adat tersebut, seperti Raja dan sebagainya.
 

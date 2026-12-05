@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:16:13.021Z'
+scraped_at: '2026-12-05T16:54:36.074Z'
 scraper_version: '1.0'
 content_hash: 'sha256:94fe344f9e6e9bff'
 word_count: 1045
 entry_number: 1069
+year: 2004
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.618Z'
+  Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.397Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Pada akhir Januari 2004 lalu penulis diundang oleh Gandhi Smriti untuk menghadiri ulang tahun ke-56 wafatnya tokoh tersebut. Walaupun New Delhi pada waktu ini sedang mencapai puncak cuaca dingin, kira-kira -2o C, penulis menerima undangan itu. Ini adalah karena kekaguman penulis atas ajaran-ajaran Mahatma Gandhi. Gandhi berani meninggalkan sebuah karier gemilang di bidang hukum –menjadi pengacara sukses, di Afrika Selatan dalam usia belum sampai 30 tahun, dengan penghasilan tinggi dan kedudukan terhormat di masyarakat India yang ada di Afrika Selatan. Ia tinggalkan itu semua, untuk mengabdi kepada kejayaan dan kemerdekaan India dari penjajahan Inggris. Untuk itu ia harus berjalan kaki berkeliling di seluruh India, dengan segala kesederhanaan hidup, termasuk memintal kapas untuk membuat sendiri kain yang dipakainya.
 

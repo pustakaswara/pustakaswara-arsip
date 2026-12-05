@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:26:26.276Z'
+scraped_at: '2026-12-05T17:00:48.917Z'
 scraper_version: '1.0'
 content_hash: 'sha256:1250f0faec40165f'
 word_count: 1211
 entry_number: 699
+year: 2002
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.789Z'
+  Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.547Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Dalam upacara penganugerahan gelar Doktor Honoris Causa untuk bidang humaniora di Universitas Soka Gakkai, Tokyo, baru-­baru ini, penulis mengemukakan dalam sambutannya bahwa sebuah tradisi baru telah dimulai di Asia. Di samping PKB (Partai Kebangkitan Bangsa) yang membawa moralitas keagamaan dalam kehidupan politik suatu bangsa, kita melihat hal yang sama dilakukan Partai Komeito, yang didukung oleh gerakan Buddha terbesar di dunia, Soka Gakkai di Jepang. Hal yang sama juga dilakukan oleh Bharatiya Janata Party, yang dipimpin oleh Perdana Menteri India Atal Behari Vajpayee. Dan, didukung oleh organisasi Hindu kenamaan di negeri itu, Rash­ triya Swayamsevak Sangh (RSS), yang didirikan tahun 1925, setahun sebelum NU lahir (tahun 1926).
 

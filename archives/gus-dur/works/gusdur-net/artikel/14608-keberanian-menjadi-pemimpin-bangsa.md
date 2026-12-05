@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:16:46.998Z'
+scraped_at: '2026-12-05T16:54:58.094Z'
 scraper_version: '1.0'
 content_hash: 'sha256:0d15641d2d199787'
 word_count: 1036
 entry_number: 14608
+year: 2004
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.671Z'
+  Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.455Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Dewasa ini bangsa kita tengah bersiap-siap menyambut pemilu 2004, dengan segala duka dan suka, kelebihan dan kekurangannya. Ada yang menyangsikan, dapatkah bangsa ini melakukan pemilu yang demokratis? Banyak juga yang mempertanyakan dapatkah dilaksanakan Pemilu yang jujur dan mungkin dapat dipertanggungjawabkan kepada generasi-generasi mendatang? Ada pula yang melihat bahwa kita masih jauh dari demokrasi, tanpa menjelaskan apa yang dimaksudkan dengan istilah tersebut. Tetapi rakyat kebanyakan justru percaya kepada kemampuan bangsa kita untuk melaksanakan pemilihan umum yang demokratis. Tentu saja masih akan terdapat kecurangan-kecurangan dan kesalahan-kesalahan dalam pemilihan umummendatang, tetapi itu adalah hal yang sudah diramalkan akan terjadi. Ketika penulis, sebagai salah seorang pimpinan PKB ditanya oleh seorang wartawan Australia bukankah demokratisasi memerlukan waktu sangat panjang, sekitar 80-90 tahun dan mengapakah penulis berani membentuk PKB untuk sasaran tersebut? Penulis menjawab menurut pepatah Tiongkok kuno, perjalanan 10.000 lie (sekitar 5000 km) dimulai dengan sebuah ayunan langkah pertama.
 

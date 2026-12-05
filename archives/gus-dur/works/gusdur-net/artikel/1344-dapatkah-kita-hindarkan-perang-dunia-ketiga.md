@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:20:26.419Z'
+scraped_at: '2026-12-05T16:57:12.738Z'
 scraper_version: '1.0'
 content_hash: 'sha256:b3476bbad63a3fb6'
 word_count: 2331
 entry_number: 1344
+year: 2003
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.654Z'
+  Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.436Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Judul dan sekaligus pertanyaan di atas, dapat dijawab dengan berbagai cara. Secara historis, perang dunia kedua berakhir dengan kalahnya Adolf Hitler dan Jenderal Tojo (Jepang) pada tahun 1945. Peperangan yang terjadi setelah itu secara umum dapat dianggap sebagai perang kemerdekaan, setidak-tidaknya dari kaca mata negara-negara yang memerdekakan diri dari penjajahan. Namun anehnya, perang Arab-Israel dalam tahun 1948, hanya oleh orang-orang Israel saja dianggap sebagai perang kemerdekaan. Karena orang-orang Israel melihat gerakan-gerakan Hagana, yang dipimpin Menachem Begin sebagai upaya mencapai kemerdekaan, sedangkan sejarah dunia tidak mau mencatatnya demikian.
 

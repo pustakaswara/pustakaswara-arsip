@@ -13,22 +13,18 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:12:53.863Z'
+scraped_at: '2026-12-05T16:52:24.892Z'
 scraper_version: '1.0'
 content_hash: 'sha256:849ba6d83cd2f643'
 word_count: 1404
 entry_number: 11445
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.627Z'
+  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4
+  (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.401Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Senin malam, 25 Pebruari 2012, saya membaca mention di twitter tentang berita Cak Imin yang akan mendirikan monumen GusDur di Singkawang, Kalimantan. Kota yang banyak dihuni saudara sebangsa berdarah Tionghoa, yang tentu saja sangat menghormati Gus Dur. Walau saya mempertanyakan apakah kiranya sebagai orang yang substantif dan tidak suka seremoni, Bapak suka dibuatkan monumen; bukan soal itu yang mengganggu batin saya. Sudah beberapa waktu terakhir ini, saya ingin menulis tentang Bapak dan konflik PKB cak Imin dari kacamata saya sebagai anak. Tulisan ini adalah kegelisahan saya atas narasi yang semakin sering saya dengar dari mulut dan tulisan orang-orang PKB Cak Imin.
 

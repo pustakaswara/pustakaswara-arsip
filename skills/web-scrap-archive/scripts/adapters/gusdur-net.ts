@@ -244,6 +244,7 @@ export const adapter: Adapter = {
       blocks,
       entryNumber: postId, // use post ID as a stable identifier
       metaDescription: year ? `Tahun: ${year}` : undefined,
+      year,
     };
   },
 };

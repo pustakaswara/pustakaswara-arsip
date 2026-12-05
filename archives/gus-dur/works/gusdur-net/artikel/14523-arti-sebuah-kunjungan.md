@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:19:23.136Z'
+scraped_at: '2026-12-05T16:56:37.644Z'
 scraper_version: '1.0'
 content_hash: 'sha256:b622ee41bd3630e1'
 word_count: 1515
 entry_number: 14523
+year: 2003
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.670Z'
+  Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.452Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Pada tanggal 20 Desember 2003, penulis menyertai sebuah rombongan besar ke jalur Gaza, Palestina. Setelah melalui perbatasan Israel-Palestina, dalam perjalanan yang sangat lama akhirnya penulis sampai di kota Gaza tempat kedudukan Yasser Arafat, yang sekarang menjadi pusat pemerintahan pihak “garis keras” bangsa Palestina. Hal itu karena pusat pemerintahan yang “moderat” dan diakui dunia internasional adalah kota Ramallah, yang terletak di Tepian Barat Sungai Yordania, tempat Perdana Menteri (PM) Ahmad Qurei memimpin pemerintahan. Terbetik berita baru-baru ini, bahwa Menteri Keuangannya mengajukan sebuah usulan dalam bentuk paket bantuan internasional sebesar dua setengah milyar dollar AS untuk membantu Palestina membangun dirinya. Sementara Menlu Shalom dari Israel mengajukan bantuan kepada AS atas “keikutsertaan” Israel dalam serbuan militer ke Irak baru-baru ini, yang tampaknya akan diterima dengan mudah oleh pihak AS.
 

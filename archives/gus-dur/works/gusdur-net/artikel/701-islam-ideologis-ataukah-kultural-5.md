@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:26:27.753Z'
+scraped_at: '2026-12-05T17:00:50.608Z'
 scraper_version: '1.0'
 content_hash: 'sha256:dc2587249f50b407'
 word_count: 913
 entry_number: 701
+year: 2002
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.790Z'
+  Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.547Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Dalam perjalanan menuju Banjarmasin, di pagi hari, penulis mengikuti siaran warta berita televisi di ruang tunggu pesawat Mandala. Ditayangkan di televisi itu peringatan Tabot di Bengkulu, yang diselenggarakan untuk menghormati Syekh Burhanudin [1] yang hidup di kawasan itu pada akhir abad ke-17 dan awal abad ke-18 Masehi. Karena dijelaskan dalam pemberitaan tersebut, bahwa acara tersebut juga diikuti orang­-orang keturunan India, jelaslah bahwa orang-orang Syi’ah sekte Isma’illiyah [2] adalah pembawa Islam ke Bengkulu saat itu. Sekte Syi’ah Isma’iliyah inilah yang kemudian menurunkan para pemimpin yang bernama Aga Khan di negeri India.
 

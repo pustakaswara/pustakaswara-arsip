@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:24:17.186Z'
+scraped_at: '2026-12-05T16:59:21.687Z'
 scraper_version: '1.0'
 content_hash: 'sha256:a4b57b6d185eef84'
 word_count: 981
 entry_number: 14454
+year: 2003
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.665Z'
+  Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.449Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Richard Wright adalah Novelis A..S berkulit hitam, dan tinggal di New York dengan novelnya yang terkenal “Native Son”, yang terbit tahun empat puluhan. Tetapi bukan novel itu yang menarik perhatian penulis, melainkan kesan-kesan yang didapatnya dari kunjungannya ke tanah air kita dalam dasawarsa 50-an itu, yang tertuang dalam sebuah artikel. Yang menarik perhatian penulis adalah kesimpulannya bahwa orang-orang Indonesia maju dalam hal, namun tidak mau menggunakan tissue untuk membersihkan dubur mereka sehabis buang air. Novelis itu dalam pandangan penulis menunjuk kepada fenomena: maju dalam banyak hal dan prinsipil dalam beberapa soal.
 

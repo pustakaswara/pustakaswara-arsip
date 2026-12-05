@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:21:34.576Z'
+scraped_at: '2026-12-05T16:57:53.071Z'
 scraper_version: '1.0'
 content_hash: 'sha256:113b63e78f2317ea'
 word_count: 1013
 entry_number: 14520
+year: 2003
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.670Z'
+  Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.452Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Peristiwa manuver-manuver yang dilakukan F-18 Hornet dari angkatan laut AS di atas Pulau Bawean di Jawa Timur dam dua kapal perang AS di kepulauan Natuna, Riau pada masa yang sangat berdekatan, mengandung banyak dimensi. Dimensi pertama dari reaksi itu adalah AS ingin menunjukkan bahwa Indonesia harus menyadari betapa pentingnya arti “pertahanan bersambung” dengan menggunakan alat-alat perang buatan AS. Sedangkan dimensi kedua menunjukkan kemarahan AS. Namun dengan dibelinya Sukhoi dari Eropa Timur oleh pemerintah, dapat kita ambil kesimpulan bahwa manuver militer AS itu berkaitan dengan dimensi kedua tersebut. Seandainya reaksi itu dinyatakan dengan cara lain tentu dapat diterima oleh siapapun, yang menggunakan pikiran waras.
 

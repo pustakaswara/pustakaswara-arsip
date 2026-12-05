@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:19:41.573Z'
+scraped_at: '2026-12-05T16:56:49.816Z'
 scraper_version: '1.0'
 content_hash: 'sha256:a6845f5159133994'
 word_count: 941
 entry_number: 5110
+year: 2003
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.780Z'
+  Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.541Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Dalam tulisannya Letjen TNI (Purn.) Z.A Maulani mengemukakan bahwa pihak militer Jepang mempersiapkan tentara PETA (Pembela Tanah Air), didirikan dengan para Kyai sebagai Komandan Batalyon (dai-dancho)nya, sedangkan mereka yang tidak mempunyai basis massa di pesatren atau kaum Priyayi diangkat sebaga komandan kompi dan peleton (chodan-cho dan shudan-cho). Menurut Maulani jumlah laskar PETA sebanyak 60 batalyon, namun menurut sebuah sumber lain (Mansur Suryanegara) mereka berjumlah 100 batalyon. Namun ketika pembentukan PETA disusul Hizbullah dan Barisan Sabilillah, belakangan menurut Suyanegara, para Kyai itu hanya memimpin Hizbullah dan Sabililah saja dengan jumlah 40 Batalyon. Sedangkan Maulani menggambarkan sedikit demi sedikit kepemimpinan batalyon “diambil alih” oleh para komandan kompi non kyai tersebut ini, karena banyak para Komandan Batalyon dari lingkungan Kyai itu kembali ke pesantren untuk mengajar.
 

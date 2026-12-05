@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:17:35.042Z'
+scraped_at: '2026-12-05T16:55:28.005Z'
 scraper_version: '1.0'
 content_hash: 'sha256:eb8e4b968e8f9e26'
 word_count: 976
 entry_number: 14531
+year: 2004
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.670Z'
+  Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.452Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Banyak orang dalam percakapan dengan penulis selalu menyatakan bahwa selaku mayoritas umat Islam harus berbuat. Mereka mengatakan non-muslim di negeri ini hanya berjumlah 12%. Selebihnya, yaitu 88% penduduk, dapat melakukan hal-hal yang mendasar bagi Islam semata. Mereka melupakan, bahwa kaum muslimin di negeri ini memiliki orientasi yang berbeda-beda. Orientasi ini menjadi berbeda baik karena daerah, struktur masyarakat, mata pencaharian utama maupun hal-hal lain dalam kehidupan mereka. Pada akhirnya, seluruh perbedaan itu memang tidak membuat celah berarti dalam kehidupan masyarakat muslim di negeri kita. Namun cara kehidupan masing-masing yang terjadi, kemudian “menempa” orientasi masing-masing, sehingga menjadi seseuatu yang menetap dan sulit membawa beberapa kelompok kepada cara hidup yang sama. Inilah yang meramu orientasi saling berbeda yang ada.
 

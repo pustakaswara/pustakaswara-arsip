@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:27:36.462Z'
+scraped_at: '2026-12-05T17:01:39.761Z'
 scraper_version: '1.0'
 content_hash: 'sha256:46d3288c5baace21'
 word_count: 897
 entry_number: 4852
+year: 2002
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.777Z'
+  Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.540Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Selama ini, kita menganggap wanita/perempuan berperan sebagai pelengkap saja. Padahal, secara sosiologis, antropologis, dan kesejarahan kita sangat menghargai wanita jauh lebih tinggi daripada di kawasan-kawasan Asia Selatan, Asia Barat, dan Timur Tengah. Ini mungkin disebabkan adanya ketentuan hukum Islam (fiqh) formal, bahwa perempuan hanya berhak atas separuh bagian dari pewaris lelaki. Dengan demikian, dilupakan bahwa ketentuan formal tersebut tidak sepenuhnya berjalan karena telah ada kenyataan lapangan dari masa pra-Islam. Kalau hal ini dilupakan, kita hanya melihat masyarakat muslim dari keterangan tertulis kitab-kitab suci dan penalaran formal lebih jauh dari ketentuan-ketentuan tersebut, tanpa meninjau kemungkinan bahwa terdapat kesenjangan sangat besar antara teori dan praktik.
 

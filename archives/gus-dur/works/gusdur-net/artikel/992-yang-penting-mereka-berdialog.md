@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:25:12.346Z'
+scraped_at: '2026-12-05T16:59:56.111Z'
 scraper_version: '1.0'
 content_hash: 'sha256:f9e299193fcbc618'
 word_count: 1104
 entry_number: 992
+year: 2003
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.833Z'
+  Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.557Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Dalam perjalanan ke New York baru-baru ini, penulis dibacakan sebuah berita yang sangat menarik. Akhirnya, Perdana Menteri (PM) Ariel Sharon dari Israel mengirim Menteri Luar Negeri (Menlu) Silvan Shalom untuk bertemu Presiden Mubarak di Roma. Pada saat yang sama, pihak Palestina -melalui Menteri Keuangannya-, mengemukakan sebuah paket berisikan antara lain bantuan dua miliar dollar AS lebih untuk pembangunan ekonominya. Sekembali penulis dari New York (NY), dalam perjalanan ia mengikuti berita bahwa ada sejumlah konsesi Israel kepada pihak Palestina, termasuk penyerahan tiga buah kawasan pemukiman (settlements) kepada pihak Palestina. Adakah orang-orang Yahudi yang menjadi penduduknya “ditarik” ke kawasan-kawasan pemukiman yang lain di Israel, tidak begitu jelas. Namun, pada saat yang sama diumumkan bantuan militer dan ekonomi AS kepada Israel sebesar lebih dari sembilan milyar dollar AS.
 

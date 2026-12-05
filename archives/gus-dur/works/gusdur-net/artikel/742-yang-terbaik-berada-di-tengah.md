@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:29:32.926Z'
+scraped_at: '2026-12-05T17:02:55.127Z'
 scraper_version: '1.0'
 content_hash: 'sha256:f52ac3585f3899c3'
 word_count: 797
 entry_number: 742
+year: 2002
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.793Z'
+  Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.549Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Judul di atas diilhami oleh jargon populer: “Sebaik­-baik persoalan adalah yang berada di tengah (khairu al-umûr aus-âthuha).” Ia juga bisa mencerminkan pandangan agama Buddha tentang “jalan tengah” yang dicari dan diwujudkan oleh penganut agama tersebut. Walaupun demikian, judul itu dimaksudkan untuk mengupas sebuah buku karya tokoh Syi’ah terkemuka Dr. Musa al-Asy’ari, Menggagas Revolusi Kebudayaan Tanpa Kekerasan –dalam sebuah diskusi di kampus Universitas Darul Ulum Jombang, beberapa waktu lalu. Katakanlah sebagai sebuah resensi, yang juga semacam analisa terhadap kecenderungan umum mengambil “jalan tengah” yang dimiliki bangsa kita, dan mempengaruhi kehidupan di negeri ini.
 

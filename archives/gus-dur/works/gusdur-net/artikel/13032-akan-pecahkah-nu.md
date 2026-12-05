@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:14:33.931Z'
+scraped_at: '2026-12-05T16:53:32.480Z'
 scraper_version: '1.0'
 content_hash: 'sha256:4bba88774048c55d'
 word_count: 1092
 entry_number: 13032
+year: 2004
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.642Z'
+  Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.421Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Muktamar ke 31 di Asarama Haji Donohudan (Boyolali) ternyata membawa hasil yang dapat dikatakan mendua. Di satu sisi, ada harapan (dan tentu saja ada ketakutan) NU tidak terpecah belah. Di pihak lain, ada keinginan agar NU membenahi diri karena Muktamar ke-31 itu ternyata ‘dikuasai’ oleh para pengurus ‘jorok’. Tentu saja kejorokan itu sudah dimulai, sejak beberapa tahun yang lalu yaitu ketika Hasyim Muzadi “menyeret” NU struktural ke kancah politik praktis. Maksud yaitu bukannya pencalonan Hasyim Muzadi sebagai Wakil Presiden RI mendampingi Megawati Soekarnoputri yang menjadi Calon Presiden waktu itu. Tetapi dalam cara bagaimana Hasyim Muzadi ‘memaksakan’ agar seluruh jajaran NU mendukung kemenangan pasangan calon itu dengan menggunakan ‘kekuasaan organisatoris’ sebagai Ketua Umum Pengurus Besar NU (Ketum PBNU). Ia melanggar semua aturan permainan yang sudah ditetapkan oleh berbagai forum NU sejak dahulu yaitu sebagai organisasi, NU tidak berpolitik.
 

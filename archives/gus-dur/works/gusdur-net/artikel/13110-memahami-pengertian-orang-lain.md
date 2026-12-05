@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:15:04.741Z'
+scraped_at: '2026-12-05T16:53:52.681Z'
 scraper_version: '1.0'
 content_hash: 'sha256:53fc93c5b53fe20c'
 word_count: 1205
 entry_number: 13110
+year: 2005
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.649Z'
+  Tulisan tahun 2005 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.429Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2005 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 DALAM satu kesempatan penulis menyampaikan makalah dalam sebuah seminar internasional yang diselenggarakan di Universitas Negeri Syarif Hidayatulah, Ciputat. Tema seminar itu adalah pendidikan perdamaian dan harmoni antarumat manusia. Penulis sengaja memilih topik asal-usul terorisme dalam Islam. Penulis memilih topik itu, karena sebelum merumuskan sesuatu yang diperlukan untuk menyiapkan pendidikan perdamaian, kita harus berusaha untuk mendudukkan permasalannya secara tepat.
 

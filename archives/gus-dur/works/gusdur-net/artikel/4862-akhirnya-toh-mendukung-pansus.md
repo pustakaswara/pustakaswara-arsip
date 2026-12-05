@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:24:28.110Z'
+scraped_at: '2026-12-05T16:59:28.456Z'
 scraper_version: '1.0'
 content_hash: 'sha256:aae578f1af498b80'
 word_count: 775
 entry_number: 4862
+year: 2002
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.777Z'
+  Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.540Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Ketua Umum Partai Amanat Nasional (PAN), Dr Amien Rais, tiba dengan selamat di Pondok Pesantren (PP) Buntet Astanajapura (Cirebon), disertai Fuad Bawazier, dan Al Hilal Hamdi. Di sana, ia menanyakan kepada para Ulama yang berkumpul, dapat atau tidaknya penulis dicalonkan untuk menjadi Presiden RI. Pertanyaan itu diajukannya beberapa waktu sebelum penulis terpilih dalam sidang umum Majelis Permusyawaratan Rakyat (MPR) tahun 1999. Pertanyaan itu, lalu dijawab oleh KH Abdullah Abbas, pengasuh Pondok Pesantren tersebut yang mewakili para Ulama lain dari berbagai tempat di seluruh pulau Jawa, bahwa mereka tidak pernah meminta penulis untuk dicalonkan. Sikap itu datang dari kekhawatiran–jangan-jangan, nantinya dalam waktu dua bulan akan dilengserkan, atas permintaan Dr Amien Rais.
 

@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:39:16.135Z'
+scraped_at: '2026-12-05T17:09:04.952Z'
 scraper_version: '1.0'
 content_hash: 'sha256:ee7883d4d622bedb'
 word_count: 683
 entry_number: 6640
+year: 1982
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.788Z'
+  Tulisan tahun 1982 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.546Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 1982 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Banyak analisa mencoba melihat, salah satu segi persoalan yang dihadapi Irak kini — di tengah peperangan dengan Iran — adalah persoalannya dengan kaum Syi’i, salah satu paham dalam agama Islam yang di Iran dianut oleh Ayatullah Khomeini, Analisa itu belum tentu benar, tapi baik juga dilihat latar belakangnya. Untuk itu TEMPO telah meminta Abdurrahman Wahid menuliskan catatannya. Abdurrahman, yang tulisannya sering kita ikuti di majalah ini, pernah tinggal di Irak antara 1966-1970.
 

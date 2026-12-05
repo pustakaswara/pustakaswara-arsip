@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:17:54.878Z'
+scraped_at: '2026-12-05T16:55:41.149Z'
 scraper_version: '1.0'
 content_hash: 'sha256:2bcec57dc1d42ad2'
 word_count: 1079
 entry_number: 5989
+year: 2004
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.784Z'
+  Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.544Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 APA yang ingin dibicarakan dalam tulisan ini sebenarnya telah dibahas dalam beberapa artikel penulis. Karena ditanyai berkali-kali oleh orang, maka penulis membahas sekali lagi hal-hal tersebut dalam sebuah artikel yang ada di tangan pembaca kali ini. Itupun hanya masalah terpenting, yaitu hubungan NU (dan dengan sendirinya PKB) dengan faham kebangsaan. Inilah apa yang oleh kawankawan penulis, terutama Soetardjo Surjoguritno anggota DPR-RI dari PDI-P sebagai ‘gerakan Islam yang nasionalistik’. Penamaan ini memang tepat, sesuai dengan kenyataan, seperti Nahdlatul Ulama (NU) yang dalam Muktamar Asembagus (Situbondo), mengubah asasnya dari Islam menjadi kebangsaan. Keputusan itu tampak seperti oportunisme politik. Namun sebenarnya perubahan itu punya cerita panjang yang tidak diketahui orang. karena itu tulisan ini bermaksud memberikan gambaran yang sebenarnya.
 

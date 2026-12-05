@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:39:21.102Z'
+scraped_at: '2026-12-05T17:09:08.227Z'
 scraper_version: '1.0'
 content_hash: 'sha256:38c7cc6288cd301c'
 word_count: 785
 entry_number: 2674
+year: 1982
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.695Z'
+  Tulisan tahun 1982 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.477Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 1982 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 LEBANON saat ini adalah bangsa, bukan hanya negara, yang terpecah belah dalam pengelompokan kecil-kecil, bagai remukan kaca yang tidak beraturan dari sebuah cermin yang dahulunya indah. Terlebih-lebih bagi negara lain yang berwajah bopeng. Ia adalah satu-satunya negara Arab demokratis, dalam artian perwakilan rakyat penuh kekuasaan dan kemerdekaan bicara dijamin penuh. Kehidupan mencerminkan pluralitas dalam artian sebenarnya. Kosmopolitanisme menjadi orientasi.
 

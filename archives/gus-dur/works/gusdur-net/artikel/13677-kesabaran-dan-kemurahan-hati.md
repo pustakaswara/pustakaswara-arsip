@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:21:48.900Z'
+scraped_at: '2026-12-05T16:58:00.941Z'
 scraper_version: '1.0'
 content_hash: 'sha256:02fa2614ede407b5'
 word_count: 933
 entry_number: 13677
+year: 2003
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.661Z'
+  Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.444Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Kitab suci Al-Qur’an mengandung puluhan ayat yang mengajak dan memerintahkan kaum muslimin untuk bersikap sabar. Ayat terkenal sangat banyak jumlahnya, antara lain seperti “Demi masa. Manusia senantiasa dalam kerugian kecuali mereka yang beriman, beramal shaleh, mengajak kepada kebenaran dan menyerukan kesabaran“ (wal as’hri inna al-insana la-fii khusrin illa al-ladzina ammanu wa’a’millu al-Sholihati wa tawa shu bil al-haqqi wa tawashu bi al shabri) jelas dari bunyi ayat, betapa besar tekanan diberikan atas kesabaran bagi kaum muslimin. Karena itu, mereka tidak boleh menggunakan kekerasan dalam memecahkan masalah apapun. Semuanya harus dilakukan dengan negosiasi, seperti firman Allah: (Wa Amruhun syura Bainahum). Kebenaran ini tetap tegak berdiri, walaupun kaum muslimin sering melupakannya.
 

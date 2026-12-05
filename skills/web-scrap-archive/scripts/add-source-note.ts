@@ -87,14 +87,34 @@ const DEFAULT_NOTES: Record<string, Record<string, string>> = {
   // Gus Dur (Abdurrahman Wahid) — karya asli Indonesia, sudah bahasa Indonesia.
   // Tidak ada kitab induk seperti Nahj al-Balagha; sumber langsung adalah
   // arsip online gusdur.net yang dikelola yayasan.
+  // Catatan dibuat dinamis: jika frontmatter punya field `year` (tahun artikel
+  // dari "Arsip Tahun: YYYY" di sumber), note menyebut tahun konkret; kalau
+  // tidak, fallback ke periode kepresidenan singkat. Dijaga ringkas — satu
+  // kalimat saja — karena Gus Dur tokoh modern Indonesia, tidak perlu
+  // konteks Hijriah/abad seperti Ali bin Abi Thalib.
   'GusDur.Net': {
-    artikel: 'Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.',
-    wawancara: 'Wawancara ini dilakukan oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.',
-    transkrip: 'Transkrip lisan ini diucapkan oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.',
-    pidato: 'Pidato ini disampaikan oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.',
-    default: 'Karya ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.',
+    artikel: '__DYNAMIC__',   // diisi oleh pickNoteGusDur() per-file
+    wawancara: '__DYNAMIC__',
+    transkrip: '__DYNAMIC__',
+    pidato: '__DYNAMIC__',
+    default: '__DYNAMIC__',
   },
 };
+
+// Bangun note Gus Dur per-file berdasarkan frontmatter (year jika ada).
+function pickNoteGusDur(fm: Record<string, any>, category: string): string {
+  const year = typeof fm.year === 'number' ? fm.year : undefined;
+  // Pilih kata kerja sesuai kategori
+  const verb: Record<string, string> = {
+    artikel: 'Tulisan ini',
+    wawancara: 'Wawancara ini',
+    transkrip: 'Transkrip lisan ini',
+    pidato: 'Pidato ini',
+  };
+  const subject = verb[category] || 'Karya ini';
+  const yearClause = year ? `Tulisan tahun ${year} Masehi ini ` : `${subject} `;
+  return `${yearClause}ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.`;
+}
 
 // Previous note versions that this script may have written. Used to make
 // re-runs idempotent: we strip any of these from the start of the body before
@@ -128,7 +148,14 @@ function pickNote(fm: Record<string, any>, override?: string): string | null {
   const category = String(fm.category || 'default');
   const table = DEFAULT_NOTES[sourceName];
   if (!table) return null;
-  return table[category] || table.default;
+  const raw = table[category] || table.default;
+  if (!raw) return null;
+  // Dynamic note (per-file, depends on frontmatter like `year`)
+  if (raw === '__DYNAMIC__') {
+    if (sourceName === 'GusDur.Net') return pickNoteGusDur(fm, category);
+    return null;
+  }
+  return raw;
 }
 
 function processFile(filePath: string, noteOverride: string | undefined, force: boolean): { ok: boolean; action: 'added' | 'skipped'; error?: string } {

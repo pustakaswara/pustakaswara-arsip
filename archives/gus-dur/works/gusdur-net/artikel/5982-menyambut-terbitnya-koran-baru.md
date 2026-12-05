@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:17:50.175Z'
+scraped_at: '2026-12-05T16:55:37.810Z'
 scraper_version: '1.0'
 content_hash: 'sha256:65a30c69badd6997'
 word_count: 1074
 entry_number: 5982
+year: 2004
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.784Z'
+  Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.544Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 TULISAN ini didiktekan guna menyambut kelahiran sebuah harian baru di Jakarta. Dahulu koran tersebut bernama AKSI sekarang bernama PROAKSI. Sebelumnya ia lahir dalam format tabloid, kemudian berubah menjadi harian umum, dan sekarang berkembang menjadi harian yang berada di tangan pembaca. Namun, perubahannya bukan hanya menyangkut nama belaka, melainkan juga semangat dan isinya. Kalau dahulunya AKSI tidak memiliki arah yang jelas, yang membedakannya dari harian-harian lain, sekarang PROAKSI justru diarahkan kepada keanekaragaman (pluralitas) budaya. Artinya, ia tidak hanya ‘bebas nilai’ dalam pemberitaan sehari-hari, melainkan juga memberikan ‘warna tetap’ bagi kehidupan masyarakat kita yang senantiasa berkembang. Tantangan-tantangan masa depan tentu berubah, tergantung dari perkembangan keadaan yang kita jalani sebagai bangsa, apalagi dengan keragaman budaya yang kita miliki dalam berbagai bentuk dewasa ini.
 

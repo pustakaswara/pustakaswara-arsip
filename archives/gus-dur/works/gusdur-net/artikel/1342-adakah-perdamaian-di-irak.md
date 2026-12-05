@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:19:14.405Z'
+scraped_at: '2026-12-05T16:56:31.469Z'
 scraper_version: '1.0'
 content_hash: 'sha256:ea3a8eceb0258840'
 word_count: 883
 entry_number: 1342
+year: 2003
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.654Z'
+  Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.436Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Amerika Serikat (AS) telah menyerbu Irak dengan sekutu-sekutunya, melalui peralatan militer yang sangat canggih dan personel tentara yang tangguh dibantu oleh sistem komunikasi mutakhir. Dalam waktu tiga minggu, ibu kota Baghdad jatuh ke tangan pasukan AS, dan patung Saddam Hussein setinggi belasan meter itu dirobohkan. Anehnya, Saddam sendiri bersama keluarga dan menteri-menterinya tidak juga tertangkap. Hal ini sangat mengherankan, dan menimbulkan tanda tanya besar, apakah gerangan yang terjadi. Kalau tadinya diproyeksikan Saddam akan tertangkap dan ia digantikan oleh seorang pemimpin lewat pemilu demokratis, maka sampai tulisan ini dibuat hal itu belum terjadi.
 

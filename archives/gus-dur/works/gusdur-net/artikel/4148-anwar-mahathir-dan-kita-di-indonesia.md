@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:30:31.929Z'
+scraped_at: '2026-12-05T17:03:32.080Z'
 scraper_version: '1.0'
 content_hash: 'sha256:82f22e8229b6dff7'
 word_count: 1100
 entry_number: 4148
+year: 1998
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.758Z'
+  Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.504Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Pada tanggal 21 September 1998 penulis mendapat telepon dari Nasir Tamara. Ia meminta penulis bersedia mendukung surat Adnan Buyung Nasution ke Malaysia, yang isinya memprotes penangkapan Anwar Ibrahim oleh Pemerintah Malaysia. Penulis meminta dibacakan pernyataan protes itu, yang berkesudahan dengan hilangnya anak kalimat “Anwar Ibrahim, seorang pejuang hak-hak asasi manusia” dan tertinggal “Anwar Ibrahim, mantan Wakil Perdana Menteri dan mantan Menteri Keuangan”. Dengan mencantumkan anak kalimat terakhir itu, penulis bersedia menandatangani surat Adnan Buyung Nasution itu. Ini sebagai pertanda bahwa penulis tidak berpihak kepada siapa pun dalam persengketaan antara Anwar Ibrahim dengan Perdana Menteri Malaysia Mahathir Mohamad. Dalam kenyataannya, memang sulit bagi orang luar untuk mengetahui apa yang terjadi di Negeri Jiran tersebut.
 

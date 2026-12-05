@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:16:49.471Z'
+scraped_at: '2026-12-05T16:54:59.807Z'
 scraper_version: '1.0'
 content_hash: 'sha256:aa3bc959a190bfb2'
 word_count: 1017
 entry_number: 12873
+year: 2004
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.636Z'
+  Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.412Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 SEWAKTU menjabat sebagai menteri perekonomian Jerman di tahun-tahun 30-an Hjalmar Schacht membangun jalan-jalan raya (autobahn) yang menghubungkan seluruh daerah Jerman Raya, sepanjang puluhan ribu kilometer. Maksudnya, di samping memudahkan hubungan antar daerah adalah menggunakan anggaran belanja negara untuk menciptakan lapangan kerja. Hal itu juga memudahkan pemasaran pembuatan barang jadi (manufacturing industry) negara itu. Dalam teori, barang-barang jadi buatan Jerman itu dapat dijual di pasaran dunia, dan ini berarti keharusan merebut pasaran bagi negara tersebut. Tetapi, dalam praktik, Adolf Hitler yang menjadi penguasa Jerman, menggunakan ‘kebangkitan ekonomi’ Jerman itu untuk menjarah negara-negara tetangga, melalui apa yang disebutnya sebagai ‘ruang hidup’ (lebensraum). Hal ini mengakibatkan pecahnya Perang Dunia II yang menelan korban lebih dari 35 juta orang.
 

@@ -14,22 +14,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:33:30.782Z'
+scraped_at: '2026-12-05T17:05:28.373Z'
 scraper_version: '1.0'
 content_hash: 'sha256:823e6742d6979c3f'
 word_count: 1314
 entry_number: 3784
+year: 1993
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.741Z'
+  Tulisan tahun 1993 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.499Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 1993 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Berhasil mengantarkan umat ke era kemajuan emansipasi, namun menghadapi begitu banyak kemelut dalam berbagai aspek kehidupannya. Begitulah gambaran kepemimpinan umat Islam dewasa ini. Itu pernyataan sederhana, yang dalam dirinya mengandung kompleksitas sangat tinggi dari sebuah pola kehidupan. Akan tetapi, yang lebih penting adalah mempertanyakan, dapatkah momentum kemajuan dan emansipasi itu diupayakan tetap berlanjut, bahkan berkembang lagi?
 

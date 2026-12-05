@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:30:01.820Z'
+scraped_at: '2026-12-05T17:03:14.252Z'
 scraper_version: '1.0'
 content_hash: 'sha256:97f4ab4d5579816b'
 word_count: 673
 entry_number: 4617
+year: 2001
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.768Z'
+  Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.531Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Paham Konghuchu (Konfusionisme) adalah sebuah kenyataan sejarah yang dibawa ke sini (Indonesia–red) oleh bangsa Tionghoa dari tanah air mereka, sejak berabad-abad yang lalu. Orang-orang keturunan Tionghoa di datangkan oleh pemerintahan kolonialis Belanda ke Nusantara untuk menggali tambang, membuka tanah-tanah pertanian dan mengolah hutan. Mereka datang kesini dalam gelombang kedua, karena dibutuhkan untuk mengolah daerah-daerah kosong yang masih merupakan tanah-tanah perawan (virgin lands).
 

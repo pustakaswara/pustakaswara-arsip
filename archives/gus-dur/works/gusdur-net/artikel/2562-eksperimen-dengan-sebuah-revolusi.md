@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:40:16.175Z'
+scraped_at: '2026-12-05T17:09:36.407Z'
 scraper_version: '1.0'
 content_hash: 'sha256:757b96b7b04c2fd9'
 word_count: 731
 entry_number: 2562
+year: 1981
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.690Z'
+  Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.475Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 TIGA belas tahun pemerintahan Partai Sosialis Arab Ba’ath (Kebangunan) ternyata membawa perubahan sangat besar dalam kehidupan bangsa Irak. Tumbuhnya disiplin nasional dapat dilihat dalam beberapa hal kecil, seperti bertambah baiknya tertib lalu lintas dan tampaknya kebersihan jalan. Pengaturannya semakin keras: yang melanggar terkena hukuman denda sekitar tujuh ribu rupiah kita. Tetapi, sudah tentu hal-hal seperti itu tidak dapat dijadikan ukuran bagi transformasi mendasar yang dijalani kehidupan bangsa Irak.
 

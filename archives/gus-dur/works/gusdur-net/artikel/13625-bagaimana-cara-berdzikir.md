@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:24:32.450Z'
+scraped_at: '2026-12-05T16:59:31.694Z'
 scraper_version: '1.0'
 content_hash: 'sha256:10f47b5b37a40e69'
 word_count: 764
 entry_number: 13625
+year: 2002
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.658Z'
+  Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.441Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Berdzikir kepada Allah SWT, yang diambil dari kata bahasa Arab dzikir, memang mempunyai cara bermacam-macam. Cara yang dipakai tergantung dari makna yang kita ambil dari kata tersebut. Dan dzikir dalam pengertian yang dilakukan secara berulang kali, bahkan ribuan kali, dengan menyebut nama Allah baik setelah sembahyang/ sholat maupun diluar ibadah tersebut. Dzikir yang demikian ini, disebut juga dzikir “lafdz” (dzikir dengan kata-kata), yaitu dengan menyebut nama Allah SWT secara berulang-ulang. Dzikir inilah yang paling banyak dilakukan orang, sehingga seolah-olah yang tidak melakukannya dianggap tidak berdzikir.
 

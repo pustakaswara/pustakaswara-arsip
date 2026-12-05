@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:27:33.829Z'
+scraped_at: '2026-12-05T17:01:38.181Z'
 scraper_version: '1.0'
 content_hash: 'sha256:726ca681871ccf84'
 word_count: 810
 entry_number: 4844
+year: 2002
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.776Z'
+  Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.540Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Peter Carey, dalam salah satu bukunya, yang diterjemahkan dalam bahasa Indonesia berbicara tentang ekologi budaya orang Jawa. Ia menguraikan berbagai pandangan tentang Pangeran Diponegoro yang memimpin peperangan melawan Belanda. Perang itu dalam sejarah Belanda di sebut sebagai pemberontakan Diponegoro, sedangkan dalam literatur asing lainnya disebut sebagai perang Jawa (1825-1830). Perang tersebut, walaupun hanya berlangsung selama lima tahun besar sekali pengaruhnya terhadap jalan pikiran orang Jawa.
 

@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:28:31.002Z'
+scraped_at: '2026-12-05T17:02:13.395Z'
 scraper_version: '1.0'
 content_hash: 'sha256:52f056bc22f892d9'
 word_count: 1072
 entry_number: 1324
+year: 2002
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.651Z'
+  Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.431Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Pada saat tulisan ini dibuat, terjadi perbedaan pendapat tajam mengenai kasus peledakan bom di Bali. Adakah itu ulah Abu Bakar Ba’asyir atau tidak. Yang terlibat perbedaan ini adalah para pejabat pemerintah melawan “orang luar” seperti Emha Ainun Nadjib dan Dr. Adnan Buyung Nasution, SH. Pemerintah beralasan penangkapan Abu Bakar Ba’asyir, adalah usaha mencari bukti hukum adakah orang itu terlibat dengan peledakan bom tersebut atau tidak. Karena itulah, Abu Bakar Ba’asyir diambil dari Rumah Sakit PKU di Solo, dan dipindahkan ke Rumah Sakit Polri di Kramat Jati, Jakarta. Diharapkan dengan demikian, penyelidikan dapat segera dimulai oleh aparat kepolisian, dengan harapan persoalannya akan segera diketahui dan orang itu akan dibawa ke pengadilan kalau ada bukti ia bersalah.
 

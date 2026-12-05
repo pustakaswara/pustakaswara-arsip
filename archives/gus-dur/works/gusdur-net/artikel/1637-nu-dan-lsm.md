@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:18:00.297Z'
+scraped_at: '2026-12-05T16:55:44.361Z'
 scraper_version: '1.0'
 content_hash: 'sha256:64da76647f04500b'
 word_count: 1236
 entry_number: 1637
+year: 2004
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.679Z'
+  Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.462Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Seminggu yang lalu, penulis didatangi oleh Tony Pangcu, seorang aktivis LSM (Lembaga Swadaya Masyarakat) dari Yogyakarta. Ia bertanya pada penulis, adakah rencana untuk menengok tokoh LSM yang waktu itu sedang dirawat di rumah sakit Bethesda, Yogyakarta? Penulis menjawab karena tekanan pekerjaan yang sudah direncanakan sebelumnya, maka penulis bermaksud menengok Mansour Fakih hari Sabtu. Bersama istri dan putri kedua, Zannuba “Yenni” Arifah Chafsoh Wahid, penulis mengunjungi Mansour Fakih, yang sudah tidak sadar enam hari lamanya. Penulis turut mendoakan si sakit dan menemui keluarga Mansour Fakih. Didapatinya, istri Mansour Fakih dan anaknya sangat tabah menghadapi cobaan itu, memiliki kekuatan jiwa yang luar biasa. Sore harinya, penulis kembali ke Jakarta, dan keesokan malamnya (Minggu malam Senin), penulis mendapat interlokal dari Yogyakarta, bahwa Mansour Fakih meninggal dunia. Tokoh itu, meninggal dunia dalam keadaan tidak sadar, dengan ditunggui banyak aktivis LSM yang sejak awal, berada di ruang tunggu rumah sakit tersebut.
 

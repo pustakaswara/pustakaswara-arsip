@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:15:44.813Z'
+scraped_at: '2026-12-05T16:54:18.554Z'
 scraper_version: '1.0'
 content_hash: 'sha256:2f875ecb50de3845'
 word_count: 1255
 entry_number: 13046
+year: 2004
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.644Z'
+  Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.425Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 YANG penulis bicarakan di sini adalah bepergian ke Republik Rakyat Tiongkok (RRT) dari pertengahan hingga minggu ketiga Desember 2004. Sedangkan master yang mengikuti adalah Master Chin Kung seorang rohaniawan Budha yang sangat terkenal dengan ceramah-ceramah dan tulisan-tulisannya. Master Chin Kung lahir di provinsi Anhui, sebuah kawasan di Tiongkok Tengah, yang juga adalah provinsi kelahiran Presiden RRT sekarang, Hu Jintao. Master Chin Kung pernah tinggal beberapa tahun lamanya di Amerika Serikat, sebelum lima tahun yang lalu ia menetap di Brisbane kawasan sebelah utara Australia.
 

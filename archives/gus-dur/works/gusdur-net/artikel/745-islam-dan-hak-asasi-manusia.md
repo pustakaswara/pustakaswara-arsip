@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:25:51.335Z'
+scraped_at: '2026-12-05T17:00:24.299Z'
 scraper_version: '1.0'
 content_hash: 'sha256:04e969b332961dd9'
 word_count: 805
 entry_number: 745
+year: 2002
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.793Z'
+  Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.549Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Tulisan-­tulisan yang menyatakan Islam melindungi Hak Asasi Manusia (HAM), seringkali menyebut Islam sebagai agama yang paling demokratis. Pernyataan itu, seringkali tidak sesuai dengan kenyataan yang terjadi. Justru di negeri­-negeri muslimlah terjadi banyak pelanggaran yang berat atas HAM, termasuk di Indonesia. Kalau kita tidak mau mengakui hal ini, berarti kita melihat Islam sebagai acuan ideal namun sama sekali tidak tersangkut dengan HAM. Dalam keadaan demikian, klaim Islam sebagai agama pelindung HAM hanya akan terasa kosong saja, tidak memiliki pelaksanaan dalam praktek kehidupan.
 

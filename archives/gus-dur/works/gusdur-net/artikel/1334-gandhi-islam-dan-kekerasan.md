@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:25:29.116Z'
+scraped_at: '2026-12-05T17:00:09.181Z'
 scraper_version: '1.0'
 content_hash: 'sha256:b209bc3112b51216'
 word_count: 965
 entry_number: 1334
+year: 2002
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.653Z'
+  Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.432Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Ulang tahun ke-101 Mahatma Gandhi, bulan Oktober yang lalu dirayakan secara sederhana. Tokoh pejuang berkebangsaan India ini terkenal dengan ajaran yang menentang kekerasan (ahimsa dan satyagraha), yang digunakannya dalam perjuangan menuntut kemerdekaan secara damai bagi India dari tangan Inggris. Untuk itu, ia meninggalkan praktik hukum yang sangat menguntungkan di Afrika Selatan, dan kembali ke India untuk memimpin perjuangan kemerdekaan. Karena hal itu dilakukannya tanpa kekerasan, maka kita yang melakukan peperangan melawan Belanda dalam menuntut kemerdekaan, cenderung untuk meremehkan arti perjuangan damai yang mereka lakukan. Ini adalah wajar saja, yang tidak wajar adalah kecenderungan memandang rendah perjuangan kemerdekaan di India itu. Sikap inilah yang perlu kita ubah, agar tidak mewarnai hubungan kita dengan negeri-negeri lain.
 

@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:19:30.391Z'
+scraped_at: '2026-12-05T16:56:42.285Z'
 scraper_version: '1.0'
 content_hash: 'sha256:23aa834ddbe76cc5'
 word_count: 1506
 entry_number: 14415
+year: 2003
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.665Z'
+  Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.448Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Sebelum perang dunia kedua seorang ahli ekonomi Belanda, JH Boeke, menyatakan bahwa Indonesia -waktu itu menggunakan istilah Hindia Belanda-, mempunyai perekonomian ganda atau “dualisme ekonomi” yaitu ekonomi sektor formal dan sektor informal. Dalam ekonomi sektor formal terdapat sisi ekonomi barat yang “modern” dan tercatat. Asetnya, omsetnya, ongkos-ongkos usaha, laba usaha dan pajak yang harus dibayar, semuanya tercatat secara rapi. Dengan melihat kepada catatan-catatan itu segera diketahui keadaan perekonomian secara nasional. Tetapi, itu baru sesisi, karena ada sisi lain yang tak mengenal catatan-catatan itu. Sektor informal atau tradisional (subsisten), sama sekali tidak tercatat oleh pemerintah pusat. Kita tidak tahu berapa omsetnya, bagaimana ia diatur dan berapa pajak yang dibayarkan. Pemerintah mendapat keuntungan/penerimaan melalui pungutan-pungutan berupa retribusi dan sebagainya, yang diambil dari para penjual di pasar-pasar. Karena jumlahnya yang sangat besar, usaha-usaha yang menggunakaan cara-cara ini dinamai sektor informal. Keadaan ekonomi serba ganda seperti ini tetap dilanjutkan pada masa kemerdekaan hingga saat ini.
 

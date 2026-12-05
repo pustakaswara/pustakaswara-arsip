@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:13:43.110Z'
+scraped_at: '2026-12-05T16:52:59.566Z'
 scraper_version: '1.0'
 content_hash: 'sha256:dcc553c27da3beec'
 word_count: 1130
 entry_number: 1207
+year: 2005
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.634Z'
+  Tulisan tahun 2005 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.409Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2005 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Masyarakat sering beranggapan salah tentang sebuah keputusan hukum Islam (fiqh). Kesalahan itu dapat dilihat baik dalam hal kedudukannya dalam pandangan seorang Muslim, maupun dalam hal-hal lain. Hal ini ternyata dari kasus mayat-mayat yang bergelimpangan setelah musibah gempa bumi dan gelombang tsunami, yang terjadi di Propinsi Nangroe Aceh Darussalam (NAD), 26 Desember 2004 yang lalu. Kedua bencana alam tersebut, telah mengakibatkan korban jiwa lebih dari seratus ribu, dan banyak lagi yang dibawa ombak laut dan kemudian mayat mereka terapung-apung di lautan. Bahkan ditakutkan, mayat-mayat terapung itu ‘masuk’ ke Selat Malaka dan lebih ditakutkan lagi terbawa gelombang air hingga ke laut Jawa, untuk kemudian terdampar di pantai utara pulau tersebut. Mudah-mudahan hal itu tidak terjadi, karena akibat-akibat psikologis yang ditimbulkannya. Kalau meminjam istilah yang secara lisan digunakan oleh budayawan Emha Ainun Nadjib dalam sebuah siaran radio niaga, itu akan mengakibatkan sebuah rumor, sas-sus dan mistik, dan trauma yang diakibatkannya akan menjadi sangat dahsyat.
 

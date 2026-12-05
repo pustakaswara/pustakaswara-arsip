@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:28:00.071Z'
+scraped_at: '2026-12-05T17:01:55.839Z'
 scraper_version: '1.0'
 content_hash: 'sha256:2ba274d0e0528741'
 word_count: 659
 entry_number: 4789
+year: 2002
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.774Z'
+  Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.536Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 NU sering dianggap sebagai organisasi kolot, yang timbul dari pemgamatan lahiriyah atas gerakan itu. Dalam ungkapan Hadi Subeno, NU dapat disebut sebagai “kaum sarungan” karena memang itulah ciri para pemimpin NU di masa lampau. Kini, mereka yang meninggalkan sarung dan mengenakan celana panjang sudah begitu banyak–termasuk penulis sendiri, hingga sebutan itu sudah tidak dapat dipakai lagi. Kekolotan NU sekarang lebih tercermin dalam cara kerjanya, daripada penampilan lahiriyahnya.
 

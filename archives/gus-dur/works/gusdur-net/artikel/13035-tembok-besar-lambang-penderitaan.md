@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:19:54.817Z'
+scraped_at: '2026-12-05T16:56:57.938Z'
 scraper_version: '1.0'
 content_hash: 'sha256:8ccb2aa3c0daf159'
 word_count: 1094
 entry_number: 13035
+year: 2004
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.643Z'
+  Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.421Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 KETIKA penulis dan rombongan mengunjungi Tembok Besar (Great Wall) sekitar 90 menit naik mobil dari Beijing, udara sedang dingin, ada salju turun, dan Tembok Besar itu sendiri licin karena es. Karenanya, penulis dibawa ke ruang tamu sedangkan yang lain tetap naik ke sana. Ditakutkan, karena Tembok Besar sedang licin nantinya penulis akan terjatuh dan luka. Penulis menurut saja, dan di ruang tunggu penulis mendapatkan cerita tentang bagaimana Tembok Besar itu dibangun. Yang bercerita adalah seorang wanita yang kebetulan menjadi Kepala Pengurus Tembok Besar di daerah itu, yaitu daerah yang menjadi silang jalan antara berbagai rute perdagangan. Dengan minum teh hangat yang disediakan tuan rumah, penulis mendengarkan cerita tentang berdirinya Tembok Besar itu. Cerita yang disajikan datar-datar saja, tanpa emosi dan sebagainya, padahal yang diceritakan adalah kisah sangat memilukan.
 

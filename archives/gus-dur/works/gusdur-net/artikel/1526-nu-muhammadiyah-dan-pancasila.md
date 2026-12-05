@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:14:20.180Z'
+scraped_at: '2026-12-05T16:53:23.341Z'
 scraper_version: '1.0'
 content_hash: 'sha256:576a9ab56718f25a'
 word_count: 742
 entry_number: 1526
+year: 2007
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.673Z'
+  Tulisan tahun 2007 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.457Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2007 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Pancasila akhirnya diakui sebagai dasar negara kita. Yang berbeda atasnya adalah penafsiran yang dilakukan orang. Walaupun kata Pancasila itu sendiri dikemukakan oleh Bung Karno pada tanggal 1 Juni 1945, tetapi di luar penafsiran itu sikap yang diambil bangsa kita sesuai sepenuhnya dengan Pancasila. Pada tahun 80-an, Pancasila secara resmi ditafsirkan oleh Pak Harto dan para anak buahnya sebagai ideologi yang membenarkan kekuasaan. Dalam penolakan mereka atas hal itu, kemudian banyak yang mengganti Pancasila dengan istilah-istilah lain. Hal ini dilakukan oleh orang-orang luar negeri maupun pihak-pihak dalam negeri yang bergantung untuk tetap dapat hidup kepada mereka. Karena UUD 1945 tidak mencantumkan otonomi daerah maupun secara eksplisit menolak sentralisme yang begitu pokok menguasai sistem politik kita, maka muncullah usul untuk melakukan amademen atas UUD tersebut.
 

@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:21:51.602Z'
+scraped_at: '2026-12-05T16:58:02.434Z'
 scraper_version: '1.0'
 content_hash: 'sha256:0a7c4ce5132ee45e'
 word_count: 1040
 entry_number: 1693
+year: 2003
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.682Z'
+  Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.465Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 KH. Bisri Syansuri termasuk seorang pendiri NU (Nahdlatul Ulama) di tahun 1926, dan kakek penulis dari jalur ibu. Orang alim kelahiran Tayu Wetan (Pati) dan dikuburkan di Denanyar (Jombang). Itu, terkenal sebagai Rais Aam PBNU (1972-1980), setelah menjadi wakil Rais Aam PBNU di bawah KH. A. Wahab Hasbullah dari Tambakberas (Jombang), yang terletak 4 kilometer jauhnya. Beliau terkenal sebagai pengamal sumber-sumber tertulis (Adillah Naqliyah) dan senantiasa memilih “pendapat yang keras” dalam fikih/hukum Islam, berbeda dari sang kakak ipar KH. A. Wahab Hasbullah, yang sangat terkenal dengan pendapat-pendapatnya yang “longgar”, sehingga dari kontras pendapat dua tokoh itu NU memperoleh faedah sangat besar.
 

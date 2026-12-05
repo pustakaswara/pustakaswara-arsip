@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:24:50.441Z'
+scraped_at: '2026-12-05T16:59:43.911Z'
 scraper_version: '1.0'
 content_hash: 'sha256:c69ddc4ca59a28c2'
 word_count: 915
 entry_number: 621
+year: 2003
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.785Z'
+  Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.545Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Selama lebih dari 30 tahun TNI pernah berkuasa di negeri ini. Wajarlah kalau sekarang kecurigaan selalu diarahkan kepadanya. Segala macam hal yang menunjukkan pada melemahnya pemerintahan dan tereduksinya kebebasan bagi masyarakat sipil (civil society), selalu dianggap sebagai “upaya TNI” untuk berkuasa kembali. Dalam hal ini, penulis berpendapat hendaknya kita berhati-hati dengan tidak melakukan generalisasi atas TNI sebagai lembaga. Memang ada oknum yang mengejar ambisi pribadi, seperti memandang peranan TNI dalam politik sangat diperlukan untuk kelangsungan hidup bangsa ini. Namun kenyataannya, peranan seperti itu tidak akan pernah bisa. Karena struktur serta hirarki TNI sendiri, yang bertopang atas ketundukan mutlak kepada atasan, tidak memungkinkan TNI untuk berperan demokratis tanpa kehadiran pihak sipil dalam pengendalian keadaan. Oleh karena itulah demokratisasi itu sendiri haruslah dilakukan bangsa ini bersama, termasuk ditopang oleh kemauan TNI sebagai institusi.
 

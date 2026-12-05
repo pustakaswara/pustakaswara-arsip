@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:28:44.842Z'
+scraped_at: '2026-12-05T17:02:21.844Z'
 scraper_version: '1.0'
 content_hash: 'sha256:b2fcce7dd8628076'
 word_count: 626
 entry_number: 4633
+year: 2001
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.769Z'
+  Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.531Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Penulis berbeda pendapat dengan saudara Agus Miftah dari Partai Rakyat Indonesia (PARI) mengenai beban luar negeri kita saat ini. Menurut penulis, beban luar negeri kita sudah mencapai 700 milyar dollar Amerika, sedangkan menurut Agus Miftah jumlahnya ada sekitar 900 milyar dollar Amerika. Perbedaan sebesar 200 milyar dollar itu datang dari perbedaan dalam menghitung beban kita sebagai bangsa. Tetapi, bagaimanapun juga tanggungan kita mencapai dua lipat lebih atau empat lipat kurang sedikit–bila dibandingkan dengan produksi kotor kita-Produksi Bruto dalam negeri (Gross Domestic Products).
 

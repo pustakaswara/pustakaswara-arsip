@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:41:11.282Z'
+scraped_at: '2026-12-05T17:10:09.560Z'
 scraper_version: '1.0'
 content_hash: 'sha256:2a387cfcc3a246e1'
 word_count: 814
 entry_number: 11711
+year: 1980
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.631Z'
+  Tulisan tahun 1980 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.406Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 1980 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Dua tahun yang lalu (1977, ed.), Menteri Agama (waktu itu, ed.) Prof. A Mukti Ali mencetuskan gagasan modernisasi pesantren. Karena pengaruhnya yang besar di pedesaan, pesantren harus dapat mengikuti derap langkah modernisasi kehidupan bangsa kita secara keseluruhan. Modernisasi pesantren hendak dicapai dengan melalui sebuah program pendidikan ketrampilan. Program yang oleh kolumnis H. Mahbub Djunaidi dinamai “modnisasi via binatang”, ini pada dasarnya adalah sebuah program pendidikan yang menempatkan ketrampilan dalam susunan sebuah sistim pendidikan yang komprehensif.
 

@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:15:01.625Z'
+scraped_at: '2026-12-05T16:53:51.144Z'
 scraper_version: '1.0'
 content_hash: 'sha256:9a8d81b96713c781'
 word_count: 985
 entry_number: 13129
+year: 2005
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.650Z'
+  Tulisan tahun 2005 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.430Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2005 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Ketika jatuh sakit baru-baru ini, penulis dibawa oleh Tim Dokter Kepresidenan ke Paviliun Kartika, Rumah Sakit Pusat Angkatan Darat (RSPAD) di jalan Kwini, Jakarta-Pusat. Beberapa hari sebelumnya tokoh nasional DR. Roeslan Abdulgani wafat di tempat itu. Begitu juga Jenderal Besar Nasution pernah dirawat juga di sana, kemudian Jenderal TNI Benny Moerdani. Selama berhari-hari penulis dirawat di tempat itu, pada hari ke empat seorang teman datang menjenguk dan bertanya kepada penulis; kenapa mau dirawat di sini (RSPAD)? Penulis balik bertanya: memang apa salahnya? Sepanjang yang penulis alami, peralatan di RSPAD baik dan kondisi rumah sakitnya juga baik. Walhasil, penulis tidak melihat kesalahan dirawat di tempat itu. Itulah argumentasi yang disampaikan penulis.
 

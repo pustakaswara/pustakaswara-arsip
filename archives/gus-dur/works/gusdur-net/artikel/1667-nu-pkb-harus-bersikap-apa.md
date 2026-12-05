@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:18:14.447Z'
+scraped_at: '2026-12-05T16:55:52.255Z'
 scraper_version: '1.0'
 content_hash: 'sha256:03e5e617d8563262'
 word_count: 943
 entry_number: 1667
+year: 2004
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.681Z'
+  Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.464Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Setelah selesai pemilu presiden-wakil presiden putaran pertama, apakah yang harus dilakukan segera oleh NU-PKB dalam putaran kedua yang akan berlangsung tanggal 20 September nanti? Pertanyaan ini adalah sesuatu yang wajar-wajar belaka, mengapa? Karena pasangan calon Wiranto-Shalahudin Wahid telah tersisihkan, tinggal pasangan calon Susilo Bambang Yudhoyono-M. Jusuf Kalla dan Megawati-Hasyim Muzadi yang harus dipilih dalam putaran kedua nanti. Bahwa ada kecurangan dalam pelaksanaan pemilu putaran pertama itu, dan manipulasi penghitungan suara untuk kepentingan kedua pasangan calon di atas, adalah sesuatu yang tidak menjadi ‘urusan’ para pemilih dari NU-PKB. Jadi jangankan persoalan yang itu, sedangkan “penyingkiran” penulis dari pencalonan untuk putaran pertama itu saja, jelas tidak dapat mereka cegah.
 

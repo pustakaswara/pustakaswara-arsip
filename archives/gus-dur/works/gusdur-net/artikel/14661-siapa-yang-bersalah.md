@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:19:46.738Z'
+scraped_at: '2026-12-05T16:56:53.010Z'
 scraper_version: '1.0'
 content_hash: 'sha256:01799e7c17fcc137'
 word_count: 923
 entry_number: 14661
+year: 2004
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.673Z'
+  Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.456Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Komite Pemilihan Umum (KPU) dalam pandangan penulis melakukan dengan sengaja dua hal yang sebenarnya bertentangan UUD 1945. Ini tentu adalah pendapat pribadi penulis, dan orang lain dapat saja mengajukan pandangan yang berbeda. Negara kita adalah negara hukum, sehingga setiap pihak dapat saja menyampaikan pendapat, terserah kepada rakyat untuk menilainya dalam jangka panjang. Alat untuk itu adalah melalui pemilihan umum; yaitu adalah penciptaan secara demokratis pihak yang berkuasa. Presiden Bush di Amerika Serikat adalah contoh terbaik yang dapat dikemukakan saat ini. Walaupun dalam pendapat umum ia dikalahkan, tapi karena terpilih 4 tahun untuk berkuasa di Gedung Putih. Karenanya, wewenangnya mengambil keputusan hanya dapat disanggah secara politis melalui hasil pemilu bulan November yang akan datang. Kita tidak tahu, upaya menolak keputusannya secara politis akan dibenarkan atau ditolak oleh rakyat AS sendiri.
 

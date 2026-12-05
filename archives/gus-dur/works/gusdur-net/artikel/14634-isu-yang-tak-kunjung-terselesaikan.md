@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:16:34.750Z'
+scraped_at: '2026-12-05T16:54:50.391Z'
 scraper_version: '1.0'
 content_hash: 'sha256:572b78433e505671'
 word_count: 1015
 entry_number: 14634
+year: 2004
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.672Z'
+  Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.455Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Dalam ICIS (International Conference of Islamic Scholars) baru-baru ini, para peserta berbeda sengit tentang sebuah isu: perlukah adanya sebuah negara Islam atau tidak. Dalam konferensi yang dihadiri para peserta dari 46 negara itu, penulis menunjuk kepada sebuah kenyataan, bahwa Indonesia bukanlah sebuah negara Islam. Ia adalah negara tidak berdasarkan agama. Dan semua warga negaranya memiliki hak yang sama. Memang ada 5 buah agama yang diakui pemerintah, tapi pengakuannya itu hanya untuk mempermudah pemberian bantuan kepada mereka oleh negara. Inipun sekarang mulai ditentang orang, karena dalam kenyataan agama Konghucu juga memiliki pengikut dalam jumlah besar yaitu sekitar 5 juta orang. Dengan berjalannya waktu, dapat diperkirakan bahwa nantinya, entah berapa tahun lagi, negara akan mengakui Konghucu sebagai agama yang perlu di dukung pemerintah, seperti 5 agama lain itu.
 

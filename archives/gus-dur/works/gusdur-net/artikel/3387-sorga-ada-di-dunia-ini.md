@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:34:59.908Z'
+scraped_at: '2026-12-05T17:06:24.297Z'
 scraper_version: '1.0'
 content_hash: 'sha256:fa8f34be6dca39fe'
 word_count: 618
 entry_number: 3387
+year: 1989
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.731Z'
+  Tulisan tahun 1989 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.496Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 1989 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Sebuah hadits menyatakan, bahwa ‘surga berada di bawah telapak kaki ibu’ (al-jannah tahta aqdamil ummahat). Sabda standar dari Rasulullah saw ini telah tertanam begitu kuat, sehingga mewarnai sistem kepercayaan kaum muslimin. Di manapun mereka berada, apa pun pola kehidupan mereka. Secara positif, ia diartikan dalam bentuk mementingkan pengabdian dan sikap berbakti kepada ibu yang melahirkan kita. Secara negatif, ia disimpulkan sebagai ancaman ‘Kuwalat’ jika ibu dilawan.
 

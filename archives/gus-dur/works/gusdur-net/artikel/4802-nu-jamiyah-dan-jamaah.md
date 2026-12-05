@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:27:57.802Z'
+scraped_at: '2026-12-05T17:01:54.330Z'
 scraper_version: '1.0'
 content_hash: 'sha256:32b1a7432258e980'
 word_count: 887
 entry_number: 4802
+year: 2002
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.775Z'
+  Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.537Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Tidak dapat dipungkiri lagi, bahwa kini tantangan melakukan modernisasi dalam NU mengambil bentuk modernisasi sistem pengelolaannya. Warga NU telah banyak yang menggunakan computer untuk urusan sehari-hari, hingga Pengurus Besar Nahdlatul Ulama (PBNU) juga harus melaksanakannya. Di kantor PBNU yang baru, bertingkat Sembilan, terdapat sebuah lift sampai ke basement/lantai dasar. Seiring dengan itu, anak-anak dari pimpinan NU, dari tingkat pusat sampai tingkat dusun banyak yang menguasai berbagai bidang profesi, mengikuti berbagai jenjang pendidikan formal. Pada waktu penulis berbicara di muka pertemuan Ikatan sarjana NU (ISNU)–yang para pesertanya berjumlah sekitar 200 orang lulusan S2 dan peserta S3 di berbagai Universitas. Lebih banyak lagi yang tidak mengikuti pertemuan tersebut, karena kesibukan pekerjaan maupun letak kediaman mereka yang jauh dari Jakarta.
 

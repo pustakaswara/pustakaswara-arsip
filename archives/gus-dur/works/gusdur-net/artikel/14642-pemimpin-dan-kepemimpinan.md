@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:18:41.653Z'
+scraped_at: '2026-12-05T16:56:10.202Z'
 scraper_version: '1.0'
 content_hash: 'sha256:cdb56179baf9e901'
 word_count: 1118
 entry_number: 14642
+year: 2004
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.672Z'
+  Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.455Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Pada suatu pagi dalam siaran sebuah stasiun pemancar radio, ada dialog tentang pemimpin dan kepemimpinan. Sudah tentu setelah wawancara dengan narasumber, dilakukan dialog interaktif dengan para pendengar radio itu. Nara sumber dialog itu menyatakan, bahwa terdapat kaitan sangat erat antara seorang pemimpin dan kepemimpinan yang ditunjukannya. Keadaan yang saat ini amburadul, dikembalikannya kepada langkahnya pemimpin dan kepemimpinan dikalangan bangsa ini pada waktu sekarang. Ketika sesi dialog interaktif, seorang pendengar menyatakan, bahwa pernah terjadi kita memiliki pemimpin dan kepemimpinan yang tinggi kualitasnya. Yaitu ketika pemerintahan Perdana Menteri Syarifudin Harahap -mungkin yang ia maksudkan adalah Burhanudin Harahap- yang pernah menjadi Perdana Menteri kita untuk waktu yang cukup pendek.
 

@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:17:13.256Z'
+scraped_at: '2026-12-05T16:55:12.663Z'
 scraper_version: '1.0'
 content_hash: 'sha256:e89832eeebef2b06'
 word_count: 1049
 entry_number: 12911
+year: 2004
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.640Z'
+  Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.415Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 KRISIS multidimensi yang kita alami, menurut beberapa orang ahli sudah menunjukkan tanda-tanda akan segera berakhir. Dalam hal ini, penulis bepegang kepada firman Allah: “Allah tidak akan menerapkan atas sebuah kaum apa yang mereka tidak kuat lakukan (Laa yukallifullahi nafsan illa wus’aha)“. Kalau bangsa dan negara lain dalam menghadapi krisis-multidimensi yang sedemikian itu, sudah tentu akan tercabik-cabik menjadi beberapa buah negara. Inilah yang menjadi kehendak berbagai pihak di dalam dan luar negeri atas bangsa kita. Tetapi ternyata hal ini tidak terjadi, sampai hari ini kita tetap menjadi bangsa dan negara yang satu, utuh. Kita dapat kembalikan kenyataan ini kepada berbagai hal, namun kesemuanya itu dikalahkan oleh kenyataan Allah tidak menghendaki kita terbagi-bagi menjadi beberapa negara. Namun, ada juga yang menganggapnya memang keadaan ini berproses demikian tanpa campur tangan Tuhan.
 

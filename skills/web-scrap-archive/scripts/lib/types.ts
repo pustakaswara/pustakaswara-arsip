@@ -15,6 +15,10 @@ export interface ScrapedEntry {
   blocks: Block[];
   entryNumber?: number;
   metaDescription?: string;
+  // Year the work was originally published/written, when extractable from the
+  // source page (e.g. WordPress "Arsip Tahun: YYYY" on gusdur.net). Used to
+  // make per-file TTS source notes more specific.
+  year?: number;
 }
 
 export interface IndexEntry {
@@ -55,6 +59,10 @@ export interface WorkFrontmatter {
   char_count_arabic?: number;
   entry_number?: number;
   section_original?: string;
+  // Year the work was originally published/written (extracted from source
+  // page when available, e.g. WordPress "Arsip Tahun"). Used by add-source-note
+  // to produce per-file TTS notes with a concrete year instead of a range.
+  year?: number;
 }
 
 // Frontmatter shape (Type B — quote collection)

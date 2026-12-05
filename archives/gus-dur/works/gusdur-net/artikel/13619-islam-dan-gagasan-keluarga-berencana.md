@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:25:46.237Z'
+scraped_at: '2026-12-05T17:00:20.971Z'
 scraper_version: '1.0'
 content_hash: 'sha256:7787005cb56718af'
 word_count: 783
 entry_number: 13619
+year: 2002
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.657Z'
+  Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.440Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Dalam tahun 1975, tujuh orang ahli hukum agama/fiqh diundang oleh Departemen Agama (Depag) untuk membahas gagasan masalah Keluarga Berencana (KB). Di antara tujuh orang itu terdapat KH M Bisri Syansuri, Rais ‘Am Pengurus Besar Nahdlatul Ulama (PBNU) yang tinggal di Jombang. Beliau terkenal sebagai pembela hukum agama/fiqh, di samping melakukan penerapan literal atas sumber-sumber tekstual (al-adillah al-naqliyyah) dalam kehidupan. Pertemuan ke tujuh orang itu berakhir dengan pernyataan bahwa mereka akan menerima gagasan KB tersebut. Tentu saja, dapat dilontarkan tuduhan bahwa mereka pasti mengalah terhadap tekanan politik dari pemerintah waktu itu, namun integritas pribadi ke-tujuh orang itu tidak memungkinkan adanya hal tersebut.
 

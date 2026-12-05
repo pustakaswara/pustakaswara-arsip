@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:19:04.424Z'
+scraped_at: '2026-12-05T16:56:24.518Z'
 scraper_version: '1.0'
 content_hash: 'sha256:0cb0148622d3ceb7'
 word_count: 1045
 entry_number: 7544
+year: 2004
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.794Z'
+  Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.550Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 SEWAKTU menjalankan ibadah umroh di bulan Ramadhan, penulis duduk-duduk di warung kopi Starbuck di Hotel Oberoi (Madinah), menunggu pesanan berupa kopi cappuccino tanpa gula. Tiba-tiba datang kepada penulis seorang wanita berasal dari Madura, diiringi beberapa orang lain dan anaknya yang berhidung mancung dan mengajak bersalaman. Ini adalah kejadian sehari-hari yang harus penulis jalani, baik di Cengkareng, Airport Changi (Singapura) maupun Saudi Arabia. Menarik mendengar penyataan wanita tersebut, bahwa yang dibawanya itu adalah anak kandungnya sendiri. Pernyataan yang sangat sederhana itu, namun menampakkan sebuah proses sangat besar yang terjadi pada sebagaian besar tenaga kerja wanita (TKW) kita di Saudi Arabia dewasa ini. Para pria Saudi Arabia, memperlakukan TKW kita itu dengan dua sikap yang dapat saja terjadi secara beriring, tetapi mungkin juga secara terpisah antara keduanya. Yaitu sikap menganggap para TKW kita sebagai budak atau sahaya secara sosiologis, dan kedua, sikap menjadikan para TKW itu istri sah mereka.
 

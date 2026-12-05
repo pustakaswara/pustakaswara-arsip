@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:31:34.005Z'
+scraped_at: '2026-12-05T17:04:12.476Z'
 scraper_version: '1.0'
 content_hash: 'sha256:e23eeff42c995c53'
 word_count: 633
 entry_number: 4102
+year: 1997
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.757Z'
+  Tulisan tahun 1997 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.503Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 1997 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Di tengah kecenderungan memanasnya suhu politik, terutama menjelang dilaksanakannya Pemilu 1997 dan Sidang Umum MPR 1998 ada baiknya kita menengok salah satu dimensi kehidupan yang sangat penting namun sering kali diabaikan, yakni unsur kehalusan budi dan rasa. Kalau kita hanya terlalu banyak memberikan perhatian kepada dimensi keyakinan dan kebenaran, maka kehidupan kita akan terasa kering. Kehidupan akan menjadi sangat ideologis, sangat formal, dan sangat sarat dilingkupi oleh aturan-aturan. Padahal tidak tertutup kemungkinan aturan-aturan itu justru akan menjerat manusia dalam pola kehidupan menghadapkan satu dengan yang lain. Apabila manusia terlalu banyak memberikan tempat kepada rasio, kepada ilmu pengetahuan dan teknologi, atau kepada sikap memperhitungkan segala sesuatu an sich, maka dengan sendirinya manusia juga akan mengalami kekeringan batin. Manusia akan mengalami kegalauan perasaan. Karena ilmu pengetahuan dan teknologi pada analisis para pakar terakhir temyata tidak mampu memecahkan segala masalah yang ada. Bahkan kemungkinan ia menjadi tambahan masalah yang baru.
 

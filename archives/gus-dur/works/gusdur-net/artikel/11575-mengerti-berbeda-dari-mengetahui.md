@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:17:47.484Z'
+scraped_at: '2026-12-05T16:55:36.113Z'
 scraper_version: '1.0'
 content_hash: 'sha256:51b2886d563e4bc2'
 word_count: 935
 entry_number: 11575
+year: 2004
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.629Z'
+  Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.402Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 PADA akhir tahun 2003, penulis diundang ke Beirut, Lebanon, untuk mengikuti Rapat Kerja Regional Timur Tengah yang diadakan oleh Lebanese Institute for Economic and Social Development dan The Centre Lebret yang diikuti oleh sekitar 30 orang peserta dari seluruh kawasan Timur Tengah. Ketika penulis selesai memaparkan sebab-sebab adanya terorisme dari sudut pandangan Islam, kemudian diadakanlah tanya jawab. Pada waktu akhir penyampaian pandangan, ada seorang ibu dari Turki bertanya tentang sesuatu hal yang sangat menarik.
 

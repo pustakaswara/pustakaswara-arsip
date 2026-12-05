@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:23:38.908Z'
+scraped_at: '2026-12-05T16:58:59.574Z'
 scraper_version: '1.0'
 content_hash: 'sha256:febc661f32c094c2'
 word_count: 883
 entry_number: 14485
+year: 2003
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.667Z'
+  Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.451Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Minggu lalu penulis naik pesawat terbang Pelita Air Service dari Gorontalo, tiba di bandara Hassanudin jam 15.00 WITA dan setelah terlambat sekitar 1 jam lamanya baru diberangkatkan kembali dengan pesawat lain milik Pelita Air juga dari Airport Hassanudin di Makasar menuju Jakarta, alasannya, karena pesawatnya datang terlambat dari Sorong, sekian lama juga. Mengapakah pesawat terlambat berangkat dari Sorong, hal itu tidak diterangkan sama sekali oleh pegawai maskapai penerbangan itu di lapangan terbang Hassanudin. Karuan saja jawaban yang dikemukakan asal menjawab itu membuat orang geram, dan “pikiran nakal” penulis mengatakan mengapa perusahaan penerbangan itu tidak dibubarkan saja?
 

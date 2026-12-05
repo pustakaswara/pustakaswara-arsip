@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:34:18.000Z'
+scraped_at: '2026-12-05T17:05:56.840Z'
 scraper_version: '1.0'
 content_hash: 'sha256:117bfceadaa54c07'
 word_count: 1143
 entry_number: 618
+year: 1990
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.785Z'
+  Tulisan tahun 1990 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.545Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 1990 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Jadi orang Cina di negeri ini, di masa ini pula, memang serba salah. Walaupun sudah ganti nama, masih juga ditanyakan ‘nama asli’-nya kalau mendaftarkan anak ke sekolah atau jika membuat paspor. Mungkin, karena memang nama yang digunakan terasa tidak pas bagi orang lain, seperti nama Nagaria. Biasanya naga menggambarkan kemarahan dan keganasan. Apakah si naga yang riang gembira ini tertawa-tawa? Hartadinata, terasa lucu, karena tidak klop antara kekayaan dan keanggunan jabatan, antara harta dan nata.
 

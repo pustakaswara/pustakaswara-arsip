@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:31:18.819Z'
+scraped_at: '2026-12-05T17:04:02.787Z'
 scraper_version: '1.0'
 content_hash: 'sha256:321e1329793872de'
 word_count: 648
 entry_number: 4134
+year: 1998
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.758Z'
+  Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.504Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Gerakan Islam di Mesir terkenal paling gigih. Gerakan Islam di sini adalah mereka yang menghendaki adanya masyarakat Islam yang moralistik dan menolak gagasan negara sekuler. Artinya, mendasarkan kehidupan masyarakat pada ajaran, akhlak, dan hukum Islam. Gerakan-gerakan itu semula bejumlah sangat banyak, namun lambat laun dikoordinasikan oleh Al-Ikhwanu Al-Muslimun, berada di luar pemerintahan, dan tidak terikat oleh tatanan yang ada. Artinya mereka juga tidak terikat pada kepentingan birokrasi agama. Sehingga, beberapa kali terjadi peristiwa besar yang kita tidak tahu apakah bermula dari gerakan Al-Ikhwanu Al-Muslimun, atau justru dibikin oleh birokrasi untuk melumpuhkan mereka. Polanya sama, yaitu merosotnya kualitas akhlak secara umum dan lahirnya pembaharuan pemikiran di kalangan kaum nasionalis. Jadi, tidak pernah jelas siapa yang memulai, walaupun keadaannya secara umum dapat dikatakan sama.
 

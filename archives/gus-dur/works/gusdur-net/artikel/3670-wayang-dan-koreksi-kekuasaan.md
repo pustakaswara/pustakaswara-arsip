@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:34:08.795Z'
+scraped_at: '2026-12-05T17:05:51.887Z'
 scraper_version: '1.0'
 content_hash: 'sha256:8bb8f2635450c423'
 word_count: 675
 entry_number: 3670
+year: 1994
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.739Z'
+  Tulisan tahun 1994 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.498Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 1994 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Wayang seringkali dilihat sebagai hiburan belaka, untuk mengisi kebutuhan psikologis masyarakat dan alat komunikasi yang merekatkan sesama warga masyarakat. Dengan demikian, wayang berfungsi sebagai pemelihara kohesi masyarakat. Sudah tentu ia bukanlah satu-satunya alat perekat kohesi masyarakat itu, karena ia pun tidak berkembang menjadi lembaga/institusi yang kompleks sehingga tidak memiliki compelling institution (kekuatan pemaksa institusional). Hubungan dalang-penanggap dengan penonton tetap saja merupakan hubungan cair yang berlangsung secara insidental.
 

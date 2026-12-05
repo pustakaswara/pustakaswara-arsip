@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:26:15.481Z'
+scraped_at: '2026-12-05T17:00:40.735Z'
 scraper_version: '1.0'
 content_hash: 'sha256:18492eaf5a963ef8'
 word_count: 967
 entry_number: 684
+year: 2002
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.789Z'
+  Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.547Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Pada pertengahan bulan Mei 2002, penulis menyampaikan penilaiannya atas diri KH. A. Mutamakkin dalam sebuah seminar yang berlangsung di IAIN (UIN, red) Syarif Hi­dayatullah, Ciputat. Pendapat itu dikemukakan dalam seminar untuk menyambut terbitnya sebuah buku [1] tentang diri beliau, yang memang benar-­benar merupakan karya berbobot ilmiah dan melihat peranan beliau dari berbagai sudut pandang. Baik dari aspek epistemologis, kesejarahan maupun aspek sosiologis. Karya tersebut memerlukan sebuah penanganan serius yang harus diteruskan oleh para peneliti lainnya.
 

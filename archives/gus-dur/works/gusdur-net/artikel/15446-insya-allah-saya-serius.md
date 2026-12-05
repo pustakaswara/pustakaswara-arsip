@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:13:04.988Z'
+scraped_at: '2026-12-05T16:52:34.681Z'
 scraper_version: '1.0'
 content_hash: 'sha256:b00d2c25386798fb'
 word_count: 1200
 entry_number: 15446
+year: 2025
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.674Z'
+  Tulisan tahun 2025 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.458Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2025 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Bermacam-macam cara orang menjanjikan sesuatu kepada orang lain. Ada yang sungguh-sungguh ingin melakukan hal yang dijanjikannya itu. Ada yang sebenarnya hanya mengelak. Selain itu, ada pula yang belum tahu lagi apakah akan melakukannya atau tidak, terserah kepada perkembangan keadaan nanti sajalah. Karena perbedaan cukup besar dalam menafsirkan janji yang diberikan, lambat laun muncullah ungkapan-ungkapan yang lebih menunjukkan kesungguhan hati orang yang mengucapkan untuk mengerjakan apa yang dijanjikannya itu. Ada ungkapan berbentuk sumpah, ada pula yang sekadar berandai-andai, ada pula rayuan yang sering disifati sebagai janji yang lain di mulut lain pula di hati. Pokoknya harus terkena apa yang dituju. Tetapi semua ungkapan itu lambat-laun mengalami inflasi arti pula, terbawa oleh perilaku orang yang mengucapkannya, yang kemudian menyalahi ucapan itu. Dibutuhkanlah ungkapan-ungkapan baru untuk menunjukkan kesungguhan lebih besar di pihak pemberi janji, yang pada waktunya nanti akan mengalami devaluasi nilai karena inflasi arti pula. Muncullah kebutuhan akan ungkapan-ungkapan yang lebih baru lagi, dan demikian seterusnya. Akhirnya, tanpa malu-malu lagi nama Tuhan dan para nabiNya diseret-seret kedalam urusan orang banyak yang tidak berpatutan suasananya dengan kebesaran nama itu sendiri. Lahirlah “demi Allah, aku bersumpah begini begini, demi Nabi Fulan, saya bersumpah begitu begitu” dan sumpah-sumpah lain yang sebangsanya.
 

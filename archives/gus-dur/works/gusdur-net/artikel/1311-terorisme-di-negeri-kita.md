@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:29:27.814Z'
+scraped_at: '2026-12-05T17:02:52.015Z'
 scraper_version: '1.0'
 content_hash: 'sha256:0c763ea498322e43'
 word_count: 933
 entry_number: 1311
+year: 2002
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.647Z'
+  Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.429Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Terorisme memang merajalela di negeri kita, tanpa ada tindakan yang jelas dari pemerintah dalam waktu setahun terakhir ini. Seharusnya, ada tindakan yang jelas dari pemerintah untuk memberantas dan mengikis habis terorisme ini. Namun, yang terjadi adalah sebaliknya. Para teroris semakin lama semakin merajalela, dan mendorong masyarakat untuk menganggapnya sebagai buatan luar negeri yang tidak dapat diatasi. Akhirnya, terorisme ini mengalami eskalasi luar biasa, dan terjadilan peledakan tiga buah bom berkekuatan sangat tinggi di Bali. Korban yang berjatuhan sangat besar, berjumlah di atas 200 jiwa, ini menurut laporan media massa sendiri.
 

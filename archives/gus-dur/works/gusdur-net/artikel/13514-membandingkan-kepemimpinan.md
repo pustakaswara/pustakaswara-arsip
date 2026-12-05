@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:13:14.209Z'
+scraped_at: '2026-12-05T16:52:41.188Z'
 scraper_version: '1.0'
 content_hash: 'sha256:5721ac157c6996c6'
 word_count: 738
 entry_number: 13514
+year: 2008
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.656Z'
+  Tulisan tahun 2008 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.438Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2008 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Raymond White menuliskan sekitar 40 tahun yang lalu, bahwa ada perbedaan antara kepemimpinan (leadership) Richard Nixon dengan John F. Kennedy. White menggambarkan kepemimpinan model Nixon itu sebagai kepemimpinan kepala kelasi (boatswain). Ia memimpin para kelasi di ruangan bawah untuk menimba air yang masuk akibat badai dan membuangnya ke laut. Sepanjang waktu badai berlangsung ia harus siaga memimpin para kelasi untuk menjaga agar kapal mereka tidak sarat dengan air yang dibawa badai itu. Kalau ia lupa sekitar 15 menit saja, kapal yang ditumpanginya akan tengelam. Artinya, ia harus menjaga, dengan kepemimpinannya itu agar keselamatan kapal laut mereka tidak tenggelam dalam perjalanan. Kepemimpinan seperti ini sangat diperlukan dalam berbagai bidang.
 

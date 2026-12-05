@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:34:30.672Z'
+scraped_at: '2026-12-05T17:06:05.363Z'
 scraper_version: '1.0'
 content_hash: 'sha256:0d2c073496eb1ca1'
 word_count: 395
 entry_number: 3409
+year: 1989
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.731Z'
+  Tulisan tahun 1989 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.496Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 1989 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Di beberapa tempat terjadi kesalahfahaman terhadap tarekat Tijaniyah. Tarekat yang berasal-usul dari Afrika Utara ini dianggap telah melanggar salah satu ajaran dasar lussunnah waljama’ah, yaitu tentang mutlaknya kekuasaan Allah. Tidak ada yang dapat melawan kehendakNya, karena itu juga tidak ada yang mampu memaksakan sesuatu kepadaNya. Ia adalah Zat Maha Kuasa, yang dapat saja memaksakan kehendakNya atas siapa pun. Kalau ia ingin menghukum atau menyiksa orang mana pun di akhirat kelak, walau yang paling bertakwa dan saleh sekalipun hidupnya, hal itu akan terjadi tanpa dapat dihalangi siapa pun. Karenanya, Allah bergelar Al–Qadiru, Zat paling Berkuasa, Maha Kuasa.
 

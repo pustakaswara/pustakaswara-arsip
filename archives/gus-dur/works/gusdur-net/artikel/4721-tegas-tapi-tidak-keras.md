@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:28:40.945Z'
+scraped_at: '2026-12-05T17:02:19.621Z'
 scraper_version: '1.0'
 content_hash: 'sha256:6578c9408f0156e7'
 word_count: 728
 entry_number: 4721
+year: 2002
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.772Z'
+  Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.533Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Penulis menunjukkan sikap yang dianggapnya rasional kepada para ketua-ketua umum partai politik (parpol) yang menentangnya. Secara terbuka, penulis menyatakan tidak akan menemui para ketua-ketua umum parpol tersebut. Baik itu Matori Abdul Djalil dari Partai Kebangkitan Bangsa (PKB), Yusril Ihza Mahendra dari Partai Bulan Bintang (PBB), Akbar Tandjung dari Partai Golkar, Megawati Soekarnoputri dari Partai Demokrasi Indonesia Perjuangan (PDI-P), Hamzah Haz dari Partai Persatuan Pembangunan (PPP), maupun Amien Rais dari Partai Amanat Nasional (PAN) — tidak akan ada seorang pun dari mereka yang ditemui secara langsung. Hal itu dimaksudkan, untuk melakukan koreksi atas keputusan mereka bersama guna melaksanakan Sidang Istimewa (SI) MPR-RI, beberapa bulan yang lalu. Hal itu nyata-nyata melanggar Undang-Undang Dasar 1945 (UUD’45), karena tidak ada bukti-bukti kuat untuk menyelenggarakan SI tersebut.
 

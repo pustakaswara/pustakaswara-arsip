@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:38:18.440Z'
+scraped_at: '2026-12-05T17:08:28.298Z'
 scraper_version: '1.0'
 content_hash: 'sha256:64e89c4b00050d6f'
 word_count: 533
 entry_number: 2859
+year: 1983
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.700Z'
+  Tulisan tahun 1983 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.486Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 1983 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 KATA tarbiah berarti pendidikan. Di semua negara Arab, kementerian pendidikan disebut wuzarah al-tarbiah. Dus, pendidikan dalam arti umum. Kalau ingin khusus, tambahkan kata lain Pendidikan politik? Al-tarbiah al-siasiyyah Pendidikan agama? Al-tarbiah al-diniyyah Kitab fiqh (hukum Islam) kuno sering mencantumkan kerja tarbiah al-kalb: pendidikan anjing, agar dapat menjaga ternak dan tanah pertanian Persis seperti kata pendidikan dalam bahasa kita. Itu di “sono”-nya
 

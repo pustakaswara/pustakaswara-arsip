@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:18:07.625Z'
+scraped_at: '2026-12-05T16:55:49.012Z'
 scraper_version: '1.0'
 content_hash: 'sha256:05c1ba24ad73e9bc'
 word_count: 991
 entry_number: 1663
+year: 2004
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.680Z'
+  Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.464Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Pada tahun-tahun terakhir dasawarsa tiga puluhan KH. Abdullah Ubaid melontarkan sebuah gagasan sangat menarik. Gagasan itu adalah berupa prinsip Mabadi Khaira Ummah (prinsip-prinsip umat yang baik). Menurut apa yang menjadi inti prinsip tersebut yaitu kemakmuran material harus dikejar dengan menggunakan prinsip-prinsip rohani yang kuat. Diambilkan dari ayat Al-Qur’an, “Kalian adalah sebaik-baik umat yang diciptakan bagi manusia” (Kuntum khaira ummatin ukhrijat li annas). Salah satu yang dituju prinsip tersebut adalah kekuatan ekonomi rakyat kita, yang di kemudian harinya akan dikenal sebagai bangsa yang besar. Ini menunjukkan, sejak awal NU memang berusaha memikirkan kemakmuran (dan tentu saja keadilan) dalam hidup kita bersama. Jika ini memang benar-benar sasaran kita semua, termasuk yang luput oleh gagasan di atas, tentu nyata bagi kita bahwa hingga sekarang pun hal itu belum dapat dicapai oleh bangsa ini.
 

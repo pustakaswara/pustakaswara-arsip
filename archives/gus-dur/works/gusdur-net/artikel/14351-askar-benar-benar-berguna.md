@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:19:27.894Z'
+scraped_at: '2026-12-05T16:56:40.778Z'
 scraper_version: '1.0'
 content_hash: 'sha256:dc862f2d4e392283'
 word_count: 906
 entry_number: 14351
+year: 2003
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.663Z'
+  Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.446Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Bagi mereka Legium Veteran Republik Indonesia (LVRI), veteran benar-benar tidak diperhatikan dan tidak dihargai di negeri kita,. Sekali-sekali mereka yang pernah menjadi tentara aktif ini baik purnawirawan TNI, Tamtama dan Bintara ini dimunculkan dalam beberapa hari peringatan bersejarah, namun tanpa dipikirkan sedikitpun tingkat kesejahteraan dan kehidupan warganya. Pantaslah kalau kemudian di Malaysia untuk menyebut kaum veteran dan purnawirawan menggunakan istilah “Askar tak berguna”. Walau ternyata di kawasan lain, bahasa yang digunakan tidak pernah menggunakan kata tersebut. Itulah bukti bagaimana nasib mereka dalam kehidupan sehari-hari.
 

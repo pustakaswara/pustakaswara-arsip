@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:38:08.086Z'
+scraped_at: '2026-12-05T17:08:20.896Z'
 scraper_version: '1.0'
 content_hash: 'sha256:7b5546c6b8f98932'
 word_count: 645
 entry_number: 15739
+year: 1982
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.675Z'
+  Tulisan tahun 1982 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.458Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 1982 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Hubungan antara bacaan remaja dan pendidikan agama sebenarnya tidak berwatak suplementer, sebagaimana kesan pertama kalau disinggung tentang peranannya sebagai penunjang. Hubungan antara keduanya sebenarnya berwatak komplementer, yaitu saling mengisi dan memperkuat satu sama lain. Dengan demikian, antara keduanya tidaklah sepenuhnya sama dalam orientasi, materi dan visi atau wawasan. Yang benar-benar dapat dipersamakan mungkin adalah tujuan idealnya, yaitu menanamkan kesadaran penuh akan kebenaran agama, dalam hal kaum muslimin, kebenaran agama Islam. Kesadaran itu dapat tercermin pada pola perilaku pribadi maupun berkelompok dari anak didik (dan setelah selesai dari pendidikan nantinya), dapat dilihat dari pengetahuan agama yang dimilikinya, atau dapat juga dalam cara yang dipakainya untuk memahami kehidupan melalui sudut pandangan Islam.
 

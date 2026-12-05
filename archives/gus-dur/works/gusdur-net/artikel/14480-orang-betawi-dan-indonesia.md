@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:23:22.850Z'
+scraped_at: '2026-12-05T16:58:49.939Z'
 scraper_version: '1.0'
 content_hash: 'sha256:4e9028ca306baf2c'
 word_count: 909
 entry_number: 14480
+year: 2003
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.667Z'
+  Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.450Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Beberapa orang Betawi dan temannya mendatangi penulis di rumah pada akhir bulan Oktober 2003. Ada yang dari Klender dan dari daerah lain di kawasan ibukota negara ini. Keluhannya sama: “penulis tidak open terhadap orang Betawi”. Penulis akui bahwa selama ini memang kurang bersilahturahmi kepada para ulama Betawi. Bukan apa-apa, melainkan karena penulis takut datang ke rumah mereka akan mengganggu rutinitas beliau-beliau itu, yang memberikan pengajian/ceramah di masjid dan surau-surau di seluruh daerah Betawi. Di samping itu, penulis sendiri sejak 1999 memang harus banyak berkeliling Indonesia, karena memang tidak lagi bersandar kepada pers nasional, yang memuat/memberitakan apa yang penulis ucapkan hanya 30% saja.
 

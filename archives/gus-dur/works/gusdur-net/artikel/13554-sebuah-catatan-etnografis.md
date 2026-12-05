@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:13:32.146Z'
+scraped_at: '2026-12-05T16:52:52.371Z'
 scraper_version: '1.0'
 content_hash: 'sha256:b779a56d76254fca'
 word_count: 736
 entry_number: 13554
+year: 2025
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.656Z'
+  Tulisan tahun 2025 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.439Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2025 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 BAHARUDDIN Aritonang berasal dari Tanah Batak. Dia berasal dari daerah selatan Batak yang umumnya beragama Islam. Berbeda dari orang-orang Batak yang berasal dari utara dan beragama Kristen, hampir-hampir tidak ada catatan etnografis tentang orang-orang Batak dari daerah Mandailing ke selatan hingga sampai perbatasan Sumatera Barat itu. Karenanya, penggambaran bagaimana orang-orang Batak berpuasa mempunyai arti sangat penting bagi kita. Setidak-tidaknya untuk mengetahui secara lengkap perbedaan-perbedaan antara orang-orang Batak dari daerah Mandailing dan orang-orang Batak dari sebelah utara. Inilah sebabnya mengapa penulis merasa penting untuk sekedar ”memperkenalkan” keseluruhan catatan yang dibuat oleh Aritonang tersebut. Dengan demikian, sedikit banyak kita memperoleh kelengkapan pengertian tentang orang-orang Mandailing itu. Yang cukup menarik dari deskripsi Aritonang itu adalah kenyataan bahwa catatan-catatan itu bersifat lengkap. Dimulai dari penggunaan marpangir sebagai tradisi menyambut Ramadhan.
 

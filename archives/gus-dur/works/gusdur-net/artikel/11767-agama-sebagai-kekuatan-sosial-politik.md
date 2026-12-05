@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:36:13.292Z'
+scraped_at: '2026-12-05T17:07:10.570Z'
 scraper_version: '1.0'
 content_hash: 'sha256:4c8e590797ed6129'
 word_count: 1111
 entry_number: 11767
+year: 1986
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.631Z'
+  Tulisan tahun 1986 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.407Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 1986 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Pelita IV telah berhasil menyelesaikan sebuah kerja besar di bidang ideologi, yaitu penerimaan asas Pancasila oleh semua organisasi politik dan kebanyakan organisasi kemasyarakatan. Yang lebih penting dari sekedar penerimaan Pancasila adalah jalan proses penerimaan itu sendiri, yaitu melalui interaksi yang hidup dan dialog yang kreatif antara pemerintah dan orpol-orpol serta semua ormas yang terlibat dalam upaya pencarian rumusan akhir. Hasil akhirnya adalah penempatan Pancasila sebagai landasan ideologis-konstitusional semua organisasi tersebut dengan tidak menghilangkan ciri kekhususan masing-masing, atau dengan kata lain landasan non-ideologisnya. Untuk ormas-ormas Islam, landasan non-ideologis itu adalah landasan keimanan, yang mereka rumuskan sebagai ‘akidah’ (lihat Anggaran Dasar MUI, Muhammadiyah, NU, Perti dan SI).
 

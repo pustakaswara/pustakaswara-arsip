@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:36:59.729Z'
+scraped_at: '2026-12-05T17:07:38.372Z'
 scraper_version: '1.0'
 content_hash: 'sha256:459a61a3acd5a969'
 word_count: 384
 entry_number: 3055
+year: 1986
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.704Z'
+  Tulisan tahun 1986 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.491Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 1986 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 SUDAH lebih dari 50 tahun lalu Polemik Kebudayaan berlangsung, tapi masih juga dipertentangkan antara tradisi dan kebudayaan modern. Sutan Takdir Alisjahbana masih juga menggebu-gebu dalam hal itu, dan lawan polemiknya dahulu juga masih tetap pada persoalan yang sama. Mereka masih ada yang menolak kebudayaan modern dan tetap mengagung-agungkan masa lampau Sriwijaya, Majapahit, dan Mataram sebagai “ukuran baku” kebesaran masa lampau bangsa kita.
 

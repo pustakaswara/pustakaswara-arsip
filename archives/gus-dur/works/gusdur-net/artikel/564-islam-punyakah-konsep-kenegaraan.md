@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:37:37.360Z'
+scraped_at: '2026-12-05T17:08:02.769Z'
 scraper_version: '1.0'
 content_hash: 'sha256:290ab3a45288c76d'
 word_count: 727
 entry_number: 564
+year: 1983
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.781Z'
+  Tulisan tahun 1983 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.542Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 1983 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Salah satu yang menarik dari pengangkatan para menteri Kabinet Pembangunan IV adalah nama Munawir Djadzali untuk jabatan menteri agama. Karena ia menggabungkan dalam dirinya beberapa latar belakang: pendidikan agama semasa muda, perhatian ilmiah tentang Islam (melalui kajian di luar negeri) dan karir diplomatik. Seolah-olah, dengan itu terkumpul beberapa unsur yang akan saling membantu. Pendidikan agama untuk ’’menyambungkan diri” dengan umat beragama yang diwakilinya, perhatian ilmiah tentang Islam yang akan membawakan semacam ’’kecendekiawanan” ke dalam fungsi jabatan yang dipegangnya nanti, dan karir diplomatik yang memberi kelengkapan mencapai sasaran secara lancar dan halus, tanpa gejolak apa-apa di kalangan umat.
 

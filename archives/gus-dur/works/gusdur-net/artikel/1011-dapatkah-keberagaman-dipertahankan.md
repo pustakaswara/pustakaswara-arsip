@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:20:23.206Z'
+scraped_at: '2026-12-05T16:57:11.213Z'
 scraper_version: '1.0'
 content_hash: 'sha256:77893a2ab6cdd7d1'
 word_count: 902
 entry_number: 1011
+year: 2003
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.605Z'
+  Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.390Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Melihat kepada kenyataan, orang sangat khawatir akan terjadinya penyeragaman di mana-mana, paling tidak dalam hal selera. Berbagai macam waralaba makanan cepat saji (fast food) internasional yang banyak terdapat di negeri ini merupakan contoh paling gampang. Kalau fast food adalah lambang penyeragaman selera di bidang pangan, maka jeans merupakan penyeragaman selera di bidang pakaian. Belum lagi kalau melihat proses penyeragaman dengan memunculkan “tokoh-tokoh” seperti Rambo dan Terminator dalam film-film yang disajikan kepada kita. Ini lebih menakutkan karena menunjukkan adanya penyeragaman selera di bidang hiburan, yaitu kekerasan dipuja sebagai “penyelesaian masalah.” Dikombinasikan dengan “penjajaan” buku komik dan sebagainya dari luar negeri, maka terjadi proses pendangkalan yang sangat dahsyat: orang tidak tahu lagi akan masa lampau dirinya, dan hanya melihat pada masa kini dan masa yang akan datang.
 

@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:12:42.457Z'
+scraped_at: '2026-12-05T16:52:18.005Z'
 scraper_version: '1.0'
 content_hash: 'sha256:bb161fe058ad907f'
 word_count: 961
 entry_number: 13259
+year: 2007
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.652Z'
+  Tulisan tahun 2007 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.431Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2007 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Penulis “pengantar” ini ingin menyoroti hubungan antara reformasi administrasi sebuah negara dan dunia politik pada tingkat nasional. Sebelumnya, perlu ditekankan kenyataan bahwa orientasi kehidupan sebuah negara juga sangat ditentukan oleh kebijakan seorang penguasa. Penguasa Mataram, Sultan Agung Hanyokrokusumo, mengubah orientasi kehidupan bangsa sewaktu ia memerintah di abad ke-17. Ketika armada laut yang dia kirim untuk merebut Batavia dihancurkan di Kepulauan Seribu (Teluk Jakarta)–tidak jelas oleh VOC (pihak Belanda) atau badai laut–ia langsung mengubah orientasi kehidupan seluruh kawasan dalam kekuasaannya menjadi berorientasi darat. Padahal, dari masa kerajaan Kutai, Bone, Sriwijaya, Majapahit, dan Aceh, orientasi mereka selalu bersifat kelautan. Hal ini diperkuat oleh adegium terkenal yang diciptakan oleh Empu Tantular dari Majapahit dan diabadikan oleh karya tulis: Negarakertagama, yaitu: “Bhineka Tunggal Ika” atau “Berbeda Namun Tetap Satu”.
 

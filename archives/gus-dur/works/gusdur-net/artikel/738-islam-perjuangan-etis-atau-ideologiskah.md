@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:26:42.295Z'
+scraped_at: '2026-12-05T17:00:59.857Z'
 scraper_version: '1.0'
 content_hash: 'sha256:6637220650774d3d'
 word_count: 1272
 entry_number: 738
+year: 2002
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.792Z'
+  Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.549Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Pada suatu pagi selepas olahraga jalan-­jalan, penulis diminta oleh sejumlah orang untuk memberikan apa yang mereka namakan “petuah”. Saat itu, ada Kiai Aminullah Muchtar dari Bekasi, sejumlah aktivis NU dan PKB, dan sekelompok pengikut aliran kepercayaan dari Samosir. Dalam kesempatan itu, penulis mengemukakan pentingnya memahami arti yang benar tentang Islam. Karena ditafsirkan secara tidak benar, maka Islam tampil sebagai ajakan untuk menggunakan kekerasan/terorisme dan tidak memperhatikan suara­-suara moderat. Padahal, justru Islam­lah pembawa pesan-­pesan persaudaraan abadi antara umat manusia, bila ditafsirkan secara benar.
 

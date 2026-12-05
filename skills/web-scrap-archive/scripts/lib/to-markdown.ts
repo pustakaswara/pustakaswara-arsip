@@ -150,6 +150,7 @@ export function buildWorkFile(input: BuildWorkFileInput): { frontmatter: WorkFro
     char_count_arabic: char_count_arabic,
     entry_number: entryNum,
     section_original: entry.sectionOriginal,
+    year: entry.year,
   };
 
   const md = matter.stringify(body, stripUndefined(frontmatter) as unknown as Record<string, unknown>);

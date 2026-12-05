@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:16:07.793Z'
+scraped_at: '2026-12-05T16:54:32.803Z'
 scraper_version: '1.0'
 content_hash: 'sha256:5ddc3ec732f733e7'
 word_count: 1054
 entry_number: 1072
+year: 2004
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.619Z'
+  Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.397Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Reformasi yang memakan korban jiwa para mahasiswa di Universitas Trisakti (Grogol, Jakarta), Universitas Atmajaya di Semanggi dan peristiwa Jembatan Semanggi (Jakarta), ternyata tidak mencapai tujuan yang diharapkan. Mengapakah demikian karena reformasi itu ternyata telah “dicuri” orang. Bahkan sekarang muncul pengamatan, bahwa sebagian dari perjalanan hidup bangsa kita, mendambakan kembali pemerintahan Orde Baru. Setidak-tidaknya, pemerintahan tersebut telah memberikan ketenangan yang kita perlukan. Seolah-olah dengan kembalinya ketenangan seperti itu, akan mengembalikan pula lapangan kerja yang kini hilang. Dan mereka lupa bahwa lapangan kerja itu hanya akan ada kalau investasi luar dapat dikembalikan dalam jumlah besar. Padahal, untuk itu diperlukan kepastian hukum (legal certainty) yang kini dirasakan hilang. Kepastian hukum itu hanya akan tegak kalau kedaulatan hukum terwujud pula, sesuatu yang saat ini tidak pernah ada.
 

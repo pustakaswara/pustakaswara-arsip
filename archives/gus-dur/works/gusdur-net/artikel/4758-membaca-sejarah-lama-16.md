@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:27:17.936Z'
+scraped_at: '2026-12-05T17:01:25.419Z'
 scraper_version: '1.0'
 content_hash: 'sha256:d5d550295e96dfa6'
 word_count: 813
 entry_number: 4758
+year: 2002
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.773Z'
+  Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.536Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Dewasa ini, berbagai Lembaga Swadaya Masyarakat (LSM), yang menurut bahasa Inggris Non-Governmental Organisation/NGO, tumbuh dengan subur di negeri kita. Semasa masih ada tekanan-tekanan dari Orde Baru (Orba), LSM telah tumbuh ratusan buah banyaknya dan bermacam-macam pula orientasinya. Ada yang anti-pemerintah, ada yang mendukung pemerintah, dan ada yang mencoba menjadi penengah. Di tengah-tengah hiruk-pikuk itu, muncul pula jenis baru berupa organisasi non-Pemerintah (Ornop), yang sering juga disebut organisasi sosial-kemasyarakatan.
 

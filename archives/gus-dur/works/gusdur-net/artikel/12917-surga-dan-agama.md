@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:15:21.930Z'
+scraped_at: '2026-12-05T16:54:03.658Z'
 scraper_version: '1.0'
 content_hash: 'sha256:dde9e5c4b70d42cc'
 word_count: 805
 entry_number: 12917
+year: 2005
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.640Z'
+  Tulisan tahun 2005 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.416Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2005 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Beberapa hari setelah tertembaknya Dr. Azahari di Batu, Jawa Timur, Habib Rizieq menyatakan (dalam hal ini membenarkan ungkapan) bahwa pelaku terorisme di Indonesia itu akan masuk surga. Ia menyampaikan rasa simpati dan menilainya sebagai orang yang mati syahid. Pernyataan ini seolah memperkuat pendapat seorang teroris yang direkam dalam kepingan CD, mati dalam pemboman di Bali akan masuk surga. Ini tentu karena si teroris yakin akan hal itu. Dengan demikian jelas bahwa motif tindakannya dianggap melaksanakan ajaran agama Islam. Ungkapan ini sudah tentu dalam membenarkan dan menyetujui tindak kekerasan atas nama Islam. Benarkah demikian?
 

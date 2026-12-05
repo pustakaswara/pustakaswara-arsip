@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:23:54.805Z'
+scraped_at: '2026-12-05T16:59:09.331Z'
 scraper_version: '1.0'
 content_hash: 'sha256:4deef50a8145aead'
 word_count: 985
 entry_number: 1340
+year: 2003
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.654Z'
+  Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.436Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Dalam sebuah wawancara televisi, penulis mengemukakan bahwa banyak hal yang dilupakan Presiden Amerika Serikat, George W Bush Junior, mengenai Presiden Saddam Hussein dari Irak. Bush beberapa kali mengatakan, bahwa tujuan Amerika Serikat melakukan penyerangan berulang kali, untuk menangkap Saddam Hussein yang dianggapnya menjadi penyebab terorisme bersimaharajalela di dunia saat ini. Jadi, ia merasa berkewajiban menangkap Saddam Hussein untuk menegakkan pemerintahan yang kuat dan demokratis di Irak. Untuk tujuan itulah ia menyerang Irak secara besar-besaran. Bukan hanya sekadar bom yang dijatuhkan seperti hujan, melainkan juga dengan serangan seperempat juta orang bala tentara dari utara dan selatan, ditambah 40.000 orang prajurit Inggris. Ini berarti rangkaian serangan dalam ukuran perang sebenarnya.
 

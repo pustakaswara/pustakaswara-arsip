@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:30:50.430Z'
+scraped_at: '2026-12-05T17:03:44.859Z'
 scraper_version: '1.0'
 content_hash: 'sha256:5cbce6d730442f6a'
 word_count: 590
 entry_number: 4218
+year: 1998
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.762Z'
+  Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.527Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Pada subuh pagi hari itu, saya terkejut mendengar telepon berdering. Kira-kira pukul 5.30 WIB, Putri Ketua Pengurus Nahdlatul Ulama (NU) Timor dengan suara penuh penderitaan menyatakan tentang apa yang mereka alami sehari sebelumnya. Ayahnya sedang pergi ke Jakarta, ibu dan adik-adiknya mengungsi ke rumah tetangga. Sedangkan, dia sendiri menelepon dari toko milik tetangga yang sudah hancur berantakan oleh para perusuh. Dengan suara pilu, dia menceritakan semua peristiwa itu dan, pada saat itu juga, dia telah menghubungi aparat keamanan setempat untuk minta perlindungan, namun sia-sia belaka. Pihak aparat ternyata tidak datang. Jangankan menolong, untuk sekadar menengok pun tidak. Mereka hanya menyatakan tidak mampu berbuat apa-apa. Sekali lagi, dengan suara menangis dia memaparkan itu semua. Dan bertanya, pada siapa dia harus melaporkan semua peristiwa itu?
 

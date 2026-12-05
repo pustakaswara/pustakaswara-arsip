@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:26:10.696Z'
+scraped_at: '2026-12-05T17:00:37.542Z'
 scraper_version: '1.0'
 content_hash: 'sha256:e5e4fb055af4f668'
 word_count: 994
 entry_number: 679
+year: 2002
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.788Z'
+  Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.547Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Pada tahun­ 50­an dan 60­an, di Mesir terjadi perdebatan sengit tentang bahasa dan sastra Arab, antara para eksponen modernisasi dan eksponen tradisionalisasi. Dr. Thaha Husein [1], salah seorang tuna netra yang pernah menjabat menteri pendidikan dan pengajaran serta pelopor modernisasi, menganggap bahasa dan sastra Arab harus mengalami moderni­sasi, jika diinginkan ia dapat menjadi wahana bagi perubahan­-perubahan sosial di jaman modern ini. Ia menganggap bahasa dan sastra Arab yang digunakan secara klise oleh sajak-­sajak puja (al-madh) seperti bahasa yang digunakan dalam dzibâ’iyyah dan al-barzanji [2] sebagai dekadensi bahasa yang justru akan memperkuat tradisionalisme dan menentang pembaharuan. Dari pendapat ini dan dari tangan Dr. Thaha Husein, lahirlah pa­ra pembaharu sastra dan bahasa Arab yang kita kenal sekarang ini.
 

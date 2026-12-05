@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:27:32.352Z'
+scraped_at: '2026-12-05T17:01:36.498Z'
 scraper_version: '1.0'
 content_hash: 'sha256:609063ee50ae7b09'
 word_count: 781
 entry_number: 4833
+year: 2002
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.776Z'
+  Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.539Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Sewaktu penulis ke Tapanuli Selatan (Tap-Sel), baru-baru ini, ia diterima oleh seorang raja adat yang memberikan kain ulos dan tutup kepala kepadanya, di samping menjamu makan siang secara adat. Setelah itu, ia ikut serta dalam mobil yang ditumpangi, hingga di sebuah pesantren di atas tanah miliknya, seluas sepuluh hektare dan disediakan bagi sebuah pembangunan pesantren di atas. Ia bercerita pada penulis tentang impiannya mengenai pesantren itu. Yang menarik adalah apa yang diperhatikan penulis; sebagai raja yang memimpin adat, ia justru dengan kata-katanya mencoba menghubungkan hukum adat dan pendidikan Islam. Untuk itu, ia mendirikan sebuah pesantren yang mau tidak mau merupakan sebuah gerakan agama, berbentuk lembaga pendidikan.
 

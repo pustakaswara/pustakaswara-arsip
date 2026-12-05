@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:27:56.311Z'
+scraped_at: '2026-12-05T17:01:52.798Z'
 scraper_version: '1.0'
 content_hash: 'sha256:f8d61eaef73fe8a6'
 word_count: 699
 entry_number: 4797
+year: 2002
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.775Z'
+  Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.537Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 Tak pelak lagi Nahdhatul Ulama (NU) dan Partai Kebangkitan Bangsa (PKB) dalah dua buah entitas yang saling berbeda. Yang satu memainkan peranan non-politik sedangkan yang lain justru menjadi sayap politik. Kenyataan ini yang mendorng adanya perbedaan tajam antara pengurus NU dari berbagai tingkatan, terlepas dari pengurus PKB dari tingkatan yang berbeda-beda pula. Ketidakmampuan melihat perbedaan ini dapat berakibat fatal, di samping memang bertentangan dengan Undang-Undang (UU) partai politik kita.
 

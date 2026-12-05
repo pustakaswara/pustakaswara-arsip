@@ -13,22 +13,19 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:14:51.551Z'
+scraped_at: '2026-12-05T16:53:44.913Z'
 scraper_version: '1.0'
 content_hash: 'sha256:c805844d0b3eb614'
 word_count: 1159
 entry_number: 13074
+year: 2005
 tts_source_note: true
 tts_source_note_text: >-
-  Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden
-  Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada
-  periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya
-  yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi,
-  dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan
-  Gusdurian.
-tts_source_note_added_at: '2026-12-05T16:42:23.646Z'
+  Tulisan tahun 2005 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+tts_source_note_added_at: '2026-12-05T17:11:01.428Z'
 ---
-Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.
+Tulisan tahun 2005 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 
 PADA suatu hari penulis dan almarhum Aswab Mahasin berada di Dupont Circle, Washington DC, ibukota Amerika Serikat. Dari atas, dengan bersandar pada pegangan tangan terlihat orang-orang yang naik tangga dari bawah tanah sekitar 100 meter. Mereka baru turun dari kereta api bawah tanah (subway) yang melingkari seluruh kota. Ketika kereta bawah tanah berhenti, pintu terbuka dan ratusan orang menaiki tangga berjalan (eskalator) yang membawa mereka ke atas, dan keluar dari bawah tanah ke tempat kami berdua berdiri. Aswab berkata kepada penulis, “mungkinkah orang sekian banyak akan masuk neraka semua karena mereka bukan muslim? Mesti ada yang salah dalam hal ini,” kata Aswab. Penulis menjawab, “yang muslim pun, tetapi hanya berpikir untuk dirinya sendiri dan tidak menjalani hidup untuk Allah, belum tentu masuk surga.” Penulis meneruskan, “Kang Aswab harus ingat syarat untuk masuk surga sangat berat. Dan menurut orang-orang, jumlah mereka jauh lebih kecil dari orang yang secara formal bertauhid tetapi hati mereka tidak ‘menghadap’ kepada Allah. Inilah yang dinamai keikhlasan kepada Allah.”
 
