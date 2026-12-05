@@ -81,13 +81,22 @@ function stripU(obj: any): any {
 }
 
 // Build the byline string from frontmatter author fields.
-// Example: "Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)"
+// Example: "Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 Masehi)"
+//
+// TTS note: avoid bare "M" or "H" — write "Masehi"/"Hijriah" in full so TTS
+// reads them as words, not letters.
 function buildByline(fm: Record<string, any>): string {
   const author = String(fm.author || '').trim();
   if (!author) return '';
-  const parts: string[] = [author];
   const role = String(fm.author_role || '').trim();
-  const dates = String(fm.author_dates || '').trim();
+  // Normalize "1940-2009 M" → "1940 sampai 2009 Masehi"
+  let dates = String(fm.author_dates || '').trim();
+  if (dates) {
+    // Replace trailing " M" with " Masehi"
+    dates = dates.replace(/\s+M$/i, ' Masehi');
+    // Replace "YYYY-YYYY" range with "YYYY sampai YYYY"
+    dates = dates.replace(/(\d{4})\s*[-–—]\s*(\d{4})/g, '$1 sampai $2');
+  }
   const extras: string[] = [];
   if (role) extras.push(role);
   if (dates) extras.push(dates);

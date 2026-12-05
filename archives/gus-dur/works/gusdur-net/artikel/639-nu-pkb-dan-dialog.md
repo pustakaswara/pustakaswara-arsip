@@ -23,15 +23,17 @@ first_published_in: 'Harian Sindo, 15 Februari 2008'
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2008 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
-  Harian Sindo, 15 Februari 2008.
-tts_source_note_added_at: '2026-12-05T17:36:08.603Z'
+  Presiden RI ke-4 dari tahun 1999 sampai 2001 Masehi, dari arsip GusDur.Net,
+  pertama kali dimuat di Harian Sindo, 15 Februari 2008.
+tts_source_note_added_at: '2026-12-05T17:56:06.268Z'
 body_formatted: true
-body_formatted_at: '2026-12-05T17:53:15.542Z'
+body_formatted_at: '2026-12-05T17:56:06.982Z'
 ---
-Tulisan tahun 2008 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Sindo, 15 Februari 2008.
+Tulisan tahun 2008 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 dari tahun 1999 sampai 2001 Masehi, dari arsip GusDur.Net, pertama kali dimuat di Harian Sindo, 15 Februari 2008.
 
 # NU, PKB, dan Dialog
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940 sampai 2009 Masehi)
 
 Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 

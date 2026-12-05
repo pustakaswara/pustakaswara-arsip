@@ -26,15 +26,17 @@ republished_in:
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1982 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
-  Majalah Tempo No.18 Th.XII, 3 Juli 1982.
-tts_source_note_added_at: '2026-12-05T17:36:08.568Z'
+  Presiden RI ke-4 dari tahun 1999 sampai 2001 Masehi, dari arsip GusDur.Net,
+  pertama kali dimuat di Majalah Tempo No.18 Th.XII, 3 Juli 1982.
+tts_source_note_added_at: '2026-12-05T17:56:06.160Z'
 body_formatted: true
-body_formatted_at: '2026-12-05T17:53:15.342Z'
+body_formatted_at: '2026-12-05T17:56:06.881Z'
 ---
-Tulisan tahun 1982 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.18 Th.XII, 3 Juli 1982.
+Tulisan tahun 1982 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 dari tahun 1999 sampai 2001 Masehi, dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.18 Th.XII, 3 Juli 1982.
 
 # Palestina: Dari Tragedi ke Eksistensi
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940 sampai 2009 Masehi)
 
 Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 

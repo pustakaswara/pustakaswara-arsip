@@ -25,16 +25,18 @@ republished_in:
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1982 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
-  Majalah Optimis, No.30, Juli 1982 – dengan judul “Bukan Profesi, Bukan
-  Karier”.
-tts_source_note_added_at: '2026-12-05T17:36:08.542Z'
+  Presiden RI ke-4 dari tahun 1999 sampai 2001 Masehi, dari arsip GusDur.Net,
+  pertama kali dimuat di Majalah Optimis, No.30, Juli 1982 – dengan judul “Bukan
+  Profesi, Bukan Karier”.
+tts_source_note_added_at: '2026-12-05T17:56:06.093Z'
 body_formatted: true
-body_formatted_at: '2026-12-05T17:53:15.271Z'
+body_formatted_at: '2026-12-05T17:56:06.755Z'
 ---
-Tulisan tahun 1982 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Optimis, No.30, Juli 1982 – dengan judul “Bukan Profesi, Bukan Karier”.
+Tulisan tahun 1982 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 dari tahun 1999 sampai 2001 Masehi, dari arsip GusDur.Net, pertama kali dimuat di Majalah Optimis, No.30, Juli 1982 – dengan judul “Bukan Profesi, Bukan Karier”.
 
 # Visi Masyarakat terhadap Pe(Kerja)an
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940 sampai 2009 Masehi)
 
 Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 

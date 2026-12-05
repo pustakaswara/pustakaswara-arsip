@@ -27,16 +27,18 @@ republished_in:
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
-  Buku Kumpulan Kolom dan Artikel KH. Abdurrahman Wahid Selama Era Lengser
-  (2002).
-tts_source_note_added_at: '2026-12-05T17:36:08.592Z'
+  Presiden RI ke-4 dari tahun 1999 sampai 2001 Masehi, dari arsip GusDur.Net,
+  pertama kali dimuat di Buku Kumpulan Kolom dan Artikel KH. Abdurrahman Wahid
+  Selama Era Lengser (2002).
+tts_source_note_added_at: '2026-12-05T17:56:06.201Z'
 body_formatted: true
-body_formatted_at: '2026-12-05T17:53:15.453Z'
+body_formatted_at: '2026-12-05T17:56:06.956Z'
 ---
-Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Buku Kumpulan Kolom dan Artikel KH. Abdurrahman Wahid Selama Era Lengser (2002).
+Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 dari tahun 1999 sampai 2001 Masehi, dari arsip GusDur.Net, pertama kali dimuat di Buku Kumpulan Kolom dan Artikel KH. Abdurrahman Wahid Selama Era Lengser (2002).
 
 # Membaca Sejarah Lama (2)
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940 sampai 2009 Masehi)
 
 Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 

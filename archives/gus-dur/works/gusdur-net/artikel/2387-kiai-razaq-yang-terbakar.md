@@ -26,15 +26,17 @@ republished_in:
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1980 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
-  Majalah Tempo No.30 Th.X, 20 September 1980.
-tts_source_note_added_at: '2026-12-05T17:36:08.555Z'
+  Presiden RI ke-4 dari tahun 1999 sampai 2001 Masehi, dari arsip GusDur.Net,
+  pertama kali dimuat di Majalah Tempo No.30 Th.X, 20 September 1980.
+tts_source_note_added_at: '2026-12-05T17:56:06.145Z'
 body_formatted: true
-body_formatted_at: '2026-12-05T17:53:15.307Z'
+body_formatted_at: '2026-12-05T17:56:06.870Z'
 ---
-Tulisan tahun 1980 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.30 Th.X, 20 September 1980.
+Tulisan tahun 1980 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 dari tahun 1999 sampai 2001 Masehi, dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.30 Th.X, 20 September 1980.
 
 # Kiai Razaq yang Terbakar
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940 sampai 2009 Masehi)
 
 Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 

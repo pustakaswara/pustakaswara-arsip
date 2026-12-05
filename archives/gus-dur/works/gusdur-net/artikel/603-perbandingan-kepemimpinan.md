@@ -23,15 +23,17 @@ first_published_in: 'Harian SIndo, 20 Februari 2008'
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2008 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
-  Harian SIndo, 20 Februari 2008.
-tts_source_note_added_at: '2026-12-05T17:36:08.601Z'
+  Presiden RI ke-4 dari tahun 1999 sampai 2001 Masehi, dari arsip GusDur.Net,
+  pertama kali dimuat di Harian SIndo, 20 Februari 2008.
+tts_source_note_added_at: '2026-12-05T17:56:06.265Z'
 body_formatted: true
-body_formatted_at: '2026-12-05T17:53:15.531Z'
+body_formatted_at: '2026-12-05T17:56:06.979Z'
 ---
-Tulisan tahun 2008 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian SIndo, 20 Februari 2008.
+Tulisan tahun 2008 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 dari tahun 1999 sampai 2001 Masehi, dari arsip GusDur.Net, pertama kali dimuat di Harian SIndo, 20 Februari 2008.
 
 # Perbandingan Kepemimpinan
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940 sampai 2009 Masehi)
 
 Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 

@@ -26,15 +26,17 @@ republished_in:
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1985 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
-  Harian Pikiran Rakyat, 05 Februari 1985.
-tts_source_note_added_at: '2026-12-05T17:36:08.572Z'
+  Presiden RI ke-4 dari tahun 1999 sampai 2001 Masehi, dari arsip GusDur.Net,
+  pertama kali dimuat di Harian Pikiran Rakyat, 05 Februari 1985.
+tts_source_note_added_at: '2026-12-05T17:56:06.170Z'
 body_formatted: true
-body_formatted_at: '2026-12-05T17:53:15.371Z'
+body_formatted_at: '2026-12-05T17:56:06.889Z'
 ---
-Tulisan tahun 1985 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Pikiran Rakyat, 05 Februari 1985.
+Tulisan tahun 1985 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 dari tahun 1999 sampai 2001 Masehi, dari arsip GusDur.Net, pertama kali dimuat di Harian Pikiran Rakyat, 05 Februari 1985.
 
 # Pengembangan Kebudayaan Islam Indonesia
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940 sampai 2009 Masehi)
 
 Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 

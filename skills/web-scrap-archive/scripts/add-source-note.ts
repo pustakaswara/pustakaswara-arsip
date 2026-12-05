@@ -103,6 +103,10 @@ const DEFAULT_NOTES: Record<string, Record<string, string>> = {
 
 // Bangun note Gus Dur per-file berdasarkan frontmatter (year + first_published_in
 // jika ada). Tetap ringkas — 1 kalimat, maksimal 2 jika ada sumber publikasi.
+//
+// Penting untuk TTS: hindari singkatan "M" atau "H" sendirian (dibaca sebagai
+// huruf "em"/"ha" oleh TTS, bukan "Masehi"/"Hijriah"). Selalu tulis lengkap
+// "Masehi". Untuk rentang tahun, gunakan "sampai" bukan tanda hubung.
 function pickNoteGusDur(fm: Record<string, any>, category: string): string {
   const year = typeof fm.year === 'number' ? fm.year : undefined;
   const firstPub = typeof fm.first_published_in === 'string' && fm.first_published_in.trim()
@@ -117,12 +121,14 @@ function pickNoteGusDur(fm: Record<string, any>, category: string): string {
   };
   const noun = subject[category] || 'Karya';
 
-  // Bangun kalimat utama
+  // Bangun kalimat utama.
+  // Periode kepresidenan ditulis "1999 sampai 2001 Masehi" (bukan "1999-2001 M")
+  // supaya TTS membacanya sebagai kata, bukan huruf lepas.
   let main: string;
   if (year) {
-    main = `${noun} tahun ${year} Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.`;
+    main = `${noun} tahun ${year} Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 dari tahun 1999 sampai 2001 Masehi, dari arsip GusDur.Net.`;
   } else {
-    main = `${noun} ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.`;
+    main = `${noun} ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 dari tahun 1999 sampai 2001 Masehi, dari arsip GusDur.Net.`;
   }
 
   // Tambah info sumber publikasi pertama kalau ada (klausa tambahan, tetap 1 kalimat)
@@ -155,6 +161,9 @@ const LEGACY_NOTES_TO_STRIP: string[] = [
   'Hikmah ini diucapkan oleh Ali bin Abi Thalib pada abad ke-7 Masehi atau abad ke-1 Hijriah, kemudian dikumpulkan oleh Syarif ar-Radhi dalam kitab Nahj al-Balagha yang diselesaikan pada bulan Rajab tahun 400 Hijriah atau sekitar tahun 1010 Masehi, pada akhir abad ke-4 Hijriah atau abad ke-10 hingga ke-11 Masehi.',
   'Kumpulan kutipan ini diucapkan oleh Ali bin Abi Thalib pada abad ke-7 Masehi atau abad ke-1 Hijriah, kemudian dikumpulkan oleh Syarif ar-Radhi dalam kitab Nahj al-Balagha yang diselesaikan pada bulan Rajab tahun 400 Hijriah atau sekitar tahun 1010 Masehi, pada akhir abad ke-4 Hijriah atau abad ke-10 hingga ke-11 Masehi.',
   'Karya ini berasal dari Ali bin Abi Thalib pada abad ke-7 Masehi atau abad ke-1 Hijriah, kemudian dikumpulkan oleh Syarif ar-Radhi dalam kitab Nahj al-Balagha yang diselesaikan pada bulan Rajab tahun 400 Hijriah atau sekitar tahun 1010 Masehi, pada akhir abad ke-4 Hijriah atau abad ke-10 hingga ke-11 Masehi.',
+  // v5-GusDur-short (M singkat, dibaca TTS sebagai "em")
+  // Pattern: berbagai tahun + "(1999-2001 M)". Kita tidak bisa list semua variasi tahun,
+  // jadi strip oleh prefix pattern di processFile lewat regex (lihat stripDynamicGusDurV5).
   // v4-GusDur-long (panjang + berbelit, sebelum diringkas)
   'Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.',
   'Wawancara ini dilakukan oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.',
@@ -164,6 +173,20 @@ const LEGACY_NOTES_TO_STRIP: string[] = [
   // Also include current notes (for when re-running to refresh)
   ...Object.values(DEFAULT_NOTES['Nahj al-Balagha'] || {}),
 ];
+
+// Strip v5-GusDur-short notes dynamically. These notes have the pattern:
+//   "<Noun> [tahun YYYY Masehi] ini ditulis oleh K.H. Abdurrahman Wahid (Gus
+//    Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net[,
+//    pertama kali dimuat di <source>]."
+// The year and first_pub vary per file, so we can't list them all in
+// LEGACY_NOTES_TO_STRIP. Instead, we use a regex.
+function stripDynamicGusDurV5(body: string): string {
+  // Match from start of body up to and including "dari arsip GusDur.Net." (with
+  // optional ", pertama kali dimuat di ..." clause before the final period).
+  // Noun can be: Tulisan, Wawancara, Transkrip lisan, Pidato, Karya.
+  const re = /^(?:Tulisan(?:\s+tahun\s+\d{4}\s+Masehi)?|Wawancara(?:\s+tahun\s+\d{4}\s+Masehi)?|Transkrip\s+lisan(?:\s+tahun\s+\d{4}\s+Masehi)?|Pidato(?:\s+tahun\s+\d{4}\s+Masehi)?|Karya(?:\s+tahun\s+\d{4}\s+Masehi)?)\s+ini\s+ditulis\s+oleh\s+K\.H\.\s+Abdurrahman\s+Wahid\s+\(Gus\s+Dur\),\s+Presiden\s+RI\s+ke-4\s+\(1999-2001\s+M\),\s+dari\s+arsip\s+GusDur\.Net(?:,\s+pertama\s+kali\s+dimuat\s+di\s+[^.]+)?\.\n*/;
+  return body.replace(re, '');
+}
 
 function pickNote(fm: Record<string, any>, override?: string): string | null {
   if (override) return override;
@@ -228,6 +251,11 @@ function processFile(filePath: string, noteOverride: string | undefined, force: 
       }
     }
   }
+
+  // Also strip v5-GusDur-short notes dynamically (regex-based, since year and
+  // first_pub vary per file and can't be listed in LEGACY_NOTES_TO_STRIP).
+  // Run this AFTER the legacy loop in case a legacy note already matched.
+  body = stripDynamicGusDurV5(body).replace(/^\n+/, '');
 
   // Prepend note as a plain paragraph at the top of the body. Plain text (not
   // italic, not heading) so TTS reads it as a normal declarative sentence.

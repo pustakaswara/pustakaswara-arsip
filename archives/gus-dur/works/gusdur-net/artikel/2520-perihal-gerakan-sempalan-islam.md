@@ -28,15 +28,17 @@ republished_in:
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
-  Majalah Tempo No.8 Th.XI, 25 April 1981.
-tts_source_note_added_at: '2026-12-05T17:36:08.557Z'
+  Presiden RI ke-4 dari tahun 1999 sampai 2001 Masehi, dari arsip GusDur.Net,
+  pertama kali dimuat di Majalah Tempo No.8 Th.XI, 25 April 1981.
+tts_source_note_added_at: '2026-12-05T17:56:06.149Z'
 body_formatted: true
-body_formatted_at: '2026-12-05T17:53:15.332Z'
+body_formatted_at: '2026-12-05T17:56:06.874Z'
 ---
-Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.8 Th.XI, 25 April 1981.
+Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 dari tahun 1999 sampai 2001 Masehi, dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.8 Th.XI, 25 April 1981.
 
 # Perihal Gerakan Sempalan Islam
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940 sampai 2009 Masehi)
 
 Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
