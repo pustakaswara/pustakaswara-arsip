@@ -13,19 +13,26 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:03:09.478Z'
+scraped_at: '2026-12-05T17:28:32.696Z'
 scraper_version: '1.0'
 content_hash: 'sha256:9b55b6eb6f305b57'
 word_count: 696
 entry_number: 4325
 year: 1999
+first_published_in: 'Harian Media Indonesia, 9 Januari 1999'
+republished_in:
+  - Buku Membangun Demokrasi (1999)
+  - >-
+    Buku Demokrasi Seolah-olah – Kumpulan Tulisan Gus Dur Tentang Politik &
+    Demokrasi (2023)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1999 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.529Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Media Indonesia, 9 Januari 1999.
+tts_source_note_added_at: '2026-12-05T17:36:08.590Z'
 ---
-Tulisan tahun 1999 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1999 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Media Indonesia, 9 Januari 1999.
 
 Beberapa waktu lalu beredar transkrip pidato Mayjend. (Purn.) Theo Syafe’i yang isinya membuat beberapa kalangan umat Islam berang. Dalam transkrip yang beredar itu dinyatakan bahwa Theo Syafe’i telah mendiskreditkan sebagian umat Islam. Dalam transkrip rekaman itu, digambarkan Theo Syafe’i menghina Islam.
 

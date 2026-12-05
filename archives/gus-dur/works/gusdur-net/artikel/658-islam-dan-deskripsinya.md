@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:00:14.325Z'
+scraped_at: '2026-12-05T17:25:46.725Z'
 scraper_version: '1.0'
 content_hash: 'sha256:9af6e546cf9590ea'
 word_count: 1156
 entry_number: 658
 year: 2002
+first_published_in: 'Harian Sinar Harapan, 4 Juni 2002'
+republished_in:
+  - Buku Islamku Islam Anda Islam Kita (2006)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.546Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Sinar Harapan, 4 Juni 2002.
+tts_source_note_added_at: '2026-12-05T17:36:08.603Z'
 ---
-Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Sinar Harapan, 4 Juni 2002.
 
 Djamil Suherman [1] menulis beberapa cerita pendek tentang dunia pesantren dengan tokoh utamanya Ummi Kulsum. Dijelaskannya, bagaimana di pesantren orang berbudaya tersendiri yang lepas dari budaya umum, yang ada di pedesaan kita. Termasuk di dalamnya penggambaran para santri yang mencintai buah hati mereka, tanpa boleh berhubungan sama sekali. Penggambaran itu oleh para kritikus sastra, seperti H.B. Jassin, [2] sebagai deskripsi terbaik tentang dunia pesantren. Dengan demikian, apa yang dituliskan Djamil Suherman menentukan pandangan kita tentang para penghuni pondok pesantren dan jaringan-jaringan mereka, dengan sistem nilai yang tak kalah dahsyatnya dari sistem nilai yang ada dalam cerita-cerita silat/kungfu karya Chin Yung [3], yang diterjemahkan dalam bahasa kita secara terpisah oleh O.K.T atau Boe Beng Tjoe [4], kedua bahasa itu mencapai dua puluh lima judul (per judul 20 jilid).
 

@@ -13,19 +13,24 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:52:18.005Z'
+scraped_at: '2026-12-05T17:18:07.687Z'
 scraper_version: '1.0'
 content_hash: 'sha256:bb161fe058ad907f'
 word_count: 961
 entry_number: 13259
 year: 2007
+first_published_in: 'Majalah Lintasi, 25 Desember 2006'
+republished_in:
+  - 'Buku Reformasi Administrasi: Kajian Komparatif Tiga Presiden (2007)'
+  - Buku Sekadar Mendahului (2011)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2007 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.431Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Majalah Lintasi, 25 Desember 2006.
+tts_source_note_added_at: '2026-12-05T17:36:08.520Z'
 ---
-Tulisan tahun 2007 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2007 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Lintasi, 25 Desember 2006.
 
 Penulis “pengantar” ini ingin menyoroti hubungan antara reformasi administrasi sebuah negara dan dunia politik pada tingkat nasional. Sebelumnya, perlu ditekankan kenyataan bahwa orientasi kehidupan sebuah negara juga sangat ditentukan oleh kebijakan seorang penguasa. Penguasa Mataram, Sultan Agung Hanyokrokusumo, mengubah orientasi kehidupan bangsa sewaktu ia memerintah di abad ke-17. Ketika armada laut yang dia kirim untuk merebut Batavia dihancurkan di Kepulauan Seribu (Teluk Jakarta)–tidak jelas oleh VOC (pihak Belanda) atau badai laut–ia langsung mengubah orientasi kehidupan seluruh kawasan dalam kekuasaannya menjadi berorientasi darat. Padahal, dari masa kerajaan Kutai, Bone, Sriwijaya, Majapahit, dan Aceh, orientasi mereka selalu bersifat kelautan. Hal ini diperkuat oleh adegium terkenal yang diciptakan oleh Empu Tantular dari Majapahit dan diabadikan oleh karya tulis: Negarakertagama, yaitu: “Bhineka Tunggal Ika” atau “Berbeda Namun Tetap Satu”.
 

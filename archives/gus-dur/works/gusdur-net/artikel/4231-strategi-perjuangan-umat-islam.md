@@ -13,19 +13,24 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:04:33.152Z'
+scraped_at: '2026-12-05T17:29:51.818Z'
 scraper_version: '1.0'
 content_hash: 'sha256:6a3466f61b4b2f0d'
 word_count: 994
 entry_number: 4231
 year: 1998
+first_published_in: 'Harian Media Indonesia, 3 Desember 1998'
+republished_in:
+  - Buku Islam Negara dan Demokrasi (1999)
+  - Buku Membangun Demokrasi (1999)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.528Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Media Indonesia, 3 Desember 1998.
+tts_source_note_added_at: '2026-12-05T17:36:08.587Z'
 ---
-Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Media Indonesia, 3 Desember 1998.
 
 Pada saat ini, disadari, strategi perjuangan umat Islam di Indonesia tampak kabur. Ditekankannya kata “umat” Islam, karena kata “umat” cakupannya lebih luas daripada kata “gerakan”. Di antara pembuktiannya, seperti kita ketahui, dalam gerakan Islam tampak lebih menetapkan pilihannya terhadap dukungan pada Sidang Istimewa (SI) MPR. Padahal, kita semua tahu, jika mengikuti pengertian kata “umat” di atas berarti juga sudah mencakup mereka yang menentang forum tersebut seperti kelompok Barisan Nasional (Barnas). Bukankah semua yang mengaku beragama Islam, semuanya termasuk umat Islam? Tetapi, tidak semua mereka yang beragama Islam adalah serta merta anggota gerakan Islam.
 

@@ -13,19 +13,21 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:52:44.221Z'
+scraped_at: '2026-12-05T17:18:31.002Z'
 scraper_version: '1.0'
 content_hash: 'sha256:64dfe106f80f75eb'
 word_count: 746
 entry_number: 610
 year: 2025
+first_published_in: Harian Sindo
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2025 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.544Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Sindo.
+tts_source_note_added_at: '2026-12-05T17:36:08.602Z'
 ---
-Tulisan tahun 2025 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2025 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Sindo.
 
 Beberapa hal dapat dikemukakan dalam kesempatan ini. Pertama, sejarah Islam telah menunjukkan kepada kita bahwa dalam meninjau perkembangan sejarah, selalu kita dapati bahwa responss kaum muslimin terhadap tantangan-tantangan dari luar selalu mengambil salah satu dari dua sudut pandang.
 

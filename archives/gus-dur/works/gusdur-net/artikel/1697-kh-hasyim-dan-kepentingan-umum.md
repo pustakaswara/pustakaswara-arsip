@@ -13,19 +13,21 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:58:03.926Z'
+scraped_at: '2026-12-05T17:23:37.170Z'
 scraper_version: '1.0'
 content_hash: 'sha256:916c24f518cacfca'
 word_count: 621
 entry_number: 1697
 year: 2003
+first_published_in: 'Harian Memorandum, 23 Oktober 2003'
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.465Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Memorandum, 23 Oktober 2003.
+tts_source_note_added_at: '2026-12-05T17:36:08.550Z'
 ---
-Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Memorandum, 23 Oktober 2003.
 
 KH. Hasyim Asy’ari adalah pendiri Pondok Pesantren Tebuireng Jombang. Pondok tersebut kemudian dinamai Pondok Pesantren Salafiyah Syafi’iyah karena di dalamnya diajarkan ke-14 disiplin ilmu keislaman yang diajarkan oleh Imam Al-Suyuthi. Imam tersebut mengemukakan ke-14 macam disiplin ilmiah itu dalam karyanya, yang menjadi silabi dasar pondok-pondok pesantren yang bercorak “Sunni Tradisional”, dalam sebuah karya yang diterbitkan tahun 1911 Hijriyah (abad 16 M) berjudul Itmam Al-Dirayah, yang justru belum banyak diketahui kalangan pesantren sendiri namun dikenal dalam dunia Perguruan Tinggi Islam (PTI) dewasa ini.
 

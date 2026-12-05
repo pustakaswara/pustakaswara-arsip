@@ -13,19 +13,25 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:02:11.865Z'
+scraped_at: '2026-12-05T17:27:38.022Z'
 scraper_version: '1.0'
 content_hash: 'sha256:72b96a2a2d5372dd'
 word_count: 821
 entry_number: 1047
 year: 2002
+first_published_in: Harian Suara Pembaruan
+republished_in:
+  - >-
+    Buku Kumpulan Kolom dan Artikel KH. Abdurrahman Wahid Selama Era Lengser
+    (2002)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.393Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Suara Pembaruan.
+tts_source_note_added_at: '2026-12-05T17:36:08.490Z'
 ---
-Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Suara Pembaruan.
 
 Haji Johanes Cornelis Princen (HJC Princen) panggilan akrabnya sehari-hari Poncke, sudah lama menggunakan kursi roda dan mengurangi kegiatannya hingga titik minimal. Namun, kita terbiasa dengan kehadiran Poncke dalam kehidupan kita. Perjuangan Hak Asasi Manusia (HAM) di negeri ini, terasa tidak lengkap tanpa kiprahnya. Bahwa bangsa kita tidak mampu memberikan penghargaan lebih dari yang didapatnya, adalah hal yang sangat memalukan.
 

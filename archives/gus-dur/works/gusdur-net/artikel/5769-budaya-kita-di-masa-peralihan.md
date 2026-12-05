@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:54:23.322Z'
+scraped_at: '2026-12-05T17:20:06.205Z'
 scraper_version: '1.0'
 content_hash: 'sha256:6ce4dcf52a38daff'
 word_count: 810
 entry_number: 5769
 year: 2004
+first_published_in: 'Harian Kompas, 28 Juni 2004'
+republished_in:
+  - Buku Gus Dur Menjawab Kegelisahan Rakyat (2007)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.543Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kompas, 28 Juni 2004.
+tts_source_note_added_at: '2026-12-05T17:36:08.600Z'
 ---
-Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 28 Juni 2004.
 
 BEBERAPA tahun lalu, Lembaga Ilmu Pengetahuan Indonesia menyelenggarakan lokakarya, membicarakan hasil-hasil penelitiannya mengenai 14 macam budaya daerah yang ada di Indonesia, terutama yang memainkan peran penting dalam masa peralihan bangsa dari tradisional memasuki modern. Salah satu di antaranya adalah budaya daerah di Ngada, Flores Timur.
 

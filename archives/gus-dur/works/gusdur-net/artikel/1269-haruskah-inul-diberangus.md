@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:57:28.101Z'
+scraped_at: '2026-12-05T17:23:01.973Z'
 scraper_version: '1.0'
 content_hash: 'sha256:5af1b5523c3f356d'
 word_count: 881
 entry_number: 1269
 year: 2003
+first_published_in: 'Harian Sinar Harapan, 2 Mei 2003'
+republished_in:
+  - Buku Islamku Islam Anda Islam Kita (2006)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.410Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Sinar Harapan, 2 Mei 2003.
+tts_source_note_added_at: '2026-12-05T17:36:08.505Z'
 ---
-Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Sinar Harapan, 2 Mei 2003.
 
 Semula penulis hanya tertawa saja mendengar nama Inul, wanita muda yang menjadi anggota Fatayat Nahdlatul Ulama di anak cabang (Ancab) Japanan, Pasuruan, memang terdengar lucu. Antara lain karena istilah yang digunakan orang atas dirinya “ngebor”. Karena itulah penulis pernah mengatakan di muka umum bahwa salah satu jalan beraspal di kota Pasuruan berlubang-lubang karena sering di “bor” Inul. Bahkan sebelumnya, di muka ratusan ribu orang saat berceramah di Tuban pada upacara peringatan kewafatan (haul) Sunan Bonang, di tengah-tengah hujan lebat penulis mengucapkan selamat kepada hadirin atas datangnya Lebaran Haji tahun ini, dengan ucapan “Selamat ber Inul Adha”.
 

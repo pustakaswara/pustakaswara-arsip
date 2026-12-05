@@ -13,19 +13,21 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:59:34.716Z'
+scraped_at: '2026-12-05T17:25:05.048Z'
 scraper_version: '1.0'
 content_hash: 'sha256:fd7008f647002317'
 word_count: 1376
 entry_number: 13663
 year: 2002
+first_published_in: 'Koran Harian Duta Masyarakat, 24 Desember 2002'
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.443Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Koran Harian Duta Masyarakat, 24 Desember 2002.
+tts_source_note_added_at: '2026-12-05T17:36:08.527Z'
 ---
-Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Koran Harian Duta Masyarakat, 24 Desember 2002.
 
 Kemenangan Partai Keadilan dan Pembangunan (Justice and Development Party) dalam pemilu di Turki baru-baru ini menandakan datangnya era baru dalam perpolitikan Islam. Partai itu merebut lebih dari dua pertiga kursi di parlemen, ini merupakan fenomena baru yang sama sekali tidak diduga sebelumnya. Bahkan, kemenangan partai itu dalam pemilu tersebut adalah sebuah perkembangan yang sama sekali tidak pernah diimpikan banyak orang.
 

@@ -13,19 +13,21 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:54:47.331Z'
+scraped_at: '2026-12-05T17:20:29.370Z'
 scraper_version: '1.0'
 content_hash: 'sha256:151723f3347f9c18'
 word_count: 916
 entry_number: 977
 year: 2004
+first_published_in: gusdur.net
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.557Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  gusdur.net.
+tts_source_note_added_at: '2026-12-05T17:36:08.642Z'
 ---
-Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di gusdur.net.
 
 Dalam menghadapi pemilu yang akan datang, penulis menghadapi tantangan intern maupun ekstern dalam berbagai bentuk. Tantangan ini juga dihadapi oleh parpol-parpol lain, tanpa kecuali. Tantangan terbesar, adalah kenyataan bahwa KPU memberlakukan aturan-aturannya sendiri, tanpa mempertimbangkan kesulitan-kesulitan yang dihadapi oleh parpol, sementara antara KPU di tingkat pusat dengan KPU di tingkat daerah terjadi perbedaan paham dan penafsiran atas berbagai undang-undang dan peraturan. Sebagai contoh, penulis diijinkan oleh sebuah KPU tingkat propinsi untuk berbicara, tetapi oleh KPU tingkat kabupaten di daerah yang sama dilarang, karena “alasan teknis”. Nah, kesulitan-kesulitan seperti itu tetap saja terjadi di berbagai tempat, sehingga sering membuat pusing sejumlah jurkam (juru kampanye) di tingkat nasional yang harus berpidato/berkampanye di daerah.
 

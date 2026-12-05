@@ -13,19 +13,24 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:07:45.260Z'
+scraped_at: '2026-12-05T17:32:50.087Z'
 scraper_version: '1.0'
 content_hash: 'sha256:64bcdc748e888a51'
 word_count: 577
 entry_number: 885
 year: 1983
+first_published_in: 'Majalah Tempo No.30 Th.XIII, 24 September 1983'
+republished_in:
+  - Buku Tuhan Tidak Perlu Dibela (1999)
+  - Buku Melawan Melalui Lelucon (2000)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1983 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.555Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Majalah Tempo No.30 Th.XIII, 24 September 1983.
+tts_source_note_added_at: '2026-12-05T17:36:08.637Z'
 ---
-Tulisan tahun 1983 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1983 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.30 Th.XIII, 24 September 1983.
 
 Tiga orang intelektual muslim kita mengalami persamaan nasib di negeri orang. Intelektual pertama adalah penganut pandangan pluralistis dalam soal-soal keagamaan: mengakui pentingnya perbedaan pandangan antarkelompok yang begitu banyak ragamnya. Yang kedua penganut ortodoksi agama dalam artian yang tulen: tidak keberatan orang menyatakan pendapat berbeda, tapi ia sendiri tidak pernah mempertanyakan ajaran-ajaran formal agamanya. Katakanlah “intelektual kelas orang baik-baik”. Yang ketiga adalah orang yang dulunya penganjur pembaharuan dan kini berubah identitas karena kebutuhan politis. Lebih tepat dinamai pluralistis-kultural dan monolitik-politis.
 

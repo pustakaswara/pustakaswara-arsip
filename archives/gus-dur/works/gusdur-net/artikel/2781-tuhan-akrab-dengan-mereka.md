@@ -13,19 +13,27 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:08:48.671Z'
+scraped_at: '2026-12-05T17:33:51.395Z'
 scraper_version: '1.0'
 content_hash: 'sha256:9545c5aeb0ee4b38'
 word_count: 721
 entry_number: 2781
 year: 1983
+first_published_in: 'Majalah Tempo No.45 Th.XII, 8 Januari 1983'
+republished_in:
+  - Buku Tuhan Tidak Perlu Dibela (1999)
+  - Buku Melawan Melalui Lelucon (2000)
+  - >-
+    Buku Tuhan Akrab Dengan Mereka_Kumpulan tulisan Gus Dur tentang Toleransi &
+    Keberagaman (2024)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1983 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.478Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Majalah Tempo No.45 Th.XII, 8 Januari 1983.
+tts_source_note_added_at: '2026-12-05T17:36:08.569Z'
 ---
-Tulisan tahun 1983 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1983 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.45 Th.XII, 8 Januari 1983.
 
 Majalah Zaman baru-baru ini menampilkan sejumlah besar sajak anak-anak dibawah umur 15 tahun. Sajak-sajak itu selama ini di muat dalam rubrik ‘Kebun Kita’ majalah tersebut, tentu saja telah diseleksi.
 

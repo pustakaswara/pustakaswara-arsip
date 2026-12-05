@@ -13,19 +13,26 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:01:38.181Z'
+scraped_at: '2026-12-05T17:27:05.853Z'
 scraper_version: '1.0'
 content_hash: 'sha256:726ca681871ccf84'
 word_count: 810
 entry_number: 4844
 year: 2002
+first_published_in: (Media belum terlacak)
+republished_in:
+  - >-
+    Buku Kumpulan Kolom dan Artikel KH. Abdurrahman Wahid Selama Era Lengser
+    (2002)
+  - Buku Membaca Sejarah Nusantara (2010)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.540Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  (Media belum terlacak).
+tts_source_note_added_at: '2026-12-05T17:36:08.597Z'
 ---
-Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di (Media belum terlacak).
 
 Peter Carey, dalam salah satu bukunya, yang diterjemahkan dalam bahasa Indonesia berbicara tentang ekologi budaya orang Jawa. Ia menguraikan berbagai pandangan tentang Pangeran Diponegoro yang memimpin peperangan melawan Belanda. Perang itu dalam sejarah Belanda di sebut sebagai pemberontakan Diponegoro, sedangkan dalam literatur asing lainnya disebut sebagai perang Jawa (1825-1830). Perang tersebut, walaupun hanya berlangsung selama lima tahun besar sekali pengaruhnya terhadap jalan pikiran orang Jawa.
 

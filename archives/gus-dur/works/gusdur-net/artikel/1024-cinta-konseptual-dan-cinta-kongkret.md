@@ -13,19 +13,21 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:53:10.745Z'
+scraped_at: '2026-12-05T17:18:56.028Z'
 scraper_version: '1.0'
 content_hash: 'sha256:32e7d8effc69f77c'
 word_count: 929
 entry_number: 1024
 year: 2005
+first_published_in: gusdur.net
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2005 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.391Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  gusdur.net.
+tts_source_note_added_at: '2026-12-05T17:36:08.487Z'
 ---
-Tulisan tahun 2005 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2005 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di gusdur.net.
 
 Minggu lalu, kembali penulis memutar compact disc (CD) di mobilnya dan mendengarkan lagu-lagu hard rock yang diciptakan Dhani Dewa. Penulis memutar lagu-lagu tersebut untuk mencari tahu apa sebabnya pihak-pihak ‘Islam garis keras’ marah kepadanya dan berniat menyeretnya ke pengadilan? Atau minimal untuk ‘menakuti’ anak-anak muda yang hendak membeli kaset atau CD tersebut. Sampai-sampai terpaksa penulis membelanya, demi mempertahankan terhadap kemungkinan pelanggaran Undang-Undang Dasar dengan adanya tindak kekerasan terhadap grup band ini. Karena alasan yang digunakan, sama sekali tidak masuk akal manusia yang berpikir sehat.
 

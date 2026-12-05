@@ -13,19 +13,26 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:59:49.904Z'
+scraped_at: '2026-12-05T17:25:25.192Z'
 scraper_version: '1.0'
 content_hash: 'sha256:bd8f13e036320013'
 word_count: 1212
 entry_number: 763
 year: 2003
+first_published_in: 'Harian Duta Masyarakat, 28 Januari 2003'
+republished_in:
+  - Buku Menjadi Muslim Liberal (2005) sebagai Prolog
+  - Buku Islamku Islam Anda Islam Kita (2006)
+  - Buku Islam Liberal & Fundamental (2007) sebagai Epilog
+  - Buku Sekadar Mendahului – Bunga Rampai Kata Pengantar (2011)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.550Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Duta Masyarakat, 28 Januari 2003.
+tts_source_note_added_at: '2026-12-05T17:36:08.629Z'
 ---
-Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Duta Masyarakat, 28 Januari 2003.
 
 Ulil Abshar Abdalla adalah seorang muda Nahdlatul Ulama (NU) yang berasal dari lingkungan “orang santri”. Istrinya pun dari kalangan santri, yaitu putri budayawan Muslim Mustofa Bisri, sehingga kredibilitasnya sebagai seorang santri tidak pernah dipertanyakan orang. Mungkin juga cara hidupnya masih bersifat santri. Tetapi ada hal yang membedakan Ulil dari orang-­orang pesantren lainnya, yaitu profesinya bukanlah profesi lingkungan pesantren. Rupanya hal itulah yang akhirnya membuat ia dimaki­-maki sebagai seorang yang “menghina” Islam, sementara oleh banyak kalangan lain ia dianggap “abangan”. Dan di lingkungan NU, cukup banyak yang mempertanyakan jalan pikirannya yang memang dianggap “aneh” bagi kalangan santri, baik dari pesantren maupun bukan.
 

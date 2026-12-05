@@ -14,19 +14,24 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:05:28.373Z'
+scraped_at: '2026-12-05T17:30:43.616Z'
 scraper_version: '1.0'
 content_hash: 'sha256:823e6742d6979c3f'
 word_count: 1314
 entry_number: 3784
 year: 1993
+first_published_in: 'Harian Jawa Pos, 8 April 1993'
+republished_in:
+  - Buku Islam Indonesia (1998)
+  - Buku Mencari Pemimpin Umat (1999)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1993 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.499Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Jawa Pos, 8 April 1993.
+tts_source_note_added_at: '2026-12-05T17:36:08.581Z'
 ---
-Tulisan tahun 1993 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1993 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Jawa Pos, 8 April 1993.
 
 Berhasil mengantarkan umat ke era kemajuan emansipasi, namun menghadapi begitu banyak kemelut dalam berbagai aspek kehidupannya. Begitulah gambaran kepemimpinan umat Islam dewasa ini. Itu pernyataan sederhana, yang dalam dirinya mengandung kompleksitas sangat tinggi dari sebuah pola kehidupan. Akan tetapi, yang lebih penting adalah mempertanyakan, dapatkah momentum kemajuan dan emansipasi itu diupayakan tetap berlanjut, bahkan berkembang lagi?
 

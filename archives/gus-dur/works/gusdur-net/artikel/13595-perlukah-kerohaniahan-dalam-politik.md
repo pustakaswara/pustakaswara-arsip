@@ -13,19 +13,21 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:02:10.353Z'
+scraped_at: '2026-12-05T17:27:36.540Z'
 scraper_version: '1.0'
 content_hash: 'sha256:2559cee54956c155'
 word_count: 914
 entry_number: 13595
 year: 2002
+first_published_in: 'Koran Harian Suara Pembaruan, 13 April 2002'
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.440Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Koran Harian Suara Pembaruan, 13 April 2002.
+tts_source_note_added_at: '2026-12-05T17:36:08.525Z'
 ---
-Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Koran Harian Suara Pembaruan, 13 April 2002.
 
 Sewaktu menerima gelar Doktor Honoris Causa dalam humaniora dari Universitas Soka Gakkai di Tokyo, penulis mengemukakan sesuatu yang penting dalam kehidupan politik. Hal itu diulang kembali oleh penulis dalam hari jadi ke X kelompok Foreign Correspondent (wartawan luar negeri) ABC, terkenal dengan sebutan Radio Australia, minggu lalu, di Sydney. Apa yang dikemukakan penulis itu adalah pentingnya kerohaniahan (spiritualitas) dalam kehidupan politik di negara-negara berkembang. Mengapakah penulis mengemukakan hal itu, sedangkan di negara-negara bertehnologi maju (technologically Advanced Countries) hal itu tidak diperlukan? Bukankah kasus Watergate di Amerika Serikat tiga puluhan tahun yang lalu merupakan bukti nyata akan hal ini? Jelas, tanpa aspek kerohaniahan pun kehidupan politik di negara Paman Sam itu tunduk pada hukum dan moralitas?
 

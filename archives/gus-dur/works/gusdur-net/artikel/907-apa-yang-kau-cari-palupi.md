@@ -13,19 +13,21 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:56:36.172Z'
+scraped_at: '2026-12-05T17:22:12.311Z'
 scraper_version: '1.0'
 content_hash: 'sha256:9efc1551532c919a'
 word_count: 972
 entry_number: 907
 year: 2003
+first_published_in: 'Harian Memorandum, 13 November 2003'
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.555Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Memorandum, 13 November 2003.
+tts_source_note_added_at: '2026-12-05T17:36:08.638Z'
 ---
-Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Memorandum, 13 November 2003.
 
 Judul di atas diambil dari judul film karya penyair kita Asrul Sani lebih dari tiga puluh tahun yang lalu. Hal itu juga ditanyakan banyak orang kepada penulis setahun terakhir ini “Apa yang Kau Cari Gus Dur? Sebagaimana diketahui, penulis tidak pernah menutup-nutupi kejanggalan keadaan dan keanehan keputusan yang diambil oleh para pemimpin formal kita dewasa ini. Karena didukung oleh sistem politik “apa katanya pemimpin” (nderek dawuh), telah mengakibatkan kacau-balaunya kehidupan kita sebagai bangsa. Tidak adanya ketaatan asas/konsistensi dalam sikap dan keputusan kita sebagai bangsa, sedalam-dalamnya adalah sebab dari keadaan kita sekarang. Demikian pula pernyataan penulis untuk tidak menerima sikap-sikap tidak konsisten itu, telah turut menciptakan sebagian dari ‘kegelisahan’ yang ada, walaupun penulis justru beranggapan keberanian kita untuk mengakhiri hal itu melalui pemilu tahun depan, akan membawa era baru yang lebih baik bagi bangsa kita.
 

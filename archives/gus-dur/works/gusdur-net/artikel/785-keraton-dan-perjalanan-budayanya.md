@@ -13,19 +13,24 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:58:15.414Z'
+scraped_at: '2026-12-05T17:23:48.147Z'
 scraper_version: '1.0'
 content_hash: 'sha256:103c2ca446446a16'
 word_count: 1163
 entry_number: 785
 year: 2003
+first_published_in: 'Harian Kedaulatan Rakyat, 28 Januari 2003'
+republished_in:
+  - website seputar nu dan gus dur upload tgl 31 Agustus 2010
+  - Buku Islamku Islam Anda Islam Kita (2006)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.551Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kedaulatan Rakyat, 28 Januari 2003.
+tts_source_note_added_at: '2026-12-05T17:36:08.630Z'
 ---
-Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat, 28 Januari 2003.
 
 Minggu keempat bulan Desember 2002, penulis atas undangan Susuhunan Pakubuwono XII [1] dari Solo, melancong ke Kuala Lumpur untuk dua malam. Penulis memperoleh undangan itu, karena Sri Susuhunan juga diundang oleh sejumlah petinggi Malaysia guna merayakan ulang tahun­nya yang ke­-80. Ini menunjukkan, bahwa pengaruh Keraton Solo Hadiningrat masih kuat hingga ke Negeri Jiran, seperti Malaysia. Sudah tentu pengaruh tersebut bersifat budaya/kultural saja, karena pengaruh politisnya sudah diambil alih pemerintah negeri kita. Inilah yang harus disadari, karena kalau yang di­inginkan adalah pengaruh politik tentu akan kecewa.
 

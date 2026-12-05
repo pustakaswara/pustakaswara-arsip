@@ -13,19 +13,21 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:54:45.777Z'
+scraped_at: '2026-12-05T17:20:27.903Z'
 scraper_version: '1.0'
 content_hash: 'sha256:2a1f6e51ba3ae36e'
 word_count: 976
 entry_number: 1781
 year: 2004
+first_published_in: 'Harian Kedaulatan Rakyat, 5 Januari 2004'
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.467Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kedaulatan Rakyat, 5 Januari 2004.
+tts_source_note_added_at: '2026-12-05T17:36:08.552Z'
 ---
-Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat, 5 Januari 2004.
 
 Di waktu jaya-jayanya pemerintahan Orde Baru, penulis dan teman-teman mendirikan Forum Demokrasi. Dalam forum itu bergabung aneka ragam manusia dengan ideologi masing-masing. Ada yang berideologi sosialistik, nasionalistik, dan bahkan berideologi humanistik (perikemanusiaan). Forum ini oleh sementara kalangan intern, dianggap tidak efisien dan kurang mencapai hasil.
 

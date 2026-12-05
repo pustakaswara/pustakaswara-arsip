@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:54:27.999Z'
+scraped_at: '2026-12-05T17:20:10.792Z'
 scraper_version: '1.0'
 content_hash: 'sha256:d9d0b9becee81227'
 word_count: 1148
 entry_number: 1037
 year: 2004
+first_published_in: 'Harian Sinar Harapan, 20 Januari 2004'
+republished_in:
+  - website seputar nu dan gus dur upload tgl 7 April 2010
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.392Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Sinar Harapan, 20 Januari 2004.
+tts_source_note_added_at: '2026-12-05T17:36:08.489Z'
 ---
-Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Sinar Harapan, 20 Januari 2004.
 
 Pada suatu pagi penulis naik kendaraan ke Surabaya, untuk menghadiri rapat umum “perkenalan” Partai Pelopor, yang dipimpin Rahmawati Soekarnoputri. Ternyata, penulis tidak dapat menemukan di mana tempat pertemuan itu berlangsung. Dalam perjalanan ke Cengkareng itu, penulis mendengarkan siaran sebuah stasiun radio FM dari Tangerang, yang menamakan diri Bandar Dangdut Indonesia. Dengan cermat, penulis mula-mula mendengarkan sebuah lagu yang bernada nasehat moral untuk tidak ikut “masyarakat yang sudah gila”. Ini disusul oleh sebuah gambaran sepasang pengantin yang duduk di pelaminan. Kemudian disusul dengan penceritaan tentang keadaan kini yang penuh dengan “pemberontakan anak muda”. Akhirnya, sebelum dibacakan warta berita, disodorkan sebuah lagu lama dari masa ketika Oma Irama baru mulai “menyimpang” ke dunia dangdut. Penulis lalu teringat, bahwa Oma Irama berangkat dari dunia musik pop Indonesia. Entah karena apa, ia lalu meyimpang ke dunia dangdut, di mana ia menjadi raja, relatif hingga saat ini. Namanya ditambah dengan singkatan Raden Haji sehingga lengkapnya berbunyi Rhoma Irama.
 

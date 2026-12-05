@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:58:22.942Z'
+scraped_at: '2026-12-05T17:23:55.879Z'
 scraper_version: '1.0'
 content_hash: 'sha256:8aafa87e2d850c5d'
 word_count: 1026
 entry_number: 14420
 year: 2003
+first_published_in: 'Harian Kedaulatan Rakyat, 9 Oktober 2003'
+republished_in:
+  - website seputar nu dan gus dur upload tgl 15 Februari 2010
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.449Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kedaulatan Rakyat, 9 Oktober 2003.
+tts_source_note_added_at: '2026-12-05T17:36:08.533Z'
 ---
-Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat, 9 Oktober 2003.
 
 Penulis merasa belum pernah sesibuk minggu pertama bulan Oktober 2003. Mulanya pada tanggal 10 September, penulis didatangi Duta Besar Prancis di Jakarta, yang menyampaikan undangan Kementerian Luar Negeri Prancis, agar menghadiri sebuah simposium di Paris Perancis tanggal 2-4 Oktober. Penulis menerima undangan itu karena Presiden Jacques Chiraq mengusulkan agar penulis menyampaikan makalah dalam acara itu, dan waktu presentasi penulis jatuh pada tanggal 2 Oktober. Ini adalah suatu kehormatan, karena berarti apa yang dikemukakan penulis akan menjadi pertimbangan bagi kebijakan luar negeri bangsa itu di masa depan. Tema simposium itu sendiri, yaitu “Agama-agama, Terorisme dan Toleransi” harus ditinjau oleh penulis dari pandangan agama Islam. Suatu kehormatan pula, bahwa pandangan penulis yang dianggap mewakili pandangan kaum Muslimin di Indonesia, dinilai pantas menjadi masukan simposium itu. Kesempatan ini juga menunjukkan peranan negeri kita yang semakin bertambah besar, karena memiliki kaum Muslimin moderat di seluruh dunia.
 

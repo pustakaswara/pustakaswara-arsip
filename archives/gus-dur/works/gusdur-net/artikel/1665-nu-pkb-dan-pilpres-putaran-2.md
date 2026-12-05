@@ -13,19 +13,21 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:55:50.576Z'
+scraped_at: '2026-12-05T17:21:28.890Z'
 scraper_version: '1.0'
 content_hash: 'sha256:46d38230694a128b'
 word_count: 941
 entry_number: 1665
 year: 2004
+first_published_in: 'Harian Duta Masyarakat, 12 Juli 2004'
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.464Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Duta Masyarakat, 12 Juli 2004.
+tts_source_note_added_at: '2026-12-05T17:36:08.548Z'
 ---
-Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Duta Masyarakat, 12 Juli 2004.
 
 Sebagaimana kita ketahui, pelaksanaan Pemilu 2004 diserahkan sepenuhnya kepada Komisi Pemilihan Umum (KPU) berdasarkan Undang-Undang (UU) No.12/2003. Dalam melaksanakan hal itu, KPU ternyata memandang dirinya secara arogan hanya berpegang pada UU tersebut, yang selanjutnya “dijabarkan” menjadi surat-surat keputusan (SK) KPU yang dirumuskan dan diterapkan secara sangat arogan. Dalam hal ini, memang nyata bahwa sikap arogan itu “sangat dibutuhkan” oleh KPU sendiri, agar ia dapat melaksanakan pemilu untuk tujuan yang dirumuskan sendiri: memelihara status quo, dan menolak atau menghalangi berkembangnya demokratisasi sistem politik yang kita miliki. Untuk itu, ia harus “sanggup” untuk bersikap ceroboh, curang, dan manipulatif. Ceroboh dalam pekerjaan, curang dalam pelaksanaan pemilu dan manipulatif dalam penghitungan suara.
 

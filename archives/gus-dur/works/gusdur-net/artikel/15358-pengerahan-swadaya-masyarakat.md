@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:07:24.173Z'
+scraped_at: '2026-12-05T17:32:29.634Z'
 scraper_version: '1.0'
 content_hash: 'sha256:1445cfd2acb72088'
 word_count: 369
 entry_number: 15358
 year: 1987
+first_published_in: 'Harian Kompas, 6 Juni 1987'
+republished_in:
+  - Buku Pandangan Gus Dur Terhadap Sepak Bola (2000)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1987 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.457Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kompas, 6 Juni 1987.
+tts_source_note_added_at: '2026-12-05T17:36:08.541Z'
 ---
-Tulisan tahun 1987 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1987 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 6 Juni 1987.
 
 Tetapi swadaya itu sendiri tidak akan dapat dikerahkan secara optimal bagi pencapaian sasaran-sasaran pembangunan nasional jika tidak dilakukan kebijaksanaan yang tepat untuk melakukan pengerahan itu sendiri. Untuk menentukan kebijaksanaan mendorong pengerahan swadaya masyarakat secara optimal dan berdaya guna secara tepat tentunya pihak yang biasa melakukan hal itulah yang seharusnya diajak berbicara. Sudah tiba saatnya pemerintah melakukan lembaga-lembaga pengembangan swadaya masyarakat (LPSM) dan lembaga-lembaga swadaya masyarakat (LSM) secara dewasa bukan hanya secara protokoler belaka seperti selama ini dilakukan.
 

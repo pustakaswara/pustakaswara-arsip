@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:05:56.840Z'
+scraped_at: '2026-12-05T17:31:11.106Z'
 scraper_version: '1.0'
 content_hash: 'sha256:117bfceadaa54c07'
 word_count: 1143
 entry_number: 618
 year: 1990
+first_published_in: 'Majalah Editor No.33 Th.III, 21 April 1990'
+republished_in:
+  - Buku Non-Pri di Mata Pribumi (1991)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1990 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.545Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Majalah Editor No.33 Th.III, 21 April 1990.
+tts_source_note_added_at: '2026-12-05T17:36:08.602Z'
 ---
-Tulisan tahun 1990 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1990 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Editor No.33 Th.III, 21 April 1990.
 
 Jadi orang Cina di negeri ini, di masa ini pula, memang serba salah. Walaupun sudah ganti nama, masih juga ditanyakan ‘nama asli’-nya kalau mendaftarkan anak ke sekolah atau jika membuat paspor. Mungkin, karena memang nama yang digunakan terasa tidak pas bagi orang lain, seperti nama Nagaria. Biasanya naga menggambarkan kemarahan dan keganasan. Apakah si naga yang riang gembira ini tertawa-tawa? Hartadinata, terasa lucu, karena tidak klop antara kekayaan dan keanggunan jabatan, antara harta dan nata.
 

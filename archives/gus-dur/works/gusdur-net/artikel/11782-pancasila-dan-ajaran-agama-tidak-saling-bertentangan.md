@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:08:12.128Z'
+scraped_at: '2026-12-05T17:33:16.184Z'
 scraper_version: '1.0'
 content_hash: 'sha256:4cb73dd33fa76874'
 word_count: 1532
 entry_number: 11782
 year: 1984
+first_published_in: 'Harian Kompas, 01 Februari 1984'
+republished_in:
+  - Buku Islam Indonesia (1998)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1984 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.407Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kompas, 01 Februari 1984.
+tts_source_note_added_at: '2026-12-05T17:36:08.502Z'
 ---
-Tulisan tahun 1984 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1984 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 01 Februari 1984.
 
 Pancasila bersumber pada nilai-nilai luhur bangsa yang telah berkembang sejak dahulu. Atau dengan ungkapan lain, Pancasila adalah kristalisasi nilai-nilai luhur yang disepakati bangsa kita, untuk dibakukan menjadi pegangan hidup bersama. Pengalaman bangsa kita dalam kehidupan kerohaniannya telah membawa kekayaan luar biasa besarnya, baik dalam volume kegiatan yang ditimbulkan maupun dalam perangkat kelembagaan yang mengarahkan dan mewadahi semua kegiatan itu. Perangkat kelembagaan itu ada yang berbentuk agama sebagaimana masing-masing sampai ke tanah air kita, namun ada juga yang berbentuk spiritualitas/kerohanian yang tidak langsung berkait dengan salah satu agama yang berkembang di kawasan ini.
 

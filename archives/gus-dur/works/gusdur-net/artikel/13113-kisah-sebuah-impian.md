@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:53:43.186Z'
+scraped_at: '2026-12-05T17:19:26.928Z'
 scraper_version: '1.0'
 content_hash: 'sha256:9f44e28c0a8a5704'
 word_count: 1133
 entry_number: 13113
 year: 2005
+first_published_in: 'Harian Proaksi, 24 Februari 2005'
+republished_in:
+  - Buku Gus Dur Bertutur (2005)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2005 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.430Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Proaksi, 24 Februari 2005.
+tts_source_note_added_at: '2026-12-05T17:36:08.518Z'
 ---
-Tulisan tahun 2005 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2005 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Proaksi, 24 Februari 2005.
 
 PADA suatu ketika adik penulis yang bernama Hasyim Wahid, panggilan sehari-harinya lim, menyatakan kepada penulis, bahwa ia baru saja bermimpi rumah kediaman ayah penulis A Wahid Hasyim, yang terletak paling barat dalam deretan rumah putra-putra Kiai Hasyim Asy’ari di Tebu Ireng, Jombang. Dalam mimpinya tersebut, ia datang dari Timur dan mendengar suara ramai orang berdebat di dalamnya. Yang ia tidak mengerti, karena yang digunakan adalah bahasa yang campur aduk dengan bahasa Arab. Ia mencoba masuk dengan membuka pintu depan dan memasukkan kepalanya ke dalam ruangan. Ia dilempar tongkat oleh kakeknya KH Hasyim Asy’ari. Tongkat mengenai pintu dan menimbulkan suara ramai, dan lim menarik kepalanya serta menutup pintu. Ia pun pergi ke pinggiran barat rumah, di mana ada tempat duduk dari beton, (dalam bahasa Jawa dialek Jombang disebut belladuk). Ia duduk dan tidak lama kemudian almarhum Kiai Dahlan Kertosono (yang dikenalnya dengan baik) keluar. Ia berkata pada lim kalau Kiai Hasyim dan Gus Wahid sudah menghendaki demikian, ya sudah.
 

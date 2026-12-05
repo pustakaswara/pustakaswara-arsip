@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:00:33.629Z'
+scraped_at: '2026-12-05T17:26:04.977Z'
 scraper_version: '1.0'
 content_hash: 'sha256:0756fceb1d915d4f'
 word_count: 802
 entry_number: 577
 year: 2002
+first_published_in: 'Harian Memorandum, 22 Juni 2002'
+republished_in:
+  - Islamku Islam Anda Islam Kita (2006)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.543Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Memorandum, 22 Juni 2002.
+tts_source_note_added_at: '2026-12-05T17:36:08.600Z'
 ---
-Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Memorandum, 22 Juni 2002.
 
 Penulis menerima sebuah permintaan dari teman-teman dalam MILF (Moro Islamic Liberation Front), untuk menghentikan penyerbuan tentara Filipina atas kamp-kamp mereka di Filipina Selatan. Padahal, mereka sudah menandatangani perjanjian Tripoli (Libia) baru-baru ini yang berisikan ketentuan memperjuangkan otonomi daerah itu bagi kaum muslimin, melalui negosiasi dan perundingan. Ini berarti mereka telah meninggalkan perjuangan bersenjata, guna memungkinkan perundingan damai.
 

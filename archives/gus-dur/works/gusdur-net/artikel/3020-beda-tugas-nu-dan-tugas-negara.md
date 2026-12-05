@@ -13,19 +13,27 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:07:13.457Z'
+scraped_at: '2026-12-05T17:32:19.225Z'
 scraper_version: '1.0'
 content_hash: 'sha256:efcd66d924c32179'
 word_count: 1815
 entry_number: 3020
 year: 1986
+first_published_in: 'Majalah Aula No.3 Th.VII, Maret 1986'
+republished_in:
+  - Buku Gus Dur Diadili Kiai-Kiai (1989)
+  - Buku Kiai Menggugat Gus Dur Menjawab (1998)
+  - Buku Mengurai Hubungan Agama dan Negara (1999)
+  - Buku Kiai Menggugat Gus Dur Menjawab (2020)
+  - Buku Gus Dur & NU (2023)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1986 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.491Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Majalah Aula No.3 Th.VII, Maret 1986.
+tts_source_note_added_at: '2026-12-05T17:36:08.573Z'
 ---
-Tulisan tahun 1986 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1986 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Aula No.3 Th.VII, Maret 1986.
 
 NU sudah menetapkan garis bahwa pelaksanaan kehidupan arang Islam harus diatur oleh akhlak Islamiah muslimah. Bila orang Islam berkiprah di bidang pendidikan, ekonomi dan lain-lainnya itu hanya untuk menunjang perkembangan akhlak itu.
 

@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:55:03.327Z'
+scraped_at: '2026-12-05T17:20:44.544Z'
 scraper_version: '1.0'
 content_hash: 'sha256:41fde505662dd688'
 word_count: 988
 entry_number: 5957
 year: 2004
+first_published_in: 'Harian Sinar Harapan, 5 Agustus 2004'
+republished_in:
+  - website seputar nu dan gus dur upload tgl 10 Februari 2011
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.544Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Sinar Harapan, 5 Agustus 2004.
+tts_source_note_added_at: '2026-12-05T17:36:08.601Z'
 ---
-Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Sinar Harapan, 5 Agustus 2004.
 
 Semasa mengikuti pendidikan SMEP di Growongan Lor (Yogyakarta), penulis ‘indekost’ di rumah H. Djunaidi di Kauman Jogyakarta untuk 3 tahun lamanya. Tokoh yang kemudian menjadi anggota Majelis Tarjih Pimpinan Pusat (PP) Muhammadiyah itu adalah penjahit terkenal di kotanya. Penulis sendiri yang baru berusia belasan tahun waktu itu, pada pertengahan 1954 hingga pertengahan 1957, sering kali “menimba ilmu” fiqh dari beliau. Juga cara hidup beliau yang penuh dengan kesederhanaan, di samping penghormatan tulus kepada para ulama baik dari lingkungan organisasinya, maupun dari Nahdlatul Ulama (NU), terasa sangat mengesankan bagi penulis pada usia formatif (pembentukan kepribadian) tersebut. Salah satu ‘kegemaran’ beliau adalah memperdengarkan rekaman radio dari pagelaran Ketoprak, yang disiarkan Radio Republik Indonesia (RRI) stasiun Yogyakarta.
 

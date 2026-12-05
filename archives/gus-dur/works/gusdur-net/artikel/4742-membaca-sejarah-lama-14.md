@@ -13,19 +13,26 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:01:22.429Z'
+scraped_at: '2026-12-05T17:26:50.688Z'
 scraper_version: '1.0'
 content_hash: 'sha256:ad9f52d4235d6ec8'
 word_count: 753
 entry_number: 4742
 year: 2002
+first_published_in: (Media belum terlacak)
+republished_in:
+  - >-
+    Buku Kumpulan Kolom dan Artikel KH. Abdurrahman Wahid Selama Era Lengser
+    (2002)
+  - Buku Membaca Sejarah Nusantara (2010)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.535Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  (Media belum terlacak).
+tts_source_note_added_at: '2026-12-05T17:36:08.594Z'
 ---
-Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di (Media belum terlacak).
 
 Tanah pekuburan Troloyo berada tak jauh dari tanah pekuburan Trowulan, dekat Brangkal (Mojokerto). Pekuburan tanah Trowulan menyimpan kuburan Brawijaya V, permaisurinya, Kencana Wungu, dan istri selirnya, putri Cempa. Ternyata, menurut cerita tutur, Prabu Brawijaya V itu adalah seorang muslim karena istri selirnya yang berkebangsaan China dan berasal dari Cambodia itu adalah seorang muslim pula. Dia adalah ibu dari Raden Fattah (Tan Eng Hoat), yang belakangan mendirikan kesultanan Demak bersama dengan Maulana Ishak at-Tabarqi.
 

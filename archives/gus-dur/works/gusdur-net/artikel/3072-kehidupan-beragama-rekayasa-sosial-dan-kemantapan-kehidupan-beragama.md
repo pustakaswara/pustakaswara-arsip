@@ -14,19 +14,26 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:07:16.546Z'
+scraped_at: '2026-12-05T17:32:22.180Z'
 scraper_version: '1.0'
 content_hash: 'sha256:c4345f4e373fdba1'
 word_count: 1880
 entry_number: 3072
 year: 1987
+first_published_in: 'Majalah Aula No.4 Th.IX, April 1987'
+republished_in:
+  - Buku Gus Dur Diadili Kiai-Kiai (1989)
+  - Buku Islam Indonesia (1998)
+  - Buku Kiai Menggugat Gus Dur Menjawab (1998)
+  - Buku Kiai Menggugat Gus Dur Menjawab (2020)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1987 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.491Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Majalah Aula No.4 Th.IX, April 1987.
+tts_source_note_added_at: '2026-12-05T17:36:08.574Z'
 ---
-Tulisan tahun 1987 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1987 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Aula No.4 Th.IX, April 1987.
 
 Gus Dur menulis: Kehidupan beragama dapat berperan besar dalam rekayasa sosial. Yaitu dalam penciptaan alternatif moral, tanpa merobohkan strukturnya terlebih dulu.
 

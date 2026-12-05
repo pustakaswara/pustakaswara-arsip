@@ -13,19 +13,21 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:52:36.407Z'
+scraped_at: '2026-12-05T17:18:23.484Z'
 scraper_version: '1.0'
 content_hash: 'sha256:82c6cae9f8f92e20'
 word_count: 701
 entry_number: 627
 year: 2007
+first_published_in: gusdur.net
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2007 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.545Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  gusdur.net.
+tts_source_note_added_at: '2026-12-05T17:36:08.602Z'
 ---
-Tulisan tahun 2007 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2007 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di gusdur.net.
 
 Baru-baru ini, sewaktu berada di Bangkok untuk memeriksakan diri, penulis tinggal di Rumah Sakit (RS) Bumrungrad. Nama rumah sakit itu dalam bahasa kita berarti rumah sakit rakyat. Padahal, RS tersebut sebenarnya untuk kalangan atas, bukan untuk rakyat.
 

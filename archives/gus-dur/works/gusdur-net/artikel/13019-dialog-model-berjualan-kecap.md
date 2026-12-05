@@ -13,19 +13,26 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:54:34.356Z'
+scraped_at: '2026-12-05T17:20:16.777Z'
 scraper_version: '1.0'
 content_hash: 'sha256:bfc5a60c97df0c85'
 word_count: 1025
 entry_number: 13019
 year: 2004
+first_published_in: Harian Proaksi 18 Desember 2004
+republished_in:
+  - Buku Gus Dur Bertutur (2005)
+  - >-
+    Buku Tuhan Akrab Dengan Mereka_Kumpulan tulisan Gus Dur tentang Toleransi &
+    Keberagaman (2024)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.420Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Proaksi 18 Desember 2004.
+tts_source_note_added_at: '2026-12-05T17:36:08.513Z'
 ---
-Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Proaksi 18 Desember 2004.
 
 SAAT mengirim tulisan ini, penulis sedang berada di Beijing, Ibukota Republik Rakyat Tiongkok karena diundang oleh lembaga keagamaan yang tidak bersifat struktural, yang ada di negara itu. Dari Indonesia, datang tokoh-tokoh NU, Majelis Ulama Indonesia (MUI), Persekutuan Gereja-Gereja Indonesia (PGI), Konferensi Wali Gereja Indonesia (KWI), Konferensi Agung Sangha Indonesia (KASI) Majelis Tao Indonesia (MTI), pengurus Multicultural Society Indonesia, Asosiasi Pendeta Seluruh Indonesia serta berbagai badan di lingkungan Departemen Agama, juga tidak lupa seorang tokoh, yaitu Master Chin Kung dari Brisbane di kawasan utara Australia. Rombongan ini bertemu dengan banyak lembaga-lembaga keagamaan Tiongkok. Kesemua lembaga keagamaan itu ada di bawah lembaga KPAT (Komisi Politik Agama Tiongkok). Badan itu adalah pelaksana dari sebuah lembaga yang berkaitan dengan musyawarah politik antar agama di negeri itu.
 

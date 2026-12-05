@@ -14,19 +14,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:04:04.286Z'
+scraped_at: '2026-12-05T17:29:24.470Z'
 scraper_version: '1.0'
 content_hash: 'sha256:f11d4a715dbbbd3d'
 word_count: 1450
 entry_number: 11707
 year: 1998
+first_published_in: 'Majalah Aula, 1998'
+republished_in:
+  - Buku Islam Indonesia (1998)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.406Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Majalah Aula, 1998.
+tts_source_note_added_at: '2026-12-05T17:36:08.500Z'
 ---
-Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Aula, 1998.
 
 Tidak dapat dibantah lagi, dewasa ini kitab kuning (al-kutub al-qadimah al-mu’tabarah) tengah menghadapi tantangan sangat hebat dalam kehidupannya, termasuk di lingkungan pondok pesantren yang merupakan ‘konsumen’ utamanya. Di satu pihak, kemampuan dan keinginan untuk menguasai kitab kuning telah menurun dengan sangat drastis, termasuk kesungguhan para santri dan guru/pengajar yang menggelutinya. Penguasaan atas alat-alat bantu yang memungkinkan penguasaan berkualitas tinggi atas kitab kuning, sudah sangat menyusut bila dibandingkan dengan keadaan sekitar tiga puluhan tahun yang lalu. Dengan munculnya buku-buku terjemahan dalam jumlah semakin banyak, semakin besar pula dorongan untuk mempelajari isi kitab kuning melalui terjemahan, bukannya dengan upaya menguasai keseluruhan ini.
 

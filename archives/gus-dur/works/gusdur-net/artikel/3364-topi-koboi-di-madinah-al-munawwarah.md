@@ -13,19 +13,24 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:07:36.717Z'
+scraped_at: '2026-12-05T17:32:41.933Z'
 scraper_version: '1.0'
 content_hash: 'sha256:4169016621687cc2'
 word_count: 328
 entry_number: 3364
 year: 1988
+first_published_in: Harian Pelita
+republished_in:
+  - Buku Dalam Pelita Hati (1989)
+  - Buku Santri Tanpa Shalat (2023)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1988 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.495Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Pelita.
+tts_source_note_added_at: '2026-12-05T17:36:08.577Z'
 ---
-Tulisan tahun 1988 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1988 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Pelita.
 
 Sewaktu melaksanakan ibadah haji tahun (Masehi) ini, penulis melihat sesuatu yang menarik sewaktu di Madinah. Di kota Nabi kita yang tercinta itu, tampak di tengah hari sesosok tubuh tinggi besar, berjalan bersama para jama’ah haji lain. Menuju masjid Nabawi. Orang yang akan bershalat zuhur itu mengenakan sesuatu yang lain dari orang-orang disekitarnya. Kalau yang lain menggunakan sorban atau peci hitam. Dilindungi dengan payung, ia menggunakan ‘sombrero’.
 

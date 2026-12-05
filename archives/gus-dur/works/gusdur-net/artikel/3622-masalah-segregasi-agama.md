@@ -13,19 +13,24 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:06:15.004Z'
+scraped_at: '2026-12-05T17:31:27.921Z'
 scraper_version: '1.0'
 content_hash: 'sha256:ab7951a3e68bd2b5'
 word_count: 970
 entry_number: 3622
 year: 1990
+first_published_in: 'Harian Pelita, 4 November 1990'
+republished_in:
+  - Buku Seraut Wajah Baru (1990)
+  - Buku Mengurai Hubungan Agama dan Negara (1999)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1990 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.497Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Pelita, 4 November 1990.
+tts_source_note_added_at: '2026-12-05T17:36:08.579Z'
 ---
-Tulisan tahun 1990 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1990 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Pelita, 4 November 1990.
 
 Kesinambungan hidup suatu bangsa dapat disoroti melalui berbagai pendekatan. Dapat diambil pendekatan global, berupa inventarisasi kekayaan budaya (culture properties) yang dimilikinya, dan proyeksi kekayaan tersebut ke situasi yang akan dihadapi di masa datang. Pendekatan paripurna ini, yang sering disebut pendekatan sejarah sosial, memerlukan pengetahuan komprehensif tentang bangsa rersebut.
 

@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:52:57.896Z'
+scraped_at: '2026-12-05T17:18:43.525Z'
 scraper_version: '1.0'
 content_hash: 'sha256:fc8a59fefae08f70'
 word_count: 1234
 entry_number: 13069
 year: 2005
+first_published_in: Harian Proaksi 11 Januari 2005
+republished_in:
+  - Buku Gus Dur Bertutur (2005)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2005 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.427Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Proaksi 11 Januari 2005.
+tts_source_note_added_at: '2026-12-05T17:36:08.515Z'
 ---
-Tulisan tahun 2005 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2005 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Proaksi 11 Januari 2005.
 
 PADA hari Minggu 9 Januari 2005, penulis mendarat di sebuah lapangan terbang kecil di daerah Kabupaten Jember. Pada hari itu sebuah lapangan terbang yang ‘asal jadi untuk pertama kali secara resmi digunakan. Menjelang jam 8 pagi penulis, Menhub Hatta Rajasa dan Menteri Percepatan Pembangunan Daerah Tertinggal Syaifullah Yusuf beserta beberapa orang anggota DPR-RI terbang dari Airport Juanda di Surabaya. Juga Bupati/Kepala Daerah Jember turut serta dalam perjalanan itu. Sebelum itu Bupati yang mengundang kami semua ke daerah itu, menyatakan meminta kedatangan kami semua untuk membuka lapangan terbang dimaksud. Ternyata sesampai di sana, yang ada hanyalah sebuah landasan terbang dan apron yang menjadi tempat parkir pesawat yang ditumpangi. Karena landasan terbang dan mendarat hanya 1200 m panjangnya, maka yang dapat mendarat hanyalah pesawat-pesawat terbang kecil saja seperti Fokker F-27 ‘Friendship’ yang didaratkan di situ. Penulis dan teman-teman memenuhi pesawat terbang yang menggunakan baling-baling dan berisi kurang dari 50 orang penumpang saja.
 

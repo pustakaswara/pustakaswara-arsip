@@ -14,19 +14,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:03:57.860Z'
+scraped_at: '2026-12-05T17:29:18.627Z'
 scraper_version: '1.0'
 content_hash: 'sha256:ccccef50add92f0a'
 word_count: 844
 entry_number: 4172
 year: 1998
+first_published_in: 'Harian Kompas, 5 November 1998'
+republished_in:
+  - Buku Gus Dur Menjawab Perubahan Zaman (1999)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.505Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kompas, 5 November 1998.
+tts_source_note_added_at: '2026-12-05T17:36:08.586Z'
 ---
-Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 5 November 1998.
 
 Tulisan ini dibuat beberapa hari menjelang dimulainya peristiwa penting, yakni Kongres Umat Islam. Dikatakan penting, karena adanya kegagalan Kongres Umat Islam yang lalu, karena terpecahbelahnya umat Islam di negeri kita.
 

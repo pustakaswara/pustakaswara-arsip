@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:05:39.409Z'
+scraped_at: '2026-12-05T17:30:54.051Z'
 scraper_version: '1.0'
 content_hash: 'sha256:bc036167f93cfe6f'
 word_count: 988
 entry_number: 8119
 year: 1993
+first_published_in: 'Harian Kompas, 13 Maret 1993'
+republished_in:
+  - Buku Gus Dur Menjawab Perubahan Zaman (1999)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1993 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.552Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kompas, 13 Maret 1993.
+tts_source_note_added_at: '2026-12-05T17:36:08.633Z'
 ---
-Tulisan tahun 1993 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1993 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 13 Maret 1993.
 
 Sidang Umum MPR (SU MPR) 1993 telah berakhir. SU MPR itu, telah melaksanakan tugas utamanya, yaitu memilih Presiden/Mandataris dan wakilnya, dan menetapkan GBHN. Presiden Soeharto terpilih kembali dan Jenderal (Purn.) Try Sutrisno ditetapkan menjadi Wakil Presiden.
 

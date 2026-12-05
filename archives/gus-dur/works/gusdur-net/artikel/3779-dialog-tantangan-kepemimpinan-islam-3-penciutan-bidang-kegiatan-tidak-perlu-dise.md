@@ -17,19 +17,24 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:05:26.696Z'
+scraped_at: '2026-12-05T17:30:41.936Z'
 scraper_version: '1.0'
 content_hash: 'sha256:c6bfa064a871165a'
 word_count: 1135
 entry_number: 3779
 year: 1993
+first_published_in: 'Harian Jawa Pos, 7 April 1993'
+republished_in:
+  - Buku Islam Indonesia (1998)
+  - Buku Mencari Pemimpin Umat (1999)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1993 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.499Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Jawa Pos, 7 April 1993.
+tts_source_note_added_at: '2026-12-05T17:36:08.581Z'
 ---
-Tulisan tahun 1993 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1993 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Jawa Pos, 7 April 1993.
 
 Setelah melihat kemelut kepemimpinan umat dari berbagai sudut pandangan, perspektif kesejarahan akan melengkapi gambaran kita tentang keadaan kepemimpinan itu sendiri dalam alam Indonesia pada masa modern ini. Yang dimaksudkan dengan masa modern ini adalah masa setelah terjadinya pengorganisasian umat dalam berbagai perkumpulan dan gerakan pada abad ini. Kurun waktu yang diliput adalah sejak masa kelahiran Sarikat Dagang Islam (SDI) di tangan H. Samanhudi dan kawan-kawan hingga sekarang, masa kematangan Orde Baru (late New Order era).
 

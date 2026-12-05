@@ -13,19 +13,21 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:57:31.186Z'
+scraped_at: '2026-12-05T17:23:05.101Z'
 scraper_version: '1.0'
 content_hash: 'sha256:2b0d4b698e2eda94'
 word_count: 1046
 entry_number: 13673
 year: 2003
+first_published_in: 'Koran Harian Sinar Harapan, 09 Januari 2003'
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.443Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Koran Harian Sinar Harapan, 09 Januari 2003.
+tts_source_note_added_at: '2026-12-05T17:36:08.528Z'
 ---
-Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Koran Harian Sinar Harapan, 09 Januari 2003.
 
 Pada minggu pertama Januari 2003, penulis menyampaikan pidato pada acara yang diselenggarakan oleh Pusat Kajian Australia Universitas Indonesia (UI). Pidato itu keesokan harinya dikutip oleh sejumlah harian ibu kota, di samping beberapa media elektronik. Menurut keterangan, pidato itu diterjemahkan ke dalam bahasa mandarin dan dimuat dalam sebuah media di Beijing. Mengapa? Penulis menyampaikan sesuatu yang selama ini tertutup, dan luput dari perhatian, tentang hubungan antara Indonesia dan Tiongkok. Mungkin juga apa yang dikemukakan penulis itu, dianggap sebagai sesuatu yang “baru” dalam pandangan orang tentang hubungan antara kedua negeri yang sama-sama berpenduduk banyak tersebut. Paling tidak, ia tidak pernah ditulis dalam buku-buku sejarah yang digunakan di kawasan manapun selama ini.
 

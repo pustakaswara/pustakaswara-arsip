@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:08:15.445Z'
+scraped_at: '2026-12-05T17:33:19.142Z'
 scraper_version: '1.0'
 content_hash: 'sha256:41c395fdaf6824bd'
 word_count: 1169
 entry_number: 2884
 year: 1984
+first_published_in: 'Majalah Aula, Desember 1984'
+republished_in:
+  - Buku Mengurai Hubungan Agama dan Negara (1999)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1984 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.489Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Majalah Aula, Desember 1984.
+tts_source_note_added_at: '2026-12-05T17:36:08.571Z'
 ---
-Tulisan tahun 1984 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1984 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Aula, Desember 1984.
 
 Terasa sekali pada saat ini bahwa tidak ada kepemimpinan nasional maupun kepemimpinan umat Islam yang menonjol yang sanggup memberikan inspirasi dan sanggup membakar semangat generasi muda. Tidak ada seorang pun pemimpin bangsa yang dapat menjadi gambaran-cita (ideal type) generasi muda menjadi penyuluh di kala kegelapan dan menjadi petunjuk di tengah badai kehidupan. Seolah-olah kehidupan bangsa dewasa ini tengah dipimpin oleh sejumlah pemimpin tak bermuka dan tak bernama, dengan kemampuan rata-rata, tanpa ada yang mengarahkan.
 

@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:52:37.943Z'
+scraped_at: '2026-12-05T17:18:24.979Z'
 scraper_version: '1.0'
 content_hash: 'sha256:45bb03980c8d311e'
 word_count: 466
 entry_number: 13538
 year: 2009
+first_published_in: website GusDur.Net 2000
+republished_in:
+  - website seputar nu dan gus dur upload tgl 21Juni 2010
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2009 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.438Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  website GusDur.Net 2000.
+tts_source_note_added_at: '2026-12-05T17:36:08.524Z'
 ---
-Tulisan tahun 2009 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2009 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di website GusDur.Net 2000.
 
 Kita dibuat tertegun dengan kenyataan bahwa dalam proses pembangunannya bangsa ini didominasi orang kaya/elite. Tidak punya uang, maka harus “mengalah” dari mereka yang lebih beruntung. Pendidikan dan sebagainya hanya menganakemaskan mereka yang kaya.
 

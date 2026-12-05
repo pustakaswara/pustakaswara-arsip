@@ -13,19 +13,24 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:08:23.589Z'
+scraped_at: '2026-12-05T17:33:27.110Z'
 scraper_version: '1.0'
 content_hash: 'sha256:3d89e48f02c55ac5'
 word_count: 752
 entry_number: 2688
 year: 1982
+first_published_in: 'Majalah Tempo No.11 Th.XII, 15 Mei 1982'
+republished_in:
+  - Buku Tuhan Tidak Perlu Dibela (1999)
+  - Buku Melawan Melalui Lelucon (2000)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1982 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.477Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Majalah Tempo No.11 Th.XII, 15 Mei 1982.
+tts_source_note_added_at: '2026-12-05T17:36:08.568Z'
 ---
-Tulisan tahun 1982 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1982 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.11 Th.XII, 15 Mei 1982.
 
 Nurcholish Madjid sudah empat tahun di Chicago. Belajar jadi jagoan “ngelmu”, dalam artian “pengetahuan yang dalam”, yaitu tentang hakikat Tuhan dan seterusnya karena filsafat memang bidang yang sedang didalaminya. Dua kali pindah tempat tinggal, tetap saja keadaannya: rumahnya masih begitu-begitu, maklum perumahan mahasiswa yang sudah berkeluarga. Susunan rumah juga tetap saja, tiga kali penulis datang menjenguknya: ruang utama masih seperti toko buku loakan.
 

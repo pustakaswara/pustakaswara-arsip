@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:08:58.614Z'
+scraped_at: '2026-12-05T17:34:00.924Z'
 scraper_version: '1.0'
 content_hash: 'sha256:4c370e32f9d4724e'
 word_count: 1215
 entry_number: 2709
 year: 1982
+first_published_in: 'Harian Sinar Harapan, 7 Agustus 1982'
+republished_in:
+  - 'Buku Pergulatan Negara, Agama dan Kebudayaan (2001)'
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1982 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.478Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Sinar Harapan, 7 Agustus 1982.
+tts_source_note_added_at: '2026-12-05T17:36:08.568Z'
 ---
-Tulisan tahun 1982 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1982 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Sinar Harapan, 7 Agustus 1982.
 
 Beberapa waktu yang lalu dimuat sebuah tulisan dalam Harian Sinar Harapan tentang Dewan Kesenian Jakarta (DKJ) periode tahun 1981- 1983, berjudul DKJ akan Kemana? Sebuah sorotan kritis terhadap susunan DKJ saat ini, yang dikhawatirkan akan mengalami penurunan kualitas, kalau dilihat dari bobot orang-orang yang menjadi anggota di dalamnya. Pimpinan hariannya juga dikritik, walaupun berbobot dan seniman-seniman tulen, tetapi hanya berfungsi part timer saja bekerja di DKJ. Semuanya adalah orang yang sibuk dengan pekerjaan masing-masing di luar DKJ, sehingga dicemaskan tidak dapat memberikan perhatian penuh kepada kehidupan kesenian di Jakarta beserta masalah-masalahnya. Dengan demikian, akan berkuranglah wibawa DKJ nanti dalam kehidupan seni kita pada khususnya, dan kehidupan budaya pada umumnya.
 

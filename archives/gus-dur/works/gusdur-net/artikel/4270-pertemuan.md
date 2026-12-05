@@ -13,19 +13,26 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:04:20.337Z'
+scraped_at: '2026-12-05T17:29:39.916Z'
 scraper_version: '1.0'
 content_hash: 'sha256:b276443c38f6d3b1'
 word_count: 582
 entry_number: 4270
 year: 1998
+first_published_in: 'Harian Media Indonesia, 22 Desember 1998'
+republished_in:
+  - Buku Membangun Demokrasi (1999)
+  - >-
+    Buku Demokrasi Seolah-olah – Kumpulan Tulisan Gus Dur Tentang Politik &
+    Demokrasi (2023)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.529Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Media Indonesia, 22 Desember 1998.
+tts_source_note_added_at: '2026-12-05T17:36:08.589Z'
 ---
-Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Media Indonesia, 22 Desember 1998.
 
 Dalam waktu sebelas hari, saya menemui empat orang penting di Republik tercinta ini. Pada hari Rabu saya bertemu dengan Menhankam/Pangab Jenderal TNI Wiranto. Pada hari Sabtu, sarapan pagi di rumah Presiden Habibie, disusul seminggu kemudian pertemuan dengan mantan Presiden Soeharto dan mantan Menhankam/Pangab L.B. Moerdani. Timbul reaksi yang berbeda-beda atas keempat pertemuan tersebut.
 

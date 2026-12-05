@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:00:44.052Z'
+scraped_at: '2026-12-05T17:26:14.429Z'
 scraper_version: '1.0'
 content_hash: 'sha256:c1eaadb665eba1bd'
 word_count: 902
 entry_number: 687
 year: 2002
+first_published_in: 'Harian Kedaulatan Rakyat, 4 Maret 2002'
+republished_in:
+  - Buku Islamku Islam Anda Islam Kita (2006)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.547Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kedaulatan Rakyat, 4 Maret 2002.
+tts_source_note_added_at: '2026-12-05T17:36:08.604Z'
 ---
-Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat, 4 Maret 2002.
 
 Dalam acara NU (Nahdlatul Ulama)/PKB (Partai Kebangkitan Bangsa) dan beberapa pesantren di Kalimantan Se­latan, serta orasi budaya dalam Konferensi Besar Ikatan Pelajar Putri Nahdlatul Ulama (IPPNU) di Samarinda, Penulis melihat sebuah fenomena yang sangat menarik. Di tiap tempat, penulis selalu disuguhi pagelaran qasidah shalawat badar, bahkan di acara lainnya justru orang-­orang non­muslim yang membawakannya. Ini berarti, sajak Arab ciptaan KH. Ali Mansyur dari Tuban, di Banyuwangi tahun 1962 itu, telah menjadi kha­zanah budaya nasional, minimal budaya NU/PKB. Terlepas dari penyerahan Bintang NU kepada keluarga almarhum pencipta sajak tersebut di Muktamar Krapyak, Yogyakarta tahun 1989, fakta lainnya adalah penyebaran sajak yang ditembangkan dalam birama (bahr) tradisional tersebut, tampak jelas telah dianggap sebagai fenomena budaya nasional tanpa disadari.
 

@@ -13,19 +13,26 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:03:12.552Z'
+scraped_at: '2026-12-05T17:28:35.674Z'
 scraper_version: '1.0'
 content_hash: 'sha256:d15c6f180b4d2df4'
 word_count: 1152
 entry_number: 4362
 year: 1999
+first_published_in: 'Tabloid Realitas, 8 April 1999'
+republished_in:
+  - Buku Membangun Demokrasi (1999)
+  - >-
+    Buku Demokrasi Seolah-olah – Kumpulan Tulisan Gus Dur Tentang Politik &
+    Demokrasi (2023)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1999 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.530Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Tabloid Realitas, 8 April 1999.
+tts_source_note_added_at: '2026-12-05T17:36:08.590Z'
 ---
-Tulisan tahun 1999 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1999 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Tabloid Realitas, 8 April 1999.
 
 Dalam tulisan saya di tabloid Realitas edisi 21 saya ungkapkan bahwa Pemilu 1999 merupakan awal segalanya serta merupakan jalan menuju Indonesia baru. Ternyata, tulisan itu mendapat perhatian sejumlah teman. Mereka bertanya Indonesia baru itu gembaran konkretnya bagaimana. Mereka tidak yakin, pascapemilu nanti, kondisi negara kita akan menjadi baik, mengingat kondisinya saat ini yang masih parah.
 

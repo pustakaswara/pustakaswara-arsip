@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:57:59.430Z'
+scraped_at: '2026-12-05T17:23:32.754Z'
 scraper_version: '1.0'
 content_hash: 'sha256:77d56773ef2f7afb'
 word_count: 895
 entry_number: 901
 year: 2003
+first_published_in: 'Harian Sinar Harapan, 5 Desember 2003'
+republished_in:
+  - 'Majalah Tebuireng Edisi 60, Januari-Februari 2019'
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.555Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Sinar Harapan, 5 Desember 2003.
+tts_source_note_added_at: '2026-12-05T17:36:08.638Z'
 ---
-Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Sinar Harapan, 5 Desember 2003.
 
 Beberapa tahun yang lalu penulis diundang mbak Mimis Katoppo, istri bung Aristides yang kini menjadi Pemimpin Umum harian Sinar Harapan. Undangan itu untuk menghadiri “pesta turun kapal” yang dilaksanakan awak kapal pencari ikan, setelah musim laut menjadi tenang kembali. Ternyata “pesta tradisional” dengan upacara membuang kepala kerbau yang sudah dipotong kemudian dibuang ke dalam laut itu, dapat menimbulkan tanda tanya bagi seorang santri seperti penulis. Penulis tertegun waktu itu, karena dengan mengikuti upacara itu sepintas lalu dapat diartikan, penulis membenarkan atau setidak-tidaknya menerima “kebenaran“ ritus agama lain yang dilakukan di hadapannya.
 

@@ -13,19 +13,21 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:54:37.597Z'
+scraped_at: '2026-12-05T17:20:19.783Z'
 scraper_version: '1.0'
 content_hash: 'sha256:e30e020c2a24bea9'
 word_count: 1069
 entry_number: 938
 year: 2004
+first_published_in: 'Harian Memorandum, 26 Maret 2004'
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.556Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Memorandum, 26 Maret 2004.
+tts_source_note_added_at: '2026-12-05T17:36:08.641Z'
 ---
-Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Memorandum, 26 Maret 2004.
 
 Pemilihan umum tahun 2004 terbagi menjadi dua: pemilihan para anggota legislatif pada bulan April 2004, dan pemilihan presiden. Pemilihan presiden sendiri, kalau tidak diperoleh separuh lebih dari suara yang diperebutkan, akan diulang beberapa bulan kemudian antara dua calon presiden yang memperoleh suara terbanyak. Dengan demikian, pada kuartal terakhir tahun 2004 sudah dapat dilantik seorang presiden dan wakil presiden terpilih. Jika pada umumnya orang berpendapat, pemilihan presiden dan wakil presiden akan terjadi dua kali, karena suara-calon dalam pemilihan pertama tidak mencapai separuh dari suara para pemilih, penulis berpendapat bahwa hal itu tidak akan terjadi. Dalam pemilihan pertama bulan Juli, sudah ada presiden dan wakilnya, karena itu penulis diejek oleh teman-temannya karena memiliki pandangan seperti itu, sebab berlawanan dengan semua perkiraan yang ada.
 

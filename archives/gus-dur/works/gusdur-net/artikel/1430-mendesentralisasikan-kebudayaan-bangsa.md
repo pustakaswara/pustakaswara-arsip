@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:05:37.879Z'
+scraped_at: '2026-12-05T17:30:52.585Z'
 scraper_version: '1.0'
 content_hash: 'sha256:63fb9993653868aa'
 word_count: 886
 entry_number: 1430
 year: 1992
+first_published_in: 'Harian Jawa Pos, 9 November 1992'
+republished_in:
+  - 'Buku Pergulatan Negara, Agama dan Kebudayaan (2001)'
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1992 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.446Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Jawa Pos, 9 November 1992.
+tts_source_note_added_at: '2026-12-05T17:36:08.529Z'
 ---
-Tulisan tahun 1992 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1992 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Jawa Pos, 9 November 1992.
 
 Kebudayaan sebuah bangsa pada hakekatnya adalah kenyataan yang majemuk atau pluralistik. Hanya sebuah masyarakat yang kecil dapat berkembang tanpa memiliki pluralitas budaya sama sekali, seperti pada masyarakat suku-suku terpencil yang tidak mampu mengembangkan pola hidup. Dari titik tolak yang sudah jelas bahwa pengembangan sebuah pola kehidupan yang diseragamkan atau dengan kata lain sentralisasi adalah sesuatu yang sebenarnya tidak berbudaya. Tetapi, justru hakekat berkembangnya sebuah kebudayaan seperti ini yang semenjak sejarah umat manusia senantiasa dilupakan.
 

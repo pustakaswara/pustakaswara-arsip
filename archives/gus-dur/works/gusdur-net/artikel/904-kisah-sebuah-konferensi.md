@@ -13,19 +13,21 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:58:06.954Z'
+scraped_at: '2026-12-05T17:23:40.141Z'
 scraper_version: '1.0'
 content_hash: 'sha256:450dbc9c1fad9dd9'
 word_count: 1140
 entry_number: 904
 year: 2003
+first_published_in: 'Harian Kedaulatan Rakyat, 20 Desember 2003'
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.555Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kedaulatan Rakyat, 20 Desember 2003.
+tts_source_note_added_at: '2026-12-05T17:36:08.638Z'
 ---
-Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat, 20 Desember 2003.
 
 Ketika undangan itu tiba dari sebuah lembaga swadaya masyarakat Internasional di New York, penulis tidak begitu terarik untuk hadir. Undangannya, adalah untuk hadir dalam sebuah konferensi mengenai penyelesaian sengketa yang sudah terlalu berkepanjangan, antara Israel dan Palestina. Sengketa itu sudah ada sebelum Israel lahir sebagai negara, dari zaman mendiang Menachem Begin, dahulunya memimpin Hagana, sebuah organisasi teroris yang memperjuangkan kemerdekaan Israel dari tangan Inggris. Dengan perjuangan gigih dan berdarah terhadap Inggris, orang-orang Israel akhirnya berhasil memperoleh kemerdekaan pada tahun 1948. Segera terjadi pertempuran bersenjata dengan pihak Arab, yang dipimpin oleh Legiun Arab dari Kerajaan Yordania, yang dikendalikan oleh Raja Abdullah, kakek Raja Hussein, cicit dari Raja Abdullah yang sekarang. Ketika ia meninggal dunia, ia digantikan putranya, Thalal bin Abdullah.
 

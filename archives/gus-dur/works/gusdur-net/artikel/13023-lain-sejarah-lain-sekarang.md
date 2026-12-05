@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:55:19.786Z'
+scraped_at: '2026-12-05T17:21:00.160Z'
 scraper_version: '1.0'
 content_hash: 'sha256:db4aa8198b7e99cf'
 word_count: 1054
 entry_number: 13023
 year: 2004
+first_published_in: Harian Proaksi 21 Desember 2004
+republished_in:
+  - Buku Gus Dur Bertutur (2005)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.421Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Proaksi 21 Desember 2004.
+tts_source_note_added_at: '2026-12-05T17:36:08.513Z'
 ---
-Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Proaksi 21 Desember 2004.
 
 KETIKA berada di Tiongkok penulis dan rombongan mengunjungi kuil-kuil Budha yaitu Kuil Guanji dan Kuil Yonghe Lamasery. Kuil pertama menggunakan bahasa Mandarin yaitu bahasa nasional Tiongkok, sementara kuil kedua menggunakan bahasa Tibet. Kedua kuil yang sudah berusia ratusan tahun itu, memang berasal dari dinasti yang berbeda pula. Kuil pertama dibangun dalam masa pemerintahan Dinasti Tang dan diperluas pada masa Dinasti Ming (dalam bahasa Hokian di sebut Dinasti Cheng), sementara kuil kedua mulanya adalah istana tempat tinggal pangeran Yongzheng., setelah ia diangkat menjadi Kaisar Qing III, bangunan itu dijadikan kuil. Karena perbedaan itu pula, ketika menerima delegasi Indonesia di kuil pertama diadakan upacara penerimaan dengan berpidato, sedangkan kuil kedua tidak demikian.
 

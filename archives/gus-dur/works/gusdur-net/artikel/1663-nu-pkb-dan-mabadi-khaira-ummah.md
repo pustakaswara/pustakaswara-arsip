@@ -13,19 +13,21 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:55:49.012Z'
+scraped_at: '2026-12-05T17:21:27.426Z'
 scraper_version: '1.0'
 content_hash: 'sha256:05c1ba24ad73e9bc'
 word_count: 991
 entry_number: 1663
 year: 2004
+first_published_in: 'Harian Duta Masyarakat, 17 Juli 2004'
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.464Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Duta Masyarakat, 17 Juli 2004.
+tts_source_note_added_at: '2026-12-05T17:36:08.548Z'
 ---
-Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Duta Masyarakat, 17 Juli 2004.
 
 Pada tahun-tahun terakhir dasawarsa tiga puluhan KH. Abdullah Ubaid melontarkan sebuah gagasan sangat menarik. Gagasan itu adalah berupa prinsip Mabadi Khaira Ummah (prinsip-prinsip umat yang baik). Menurut apa yang menjadi inti prinsip tersebut yaitu kemakmuran material harus dikejar dengan menggunakan prinsip-prinsip rohani yang kuat. Diambilkan dari ayat Al-Qur’an, “Kalian adalah sebaik-baik umat yang diciptakan bagi manusia” (Kuntum khaira ummatin ukhrijat li annas). Salah satu yang dituju prinsip tersebut adalah kekuatan ekonomi rakyat kita, yang di kemudian harinya akan dikenal sebagai bangsa yang besar. Ini menunjukkan, sejak awal NU memang berusaha memikirkan kemakmuran (dan tentu saja keadilan) dalam hidup kita bersama. Jika ini memang benar-benar sasaran kita semua, termasuk yang luput oleh gagasan di atas, tentu nyata bagi kita bahwa hingga sekarang pun hal itu belum dapat dicapai oleh bangsa ini.
 

@@ -13,19 +13,26 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:08:40.784Z'
+scraped_at: '2026-12-05T17:33:43.659Z'
 scraper_version: '1.0'
 content_hash: 'sha256:8754ef7471b9571e'
 word_count: 759
 entry_number: 703
 year: 1983
+first_published_in: 'Majalah Tempo No.20 Th.XIII, 16 Juli 1983'
+republished_in:
+  - Buku Tuhan Tidak Perlu Dibela (1999)
+  - Buku Melawan Melalui Lelucon (2000)
+  - website Jurnal Toddoppuli upload tgl 21 Agustus 2015
+  - Buku Tuhan Akrab Dengan Mereka (2024)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1983 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.548Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Majalah Tempo No.20 Th.XIII, 16 Juli 1983.
+tts_source_note_added_at: '2026-12-05T17:36:08.605Z'
 ---
-Tulisan tahun 1983 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1983 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.20 Th.XIII, 16 Juli 1983.
 
 Islam mengalami perubahan-perubahan besar dalam sejarahnya. Bukan ajarannya, melainkan penampilan kesejarahan itu sendiri, meliputi kelembagaannya. Mula-mula seorang nabi membawa risalah (pesan agama, bertumpu pada tauhid) bernama Muhammad, memimpin masyarakat muslim pertama. Lalu empat pengganti (khalifah) meneruskan kepemimpinannya berturut-turut. Pergolakan hebat akhirnya berujung pada sistem pemerintahan monarki.
 

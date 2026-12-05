@@ -13,19 +13,24 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:57:18.943Z'
+scraped_at: '2026-12-05T17:22:53.021Z'
 scraper_version: '1.0'
 content_hash: 'sha256:a4a0fadf8ad0c599'
 word_count: 970
 entry_number: 397
 year: 2003
+first_published_in: 'Harian Duta Masyarakat, 5 Juli 2003'
+republished_in:
+  - Islamku Islam Anda Islam Kita (2006)
+  - website seputar nu dan gus dur upload tgl 18 Januari 2010
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.502Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Duta Masyarakat, 5 Juli 2003.
+tts_source_note_added_at: '2026-12-05T17:36:08.584Z'
 ---
-Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Duta Masyarakat, 5 Juli 2003.
 
 Ada sebuah prinsip yang selalu dikumandangkan oleh mereka yang meneriakkan kebesaran Islam: “Islam itu unggul, dan tidak dapat diungguli“ (Al-Islam Ya’iu wala Yu’la Alahi). Dengan pemahaman mereka sendiri, lalu mereka menolak apa yang dianggap sebagai “kekerdilan” Islam dan kejayaan orang lain. Mereka lalu menolak peradaban-peradaban lain dan menyerukan sikap “mengunggulkan“ Islam secara doktriner. Pendekatan doktriner seperti itu berarti pemujaan Islam terhadap “keunggulan” teknis peradaban-peradaban lain. Dari sinilah lahir semacam klaim kebesaran Islam dan kerendahan peradaban lain, karena memandang Islam secara berlebihan dan memandang peradaban lain lebih rendah.
 

@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:58:51.422Z'
+scraped_at: '2026-12-05T17:24:23.468Z'
 scraper_version: '1.0'
 content_hash: 'sha256:91f0e7be3ace84f1'
 word_count: 852
 entry_number: 5043
 year: 2003
+first_published_in: 'Harian Sinar Harapan, 31 Juli 2003'
+republished_in:
+  - Buku Gus Dur Menjawab Kegelisahan Rakyat (2007)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.541Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Sinar Harapan, 31 Juli 2003.
+tts_source_note_added_at: '2026-12-05T17:36:08.598Z'
 ---
-Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Sinar Harapan, 31 Juli 2003.
 
 Apa yang dapat dicatat dari hasil pemilihan Gubernur Banten, DKI Jakarta, dan Jawa Barat? Menurut undang-undang yang ada, ada permainan uang, penggunaan APBD, dan intimidasi fisik kepada sebagian anggota DPRD provinsi. Tapi, hasil yang dicapai diterima baik oleh yang kalah maupun masyarakat.
 

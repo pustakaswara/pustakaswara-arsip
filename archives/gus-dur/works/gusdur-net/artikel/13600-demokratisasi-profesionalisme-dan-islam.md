@@ -13,19 +13,21 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:00:01.298Z'
+scraped_at: '2026-12-05T17:25:36.231Z'
 scraper_version: '1.0'
 content_hash: 'sha256:56633407d4becddd'
 word_count: 972
 entry_number: 13600
 year: 2002
+first_published_in: 'Koran Harian Kedaulatan Rakyat, 12 Mei 2002'
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.440Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Koran Harian Kedaulatan Rakyat, 12 Mei 2002.
+tts_source_note_added_at: '2026-12-05T17:36:08.525Z'
 ---
-Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Koran Harian Kedaulatan Rakyat, 12 Mei 2002.
 
 Ada klaim Islam memiliki konsep tentang negara. Benarkah pengajuan klaim seperti itu? yang dengan sendirinya berarti penetapan secara sepihak, bahwa klaim-klaim lain menjadi tidak benar di mata para pendukung pandangan ini. Kalau memang benar, tentu dugaan semacam itu dapat diterima oleh bangsa kita yang mayoritas penduduknya beragama Islam. Lebih jauh lagi dengan pengajuan klaim itu, ada semacam pendapat bahwa seluruh penduduk Indonesia yang beragama Islam memiliki derajat kepekaan yang sama dalam masalah ibadah, pelaksanaan hukum agama dalam kehidupan dan keyakinan akan kebenaran ajaran-ajaran agama Islam. Ini belum lagi kita hubungkan dengan sikap Islam terhadap kelompok-kelompok minoritas etnis dan keyakinan yang ada di negara kita.
 

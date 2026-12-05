@@ -13,19 +13,24 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:10:07.839Z'
+scraped_at: '2026-12-05T17:35:08.725Z'
 scraper_version: '1.0'
 content_hash: 'sha256:a025703fc08e1bd9'
 word_count: 747
 entry_number: 2403
 year: 1980
+first_published_in: 'Majalah Tempo No.33 Th.X, 11 Oktober 1980'
+republished_in:
+  - Buku Kiai Nyentrik Membela Pemerintah (1997)
+  - Buku Melawan Melalui Lelucon (2000)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1980 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.470Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Majalah Tempo No.33 Th.X, 11 Oktober 1980.
+tts_source_note_added_at: '2026-12-05T17:36:08.556Z'
 ---
-Tulisan tahun 1980 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1980 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.33 Th.X, 11 Oktober 1980.
 
 KIAI Fatah dan Kiai Masduki adalah dua orang di antara sekian orang kiai yang hidup di Desa Tambakberas. Bersama-sama, kesemua kiai itu menghidupkan kegiatan keagamaan dan mengelola pesantren di desa tersebut, sebagai amanat Kiai Wahab Chasbullah.
 

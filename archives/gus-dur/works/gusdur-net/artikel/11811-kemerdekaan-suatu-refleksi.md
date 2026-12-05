@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:06:08.594Z'
+scraped_at: '2026-12-05T17:31:21.899Z'
 scraper_version: '1.0'
 content_hash: 'sha256:172e7c538cf75f3d'
 word_count: 1229
 entry_number: 11811
 year: 1991
+first_published_in: 'Aula No.9 Th.XIII, September 1991'
+republished_in:
+  - Buku Islam Indonesia (1998)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1991 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.408Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Aula No.9 Th.XIII, September 1991.
+tts_source_note_added_at: '2026-12-05T17:36:08.503Z'
 ---
-Tulisan tahun 1991 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1991 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Aula No.9 Th.XIII, September 1991.
 
 Kemerdekaan adalah suatu pengertian yang perumusannya tidak pernah disangsikan. Apalagi ditempatkan dalam situasi nyata dalam kehidupan masyarakat yang tengah sibuk memenuhi kebutuhan kesejahteraannya, dalam waktu sesingkat mungkin. Dalam masyarakat itu, untuk mencapai kemajuan dibutuhkan pengaturan, pemantapan, pengerahan, organisasi, sistem yang menempa, mendorong, dan menggerakkan, kekuasaan dan pimpinan yang kuat, serta mengutamakan efisiensi produksi masyarakat.
 

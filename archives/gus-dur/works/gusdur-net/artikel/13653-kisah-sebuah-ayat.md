@@ -13,19 +13,21 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:01:08.009Z'
+scraped_at: '2026-12-05T17:26:36.925Z'
 scraper_version: '1.0'
 content_hash: 'sha256:7046c01664744750'
 word_count: 769
 entry_number: 13653
 year: 2002
+first_published_in: 'Koran Harian Duta Masyarakat, 01 Desember 2002'
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.442Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Koran Harian Duta Masyarakat, 01 Desember 2002.
+tts_source_note_added_at: '2026-12-05T17:36:08.527Z'
 ---
-Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Koran Harian Duta Masyarakat, 01 Desember 2002.
 
 Dalam dialog agama Islam di sebuah TV swasta tanggal 27 Nopember 2002, di waktu sahur pagi, ada telepon dari pemirsa kepada kyai/ ustadz yang “jaga gawang”. Pertanyaan yang dilontarkan adalah, seorang pedagang sering “harus” berbohong, dengan menyatakan barang jualannya berkualitas baik, sedangkan dalam kenyatannya jauh kurang dari itu. Dijawab oleh sang kyai/ustadz, sedapat mungkin dijauhi perbuatan dusta. Berdusta adalah menceritakan kebohongan, yang juga berarti tindakan menipu, dan hal itu adalah sebuah dosa, karena itu haruslah dijauhi. Apa yang tidak dikatakan pak kyai/ ustadz itu adalah, bahwa ada cara lain dalam menjalankan perdagangan. Jika sang pedagang ingat akan hal itu, maka ia tidak akan melakukan dusta.
 

@@ -13,19 +13,27 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:08:51.913Z'
+scraped_at: '2026-12-05T17:33:54.362Z'
 scraper_version: '1.0'
 content_hash: 'sha256:57b4d7ddf3b628bd'
 word_count: 703
 entry_number: 2847
 year: 1983
+first_published_in: 'Majalah Tempo No.18 Th.XIII, 2 Juli 1983'
+republished_in:
+  - Buku Tuhan Tidak Perlu Dibela (1999)
+  - Buku Melawan Melalui Lelucon (2000)
+  - >-
+    Buku Tuhan Akrab Dengan Mereka_Kumpulan tulisan Gus Dur tentang Toleransi &
+    Keberagaman (2024)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1983 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.486Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Majalah Tempo No.18 Th.XIII, 2 Juli 1983.
+tts_source_note_added_at: '2026-12-05T17:36:08.570Z'
 ---
-Tulisan tahun 1983 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1983 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.18 Th.XIII, 2 Juli 1983.
 
 MENGAFIRKAN orang jelas tindakan salah. Tidak seluruh penganjur agama melakukannya, tetapi tiap kali masih terdengar juga “hukuman” seperti itu.
 

@@ -13,19 +13,26 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:01:26.959Z'
+scraped_at: '2026-12-05T17:26:55.292Z'
 scraper_version: '1.0'
 content_hash: 'sha256:6e843ce186348e3e'
 word_count: 692
 entry_number: 4774
 year: 2002
+first_published_in: (Media belum terlacak)
+republished_in:
+  - >-
+    Buku Kumpulan Kolom dan Artikel KH. Abdurrahman Wahid Selama Era Lengser
+    (2002)
+  - Buku Membaca Sejarah Nusantara (2010)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.536Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  (Media belum terlacak).
+tts_source_note_added_at: '2026-12-05T17:36:08.595Z'
 ---
-Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di (Media belum terlacak).
 
 Suku Asmat di tanah Papua memang primitif, kalau ditinjau dari sudut pandang teknologis, yang kerapkali dipakai sebagai ukuran oleh “masyarakat maju industri”. Perisai yang mereka pakai, tombak yang mereka gunakan, dan pakaian yang sangat sedikit mereka kenakan, memang primitif kalau diukur dari kacamata “masyarakat modern”. Apalagi cara mereka berkomunikasi, dengan tidak mengunakan alat-alat modern, membuat kesimpulan bahwa mereka masih primitif–seolah-olah benar. Struktur sosial yang mereka kembangkan, karena tidak berdasarkan administrasi berskala besar, dianggap tidak sesuai kebutuhan kita sebagai “manusia modern”.
 

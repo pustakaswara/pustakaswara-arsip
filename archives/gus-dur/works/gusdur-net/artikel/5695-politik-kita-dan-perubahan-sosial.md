@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:56:19.802Z'
+scraped_at: '2026-12-05T17:21:56.288Z'
 scraper_version: '1.0'
 content_hash: 'sha256:ed484319fca59012'
 word_count: 1131
 entry_number: 5695
 year: 2004
+first_published_in: 'Harian Kompas, 10 Mei 2004'
+republished_in:
+  - Buku Gus Dur Menjawab Kegelisahan Rakyat (2007)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.542Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kompas, 10 Mei 2004.
+tts_source_note_added_at: '2026-12-05T17:36:08.600Z'
 ---
-Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 10 Mei 2004.
 
 TULISAN “Yang Diagungkan, yang Dilecehkan” (Kompas, 7/5/04), melaporkan perubahan besar yang terjadi dalam pagelaran wayang, merupakan contoh dari kuatnya arus perubahan sosial yang kini sedang terjadi dalam kehidupan bangsa kita. Perubahan sosial ini terjadi dalam hampir semua bidang kehidupan, termasuk dalam “ketidaksopanan” berlalu lintas. Perubahan-perubahan sosial itu disebabkan berbagai faktor, baik yang ada dalam kehidupan internal bangsa maupun karena sebab-sebab eksternal.
 

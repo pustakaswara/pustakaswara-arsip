@@ -13,19 +13,21 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:56:00.438Z'
+scraped_at: '2026-12-05T17:21:38.335Z'
 scraper_version: '1.0'
 content_hash: 'sha256:862e795f740ad35d'
 word_count: 1011
 entry_number: 1642
 year: 2004
+first_published_in: 'Harian Duta Masyarakat, April 2004'
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.462Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Duta Masyarakat, April 2004.
+tts_source_note_added_at: '2026-12-05T17:36:08.547Z'
 ---
-Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Duta Masyarakat, April 2004.
 
 Bangsa kita telah melewati pemilu legislatif dengan tenang, berdasarkan ketentuan dari UU 12/2003, yang dilaksanakan dengan penuh kekurangan, kesalahan, dan kesombongan KPU. Sebagai akibat, para peserta pemilu itu sendiri yaitu 24 parpol dihadapkan pada kesulitan-kesulitan yang sangat besar, baik secara teknis maupun non-teknis. Juga para masyarakat, persoalan yang mereka hadapi, mulai dari bilik pencoblosan dan surat suara yang tidak sama kualitasnya dan hal lainnya. Semua itu menunjuk kepada KKN besar-besaran yang dilakukan sebagian besar anggota KPU sendiri. Bayangkan saja, seorang pejabat KPU di tingkat pusat menyatakan secara terbuka, bahwa penggunaan TI (Teknologi Informasi –Information Technology) dengan nilai 200 miliar rupiah di Hotel Borobudur, adalah sebuah “uji coba”. Ucapan di atas menunjukkan pandangan sikap gila uang yang ditunjukan KPU dan harus diperhatikan secara mendalam oleh peserta pemilu dan masyarakat sendiri. Nahdatul Ulama dan PKB dihadapkan kepada pilihan sangat rumit, akan didiamkan sajakah pelanggaran demi pelanggaran yang dilakukan ataukah dilakukan penolakan akan hasil-hasil pemilu itu sendiri? Kalau ditolak, dengan segala kekurangan/kelemahan dan kecurangan yang terjadi di dalamnya, bukankah terjadi pemborosan biaya dan “pemborosan politik” yang luar biasa besarnya dalam kehidupan kita sebagai bangsa menuju demokrasi? Lebih jauh lagi, di manakah batas kecurangan-kecurangan yang dapat diterima oleh kita sebagai bangsa, diambil oleh pihak-pihak yang berkuasa dengan bantuan KPU yang sudah gila uang itu?
 

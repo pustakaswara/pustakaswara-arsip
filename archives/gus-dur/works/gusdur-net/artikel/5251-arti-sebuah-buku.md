@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:54:07.823Z'
+scraped_at: '2026-12-05T17:19:50.686Z'
 scraper_version: '1.0'
 content_hash: 'sha256:f4ba7f72724f848b'
 word_count: 972
 entry_number: 5251
 year: 2004
+first_published_in: 'Harian Proaksi, Februari 2004'
+republished_in:
+  - Buku Gus Dur Bertutur (2005)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.542Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Proaksi, Februari 2004.
+tts_source_note_added_at: '2026-12-05T17:36:08.599Z'
 ---
-Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Proaksi, Februari 2004.
 
 Dalam sebuah diskusi di Gedung Perpustakaan Nasional, penulis (Gus Dur) mengajukan sebuah presentasi mengenai sebuah buku jilid I ‘Das Kapital’ yang ditulis Karl Marx lebih dari seratus tahun lalu. Di samping penulis, juga diajukan presentasi lisan dari penerbit terjemahan karya agung tersebut, pihak penerjemah, dan editor.
 

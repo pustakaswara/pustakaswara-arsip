@@ -13,19 +13,21 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:59:13.982Z'
+scraped_at: '2026-12-05T17:24:45.081Z'
 scraper_version: '1.0'
 content_hash: 'sha256:50be31129330135f'
 word_count: 1013
 entry_number: 14514
 year: 2003
+first_published_in: 'Koran harian Memorandum, 10 November 2003'
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.451Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Koran harian Memorandum, 10 November 2003.
+tts_source_note_added_at: '2026-12-05T17:36:08.535Z'
 ---
-Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Koran harian Memorandum, 10 November 2003.
 
 Sebagaimana kita ketahui, para pemimpin bangsa kita yang tergabung dalam Panitia Persiapan Kemerdekaan Indonesia (PPKI) tahun 1945, menyepakati Undang Undang Dasar (UUD) 1945 dengan kalimat Islamis Piagam Jakarta di dalamnya. Namun sehari kemudian dikeluarkanlah Piagam Jakarta dari batang tubuh UUD itu, karena permintaan anggota badan tersebut yang berasal dari timur Indonesia. Mereka yang menyetujui penghilangan Piagam Jakarta tersebut adalah para wakil dari berbagai gerakan Islam; Ki Bagoes Hadikoesoemo dan KHA. Kahar Muzakir (PP. Muhammadiyah), Abikoesno Tjokrosoejoso (SI), Ahmad Soebardjo (Masjumi), A. Baswedan (PAI), H. Agus Salim (ulama independen) dan A. Wahid Hasjim (NO). Hal itu terjadi karena sebelumnya mereka telah sepakat dengan yang lain-lain untuk mendirikan sebuah negara merdeka. Sikap ini adalah sikap dasar yang disepakati oleh semua anggota.
 

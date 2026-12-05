@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:05:11.127Z'
+scraped_at: '2026-12-05T17:30:27.303Z'
 scraper_version: '1.0'
 content_hash: 'sha256:acd937814d1c66e9'
 word_count: 1705
 entry_number: 15145
 year: 1994
+first_published_in: 'Harian Media Indonesia, 1994'
+republished_in:
+  - Buku Arus Bawah Menggugat Kesaksian Reformasi (1999)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1994 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.457Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Media Indonesia, 1994.
+tts_source_note_added_at: '2026-12-05T17:36:08.539Z'
 ---
-Tulisan tahun 1994 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1994 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Media Indonesia, 1994.
 
 Dalam dua dekade terakhir ini, demikian berlimpah produksi teori yang tumbuh-berkembang dan berlomba memberi nama jenis otoriterisme yang sedang berlangsung (jaman Orde Baru, red) di negeri ini. Orang membuat model dan skenario, mencoba memprediksi berdasarkan variabel-variabel ekonomi-politik, kemana arah dan akhir otoriterisme itu. Tidak satupun yang sukses. Pertarungan ideologis, pertengkaran akademis yang terus berlangsung untuk menerangkan perangai Orde Baru, yaitu antara mereka yang menelusuri lewat jalur persitensi budaya, dan mereka yang memintasnya lewat jalur negara dan kelas, tidak juga mampu menambah pengertian kita tentang peta politik.
 

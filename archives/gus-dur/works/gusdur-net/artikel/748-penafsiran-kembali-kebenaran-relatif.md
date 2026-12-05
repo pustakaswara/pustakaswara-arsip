@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:58:56.300Z'
+scraped_at: '2026-12-05T17:24:28.119Z'
 scraper_version: '1.0'
 content_hash: 'sha256:62d52a88e8d8cd3f'
 word_count: 1106
 entry_number: 748
 year: 2003
+first_published_in: 'Harian Kedaulatan Rakyat, 7 Februari 2003'
+republished_in:
+  - Buku Islamku Islam Anda Islam Kita (2006)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.549Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kedaulatan Rakyat, 7 Februari 2003.
+tts_source_note_added_at: '2026-12-05T17:36:08.628Z'
 ---
-Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat, 7 Februari 2003.
 
 Dalam dialog dengan para mahasiswa di Samarinda akhir Januari lalu, lagi­-lagi keluar sebuah pertanyaan yang di mana-­mana penulis hadapi, terutama dari kalangan anak muda. Seorang mahasiswa bertanya; mengapa penulis tak mau menerima sesuatu yang dianggap sebagai pendirian Islam, umpamanya saja mengenai kehadiran “negara Islam”? Nah, jawaban atas pertanyaan itu, penulis kemukakan dalam tulisan ini untuk dipikirkan bersama. Kalau ada argumentasi berbeda, di­harapkan disampaikan pada penulis. Bisa jadi itu akan mengubah pendirian penulis, atau malah sebaliknya. Ini penting dilakukan, untuk semakin menajamkan argumentasi orang yang pro (menyetujui) atau kontra (menentang) terhadap sebuah gagasan atau pendapat. Ini hal biasa dalam sebuah pertukaran pendapat yang bebas dan terbuka, untuk mencapai kebenaran bagi sebuah persoalan.
 

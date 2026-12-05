@@ -13,19 +13,24 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:10:28.976Z'
+scraped_at: '2026-12-05T17:35:28.714Z'
 scraper_version: '1.0'
 content_hash: 'sha256:accc1efdcc81b2d2'
 word_count: 802
 entry_number: 2588
 year: 1981
+first_published_in: 'Majalah Tempo No.33 Th.XI, 17 Oktober 1981'
+republished_in:
+  - Buku Tuhan Tidak Perlu Dibela (1999)
+  - Buku Melawan Melalui Lelucon (2000)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.476Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Majalah Tempo No.33 Th.XI, 17 Oktober 1981.
+tts_source_note_added_at: '2026-12-05T17:36:08.559Z'
 ---
-Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.33 Th.XI, 17 Oktober 1981.
 
 MEMANG Presiden Sadat dikenal karena kenegarawanannya. Dua kali kenegarawanan itu diperlihatkan pada skala dunia. Ketika mengambil keputusan berperang dengan Israel di tahun 1973 dan ketika memutuskan memulai prakarsa perdamaian. Karena kedua tindakan di ataslah Sadat dikenal seluruh dunia sebagai tokoh dengan popularitas global dan cakrawala yang menerawang jauh ke ufuk sejarah.
 

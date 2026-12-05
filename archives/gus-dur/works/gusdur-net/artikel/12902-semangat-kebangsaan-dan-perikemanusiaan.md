@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:56:27.579Z'
+scraped_at: '2026-12-05T17:22:03.923Z'
 scraper_version: '1.0'
 content_hash: 'sha256:fbed7ed70c46c02a'
 word_count: 1028
 entry_number: 12902
 year: 2004
+first_published_in: 'Proaksi, 06 Desember 2004'
+republished_in:
+  - Buku Gus Dur Bertutur (2005)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.415Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Proaksi, 06 Desember 2004.
+tts_source_note_added_at: '2026-12-05T17:36:08.510Z'
 ---
-Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Proaksi, 06 Desember 2004.
 
 DALAM minggu pertama bulan Desember 2004, penulis berada di New Delhi (India) untuk sebuah persinggahan sehari di tempat itu. Di Hotel Taj Palace yang terletak dekat lapangan terbang, penulis bertemu David Danieli, Duta Besar Israel untuk India. Ia dahulu adalah Duta Besar untuk Singapura selama empat tahun. Ia mengikuti dari dekat perkembangan politik di Indonesia dan Malaysia, serta Filipina. Baru beberapa bulan lalu ia dipindahkan ke India tentunya antara lain mengamat-amati perkembangan keadaan ‘kawasan Islam’ seperti Bangladesh, Pakistan, dan Afganishtan (tentunya juga kawasan Asia Tengah seperti Kazakhstan) dan sebagainya. Dalam pertemuan yang hanya beberapa menit itu, ia menyatakan terima kasih kepada penulis tentang berbagai tindakan dan keputusan penulis, yang juga menguntungkan Israel.
 

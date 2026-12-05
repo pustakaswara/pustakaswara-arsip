@@ -13,19 +13,24 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:09:14.343Z'
+scraped_at: '2026-12-05T17:34:16.352Z'
 scraper_version: '1.0'
 content_hash: 'sha256:e19a30c91b5450aa'
 word_count: 746
 entry_number: 2684
 year: 1982
+first_published_in: 'Majalah Tempo No.6 Th.XII, 10 April 1982'
+republished_in:
+  - Buku Tuhan Tidak Perlu Dibela (1999)
+  - Buku Melawan Melalui Lelucon (2000)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1982 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.477Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Majalah Tempo No.6 Th.XII, 10 April 1982.
+tts_source_note_added_at: '2026-12-05T17:36:08.567Z'
 ---
-Tulisan tahun 1982 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1982 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.6 Th.XII, 10 April 1982.
 
 Dalam sebuah lokakarya, seorang tokoh terkemuka gerakan nonpemerintah membuat analogi dengan budaya keraton di Jawa. Organisasi nonpemerintah (ornop) yang berkiprah di bawah, untuk meningkatan kualitas hidup masyarakat, punya fungsi yang unik. Yaitu sebagai bulan-bulanan rasa tidak senang aparat pemerintahan di daerah, bahkan di lapangan. Dianggap saingan berat yang dapat mematikan “usaha” pemerintah sendiri. Ini sama dengan kedudukan sejenis mahluk istimewa dalam budaya keraton (Jawa), disebut untul-untul (huruf “t” menurut lidah Bali dan Aceh). Mereka para pengawal bangsawan Jawa.
 

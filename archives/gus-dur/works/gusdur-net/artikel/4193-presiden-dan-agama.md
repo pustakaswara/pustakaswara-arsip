@@ -13,19 +13,26 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:04:25.222Z'
+scraped_at: '2026-12-05T17:29:44.483Z'
 scraper_version: '1.0'
 content_hash: 'sha256:b90571bc408d4758'
 word_count: 1202
 entry_number: 4193
 year: 1998
+first_published_in: 'Harian Kompas, 21 November 1998'
+republished_in:
+  - Buku Politik Demi Tuhan (1999)
+  - Buku Masyarakat Versus Negara (1999)
+  - Buku Gus Dur Menjawab Perubahan Zaman (1999)
+  - website seputar nu dan gus dur upload tgl 21 Juli 2010
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.505Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kompas, 21 November 1998.
+tts_source_note_added_at: '2026-12-05T17:36:08.587Z'
 ---
-Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 21 November 1998.
 
 Beberapa tahun yang lalu, saya berada dalam sebuah seminar di Universitas Monash, Australia. Pokok pembicaraannya adalah “Perkembangan Politik di Indonesia”. Ada pertanyaan dari peserta: “Mungkinkah seorang yang tidak beragama Islam menjadi presiden di Indonesia?” Penulis menjawab, kalau dilihat dari bunyi Undang-Undang Dasar 1945 hal itu dapat saja terjadi.
 

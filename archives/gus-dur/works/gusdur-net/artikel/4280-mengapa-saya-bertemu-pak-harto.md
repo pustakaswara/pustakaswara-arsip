@@ -13,19 +13,27 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:04:01.266Z'
+scraped_at: '2026-12-05T17:29:21.521Z'
 scraper_version: '1.0'
 content_hash: 'sha256:010beba1d737e48a'
 word_count: 732
 entry_number: 4280
 year: 1998
+first_published_in: 'Harian Media Indonesia, 31 Desember 1998'
+republished_in:
+  - Buku Islam Negara dan Demokrasi (1999)
+  - Buku Membangun Demokrasi (1999)
+  - >-
+    Buku Demokrasi Seolah-olah – Kumpulan Tulisan Gus Dur Tentang Politik &
+    Demokrasi (2023)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.529Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Media Indonesia, 31 Desember 1998.
+tts_source_note_added_at: '2026-12-05T17:36:08.589Z'
 ---
-Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Media Indonesia, 31 Desember 1998.
 
 Pada waktu saya melontarkan gagasan untuk pertemuan sangat terbatas antara Soeharto, Habibie, dan Wiranto, sangat banyak ejekan dan pendapat yang menolaknya. Walaupun saya mengetahui bahwa ini adalah pendapat minoritas bangsa, dalam kenyataannya tidak ada pihak yang membelanya. Sebuah kenyataan yang tragis, tapi itu adalah bukti penguasa pihak minoritas atas dunia pers kita.
 

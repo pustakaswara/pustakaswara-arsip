@@ -13,19 +13,21 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:05:55.334Z'
+scraped_at: '2026-12-05T17:31:09.626Z'
 scraper_version: '1.0'
 content_hash: 'sha256:83c637907fb8e185'
 word_count: 506
 entry_number: 1702
 year: 1991
+first_published_in: 'Tabloid Bola Minggu I, Agustus 1991'
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1991 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.466Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Tabloid Bola Minggu I, Agustus 1991.
+tts_source_note_added_at: '2026-12-05T17:36:08.550Z'
 ---
-Tulisan tahun 1991 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1991 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Tabloid Bola Minggu I, Agustus 1991.
 
 Akan menarik kalau kita bandingkan Piala Juara (Champions Cup) di Eropa dengan Piala Amerika (Copa America). Perbandingan seperti itu akan membawa pelajaran-pelajaran berharga bagi persepakbolaan kita, yang saat ini sedang dalam keadaan runyam.
 

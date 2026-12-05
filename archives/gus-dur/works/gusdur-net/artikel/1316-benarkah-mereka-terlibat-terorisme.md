@@ -13,19 +13,26 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:59:36.209Z'
+scraped_at: '2026-12-05T17:25:06.590Z'
 scraper_version: '1.0'
 content_hash: 'sha256:f4db04fa78e77966'
 word_count: 1009
 entry_number: 1316
 year: 2002
+first_published_in: 'Harian Kedaulatan Rakyat, 27 Oktober 2002'
+republished_in:
+  - Buku Gus Dur Menjawab Kegelisahan Rakyat (2007)
+  - >-
+    Buku Tuhan Akrab Dengan Mereka_Kumpulan tulisan Gus Dur tentang Toleransi &
+    Keberagaman (2024)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.431Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kedaulatan Rakyat, 27 Oktober 2002.
+tts_source_note_added_at: '2026-12-05T17:36:08.519Z'
 ---
-Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat, 27 Oktober 2002.
 
 Beberapa waktu yang lalu, penulis diwawancarai oleh wartawan dari Televisi SBS (Special Broadcasting System) dari Melbourne, Australia di lapangan terbang Cengkareng, sekitar jam 5.30 WIB. Ada tiga buah pertanyaan mendasar yang diajukan pada penulis. Pertanyaan pertama berkisar pada masalah mengapa penulis menganggap Abu Bakar Ba’asyir sebagai teroris? Penulis menjawab, bahwa laporan intelijen dari lima negara menyebutkan hal tersebut. Termasuk di dalamnya intelijen Malaysia dan Amerika Serikat, yang sejak dahulu tidak pernah ada kecocokan antara keduanya. Karena itu penulis mengacu hadis Nabi Saw menyatakan: “Kalau suatu masalah tidak diserahkan pada ahlinya, tunggulah datangnya kiamat” (idzâ wushida al ‘amru ilâ ghairi ahlihî fa intadziri al-sâ’ah). Jadi, sikap penulis itu sudah benar menurut ketentuan agama, dan kalau terbukti ada masalah lain akan diperiksa di kemudian hari.
 

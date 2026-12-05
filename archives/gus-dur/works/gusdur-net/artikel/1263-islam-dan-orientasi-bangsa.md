@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:00:32.078Z'
+scraped_at: '2026-12-05T17:26:03.489Z'
 scraper_version: '1.0'
 content_hash: 'sha256:c9bb1b40c989d164'
 word_count: 1013
 entry_number: 1263
 year: 2002
+first_published_in: 'Harian Kedaulatan Rakyat, 18 Agustus 2002'
+republished_in:
+  - Buku Islamku Islam Anda Islam Kita (2006)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.409Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kedaulatan Rakyat, 18 Agustus 2002.
+tts_source_note_added_at: '2026-12-05T17:36:08.505Z'
 ---
-Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat, 18 Agustus 2002.
 
 Yang paling banyak dilakukan orang adalah mengacaukan antara orientasi kehidupan dengan konsep sebuah bangsa. Makanya sering ada kerancuan dengan menganggap adanya sebuah konsep negara dalam Islam. Atas dasar ini, orang pandai –semacam Abul A’la Al-Maududi, menganggap ideologi sebagai sebuah kerangka-pandang Islam. Karena itulah, ia lalu menganggap tidak ada nasionalisme dalam Islam, karena Islam bersifat universal bagi seluruh umat manusia. Tentunya, ini berhadapan dengan kenyataan bahwa sangat besar jumlah kaum muslimin yang memeluk nasionalisme, seperti mendiang Bung Karno. Pertanyaannya, dapatkah mereka dianggap kurang Islam dibanding ulama besar tersebut?
 

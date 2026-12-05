@@ -13,19 +13,21 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:59:02.983Z'
+scraped_at: '2026-12-05T17:24:34.537Z'
 scraper_version: '1.0'
 content_hash: 'sha256:1389ffc5bdc337b5'
 word_count: 1123
 entry_number: 14403
 year: 2003
+first_published_in: 'Koran harian Kedaulatan Rakyat, 28 Agustus 2003'
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.447Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Koran harian Kedaulatan Rakyat, 28 Agustus 2003.
+tts_source_note_added_at: '2026-12-05T17:36:08.531Z'
 ---
-Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Koran harian Kedaulatan Rakyat, 28 Agustus 2003.
 
 Ketika tulisan ini dibuat pesawat tempur Sukhoi yang dibeli dari Rusia Eropa Timur mendarat di Lanuma Iswahyudi Madiun. Pembelian pesawat itu memang menjadi bahan pembicaraan dan pertentangan. Kesimpulan saya, pembelian pesawat Sukhoi itu dilakukan berdasarkan pertimbangan-pertimbangan politis, bukannya alasan-alasan teknis. Terlepas dari sikap setuju atau tidak atas pembelian pesawat terbang tempur jenis itu, hal itu sangat mengherankan. Pembelian peralatan tempur dimana saja di dunia ini, pertama-tama tentulah di dasarkan atas pertimbangan-pertimbangan teknis, bukan karena alasan-alasan politis. Sewaktu masih menjabat sebagai Presiden, penulis memerintahkan untuk meneliti mengapa mantan Presiden Soeharto dan Habibie tidak jadi membeli jenis pesawat tersebut. Menhan (Menteri Pertahanan) Prof. Mahfud MD menyatakan hasil diskusi dilingkungan Departemen tersebut. Ia menyimpulkan atas dasar pertimbangan-pertimbangan teknis, pesawat Sukhoi tidak layak dibeli karena jangkauannya dari Lanud Iswahyudi di Maospati (Madiun) tidak mencapai bentangan teritorial Republik Indonesia dari Timur maupun Barat.
 

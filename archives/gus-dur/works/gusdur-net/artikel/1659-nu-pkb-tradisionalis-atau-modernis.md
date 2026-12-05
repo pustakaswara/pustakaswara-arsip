@@ -13,19 +13,21 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:56:02.089Z'
+scraped_at: '2026-12-05T17:21:39.828Z'
 scraper_version: '1.0'
 content_hash: 'sha256:19e4abda777ac901'
 word_count: 1011
 entry_number: 1659
 year: 2004
+first_published_in: 'Harian Duta Masyarakat, 18 Juni 2004'
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.463Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Duta Masyarakat, 18 Juni 2004.
+tts_source_note_added_at: '2026-12-05T17:36:08.548Z'
 ---
-Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Duta Masyarakat, 18 Juni 2004.
 
 Ketika Komite Pemilihan Umum (KPU) mengganjal penulis dari pencalonan presiden, dengan cara melanggar undang-undang dan melakukannya secara sangat arogan, maka timbul sesuatu yang menimbulkan tanda tanya besar. Yaitu tentang hakikat NU-PKB: modernkah ia, atau justru tradisional dan kolot? Pertanyaan ini timbul karena adanya dua hal sekaligus. Pertama, sikap KPU yang melakukan ganjalan itu karena takut apabila penulis dan Dr. Marwah Daud Ibrahim menjadi calon, yang menunjukkan adanya ketakutan status quo akan diubah oleh demokratisasi. Ini jelas menunjukkan adanya watak “modern” dalam fungsi politik NU/PKB, karena demokratisasi berarti perubahan untuk memberikan hak politik kepada warga negara tanpa pandang bulu. Namun, tak lama kemudian dimunculkan oleh pers jawaban fikih dari KH. Abdullah Faqih dari Langitan (Widang, Tuban), bahwa perempuan jangan dipilih menjadi kepala negara kita. Di mata siapa pun, ini jelas menunjukkan kuatnya pengaruh tradisionalisme dalam pengambilan keputusan di lingkungan NU-PKB.
 

@@ -13,19 +13,21 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:52:47.311Z'
+scraped_at: '2026-12-05T17:18:34.003Z'
 scraper_version: '1.0'
 content_hash: 'sha256:e96ead6297c90deb'
 word_count: 717
 entry_number: 603
 year: 2008
+first_published_in: 'Harian SIndo, 20 Februari 2008'
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2008 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.544Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian SIndo, 20 Februari 2008.
+tts_source_note_added_at: '2026-12-05T17:36:08.601Z'
 ---
-Tulisan tahun 2008 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2008 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian SIndo, 20 Februari 2008.
 
 Sekitar 40 tahun lalu Raymond White menuliskan perbedaan kepemimpinan (leadership) Richard Nixon dengan John F. Kennedy. White menggambarkan kepemimpinan model Nixon sebagai kepemimpinan kepala kelasi (boatswain).
 

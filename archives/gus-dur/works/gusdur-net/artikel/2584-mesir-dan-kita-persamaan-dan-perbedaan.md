@@ -13,19 +13,24 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:09:53.435Z'
+scraped_at: '2026-12-05T17:34:54.576Z'
 scraper_version: '1.0'
 content_hash: 'sha256:2db8e65362c3e3e5'
 word_count: 541
 entry_number: 2584
 year: 1981
+first_published_in: 'Majalah Tempo No.32 Th.XI, 10 Oktober 1981'
+republished_in:
+  - Buku Tuhan Tidak Perlu Dibela (1999)
+  - Buku Melawan Melalui Lelucon (2000)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.475Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Majalah Tempo No.32 Th.XI, 10 Oktober 1981.
+tts_source_note_added_at: '2026-12-05T17:36:08.559Z'
 ---
-Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.32 Th.XI, 10 Oktober 1981.
 
 ADA beberapa persamaan antara perkembangan keadaan di Mesir dan negeri kita dewasa ini. Perbedaan yang terdapat dalam hal-hal yang diluar tampak sama penting untuk dikaji sebagai salah satu alat pengukur efektivitas kerja yang kita lakukan sebagai bangsa.
 

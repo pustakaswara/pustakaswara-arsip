@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:53:35.841Z'
+scraped_at: '2026-12-05T17:19:19.394Z'
 scraper_version: '1.0'
 content_hash: 'sha256:1b356fea928e06c9'
 word_count: 961
 entry_number: 13494
 year: 2004
+first_published_in: 'Harian Kedaulatan Rakyat, 14 Juni 2004'
+republished_in:
+  - website seputar nu dan gus dur upload tgl 11 Mei 2010
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.437Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kedaulatan Rakyat, 14 Juni 2004.
+tts_source_note_added_at: '2026-12-05T17:36:08.523Z'
 ---
-Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat, 14 Juni 2004.
 
 Judul di atas adalah pertanda dari sesuatu yang ditanyakan ribuan orang kepada penulis. Itu adalah terjemahan seenaknya dari judul sebuah novel tulisan Budd Schulberg dengan judul “What Makes Sammy Run?”, yang terbit tahun 1941. Dalam novel itu, sang novelis menceritakan apa yang mendorong Sammy melakukan sebuah tindakan yang menjadi identitasnya. Nah, pertanyaan serupa ditanyakan kepada penulis yang memutuskan untuk tidak memberikan suara dalam pemilu Presiden tanggal 5 Juli 2004. Kalau tidak ada yang mencapai kemenangan dengan suara mutlak (lebih dari lima puluh persen), maka dua orang calon yang tertinggi akan mengikuti putaran kedua untuk menjadi Presiden. Dengan tidak memberikan suara, alias golput, penulis mengajukan protes atas tindakan sewenang-wenang dan melanggar undang-undang oleh Komisi Pemilihan Umum (KPU) yang melarang penulis menjadi calon Presiden.
 

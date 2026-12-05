@@ -13,19 +13,26 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:01:33.307Z'
+scraped_at: '2026-12-05T17:27:01.343Z'
 scraper_version: '1.0'
 content_hash: 'sha256:6be615d55aa6f673'
 word_count: 842
 entry_number: 4828
 year: 2002
+first_published_in: (Media belum terlacak)
+republished_in:
+  - >-
+    Buku Kumpulan Kolom dan Artikel KH. Abdurrahman Wahid Selama Era Lengser
+    (2002)
+  - Buku Membaca Sejarah Nusantara (2010)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.539Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  (Media belum terlacak).
+tts_source_note_added_at: '2026-12-05T17:36:08.597Z'
 ---
-Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di (Media belum terlacak).
 
 Penulis pergi ke Medan untuk melantik Pimpinan Pengurus Wilayah sebuah partai politik, dengan ditemani oleh beberapa orang. Dari sana, setelah acara pelantikan di siang harinya dan dialog antaretnis-agama-budaya di malam harinya, penulis dan kawan-kawan melanjutkan perjalanan ke kota Padang Sidempuan (Tapanuli Selatan) melalui Rantau Prapat di Kabupaten Labuhan Batu, setelah sarapan pagi di rumah Bupati. Lama perjalanan diperkirakan memakan waktu sekitar 13.5 jam melalui darat, berangkat dari Medan pukul 22.30 WIB malam dan sampai di tujuan pukul 11.30 WIB siang.
 

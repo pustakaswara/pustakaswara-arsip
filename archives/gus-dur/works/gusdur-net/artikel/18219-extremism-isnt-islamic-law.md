@@ -13,19 +13,21 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:53:18.441Z'
+scraped_at: '2026-12-05T17:19:03.495Z'
 scraper_version: '1.0'
 content_hash: 'sha256:0e8f660d2b8a23a3'
 word_count: 760
 entry_number: 18219
 year: 2006
+first_published_in: 'Website The Washington Post, Written on Tuesday, May 23, 2006'
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2006 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.468Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Website The Washington Post, Written on Tuesday, May 23, 2006.
+tts_source_note_added_at: '2026-12-05T17:36:08.553Z'
 ---
-Tulisan tahun 2006 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2006 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Website The Washington Post, Written on Tuesday, May 23, 2006.
 
 By Kyai Haji Abdurrahman Wahid
 

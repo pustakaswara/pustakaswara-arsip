@@ -13,19 +13,29 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:02:50.351Z'
+scraped_at: '2026-12-05T17:28:14.636Z'
 scraper_version: '1.0'
 content_hash: 'sha256:79064d6d6c23169c'
 word_count: 741
 entry_number: 4598
 year: 2001
+first_published_in: 'Harian Kompas, 2 April 2001'
+republished_in:
+  - >-
+    Buku Kumpulan Kolom dan Artikel KH. Abdurrahman Wahid Selama Era Lengser
+    (2002)
+  - Buku Gus Dur Menjawab Kegelisahan Rakyat (2007)
+  - >-
+    Buku Demokrasi Seolah-olah – Kumpulan Tulisan Gus Dur Tentang Politik &
+    Demokrasi (2023)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.531Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kompas, 2 April 2001.
+tts_source_note_added_at: '2026-12-05T17:36:08.591Z'
 ---
-Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 2 April 2001.
 
 Karya penulis yang dimuat harian Kompas beberapa waktu lalu, berjudul ‘Tasawwuf dan Kebatinan/Kejawen’, ternyata mendapat tanggapan dari saudara M. Luqman Hakiem. Tanggapan itu, berjudul ‘Tasawwuf dan Proses Demokratisasi’ patut memperoleh tanggapan balik dari penulis yang hendak disampaikan di bawah ini. Tentu saja penulis belum membahas segi-segi peristilahan resmi dari Wahdatul Wujud ataupun segi-segi resmi dari Kebatinan/Kejawen, karena untuk memberikan jawaban di atas diperlukan waktu lama.
 

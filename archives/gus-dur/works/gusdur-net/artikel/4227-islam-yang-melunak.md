@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:03:51.338Z'
+scraped_at: '2026-12-05T17:29:12.239Z'
 scraper_version: '1.0'
 content_hash: 'sha256:0da6a29d3f0ec3da'
 word_count: 965
 entry_number: 4227
 year: 1998
+first_published_in: 'Harian Kompas, 2 Desember 1998'
+republished_in:
+  - Buku Gus Dur Menjawab Perubahan Zaman (1999)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.527Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kompas, 2 Desember 1998.
+tts_source_note_added_at: '2026-12-05T17:36:08.587Z'
 ---
-Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 2 Desember 1998.
 
 Hasil pemilihan umum di Iran ditandai dengan terlemparnya Hasyemi Rafsanjani dari kursi kepresidenan, dan digantikan oleh Khatami. Hasil pemilihan semacam itu, jelas menunjukkan adanya pelunakan dalam sikap Islam terhadap keadaan. Seorang yang berpendirian keras dan lugas-seperti Rafsanjani, digantikan oleh seseorang yang jauh lebih lunak, yakni Khatami. Meskipun Ali Khomeini masih jadi pemimpin agama yang terpilih, hal itu menunjukkan rakyat Iran tidak menginginkan ke-Ulama-an berada di bawah standar, bukannya sikap setuju atau menolak terhadap kekakuan hukum Islam. Penerimaan atau penolakan itu, justru tercermin dalam pemilihan presiden dan anggota Perwakilan Rakyat, ketimbang pemilihan Dewan Agama (Khubrigan).
 

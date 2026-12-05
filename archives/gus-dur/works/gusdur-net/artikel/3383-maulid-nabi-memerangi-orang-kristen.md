@@ -13,19 +13,24 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:06:16.535Z'
+scraped_at: '2026-12-05T17:31:29.420Z'
 scraper_version: '1.0'
 content_hash: 'sha256:64b764ed0c585a54'
 word_count: 278
 entry_number: 3383
 year: 1989
+first_published_in: Harian Pelita
+republished_in:
+  - Buku Dalam Pelita Hati (1989)
+  - Buku Santri Tanpa Shalat (2023)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1989 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.496Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Pelita.
+tts_source_note_added_at: '2026-12-05T17:36:08.578Z'
 ---
-Tulisan tahun 1989 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1989 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Pelita.
 
 Peringatan Maulid Nabi Muhammad SAW, menurut sejarahnya dimulai di masa pemerintahan Salahuddin Al-Ayyubi. Penguasa dari dinasti Mamalik itu harus memobilisanikan kekuatan massa kaum muslimin. Melawan orang Kristen dalam Perang Salib, Salahuddin (dikenal di Barat dengan nama Saladin) menggunakan peristiwa Maulid Nabi sebagai salah satu senjata ampuh untuk menggelorakan semangat kaum muslimin.
 

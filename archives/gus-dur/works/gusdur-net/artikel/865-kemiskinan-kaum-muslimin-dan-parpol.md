@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:01:04.692Z'
+scraped_at: '2026-12-05T17:26:33.943Z'
 scraper_version: '1.0'
 content_hash: 'sha256:58eb8841d91e3ee4'
 word_count: 896
 entry_number: 865
 year: 2002
+first_published_in: 'Harian Media Indonesia, 16 Juli 2002'
+republished_in:
+  - Buku Islamku Islam Anda Islam Kita (2006)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.554Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Media Indonesia, 16 Juli 2002.
+tts_source_note_added_at: '2026-12-05T17:36:08.636Z'
 ---
-Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Media Indonesia, 16 Juli 2002.
 
 Penulis didatangi rombongan ini di kantornya pada suatu siang. Singkatan nama mereka adalah R, S, H dan F. R menjadi kontraktor dan supplier sebuah perusahaan negara yang besar, si S semula bekerja di sebuah perusahaan swasta dan sekarang menjadi supplier bagi pemerintah daerah di sebuah propinsi. H dan F juga pengusaha yang aktif, tapi penulis tidak bertanya tentang jenis kegiatan mereka. Dua hal penting yang penulis lihat dalam kiprah mereka adalah: mereka pimpinan daerah sebuah parpol, dan dengan demikian menjadi “anak buah” penulis; dan mereka mempunyai SPK (Surat Perintah Kerja) dari Pemerintah Daerah tempat mereka tinggal, untuk menjadi supplier agrobisnis bagi rakyat di tempat mereka tinggal atau pelaksana bisnis.
 

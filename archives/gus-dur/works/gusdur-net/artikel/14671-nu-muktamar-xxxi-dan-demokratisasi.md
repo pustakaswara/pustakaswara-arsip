@@ -13,19 +13,21 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:55:57.342Z'
+scraped_at: '2026-12-05T17:21:35.362Z'
 scraper_version: '1.0'
 content_hash: 'sha256:93191f93ddfcf925'
 word_count: 1333
 entry_number: 14671
 year: 2004
+first_published_in: gusdur.net
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.456Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  gusdur.net.
+tts_source_note_added_at: '2026-12-05T17:36:08.539Z'
 ---
-Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di gusdur.net.
 
 Muktamar NU 31 telah berakhir pada tanggal 2 Desember 2004, di asrama haji Donohudan, Boyolali. Penulis dan banyak tokoh-tokoh NU lain “bernasib baik” mendapatkan tempat pada hotel-hotel yang ada di kota Solo. Dua kali penulis mendapatkan panggilan, untuk bertemu dengan para sesepuh di hotel Novotel, yang terletak di jalan Slamet Riyadi. Peristiwa akbar itu, didahului oleh jatuhnya pesawat terbang Lion Air di lapangan terbang Adi Sumarno, yang antara lain menelan korban jiwa KH. Yusuf Muhammad dari DPP PKB dan dua orang tokoh NU lagi, seorang dari Jakarta Timur, dan seorang dari Lampung. Ternyata, kecelakaan pesawat terbang itu terjadi, karena licinnya landasan terkena air hujan rintik-rintik waktu itu, sehingga alat-alat penahan lajunya pesawat terbang, tidak bekerja sebagaimana seharusnya, sedangkan pesawat terbang mendaratnya juga tidak pada permulaan landasan, melainkan sudah berada di tengah-tengah. Sebagai akibat, pesawat terbang melampaui landasan pacu, dan menuju ke sebuah kuburan di tepian lapangan terbang tersebut.
 

@@ -13,19 +13,21 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:09:04.952Z'
+scraped_at: '2026-12-05T17:34:07.184Z'
 scraper_version: '1.0'
 content_hash: 'sha256:ee7883d4d622bedb'
 word_count: 683
 entry_number: 6640
 year: 1982
+first_published_in: 'Majalah Tempo No.22 Th.XII, 31 Juli 1982'
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1982 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.546Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Majalah Tempo No.22 Th.XII, 31 Juli 1982.
+tts_source_note_added_at: '2026-12-05T17:36:08.603Z'
 ---
-Tulisan tahun 1982 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1982 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.22 Th.XII, 31 Juli 1982.
 
 Banyak analisa mencoba melihat, salah satu segi persoalan yang dihadapi Irak kini — di tengah peperangan dengan Iran — adalah persoalannya dengan kaum Syi’i, salah satu paham dalam agama Islam yang di Iran dianut oleh Ayatullah Khomeini, Analisa itu belum tentu benar, tapi baik juga dilihat latar belakangnya. Untuk itu TEMPO telah meminta Abdurrahman Wahid menuliskan catatannya. Abdurrahman, yang tulisannya sering kita ikuti di majalah ini, pernah tinggal di Irak antara 1966-1970.
 

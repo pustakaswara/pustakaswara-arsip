@@ -13,19 +13,25 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:03:22.120Z'
+scraped_at: '2026-12-05T17:28:44.706Z'
 scraper_version: '1.0'
 content_hash: 'sha256:698645ec3f497359'
 word_count: 698
 entry_number: 4613
 year: 2001
+first_published_in: (Media belum terlacak)
+republished_in:
+  - >-
+    Buku Kumpulan Kolom dan Artikel KH. Abdurrahman Wahid Selama Era Lengser
+    (2002)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.531Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  (Media belum terlacak).
+tts_source_note_added_at: '2026-12-05T17:36:08.591Z'
 ---
-Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di (Media belum terlacak).
 
 Mendirikan demokrasi di negeri kita bukanlah suatu pekerjaan yang gampang. Ia bersangkut dengan orang, berbagai perasaan, sejarah, dan pikiran masing-masing. Tidaklah merupakan sesuatu yang aneh, bila ada pihak-pihak intern Nahdhatul Ulama (NU) ada yang berkeberatan dengan dijadikannya Partai Kebangkitan Bangsa (PKB) sebagai partai politik yang terbuka. Justru akan terasa sangat aneh, jika tidak ada yang mengajukan tentangan terhadap gagasan ini. Itu berarti, komunikasi intern di kalangan NU telah menjadi rusak, seperti yang terjadi pada partai-partai politik lain.
 

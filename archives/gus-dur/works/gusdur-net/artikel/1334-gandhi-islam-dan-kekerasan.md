@@ -13,19 +13,26 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:00:09.181Z'
+scraped_at: '2026-12-05T17:25:42.233Z'
 scraper_version: '1.0'
 content_hash: 'sha256:b209bc3112b51216'
 word_count: 965
 entry_number: 1334
 year: 2002
+first_published_in: 'Harian Kedaulatan Rakyat, 1 November 2002'
+republished_in:
+  - Buku Islamku Islam Anda Islam Kita (2006)
+  - >-
+    Buku Tuhan Akrab Dengan Mereka_Kumpulan tulisan Gus Dur tentang Toleransi &
+    Keberagaman (2024)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.432Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kedaulatan Rakyat, 1 November 2002.
+tts_source_note_added_at: '2026-12-05T17:36:08.520Z'
 ---
-Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat, 1 November 2002.
 
 Ulang tahun ke-101 Mahatma Gandhi, bulan Oktober yang lalu dirayakan secara sederhana. Tokoh pejuang berkebangsaan India ini terkenal dengan ajaran yang menentang kekerasan (ahimsa dan satyagraha), yang digunakannya dalam perjuangan menuntut kemerdekaan secara damai bagi India dari tangan Inggris. Untuk itu, ia meninggalkan praktik hukum yang sangat menguntungkan di Afrika Selatan, dan kembali ke India untuk memimpin perjuangan kemerdekaan. Karena hal itu dilakukannya tanpa kekerasan, maka kita yang melakukan peperangan melawan Belanda dalam menuntut kemerdekaan, cenderung untuk meremehkan arti perjuangan damai yang mereka lakukan. Ini adalah wajar saja, yang tidak wajar adalah kecenderungan memandang rendah perjuangan kemerdekaan di India itu. Sikap inilah yang perlu kita ubah, agar tidak mewarnai hubungan kita dengan negeri-negeri lain.
 

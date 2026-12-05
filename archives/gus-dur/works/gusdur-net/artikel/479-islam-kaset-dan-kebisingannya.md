@@ -13,19 +13,27 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:08:26.748Z'
+scraped_at: '2026-12-05T17:33:30.302Z'
 scraper_version: '1.0'
 content_hash: 'sha256:500ec6b202d1a4ea'
 word_count: 535
 entry_number: 479
 year: 1982
+first_published_in: 'Majalah Tempo No.51 Th.XI, 20 Februari 1982'
+republished_in:
+  - Buku Tuhan Tidak Perlu Dibela (1999)
+  - Buku Melawan Melalui Lelucon (2000)
+  - >-
+    Buku Tuhan Akrab Dengan Mereka_Kumpulan tulisan Gus Dur tentang Toleransi &
+    Keberagaman (2024)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1982 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.537Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Majalah Tempo No.51 Th.XI, 20 Februari 1982.
+tts_source_note_added_at: '2026-12-05T17:36:08.596Z'
 ---
-Tulisan tahun 1982 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1982 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.51 Th.XI, 20 Februari 1982.
 
 Suara bising yang keluar dari kaset biasanya dihubungkan dengan musik kaum remaja. Rock ataupun soul, iringan musiknya dianggap tidak bonafide kalau tidak ramai.
 

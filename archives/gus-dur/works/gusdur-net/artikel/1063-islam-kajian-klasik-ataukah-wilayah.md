@@ -13,19 +13,21 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:00:52.143Z'
+scraped_at: '2026-12-05T17:26:21.852Z'
 scraper_version: '1.0'
 content_hash: 'sha256:9005d3f2ce299673'
 word_count: 679
 entry_number: 1063
 year: 2002
+first_published_in: 'Harian Duta Masyarakat, Mei 2002'
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.396Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Duta Masyarakat, Mei 2002.
+tts_source_note_added_at: '2026-12-05T17:36:08.493Z'
 ---
-Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Duta Masyarakat, Mei 2002.
 
 Pada waktu mendiang Dr. Soedjatmoko masih menjabat sebagai Rektor Universitas Perserikatan Bangsa-Bangsa (PBB) di Tokyo, penulis diundang ke sana untuk mengemukakan pandangan tertulis mengenai kajian Islam. Undangan tersebut ternyata membawa kepada sebuah pengembaraan yang sangat menarik hati penulis. Di samping bertemu Dr. Hassan Hanafi, yang sangat dihormati penulis, penulis juga bersama Dr. Soedjatmoko menonton film Gandhi di salah sebuah bioskop di Tokyo. Di situlah penulis mendapatkan gambaran yang sangat hidup tentang diri tokoh pejuang anti-kekerasan tersebut, yang selama ini hanya penulis kenal dari buku-buku belaka.
 

@@ -13,19 +13,24 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:06:58.435Z'
+scraped_at: '2026-12-05T17:32:05.019Z'
 scraper_version: '1.0'
 content_hash: 'sha256:b5374ceb3c6669e6'
 word_count: 301
 entry_number: 3368
 year: 1988
+first_published_in: Harian Pelita
+republished_in:
+  - Buku Dalam Pelita Hati (1989)
+  - Buku Santri Tanpa Shalat (2023)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1988 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.495Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Pelita.
+tts_source_note_added_at: '2026-12-05T17:36:08.577Z'
 ---
-Tulisan tahun 1988 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1988 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Pelita.
 
 Ada contoh lain yang menarik dari ‘kasus lemak babi’ yang dihebohkan baru-baru ini. Seorang Kyai, dengan menggunakan kaidah yang sederhana, sampai kepada kesimpulan yang unik. Unik dalam kegunaannya, dalam kejelasan cara berpikirnya yang jernih.
 

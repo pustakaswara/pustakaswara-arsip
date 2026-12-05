@@ -13,19 +13,25 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:59:15.467Z'
+scraped_at: '2026-12-05T17:24:46.553Z'
 scraper_version: '1.0'
 content_hash: 'sha256:50875f92323566aa'
 word_count: 847
 entry_number: 14470
 year: 2003
+first_published_in: 'Koran Harian Duta Masyarakat, 31 Oktober 2003'
+republished_in:
+  - >-
+    Buku Tuhan Akrab Dengan Mereka_Kumpulan tulisan Gus Dur tentang Toleransi &
+    Keberagaman (2024)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.449Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Koran Harian Duta Masyarakat, 31 Oktober 2003.
+tts_source_note_added_at: '2026-12-05T17:36:08.534Z'
 ---
-Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Koran Harian Duta Masyarakat, 31 Oktober 2003.
 
 Allah berfirman: Dan tiadalah-ku utus engkau (ya Muhammad) kecuali sebagai pembawa rahmat bagi seluruh isi alam (wama arshalnaka illa rahmatan li al ‘alamin). Sebagian ahli tafsir mengartikan kata “rahmatan” sebagai “pengekal” tali persaudaraan. Sebagian lagi mengartikannya, sebagai pembawa persaudaraan antar manusia karena sama-sama berasal dari kandungan (rahim) yang sama, yaitu kandungan Siti Hawa. Demikian juga kata “al-alamin” oleh mereka ada yang diartikan dengan seluruh cipataan Allah atau diartikan antar umat manusia saja, mengingat bahwa tali persaudaraan hanya ada antara sesama manusia belaka. Penafsiran seperti ini, menunjukkan bahwa memelihara silahturahmi adalah kewajiban agama yang tidak boleh ditinggalkan oleh muslim manapun. Ini adalah sebuah kewajiban agama yang menunjukkan kualitas muslimin.
 

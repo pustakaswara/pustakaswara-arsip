@@ -13,19 +13,27 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:04:10.831Z'
+scraped_at: '2026-12-05T17:29:30.965Z'
 scraper_version: '1.0'
 content_hash: 'sha256:63fd5884074de780'
 word_count: 558
 entry_number: 4117
 year: 1997
+first_published_in: 'Harian Media Indonesia, 25 April 1997'
+republished_in:
+  - Buku Islam Negara dan Demokrasi (1999)
+  - Buku Membangun Demokrasi (1999)
+  - >-
+    Buku Demokrasi Seolah-olah – Kumpulan Tulisan Gus Dur Tentang Politik &
+    Demokrasi (2023)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1997 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.504Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Media Indonesia, 25 April 1997.
+tts_source_note_added_at: '2026-12-05T17:36:08.585Z'
 ---
-Tulisan tahun 1997 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1997 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Media Indonesia, 25 April 1997.
 
 Pernah ada pengamat yang berpendapat bahwa agama menjadi faktor penghambat demokrasi. Pendapat tersebut jelas tidak tepat. Apalagi jika yang dimaksudkan adalah agama Islam. Karena sesungguhnya Islam adalah agama yang demokratis.
 

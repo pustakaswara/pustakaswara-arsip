@@ -13,19 +13,21 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:54:50.391Z'
+scraped_at: '2026-12-05T17:20:32.401Z'
 scraper_version: '1.0'
 content_hash: 'sha256:572b78433e505671'
 word_count: 1015
 entry_number: 14634
 year: 2004
+first_published_in: Harian Surabaya News
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.455Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Surabaya News.
+tts_source_note_added_at: '2026-12-05T17:36:08.538Z'
 ---
-Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Surabaya News.
 
 Dalam ICIS (International Conference of Islamic Scholars) baru-baru ini, para peserta berbeda sengit tentang sebuah isu: perlukah adanya sebuah negara Islam atau tidak. Dalam konferensi yang dihadiri para peserta dari 46 negara itu, penulis menunjuk kepada sebuah kenyataan, bahwa Indonesia bukanlah sebuah negara Islam. Ia adalah negara tidak berdasarkan agama. Dan semua warga negaranya memiliki hak yang sama. Memang ada 5 buah agama yang diakui pemerintah, tapi pengakuannya itu hanya untuk mempermudah pemberian bantuan kepada mereka oleh negara. Inipun sekarang mulai ditentang orang, karena dalam kenyataan agama Konghucu juga memiliki pengikut dalam jumlah besar yaitu sekitar 5 juta orang. Dengan berjalannya waktu, dapat diperkirakan bahwa nantinya, entah berapa tahun lagi, negara akan mengakui Konghucu sebagai agama yang perlu di dukung pemerintah, seperti 5 agama lain itu.
 

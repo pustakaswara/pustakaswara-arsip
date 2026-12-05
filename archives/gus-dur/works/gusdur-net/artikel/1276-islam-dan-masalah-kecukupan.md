@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:00:30.377Z'
+scraped_at: '2026-12-05T17:26:01.780Z'
 scraper_version: '1.0'
 content_hash: 'sha256:048ac8c96e0a7e53'
 word_count: 849
 entry_number: 1276
 year: 2002
+first_published_in: 'Harian Kedaulatan Rakyat, 23 Agustus 2002'
+republished_in:
+  - Buku Islamku Islam Anda Islam Kita (2006)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.410Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kedaulatan Rakyat, 23 Agustus 2002.
+tts_source_note_added_at: '2026-12-05T17:36:08.506Z'
 ---
-Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat, 23 Agustus 2002.
 
 Kitab suci al-Qurân berkali-kali menandaskan, bahwa masalah kecukupan adalah masalah yang kerap kali mengganggu hidup manusia. Dikatakan; “Telah membuat kalian lalai, upaya memperbanyak harta, hingga kalian masuk liang kubur” (al-hâkum al-takâtsur hattâ zurtum al-maqâbir) (QS al-Takatsur(102):1-2), jelas dari ayat ini bahwa, upaya mengejar harta sebanyak mungkin dapat melupakannya dari Tuhan, apalagi bila si penderita adalah sesama manusia. Dengan demikian, melalui ayat di atas, Islam jelas sekali menentukan bahwa manusia harus bersama-sama dalam kehidupan, termasuk dalam mencari apa yang dinamakan “kecukupan”, baik yang bersifat perorangan maupun keseluruhan masyarakat (affluent society).
 

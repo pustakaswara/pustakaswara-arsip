@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:56:59.496Z'
+scraped_at: '2026-12-05T17:22:34.524Z'
 scraper_version: '1.0'
 content_hash: 'sha256:ce989263f4b33d42'
 word_count: 1183
 entry_number: 12890
 year: 2004
+first_published_in: 'Proaksi, 26 November 2004'
+republished_in:
+  - Buku Gus Dur Bertutur (2005)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.413Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Proaksi, 26 November 2004.
+tts_source_note_added_at: '2026-12-05T17:36:08.509Z'
 ---
-Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Proaksi, 26 November 2004.
 
 HAMPIR tiap pagi sehabis sholat subuh, penulis harus bersalaman dengan para peziarah dari luar kota. Dua jam sebelum tulisan ini didiktikan, datanglah rombongan para peziarah dari Sukorejo, Pasuruan, berjumlah puluhan orang. Mereka sudah tiga malam berada di jalan, tidur di berbagai tempat. Sebelum bertemu dan bersalaman dengan penulis, mereka tidur dan melaksanakan sholat subuh di Masjid Al Munawarroh, Ciganjur. Ketika penulis bertanya rute mereka, mereka memberikan jawaban yang sudah diketahui sebelumnya oleh penulis, yaitu berziarah ke makam/ kuburan para Wali Sembilan (Wali Sanga) yang terletak di Jawa Timur, Jawa Tengah dan Jawa Barat (Sunan Gunung Jati di Cirebon).
 

@@ -13,19 +13,24 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:53:47.976Z'
+scraped_at: '2026-12-05T17:19:31.449Z'
 scraper_version: '1.0'
 content_hash: 'sha256:436748d0d141999c'
 word_count: 1187
 entry_number: 13066
 year: 2005
+first_published_in: Harian Proaksi 04 Januari 2004
+republished_in:
+  - Buku Gus Dur Bertutur (2005)
+  - Buku Gus Dur Bertutur (2005)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2005 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.427Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Proaksi 04 Januari 2004.
+tts_source_note_added_at: '2026-12-05T17:36:08.515Z'
 ---
-Tulisan tahun 2005 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2005 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Proaksi 04 Januari 2004.
 
 DALAM kunjungan ke Republik Rakyat Tiongkok (RRT), penulis datang dengan rombongan. Kedatangan penulis, adalah sebagai ketua Delegasi Indonesia yang terdiri dari para tokoh berbagai agama. Di Tiongkok, dijamu oleh berbagai para tokoh berbagai agama juga yang di seluruhnya menjadi anggota Majelis Permusyawaratan Politik Rakyat Tingkat Nasional (MPPRM) yang merupakan badan politik tertinggi di negeri itu. Tapi, yang sebenarnya menjadi tuan rumah adalah biro nasional agama-agama di Tiongkok, sebagai birokrasi pelaksana yang mempersiapkan bahan-bahan yang nantinya akan diputuskan oleh MPPRM, dan memiliki kekuatan mengikat. Ia juga merupakan biro pelaksana kerja harian berbagai organisasi agama, dan dengan demikian mengatur anggaran belanja mereka. Jadi, kegiatan agama selalu dalam kendali nasional, dan tidak menyimpang dari kehidupan bangsa dan negara secara utuh. Hal inilah yang harus diingat terus-menerus oleh siapapun yang menjadi para pemerhati masalah-masalah Tiongkok. Tanpa berpegang pada hasil pengamatan ini, maka para pemerhati itu akan tersesat dalam memahami perkembangan.
 

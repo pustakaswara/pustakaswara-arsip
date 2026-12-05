@@ -13,19 +13,21 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:58:11.740Z'
+scraped_at: '2026-12-05T17:23:44.613Z'
 scraper_version: '1.0'
 content_hash: 'sha256:9a0b582dd2b5c940'
 word_count: 931
 entry_number: 13705
 year: 2003
+first_published_in: Gusdur.net Old (Naskah Asli)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.446Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Gusdur.net Old (Naskah Asli).
+tts_source_note_added_at: '2026-12-05T17:36:08.529Z'
 ---
-Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Gusdur.net Old (Naskah Asli).
 
 Sebuah radio akhir-akhir ini menyiarkan iklan niaga dari sebuah bank kita yang terkenal. Dalam iklan radio itu, suara seorang pria terdengar menyatakan kepada pasangannya, mereka dapat kawin keesokan harinya. Kepada sang wanita dia menyatakan, permohonan kredit yang diajukannya kepada bank itu ternyata telah diserahkan dengan sangat cepat. Tadinya diperkirakan selama hampir setahun, dan dengan demikian pernikahan mereka harus menunggu setahun pula. Dengan memperoleh fasilitas kredit cepat itu, mereka dapat mengadakan pernikahan keesokan harinya. Kita tahu akan hal itu, karena sang pria menyebutkan kata pernikahan dan penghulu, sedangkan pasangannya berkali-kali hanya menyatakan “besok”, yang akhirnya disudahi dengan ungkapan “sekarang aja yuk”.
 

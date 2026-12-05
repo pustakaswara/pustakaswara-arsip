@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:57:56.237Z'
+scraped_at: '2026-12-05T17:23:29.835Z'
 scraper_version: '1.0'
 content_hash: 'sha256:06e607b79c2e6728'
 word_count: 969
 entry_number: 14397
 year: 2003
+first_published_in: Harian Memorandum
+republished_in:
+  - website seputar nu dan gus dur upload tgl 5 Februari 2010
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.447Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Memorandum.
+tts_source_note_added_at: '2026-12-05T17:36:08.530Z'
 ---
-Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Memorandum.
 
 Bangsa kita sejak dulu sudah mejemuk dari sudut ras, kita mengenal paling tidak dua ras utama, yaitu Melayu dan Austro Melanesia, yang satu berkulit langsat dan yang satunya berkulit hitam, yang satu berambut lurus dan yang satu berambut kriting. Kedua Ras itu hidup berdampingan secara damai, selama berabad-abad. Kemudian datang ras Tionghoa yang sampai di kawasan ini -minimal di pantai utara pulau Jawa- pada abad ke-13 Masehi. Ketika kemudian, dalam abad ke-16 kapal-kapal layar Tionghoa ditarik pulang, terputuslah hubungan antara masyarakat mereka yang beragam Islam dengan daratan Tiongkok. Orang-orang Tionghoa itu segera diserap oleh “masyarakat asli” dikawasan ini. Terjadilah kekosongan migrasi etnis Tionghoa selama 2 abad dan baru kemudian mereka “diimpor” kelompok-kelompok Tionghoa yang beragam Budha dan Konghucu dari Tiongkok Timur dan Selatan..
 

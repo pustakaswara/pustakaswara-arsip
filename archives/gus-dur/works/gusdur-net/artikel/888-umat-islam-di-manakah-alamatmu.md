@@ -13,19 +13,21 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:59:51.562Z'
+scraped_at: '2026-12-05T17:25:26.697Z'
 scraper_version: '1.0'
 content_hash: 'sha256:3dfb7e29cd826ac4'
 word_count: 1038
 entry_number: 888
 year: 2003
+first_published_in: 'Harian Memorandum, 12 Agustus 2003'
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.555Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Memorandum, 12 Agustus 2003.
+tts_source_note_added_at: '2026-12-05T17:36:08.637Z'
 ---
-Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Memorandum, 12 Agustus 2003.
 
 Beberapa tahun yang lalu, Sydney Jones menulis sebuah artikel dalam jurnal ilmiah Indonesia, terbitan Univeritas Cornell, di New York. Dalam tulisan itu ia menyebutkan beberapa kali istilah “umat Islam”, yang sebenarnya telah diartikan berbeda-beda oleh para ahli yang berlainan lebih dari 100 tahun lamanya. Penulis juga senantiasa menyatakan, paling tidak kata itu memiliki dua buah arti penting. Di satu pihak maksud dari kata itu adalah semua orang yang beragama Islam, jadi istilah umat Islam sama dengan istilah kaum Muslimin. Setiap orang yang memberikan kesaksian dan berkeyakinan bahwa “Tiada Tuhan Selain Allah dan Nabi Muhammad adalah pesuruh-Nya” ini sudah termasuk kaum Muslimin. Dalam pengertian umum itu umat Islam berarti setiap orang Muslim dalam sebuah negara. Arti kedua, adalah orang yang mendukung sebuah gerakan keagamaan Islam, seperti umat Muhammadiyah, NU, dan Persis.
 

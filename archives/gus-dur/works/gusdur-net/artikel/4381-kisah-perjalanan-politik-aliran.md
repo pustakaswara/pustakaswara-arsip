@@ -13,19 +13,27 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:04:15.478Z'
+scraped_at: '2026-12-05T17:29:35.508Z'
 scraper_version: '1.0'
 content_hash: 'sha256:e295317f160e96f9'
 word_count: 585
 entry_number: 4381
 year: 1997
+first_published_in: 'Harian Media Indonesia, 24 Februari 1997'
+republished_in:
+  - Buku Islam Negara dan Demokrasi (1999)
+  - Buku Membangun Demokrasi (1999)
+  - >-
+    Buku Demokrasi Seolah-olah – Kumpulan Tulisan Gus Dur Tentang Politik &
+    Demokrasi (2023)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1997 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.530Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Media Indonesia, 24 Februari 1997.
+tts_source_note_added_at: '2026-12-05T17:36:08.590Z'
 ---
-Tulisan tahun 1997 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1997 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Media Indonesia, 24 Februari 1997.
 
 Saya ingin mengulas dua hal. Pertama, masalah orientasi politik kita pada 1997 yang ditarik ke belakang ke masa permulaan Orde Baru. Kedua, perkembangan-perkembangan di lembaga politik.
 

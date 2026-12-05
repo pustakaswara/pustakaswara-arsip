@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:53:20.125Z'
+scraped_at: '2026-12-05T17:19:05.010Z'
 scraper_version: '1.0'
 content_hash: 'sha256:9dd97ec015466cb7'
 word_count: 991
 entry_number: 1346
 year: 2006
+first_published_in: 'Harian Memorandum, Agustus 2006'
+republished_in:
+  - Buku Islamku Islam Anda Islam Kita (2006)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2006 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.436Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Memorandum, Agustus 2006.
+tts_source_note_added_at: '2026-12-05T17:36:08.522Z'
 ---
-Tulisan tahun 2006 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2006 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Memorandum, Agustus 2006.
 
 Sewaktu penulis berkunjung ke Boston, kota pelajar di Amerika Serikat (AS), bulan September 2002, penulis diminta memberikan ceramah bagi sejumlah mahasiswa asing di Kennedy School of Government Universitas Harvard. Penulis diminta para mahasiswa tersebut melalui anak penulis Zannuba Arifah Chafsoh yang belajar di situ untuk program setahun lamanya. Saat itu minggu sore hari, penulis diminta berbicara mengenai situasi global saat ini, bagaimana responsi gerakan-gerakan dan negara-negara muslim di dunia atas perkembangan tersebut, dan apa akibatnya bagi Indonesia.
 

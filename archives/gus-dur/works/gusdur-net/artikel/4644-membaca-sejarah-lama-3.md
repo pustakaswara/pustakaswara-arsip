@@ -13,19 +13,26 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:02:39.128Z'
+scraped_at: '2026-12-05T17:28:03.915Z'
 scraper_version: '1.0'
 content_hash: 'sha256:d6983f742c3024a7'
 word_count: 634
 entry_number: 4644
 year: 2001
+first_published_in: (Media belum terlacak)
+republished_in:
+  - >-
+    Buku Kumpulan Kolom dan Artikel KH. Abdurrahman Wahid Selama Era Lengser
+    (2002)
+  - Buku Membaca Sejarah Nusantara (2010)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.532Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  (Media belum terlacak).
+tts_source_note_added_at: '2026-12-05T17:36:08.592Z'
 ---
-Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di (Media belum terlacak).
 
 Jepang menduduki Hindia Belanda, demikian kawasan Indonesia waktu itu dikenal, pada bulan maret 1942. Kiai Hasyim Asy’ari dari Tebuireng di Jombang menolak membungkukkan badan (seikeirei) ke arah timur laut tempat Kaisar (Tenno Heika) bersemayam di Tokyo. Bagi beliau, ini merupakan penyerahan diri kepada keyakinan bahwa Kaisar Jepang adalah putera Dewa Matahari (Amaterasu).
 

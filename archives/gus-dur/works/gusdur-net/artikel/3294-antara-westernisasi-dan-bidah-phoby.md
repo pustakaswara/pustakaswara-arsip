@@ -13,19 +13,25 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:06:29.889Z'
+scraped_at: '2026-12-05T17:31:42.228Z'
 scraper_version: '1.0'
 content_hash: 'sha256:aea1d05f3b54c9a9'
 word_count: 568
 entry_number: 3294
 year: 1988
+first_published_in: Harian Pelita
+republished_in:
+  - Buku Dalam Pelita Hati (1989)
+  - 'Buku Pergulatan Negara, Agama dan Kebudayaan (2001)'
+  - Buku Santri Tanpa Shalat (2023)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1988 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.492Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Pelita.
+tts_source_note_added_at: '2026-12-05T17:36:08.575Z'
 ---
-Tulisan tahun 1988 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1988 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Pelita.
 
 Ketika K.H. Ahmad Siddiq melemparkan gagasan tajdid bagi NU (Nahdlatul Ulama) dalam Munas Alim NU di Cilacap November 1987, banyak orang lalu bertanya-tanya. Pembaruan macam apakah tajdid yang beliau maui itu? Apakah akibatnya bagi NU sendiri, haruskah ia mengubah hukum-hukum agama yang sudah dipakai selama berabad- abad oleh kalangan ahli mazhab? Akan munculkah usul fiqh baru, disamping yang sudah ada? Kalau tidak bukankah hasilnya sama saja, karena metodologi berfikirnya tetap sama?
 

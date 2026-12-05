@@ -13,19 +13,21 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:02:16.547Z'
+scraped_at: '2026-12-05T17:27:42.499Z'
 scraper_version: '1.0'
 content_hash: 'sha256:6846cb25a8cfdb15'
 word_count: 914
 entry_number: 13644
 year: 2002
+first_published_in: 'Koran Harian Duta Masyarakat, 28 November 2002'
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.441Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Koran Harian Duta Masyarakat, 28 November 2002.
+tts_source_note_added_at: '2026-12-05T17:36:08.526Z'
 ---
-Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Koran Harian Duta Masyarakat, 28 November 2002.
 
 Menurut pemikiran yang terjadi saat ini, seperti yang sudah diramalkan orang terlebih dahulu, akibat dari “hancurnya” pelaksanaan masyarakat komunistik, maka terjadi penolakan sangat besar terhadap ideologi tersebut. Jarang orang mau melihatnya lebih jauh seperti yang dilakukan oleh Milovan Djilas dalam bukunya “the new class”. Dalam tulisannya ia meramalkan, komunisme akan hancur karena ia mengabdi kepada kepentingan kelas pelaksana/aparatchik, yang merupakan birokratisasi sebuah partai komunis. Karena pendapatnya itu Djilas dikucilkan dari partai komunis manapun dan diisolasi oleh mendiang Josef Broz Tito, dari Partai Komunis Yugoslavia. Tetapi setiap orang yang jujur, termasuk tokoh Partai Komunis Cekoslovakia, Alexander Dubcek . Karena ia berani menentang birokrasi partai komunis Uni Soviet, akhirnya ia pun dibuang dari jabatan PM Cekoslovakia, dan kembali menjadi pengawas hutan di negeri itu, hingga matinya kira-kira seperempat abad yang lalu.
 

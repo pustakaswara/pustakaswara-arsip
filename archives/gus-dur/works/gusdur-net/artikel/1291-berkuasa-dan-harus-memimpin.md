@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:59:37.742Z'
+scraped_at: '2026-12-05T17:25:08.222Z'
 scraper_version: '1.0'
 content_hash: 'sha256:f0351a91f5d6c070'
 word_count: 1026
 entry_number: 1291
 year: 2002
+first_published_in: 'Harian Sinar Harapan, 7 November 2002'
+republished_in:
+  - Buku Islamku Islam Anda Islam Kita (2006)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.415Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Sinar Harapan, 7 November 2002.
+tts_source_note_added_at: '2026-12-05T17:36:08.510Z'
 ---
-Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Sinar Harapan, 7 November 2002.
 
 Ketua Umum PIB Syahrir membuat tulisan menarik dalam sebuah media. Dalam kesimpulan penulis, dalam karyanya itu, Syahrir menyebutkan ada orang berkuasa tetapi tidak memimpin. Dengan tepat, Syahrir menunjukkan pada kita sebagai bangsa yang sedang porak-poranda, karena tidak adanya kepemimpinan. Buktinya, krisis multidimensi yang sedang kita hadapi dewasa ini, sama sekali tidak mendapatkan pemecahan –kalau tidak dikatakan justru diperparah oleh ulah para pemimpin kita sendiri-. Ada pejabat yang menganggap TKI (Tenaga Kerja Indonesia) di Malaysia sebagai persoalan pemerintah daerah, padahal seluruh peraturan yang menyangkut diri mereka dibuat oleh pemerintah pusat. Demikian juga pejabat lain yang tidak mau meninggalkan jabatan, walaupun telah diputuskan oleh Pengadilan Negeri di Jakarta sebagai pihak yang bersalah. Alasannya, karena menunggu putusan Pengadilan Tinggi. Bukankah ini berarti sebuah pengakuan, bahwa sistem pengadilan kita bekerja di bawah pengaruh mafia peradilan? Alangkah tragisnya keadaan kita saat ini?
 

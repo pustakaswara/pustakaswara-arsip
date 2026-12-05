@@ -13,19 +13,26 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:03:54.516Z'
+scraped_at: '2026-12-05T17:29:15.343Z'
 scraper_version: '1.0'
 content_hash: 'sha256:634175959db1edab'
 word_count: 432
 entry_number: 4203
 year: 1998
+first_published_in: 'Harian Duta Masyarakat, 24 November 1998'
+republished_in:
+  - Buku Membangun Demokrasi (1999)
+  - >-
+    Buku Demokrasi Seolah-olah – Kumpulan Tulisan Gus Dur Tentang Politik &
+    Demokrasi (2023)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.506Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Duta Masyarakat, 24 November 1998.
+tts_source_note_added_at: '2026-12-05T17:36:08.587Z'
 ---
-Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Duta Masyarakat, 24 November 1998.
 
 Sungguh menyejukkan membaca hasil wawancara Kompas dengan Ketua Yayasan Para-madina, Prof. Dr. Nurcholish Madjid. Ada sebuah kata kunci yang dilontarkannya, yang beberapa hari sebelumnya juga saya lontarkan melalui pernyataan para agamawan di Ciganjur. Kata kunci yang saya maksud adalah “rekonsiliasi”. Sebuah kata yang bukan monopoli kita, karena jauh sebelum itu telah digunakan di Afrika Selatan dalam Komisi Kebenaran dan Rekonsiliasi (Commission of Truth and Reconsiliation). Hal yang sama juga terjadi di Korea Selatan di bawah Presiden Kim Dae Jung.
 

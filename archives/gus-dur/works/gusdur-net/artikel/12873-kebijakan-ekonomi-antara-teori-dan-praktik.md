@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:54:59.807Z'
+scraped_at: '2026-12-05T17:20:41.590Z'
 scraper_version: '1.0'
 content_hash: 'sha256:aa3bc959a190bfb2'
 word_count: 1017
 entry_number: 12873
 year: 2004
+first_published_in: 'Proaksi, 18 November 2004'
+republished_in:
+  - Buku Gus Dur Bertutur (2005)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.412Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Proaksi, 18 November 2004.
+tts_source_note_added_at: '2026-12-05T17:36:08.507Z'
 ---
-Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Proaksi, 18 November 2004.
 
 SEWAKTU menjabat sebagai menteri perekonomian Jerman di tahun-tahun 30-an Hjalmar Schacht membangun jalan-jalan raya (autobahn) yang menghubungkan seluruh daerah Jerman Raya, sepanjang puluhan ribu kilometer. Maksudnya, di samping memudahkan hubungan antar daerah adalah menggunakan anggaran belanja negara untuk menciptakan lapangan kerja. Hal itu juga memudahkan pemasaran pembuatan barang jadi (manufacturing industry) negara itu. Dalam teori, barang-barang jadi buatan Jerman itu dapat dijual di pasaran dunia, dan ini berarti keharusan merebut pasaran bagi negara tersebut. Tetapi, dalam praktik, Adolf Hitler yang menjadi penguasa Jerman, menggunakan ‘kebangkitan ekonomi’ Jerman itu untuk menjarah negara-negara tetangga, melalui apa yang disebutnya sebagai ‘ruang hidup’ (lebensraum). Hal ini mengakibatkan pecahnya Perang Dunia II yang menelan korban lebih dari 35 juta orang.
 

@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:03:52.839Z'
+scraped_at: '2026-12-05T17:29:13.700Z'
 scraper_version: '1.0'
 content_hash: 'sha256:c45d6ba97bda84e0'
 word_count: 465
 entry_number: 4251
 year: 1998
+first_published_in: 'Harian Media Indonesia, 12 Desember 1998'
+republished_in:
+  - Buku Membangun Demokrasi (1999)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.528Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Media Indonesia, 12 Desember 1998.
+tts_source_note_added_at: '2026-12-05T17:36:08.588Z'
 ---
-Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Media Indonesia, 12 Desember 1998.
 
 Dr Umar Wahid adalah seorang Kepala Rumah Sakit Umum Daerah (RSUD) Jakarta Timur di Pasar Rebo, yang juga sebagai adik kandung saya. Pada suatu siang, Umar Wahid mengantarkan saya pulang ke rumah dari pertemuan dengan Jenderal TNI Wiranto yang enerjik itu. Obrolan di atas mobil milik Drs. Rozy Munir, ternyata sangat menarik. Tulisan ini merupakan rekaman obrolan kami yang sangat menarik itu.
 

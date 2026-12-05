@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:07:14.968Z'
+scraped_at: '2026-12-05T17:32:20.719Z'
 scraper_version: '1.0'
 content_hash: 'sha256:bae599572e653bd6'
 word_count: 1066
 entry_number: 11774
 year: 1987
+first_published_in: 'Harian Kompas, 13 Agustus 1987'
+republished_in:
+  - Buku Islam Indonesia (1998)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1987 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.407Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kompas, 13 Agustus 1987.
+tts_source_note_added_at: '2026-12-05T17:36:08.502Z'
 ---
-Tulisan tahun 1987 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1987 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 13 Agustus 1987.
 
 Dalam sidang kelompok seminar tentang pesantren di Berlin Barat bulan Juli 1987, diajukan sebuah pertanyaan menarik. Prof. Jeuhy dari Universitas Frankurt rmeriunjuk pada tema penyelamatan (salvation) sebagai titik tolak etika pembagunan Kristiani. Melalui pembebasan manusia dari dosa asal, terjadi proses proses evolusioner atau revolusioner untuk mencapai kehidupan ideal yang diinginkan. Menurut Jeuhy, keyakinan akan datangnya kerajaan Tuhan melalui kedatangan seorang Juru Selamat (Messiah, Masih) adalah titik tolak teologis agama Yahudi tentang hal yang sama.
 

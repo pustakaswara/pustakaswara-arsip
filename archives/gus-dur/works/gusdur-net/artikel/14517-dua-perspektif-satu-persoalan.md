@@ -13,19 +13,21 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:57:20.455Z'
+scraped_at: '2026-12-05T17:22:54.504Z'
 scraper_version: '1.0'
 content_hash: 'sha256:2b7c0c1add546844'
 word_count: 931
 entry_number: 14517
 year: 2003
+first_published_in: 'Koran harian Duta Masyarakat, 03 Desember 2003'
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.452Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Koran harian Duta Masyarakat, 03 Desember 2003.
+tts_source_note_added_at: '2026-12-05T17:36:08.535Z'
 ---
-Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Koran harian Duta Masyarakat, 03 Desember 2003.
 
 Setelah lebaran Idul Fitri tahun ini, para warga NU (Nahdlatul ‘Ulama) dibuat geger oleh pembunuhan atas diri KH. Asmuni Ishak. Beliau adalah seorang Kyai pendiam, dulunya pimpinan MWC (Majelis Wakil Cabang) NU Jatiroto di Lumajang. Kemudian beliau menjadi Ketua Dewan Syura PKB pada DPAC (Dewan Pimpinan Anak Cabang) PKB Jatiroto. Almarhum dibunuh di depan anak-anak dan istrinya, oleh orang-orang berpakaian ninja serta menggunakan topeng. Karuan saja hal ini menimbulkan kegemparan di seluruh kabupaten Lumajang, karena beliau terkenal orangnya baik, suka menolong orang dan tidak punya musuh. Dan kejadian ini pun segera dilaporkan, baik kepada pimpinan NU Jawa Timur serta pimpinan PKB Jawa Timur dan Pusat.
 

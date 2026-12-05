@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:55:26.303Z'
+scraped_at: '2026-12-05T17:21:06.163Z'
 scraper_version: '1.0'
 content_hash: 'sha256:4604a0984dcef1e2'
 word_count: 1064
 entry_number: 12898
 year: 2004
+first_published_in: 'Proaksi, 03 Desember 2004'
+republished_in:
+  - Buku Gus Dur Bertutur (2005)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.415Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Proaksi, 03 Desember 2004.
+tts_source_note_added_at: '2026-12-05T17:36:08.509Z'
 ---
-Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Proaksi, 03 Desember 2004.
 
 MUKTAMAR NU ke-31 di Boyolali — untuk selanjutnya kita namai kongres — baru saja usai. Menjawab pertanyaan penulis sendiri dalam sebuah tulisan yang dimuat Proaksi beberapa waktu yang lalu, ternyata bahwa kongres tersebut mempunyai dua wajah. Hal yang sama sekali tidak penulis perkirakan, yaitu bahwa para sesepuh NU memerintahkan penulis untuk mendirikan sebuah organisasi baru di luar NU formal yang ada. Penulis sekaligus merasa sangat sedih dan sangat bangga dengan penunjukan tersebut. Sangat sedih, karena ia harus meninggalkan NU yang selama ini dilayaninya dengan menjadi pengurus sejak 1979. Sejak hasil Muktamar NU ke-26 tersebut, segera penulis menjadi Khatib Awal PBNU di bawah sang kakek KH Bisri Syamsuri sebagai Rais ‘Aam. Kemudian NU terbelah dua, Blok Situbondo di bawah pimpinan KH As’ad Samsul Arifin dan Blok Cipete di bawah pimpinan DR Idham Chalid.
 

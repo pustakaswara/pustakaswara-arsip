@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:54:09.332Z'
+scraped_at: '2026-12-05T17:19:52.164Z'
 scraper_version: '1.0'
 content_hash: 'sha256:2e9661fd31d7ee74'
 word_count: 958
 entry_number: 18355
 year: 2004
+first_published_in: 'Harian Kedaulatan Rakyat, 20 Juli 2004'
+republished_in:
+  - website Jurnal Toddoppuli upload tgl 14 Oktober 2010
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.468Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kedaulatan Rakyat, 20 Juli 2004.
+tts_source_note_added_at: '2026-12-05T17:36:08.554Z'
 ---
-Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat, 20 Juli 2004.
 
 Sri Susuhunan Pakubuwono XII telah meninggalkan kita dalam usia lanjut (80 tahun menurut hitungan almanak Jawa mendekati 81 tahun) sebabnya adalah ketuaan. Kekosongan itu tidak dapat kita rumuskan dengan baik karena beliau adalah seorang Raja (dalam bahasa Jawa juga disebut: Ratu) yang oleh sebagian orang beliau dianggap sebagai penguasa yang sesungguhnya. Karena kita tidak mampu merumuskan dengan baik, maka kita cukupkan dengan istilah ‘Raja Tradisional’. Gelar itu tidak hanya menunjukkan arti kultural/simbolik belaka, melainkan juga menunjuk kepada beberapa aspek “kekuasaan formal” di tingkat daerah, propinsi maupun pusat. Di sinilah terdapat kontradiksi antara wewenang penuh seorang Raja Tradisonal dan penguasa pemerintahan yang efektif.
 

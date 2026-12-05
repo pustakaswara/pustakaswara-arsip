@@ -13,19 +13,24 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:07:31.988Z'
+scraped_at: '2026-12-05T17:32:37.241Z'
 scraper_version: '1.0'
 content_hash: 'sha256:70643417d465f00c'
 word_count: 1946
 entry_number: 3191
 year: 1987
+first_published_in: 'Majalah Mimbar Ulama No.115 Th.XI, Maret 1987'
+republished_in:
+  - Buku Islam Indonesia (1998)
+  - 'Buku Pergulatan Negara, Agama dan Kebudayaan (2001)'
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1987 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.492Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Majalah Mimbar Ulama No.115 Th.XI, Maret 1987.
+tts_source_note_added_at: '2026-12-05T17:36:08.574Z'
 ---
-Tulisan tahun 1987 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1987 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Mimbar Ulama No.115 Th.XI, Maret 1987.
 
 Topik yang dibahas kali ini memerlukan terlebih dahulu kejelasan akan arti kata “budaya” dan “budaya Indonesia”. Banyak pengertian yang diambil dari kata “budaya”, dari yang paling luas hingga yang tersempit. Dalam arti luas, budaya adalah keseluruhan pola perilaku sosial dan individual manusia di suatu kawasan. Dalam arti sempit, budaya adalah proses aktif untuk merumuskan kehidupan suatu kelompok manusia. Yang pertama berarti semua hal dapat dimasukkan dalam kategori kebudayaan, yang sebenarnya lebih tepat untuk diserahkan pada peradaban (civilization, tamaddun). Jelas pengertian seperti ini berada dari kata-kata budi-daya. Dalam artian lebih sempit ini, budaya (culture, tsiqafah). Pengertian ini menunjuk hanya kepada pengembangan pemikiran, sikap, kesadaran, dan pandangan suatu masyarakat. Ini jelas tidak meliputi keseluruhan teknologi, perekonomian, pertanian, dan lain-lain bidang kehidupan masyarakat yang bersangkutan.
 

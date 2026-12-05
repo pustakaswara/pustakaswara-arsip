@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:03:17.445Z'
+scraped_at: '2026-12-05T17:28:40.249Z'
 scraper_version: '1.0'
 content_hash: 'sha256:6632425a49d87bea'
 word_count: 1214
 entry_number: 4317
 year: 1999
+first_published_in: 'Harian Kompas, 5 Januari 1999'
+republished_in:
+  - Buku Gus Dur Menjawab Perubahan Zaman (1999)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1999 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.529Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kompas, 5 Januari 1999.
+tts_source_note_added_at: '2026-12-05T17:36:08.589Z'
 ---
-Tulisan tahun 1999 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1999 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 5 Januari 1999.
 
 Ketika Mahatma Gandhi meninggal, tak lama setelah India mencapai kemerdekaan, dunia merasa sangat cemas. Mungkinkah India yang berpenduduk ratusan juta jiwa itu mampu mempertahankan keadaan damai sepeninggal Gandhi? Bukankah pemisahan Pakistan dari India sudah cukup membuat traumatis, apalagi setelah diikuti kemangkatan sang pemimpin besarnya?
 

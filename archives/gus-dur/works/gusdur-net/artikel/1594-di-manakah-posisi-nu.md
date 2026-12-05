@@ -13,19 +13,21 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:57:17.447Z'
+scraped_at: '2026-12-05T17:22:51.511Z'
 scraper_version: '1.0'
 content_hash: 'sha256:50fcb57e4b76c2b0'
 word_count: 1116
 entry_number: 1594
 year: 2003
+first_published_in: 'Harian Duta Masyarakat, 22 Agustus 2003'
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.460Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Duta Masyarakat, 22 Agustus 2003.
+tts_source_note_added_at: '2026-12-05T17:36:08.544Z'
 ---
-Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Duta Masyarakat, 22 Agustus 2003.
 
 Dalam pertemuan warga NU–PKB di Hotel Sahid Jaya beberapa bulan yang lalu, diajukan sebuah pertanyaan kepada penulis: bagaimanakah pandangan penulis tentang peranan politik NU saat ini? Penulis menjawab, persoalannya sangat berkaitan dengan pandangan mereka tentang proses demokratisasi. Jika mereka mengerti benar persoalannya, tentunya bisa memahami adanya pembagian tugas antara NU sebagai lembaga keagamaan dan PKB sebagai lembaga politik yang mewadahi tujuan dan sasaran NU dalam kehidupan bernegara dapat diwujudkan. Ini berarti, PKB harus “merebut” jabatan-jabatan kenegaraan, di samping memengaruhi pendapat umum. Inilah terutama kegunaan partai politik, dan mereka harus menyusun strategi untuk mencapainya.
 

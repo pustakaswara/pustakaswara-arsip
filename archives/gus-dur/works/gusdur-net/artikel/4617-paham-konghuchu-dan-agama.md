@@ -13,19 +13,25 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:03:14.252Z'
+scraped_at: '2026-12-05T17:28:37.133Z'
 scraper_version: '1.0'
 content_hash: 'sha256:97f4ab4d5579816b'
 word_count: 673
 entry_number: 4617
 year: 2001
+first_published_in: (Media belum terlacak)
+republished_in:
+  - >-
+    Buku Kumpulan Kolom dan Artikel KH. Abdurrahman Wahid Selama Era Lengser
+    (2002)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.531Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  (Media belum terlacak).
+tts_source_note_added_at: '2026-12-05T17:36:08.591Z'
 ---
-Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di (Media belum terlacak).
 
 Paham Konghuchu (Konfusionisme) adalah sebuah kenyataan sejarah yang dibawa ke sini (Indonesia–red) oleh bangsa Tionghoa dari tanah air mereka, sejak berabad-abad yang lalu. Orang-orang keturunan Tionghoa di datangkan oleh pemerintahan kolonialis Belanda ke Nusantara untuk menggali tambang, membuka tanah-tanah pertanian dan mengolah hutan. Mereka datang kesini dalam gelombang kedua, karena dibutuhkan untuk mengolah daerah-daerah kosong yang masih merupakan tanah-tanah perawan (virgin lands).
 

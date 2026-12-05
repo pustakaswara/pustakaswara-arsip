@@ -13,19 +13,28 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:03:18.949Z'
+scraped_at: '2026-12-05T17:28:41.744Z'
 scraper_version: '1.0'
 content_hash: 'sha256:b3e495741e5f2c36'
 word_count: 758
 entry_number: 4336
 year: 1999
+first_published_in: 'Harian Kompas, 4 Maret 1999'
+republished_in:
+  - Buku Surat Bagimu Negeri – Mengenang Romo Mangun (1999)
+  - Buku Romo Mangun di Mata Para Sahabat (1999)
+  - Buku Gus Dur Menjawab Perubahan Zaman (1999)
+  - >-
+    Buku Tuhan Akrab Dengan Mereka_Kumpulan tulisan Gus Dur tentang Toleransi &
+    Keberagaman (2024)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1999 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.530Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kompas, 4 Maret 1999.
+tts_source_note_added_at: '2026-12-05T17:36:08.590Z'
 ---
-Tulisan tahun 1999 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1999 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 4 Maret 1999.
 
 Romo Mangun mampu menembus sekat-sekat formalisme dan simbolisme. Dia sentuh setiap manusia dengan ketulusan cinta kasihnya yang terpancar dari keimanan dan keyakinannya. Inilah yang menyebabkan Romo Mangun mampu hadir dalam hati setiap manusia.
 

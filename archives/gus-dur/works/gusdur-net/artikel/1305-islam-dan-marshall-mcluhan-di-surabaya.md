@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:00:28.883Z'
+scraped_at: '2026-12-05T17:26:00.215Z'
 scraper_version: '1.0'
 content_hash: 'sha256:7ae56d997013d29d'
 word_count: 578
 entry_number: 1305
 year: 2002
+first_published_in: 'Harian Memorandum, 13 Juni 2002'
+republished_in:
+  - Buku Islamku Islam Anda Islam Kita (2006)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.426Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Memorandum, 13 Juni 2002.
+tts_source_note_added_at: '2026-12-05T17:36:08.515Z'
 ---
-Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Memorandum, 13 Juni 2002.
 
 Penulis diundang oleh harian Memorandum untuk memberikan ceramah Maulid Nabi Muhammad Saw, beberapa waktu yang lalu, yang dihadiri ribuan massa, di antaranya para habaib yang datang dari berbagai penjuru Jawa Timur. Penulis sendiri disertai Prof. Dr. Mona Abaza dari Mesir, Maria Pakpahan dan dr. Sugiat (DPP PKB Jakarta). Sementara H. Moh. Aqiel Ali, selaku pemimpin umum harian ini, menyatakan peredaran oplaag harian tersebut kini sudah mencapai 120 ribu eksemplar per hari, yang menjadikannya koran besar dengan pembaca yang rata di Jawa Timur.
 

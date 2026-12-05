@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:08:50.250Z'
+scraped_at: '2026-12-05T17:33:52.874Z'
 scraper_version: '1.0'
 content_hash: 'sha256:17152ee537f50aec'
 word_count: 499
 entry_number: 2826
 year: 1983
+first_published_in: 'Harian Berita Buana, 26 April 1983'
+republished_in:
+  - 'Buku Pergulatan Negara, Agama dan Budaya (2001)'
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1983 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.480Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Berita Buana, 26 April 1983.
+tts_source_note_added_at: '2026-12-05T17:36:08.570Z'
 ---
-Tulisan tahun 1983 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1983 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Berita Buana, 26 April 1983.
 
 Umat Islam seyogyanya menghindari eksklusivisme dan lebih menekankan pada agenda nasional bagi kepentingan semua kelompok masyarakat, termasuk minoritas dan non-pribumi.
 

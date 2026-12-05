@@ -13,19 +13,26 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:09:37.896Z'
+scraped_at: '2026-12-05T17:34:39.354Z'
 scraper_version: '1.0'
 content_hash: 'sha256:e160db5f7aa371b4'
 word_count: 578
 entry_number: 2539
 year: 1981
+first_published_in: 'Majalah Tempo No.13 Th.XI, 30 Mei 1981'
+republished_in:
+  - Buku Tuhan Tidak Perlu Dibela (1999)
+  - Buku Melawan Melalui Lelucon (2000)
+  - website seputar nu dan gus dur upload tgl 24 Desember 2011
+  - Buku Tuhan Akrab Dengan Mereka (2024)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.472Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Majalah Tempo No.13 Th.XI, 30 Mei 1981.
+tts_source_note_added_at: '2026-12-05T17:36:08.557Z'
 ---
-Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.13 Th.XI, 30 Mei 1981.
 
 KASUS “Fatwa Natal” dari Majelis Ulama Indonesia ternyata menghebohkan juga. Lembaga itu didesak agar “mencabut peredaran” fatwa yang melarang kaum muslimin untuk menghadiri perayaan keagamaan golongan agama lain. Ini sungguh merepotkan, hingga orang sesabar dan sebaik Buya Hamka sampai meletakkan jabatan sebagai ketua umum MUI.
 

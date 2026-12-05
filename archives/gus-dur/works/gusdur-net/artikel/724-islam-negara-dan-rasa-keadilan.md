@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:00:58.318Z'
+scraped_at: '2026-12-05T17:26:28.010Z'
 scraper_version: '1.0'
 content_hash: 'sha256:a387f467379acb5d'
 word_count: 843
 entry_number: 724
 year: 2002
+first_published_in: 'Harian Kedaulatan Rakyat, 30 Juli 2002'
+republished_in:
+  - Buku Islamku Islam Anda Islam Kita (2006)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.548Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kedaulatan Rakyat, 30 Juli 2002.
+tts_source_note_added_at: '2026-12-05T17:36:08.605Z'
 ---
-Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat, 30 Juli 2002.
 
 Dalam dua sumber tekstual kitab suci al-Qurân mengenai keadilan, tampak terlihat dengan jelas bagaimana keadilan dapat ditegakkan, baik dari masalah prinsip hingga prosedurnya. Dari sudut prinsip, kitab suci al-Qurân menyatakan; “Wahai orang-­orang yang beriman, tegakkan keadilan dan jadilah saksi-­saksi bagi Allah, walaupun mengenai diri kalian sendiri (yâ ayyuha alladzîna âmanû kûnû qawwâmîna bi al-qisthi syuhadâ’a li Allâhi walau ‘alâ anfusikum)” (QS al-­Nisa [4]:135). Dari ayat ini tampak jelas bahwa, rasa keadilan menjadi titik sentral dalam Islam.
 

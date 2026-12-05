@@ -13,19 +13,26 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:54:39.097Z'
+scraped_at: '2026-12-05T17:20:21.301Z'
 scraper_version: '1.0'
 content_hash: 'sha256:f2ef245e93380e2b'
 word_count: 1167
 entry_number: 13038
 year: 2004
+first_published_in: Harian Proaksi 23 Desember 2004
+republished_in:
+  - Buku Gus Dur Bertutur (2005)
+  - >-
+    Buku Tuhan Akrab Dengan Mereka_Kumpulan tulisan Gus Dur tentang Toleransi &
+    Keberagaman (2024)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.425Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Proaksi 23 Desember 2004.
+tts_source_note_added_at: '2026-12-05T17:36:08.514Z'
 ---
-Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Proaksi 23 Desember 2004.
 
 PENULIS dan rombongan mengunjungi Gereja Katolik di sebelah Timur Beijing. Di sana penulis disambut oleh ketua pengurusnya, seorang wanita. Walaupun seorang uskup ‘di perkenankan’ memberikan sambutan-sambutan, tetapi terlihat bahwa sang wanita itulah penguasa tertinggi di gereja itu. Ada puluhan orang membawakan koor lagu-lagu gereja (dan karena ini musim Natal), lagu-lagunya adalah versi Mandarin dari nyanyian seperti ‘Malam Sunyi’. Pidato demi pidato berlalu, kerapian dan pengorganisasian yang baik, semuanya memperlihatkan ciri utama Gereja Katolik di mana-mana. Belakangan di hotel tempat kami menginap seorang kawan pastor menyatakan bahwa Gereja Katolik di Tiongkok lebih merupakan lembaga orang awam ketimbang dikuasai oleh hirarki/struktur organisatoris Vatikan. Tetapi tidak dijelaskan apakah gereja awam’ itu dikuasai oleh paroki (orang awam terorganisir).
 

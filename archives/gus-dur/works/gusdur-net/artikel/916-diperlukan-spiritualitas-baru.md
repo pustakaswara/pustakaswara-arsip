@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:00:03.507Z'
+scraped_at: '2026-12-05T17:25:37.718Z'
 scraper_version: '1.0'
 content_hash: 'sha256:ee4d90986a1f2297'
 word_count: 870
 entry_number: 916
 year: 2002
+first_published_in: 'Harian Memorandum, 4 April 2002'
+republished_in:
+  - Buku Islamku Islam Anda Islam Kita (2006)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.556Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Memorandum, 4 April 2002.
+tts_source_note_added_at: '2026-12-05T17:36:08.638Z'
 ---
-Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Memorandum, 4 April 2002.
 
 Pada minggu terakhir bulan September 2002, penulis diminta hadir pada sebuah pertemuan untuk membentuk sebuah Dewan Agama, yang akan menjadi organisasi penasehat bagi Perserikatan Bangsa-Bangsa (PBB) di New York. Penulis yang seharusnya tidak berangkat, karena situasi di tanah air yang sangat sensitif, menganggap pertemuan tersebut sangat penting, hingga penulis datang ke New York untuk hadir, walaupun tidak untuk seluruh pertemuan tersebut. Dalam pertemuan itu, penulis mendapat peluang waktu untuk berbicara selama tujuh menit saja, di hadapan begitu banyak negarawan, orang pandai dan para pemimpin berbagai negara serta bermacam-macam corak organisasi.
 

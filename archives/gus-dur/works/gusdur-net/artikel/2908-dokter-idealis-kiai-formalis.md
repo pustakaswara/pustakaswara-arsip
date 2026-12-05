@@ -13,19 +13,24 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:07:53.087Z'
+scraped_at: '2026-12-05T17:32:57.517Z'
 scraper_version: '1.0'
 content_hash: 'sha256:5da98be9e7da4d6f'
 word_count: 646
 entry_number: 2908
 year: 1984
+first_published_in: 'Majalah Tempo No.9 Th.XIV, 28 April 1984'
+republished_in:
+  - Buku Kiai Nyentrik Membela Pemerintah (1997)
+  - Buku Melawan Melalui Lelucon (2000)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1984 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.490Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Majalah Tempo No.9 Th.XIV, 28 April 1984.
+tts_source_note_added_at: '2026-12-05T17:36:08.572Z'
 ---
-Tulisan tahun 1984 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1984 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.9 Th.XIV, 28 April 1984.
 
 Prototipe dokter masa lampau adalah seorang idealis. Pekerja social yang mengabdi kepada kemanusiaan. Tiang susila masyarakat. Tidak hanya menyembuhkan orang sakit, tetapi juga memimpin masyarakatnya. Tidak hanya menyehatkan manusia di segi fisik, tetapi juga mengobati situasi kejiwaan masyarakatnya. Tidak heran kalau dari kelompok itu lahir pejuang-pejuang yang tangguh, seperti dokter Soetomo. Pantas pula kalau profesi dokter idam-idaman tertinggi para remaja kita hingga belasan tahun yang lalu.
 

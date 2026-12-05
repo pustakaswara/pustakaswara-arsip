@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:00:15.980Z'
+scraped_at: '2026-12-05T17:25:48.202Z'
 scraper_version: '1.0'
 content_hash: 'sha256:c1ce5430614b5dc9'
 word_count: 700
 entry_number: 1780
 year: 2002
+first_published_in: 'Harian Kedaulatan Rakyat, 26 Agustus 2002'
+republished_in:
+  - Buku Islamku Islam Anda Islam Kita (2006)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.467Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kedaulatan Rakyat, 26 Agustus 2002.
+tts_source_note_added_at: '2026-12-05T17:36:08.552Z'
 ---
-Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat, 26 Agustus 2002.
 
 Charles Torrey dalam disertasi doktornya di Universitas Heidelburg tahun 1880­an, mengemukakan bahwa al­-Qur’an mempunyai keistimewaan, berupa penggunaan istilah-­istilah profesi untuk menyatakan keyakinan agama. Disebutkannya ayat; “Barang siapa memberikan pinjaman yang baik pada Allah, maka akan diberi imbalan berlipat ganda (man dzal ladzi yuqridu Allâha qardlan hasanan fa yudhâ’ifahu)” (QS al-Baqarah (2): 245), yang berarti bukan sebuah transaksi kredit melainkan pelaksanaan amal kebajikan. Contoh lain adalah: “Barang siapa menghendaki panenan yang baik di akhirat, akan Kutambahi panenannya (man kâna yurîdu hartsa al-âkhirati nazid lahu fî-hartsihi)” (QS al-Syura [42]: 20) – yang lagi-­lagi menggunakan kata panenan sebagai penunjuk kepada amal kebajikan/amal saleh.
 

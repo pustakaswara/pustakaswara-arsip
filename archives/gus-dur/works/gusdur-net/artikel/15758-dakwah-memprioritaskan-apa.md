@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:52:27.619Z'
+scraped_at: '2026-12-05T17:18:16.067Z'
 scraper_version: '1.0'
 content_hash: 'sha256:61eae7815e2e3014'
 word_count: 828
 entry_number: 15758
 year: 2025
+first_published_in: 'Majalah Wahyu, Data Pemuatan Hilang dari Catatan'
+republished_in:
+  - Buku Insya Allah Saya Serius (2024)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2025 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.458Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Majalah Wahyu, Data Pemuatan Hilang dari Catatan.
+tts_source_note_added_at: '2026-12-05T17:36:08.542Z'
 ---
-Tulisan tahun 2025 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2025 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Wahyu, Data Pemuatan Hilang dari Catatan.
 
 HARUS diakui sebagian besar umat Islam masih belum bersikap secara proporsional betul. Mereka keras sekali terhadap hal-hal yang sepele, tapi lunak terhadap hal-hal dasar. Orang bilang, umat Islam sangat peka terhadap yang a-moral, namun tidak demikian terhadap yang a-sosial. Jika ada orang yang sedikit saja berperilaku porno, misalnya, mereka akan ganyang habis-habisan, sementara menyaksikan orang yang korupsi atau orang kaya yang tak peduli dengan lingkungannya yang miskin, dibiarkan saja!
 

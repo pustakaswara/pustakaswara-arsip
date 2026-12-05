@@ -13,19 +13,25 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:03:15.898Z'
+scraped_at: '2026-12-05T17:28:38.746Z'
 scraper_version: '1.0'
 content_hash: 'sha256:ba12538de329cb67'
 word_count: 658
 entry_number: 4688
 year: 2001
+first_published_in: (Media belum terlacak)
+republished_in:
+  - >-
+    Buku Kumpulan Kolom dan Artikel KH. Abdurrahman Wahid Selama Era Lengser
+    (2002)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.533Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  (Media belum terlacak).
+tts_source_note_added_at: '2026-12-05T17:36:08.593Z'
 ---
-Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di (Media belum terlacak).
 
 Presiden Fernando de la Rua meletakkan jabatan dan ia diganti–untuk sementara waktu, oleh gubernur negara bagian yang ditunjuk oleh Congress hingga bulan Maret 2002. Pada waktu itu, akan diadakan pemilihan umum untuk menetapkan Presiden. Tidak jelas apakah Presiden sementara itu akan turut serta dalam pemilu tersebut, namun jelas bahwa Argentina akan mempunyai pemimpin baru secara definitif sebagai hasil kegiatan tersebut.
 

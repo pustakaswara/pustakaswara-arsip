@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:54:24.846Z'
+scraped_at: '2026-12-05T17:20:07.704Z'
 scraper_version: '1.0'
 content_hash: 'sha256:1bc5e7b976426015'
 word_count: 959
 entry_number: 5924
 year: 2004
+first_published_in: 'Harian Kompas, 10 Juli 2004'
+republished_in:
+  - Buku Gus Dur Menjawab Kegelisahan Rakyat (2007)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.543Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kompas, 10 Juli 2004.
+tts_source_note_added_at: '2026-12-05T17:36:08.601Z'
 ---
-Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 10 Juli 2004.
 
 DR. Arief Budiman, seorang dosen pada Universitas Melbourne, Australia, adalah seorang intelektual Indonesia yang sangat dihormati oleh para ahli tentang negeri ini, baik di dalam maupun luar negeri. Sewaktu tulisan ini dibuat, ia berada di Indonesia dan tinggal di rumahnya di dekat Universitas Kristen Satya Wacana, di Salatiga, Jawa Tengah.
 

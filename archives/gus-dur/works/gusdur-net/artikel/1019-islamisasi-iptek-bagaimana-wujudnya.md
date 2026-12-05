@@ -13,19 +13,21 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:57:46.819Z'
+scraped_at: '2026-12-05T17:23:20.802Z'
 scraper_version: '1.0'
 content_hash: 'sha256:8a5ab2a7189fd756'
 word_count: 819
 entry_number: 1019
 year: 2003
+first_published_in: 'Harian Kedaulatan Rakyat, 17 November 2003'
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.390Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kedaulatan Rakyat, 17 November 2003.
+tts_source_note_added_at: '2026-12-05T17:36:08.486Z'
 ---
-Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat, 17 November 2003.
 
 Dalam beberapa puluh tahun terakhir ini, banyak orang berbicara tentang proses “mengislamkan” ilmu pengetahuan dan teknologi. Pembahasan mengenai hal itu selalu berbarengan dengan penuturan bahwa Iptek modern atau “buatan barat” bersifat sangat materialistis dan tidak mengandung spirit/jiwa agama. Karena ini dianggap salah, maka Islam datang sebagai “koreksi” atas kesalahan tersebut. Ini berkesesuaian dengan fungsi Islam sebagai agama terakhir yang diturunkan Allah untuk melakukan ‘koreksi’ atas agama-agama terdahulu.
 

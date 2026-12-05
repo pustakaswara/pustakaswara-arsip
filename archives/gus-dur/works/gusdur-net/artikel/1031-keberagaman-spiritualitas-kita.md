@@ -13,19 +13,21 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:54:56.600Z'
+scraped_at: '2026-12-05T17:20:38.562Z'
 scraper_version: '1.0'
 content_hash: 'sha256:e40211fcaf04f1fd'
 word_count: 984
 entry_number: 1031
 year: 2004
+first_published_in: 'Harian Kedaulatan Rakyat, 5 Februari 2004'
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.392Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kedaulatan Rakyat, 5 Februari 2004.
+tts_source_note_added_at: '2026-12-05T17:36:08.489Z'
 ---
-Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat, 5 Februari 2004.
 
 Penulis teringat mendiang Soedjatmoko, mantan Dubes kita di PBB, mantan Rektor Universitas PBB di Tokyo dan salah seorang intelektual kita yang dihormati orang. Ia menyatakan melihat tiga jenis kerohanian/sufisme yang ada di tanah air kita. Pertama, sufisme kaum Katolik yang berujung kepada aneka Ordo yang disahkan oleh Gereja. Ada yang menggabungkan spiritualitas dan ilmu, seperti kaum Jesuit; ada pula yang mengemukakan pentingnya “tindak langsung” untuk menolong mereka yang miskin dan menderita, seperti kaum Fransiskan. Bahkan ada pula yang bertapa bisu tidak pernah berbicara kepada orang lain, mereka hanya mendengar saja apa yang dikatakan orang tanpa menjawab. Semua macam sufisme itu oleh Dr. Soedjatmoko dinamakan ‘kebon raya’ (botanical garden), yang pohon-pohonnya dibentuk begitu rupa oleh tukang kebon hingga berbentuk macam-macam. Karena itulah, orang senang dengan kebon raya, karena pohon-pohonnya sangat teratur dan terpelihara rapi.
 

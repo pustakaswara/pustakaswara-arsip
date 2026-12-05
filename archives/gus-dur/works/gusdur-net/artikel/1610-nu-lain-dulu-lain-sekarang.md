@@ -13,19 +13,21 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:58:44.993Z'
+scraped_at: '2026-12-05T17:24:17.133Z'
 scraper_version: '1.0'
 content_hash: 'sha256:8d15d5013d8ec175'
 word_count: 1094
 entry_number: 1610
 year: 2003
+first_published_in: 'Harian Duta Masyarakat, 16 November 2003'
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.461Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Duta Masyarakat, 16 November 2003.
+tts_source_note_added_at: '2026-12-05T17:36:08.545Z'
 ---
-Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Duta Masyarakat, 16 November 2003.
 
 Dewasa ini, di tingkat “elite” NU (Nahdlatul Ulama) sedang mengalami gejolak yang cukup besar. KH. Hasyim Muzadi (Ketua Umum PBNU) dan beberapa orang pemimpin NU lainnya (termasuk KH. Said Aqil Siradj) dari PB Syuriah NU secara terbuka telah menyatakan antara NU dan PKB (Partai Kebangkitan Bangsa) tidak ada hubungan apa pun. Padahal dalam kenyataan PKB didirikan atas perintah PBNU beberapa tahun yang lalu. Sebenarnya, PKB adalah sayap politik bagi warga NU karena NU sendiri bukanlah parpol, namun memiliki hubungan historis, budaya, dan lain-lain dengan PKB. Dalam sebuah pengajian PKB di Gringsing (Batang), beberapa bulan yang lalu penulis diberitahu KH. Muhaiminan Gunardlo (Parakan, Temanggung) bahwa Ketua Umum PBNU itu menyebabkan kegalauan warga NU di kawasan Pantura (Pantai Utara) Jawa Tengah dengan ungkapan itu.
 

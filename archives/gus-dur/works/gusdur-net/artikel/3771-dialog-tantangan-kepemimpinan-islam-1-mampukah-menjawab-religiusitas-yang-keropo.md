@@ -17,19 +17,24 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:05:23.634Z'
+scraped_at: '2026-12-05T17:30:38.830Z'
 scraper_version: '1.0'
 content_hash: 'sha256:889f296b2bd1ea3f'
 word_count: 1161
 entry_number: 3771
 year: 1993
+first_published_in: 'Harian Jawa Pos, 5 April 1993'
+republished_in:
+  - Buku Islam Indonesia (1998)
+  - Buku Mencari Pemimpin Umat (1999)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1993 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.499Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Jawa Pos, 5 April 1993.
+tts_source_note_added_at: '2026-12-05T17:36:08.581Z'
 ---
-Tulisan tahun 1993 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1993 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Jawa Pos, 5 April 1993.
 
 Dialog tentang kepemimpinan umat Islam ini menyembulkan beberapa hasil pengamatan menarik. Hal-hal menarik itu tidak hanya menyangkut jenis kepemimpinan yang berkembang secara historis selama ini, tetapi juga sisi-sisi lain yang memerlukan bahasan lebih jauh. Sisi-sisi lain itu meliputi kultur kepemimpinan umat Islam di negeri kita, posisi strukturalnya, dan cara-cara pengorganisasian kepemimpinan itu.
 

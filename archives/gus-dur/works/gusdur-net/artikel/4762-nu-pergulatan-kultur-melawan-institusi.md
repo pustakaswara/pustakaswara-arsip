@@ -13,19 +13,25 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:01:57.343Z'
+scraped_at: '2026-12-05T17:27:24.396Z'
 scraper_version: '1.0'
 content_hash: 'sha256:1e3f1919cc09eb0b'
 word_count: 1185
 entry_number: 4762
 year: 2002
+first_published_in: (Media belum terlacak)
+republished_in:
+  - >-
+    Buku Kumpulan Kolom dan Artikel KH. Abdurrahman Wahid Selama Era Lengser
+    (2002)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.536Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  (Media belum terlacak).
+tts_source_note_added_at: '2026-12-05T17:36:08.595Z'
 ---
-Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di (Media belum terlacak).
 
 Harian Suara Pembaruan, tanggal 13/2/2002, memuat sebuah artikel tentang Nahdhatul Ulama (NU) dan penulis, yang dikemukakan oleh Ir. Salahuddin Wahid. Adik penulis ini, mengemukakan hal-hal yang sangat menarik dalam artikel tersebut, yang menurut penulis adalah pengalihan perhatian secara sengaja atau tidak dari masalah sebenarnya. Tujuan tulisan ini adalah, untuk melakukan pelurusan atas apa yang dikemukakan adik penulis dalam artikel tersebut. Kalau dengan ini terjadi perdebatan yang hangat antara penulis dan adik penulis sendiri, di depan umum, hal itu terjadi dalam upaya pencarian kebenaran, bukan untuk beradu pandangan untuk mencapai kemenangan.
 

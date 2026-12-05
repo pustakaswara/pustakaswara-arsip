@@ -13,19 +13,21 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:58:57.873Z'
+scraped_at: '2026-12-05T17:24:29.885Z'
 scraper_version: '1.0'
 content_hash: 'sha256:7e7d432ea5071afe'
 word_count: 1119
 entry_number: 14372
 year: 2003
+first_published_in: 'Koran harian Kedaulatan Rakyat, 06 Agustus 2003'
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.447Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Koran harian Kedaulatan Rakyat, 06 Agustus 2003.
+tts_source_note_added_at: '2026-12-05T17:36:08.530Z'
 ---
-Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Koran harian Kedaulatan Rakyat, 06 Agustus 2003.
 
 Proses memantapkan demokrasi dalam kehidupan sebuah bangsa banyak sekali tergantung pada jenis pendidikan yang dimiliki. Pendidikan yang terlalu bersandar pada norma-norma ajaran / dogma, baik itu agama ataupun lainnya, akan mengakibatkan matinya motivasi untuk merubah keadaan. Hal ini mungkin disebabkan oleh kenyataan bahwa sebuah bangsa memahami ajaran-ajaran/ dogma yang ada sebagai sesuatu yang pasti dan tidak akan berubah. Padahal, keseluruhan sejarah Islam menunjukkan bagaimana ajaran-ajaran agama tersebut selalu mengalami re-interpretasi (penafsiran ulang) pada tiap-tiap generasi. Memang ada beberapa ajaran pokok yang tidak akan berubah, seperti Tauhid, tetapi selain itu, selalu ada re-interpretasi dalam ajaran Islam. Bahkan hal-hal yang termaktub dalam kitab suci Al-Qur’an dan Al-Hadits juga mengalami re-interpretasi. Contohnya adalah masalah perbudakan, yang dimuat oleh puluhan ayat, sekarang sudah dianggap tidak ada lagi.
 

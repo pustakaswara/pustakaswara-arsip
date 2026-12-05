@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:54:15.342Z'
+scraped_at: '2026-12-05T17:19:57.876Z'
 scraper_version: '1.0'
 content_hash: 'sha256:6d64e2ffb0c3c2d2'
 word_count: 1194
 entry_number: 13055
 year: 2004
+first_published_in: Harian Proaksi 30 Desember 2004
+republished_in:
+  - Buku Gus Dur Bertutur (2005)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.427Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Proaksi 30 Desember 2004.
+tts_source_note_added_at: '2026-12-05T17:36:08.515Z'
 ---
-Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Proaksi 30 Desember 2004.
 
 KETIKA Chiang Che Min menjadi Presiden RRT, ia dihadapkan kepada sebuah masalah besar. Sebagaimana halnya para pemimpin Tiongkok lainnya, ia terobsesi oleh kesatuan Tiongkok. Karena itu ketika para mahasiswa menuntut negara federal, tuntutan itu sangat mempengaruhi obsesinya dan menganggap sebagai pertanda akan terpecah-belahnya Tiongkok ke dalam beberapa negara. Oleh sebab itu, ia dan kawan-kawannya menolak gagasan tersebut. Ketika kemudian para mahasiswa berkeras mengajukan tuntutan tersebut, Chiang Che Min dan kawan-kawan memutuskan menghadapi para mahasiswa dengan tegas, termasuk menggunakan alat-alat militer untuk menumpas mereka. Terjadilah peristiwa itu terkenal di seluruh dunia dengan gambar seorang mahasiswa Tiongkok yang merentangkan kedua belah tangan, menghadang di depan sebuah tank militer. Foto peristiwa tersebut tersebar ke seluruh dunia, dan dinyatakanlah oleh seluruh media bahwa tidak ada demokrasi di Tiongkok. Padahal ia dan kawan-kawan sebagai pengikut Deng Xiaoping baru memulai reformasi di berbagai bidang.
 

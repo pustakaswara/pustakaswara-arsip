@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:53:09.243Z'
+scraped_at: '2026-12-05T17:18:53.965Z'
 scraper_version: '1.0'
 content_hash: 'sha256:9e2c00825eb90513'
 word_count: 941
 entry_number: 808
 year: 2006
+first_published_in: 'Harian Kompas, 30 Agustus 2006'
+republished_in:
+  - Buku Gus Dur Menjawab Kegelisahan Rakyat (2007)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2006 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.552Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kompas, 30 Agustus 2006.
+tts_source_note_added_at: '2026-12-05T17:36:08.632Z'
 ---
-Tulisan tahun 2006 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2006 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 30 Agustus 2006.
 
 Yang dimaksudkan dengan birokratisasi adalah keadaan yang berciri utama kepentingan para birokrat menjadi ukuran. Sama saja halnya dengan militerisme jika kepentingan pihak militer merupakan ukuran utama bagi perkembangan sebuah negeri. Jadi bukannya apabila kaum birokrat turut serta dalam kepemimpinan, seperti halnya jika para pemimpin militer ada dalam pemerintahan. Kata kunci dalam kedua hal ini adalah di tangan siapa kekuasaan itu.
 

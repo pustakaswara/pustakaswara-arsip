@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:53:54.233Z'
+scraped_at: '2026-12-05T17:19:37.712Z'
 scraper_version: '1.0'
 content_hash: 'sha256:34df73f7ff500da9'
 word_count: 929
 entry_number: 18508
 year: 2005
+first_published_in: 'Koran Harian Proaksi, 20 Juli 2005'
+republished_in:
+  - Buku Kala Fatwa Jadi Penjara (2006)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2005 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.469Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Koran Harian Proaksi, 20 Juli 2005.
+tts_source_note_added_at: '2026-12-05T17:36:08.554Z'
 ---
-Tulisan tahun 2005 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2005 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Koran Harian Proaksi, 20 Juli 2005.
 
 Minggu ini diramaikan dengan tindakan sepihak oleh Front Pembela Islam (FPI), atas kompleks milik sebuah organisasi Islam Ahmadiyah di Bogor. Mau tidak mau, kita lalu menjadi tercengang karena “serangan” itu akibat dari fatwa yang dikeluarkan Majelis Ulama Indonesia (MUI), bahwa gerakan Ahmadiyah dalam segala bentuknya dilarang oleh Islam. Pendapat ini jelas-jelas bertentangan dengan Undang-undang Dasar. Sedang badan yang berwenang dalam hal ini, yaitu Pakem (Pengawas Aliran Kepercayaan Masyarakat) di lingkungan Kejaksaan Agung mengatakan gerakan Ahmadiyah Qadiyan saja yang dilarang oleh ajaran Islam, sedangkan aliran lainnya tidak demikian. Karena itu, patutlah kita saat ini mengajukan pertanyaan: manakah yang akan dipakai keputusan berdasarkan Undang-Undang Dasar, ataukah pendapat sebuah lembaga betapa terhormatnya sekalipun, seperti MUI.
 

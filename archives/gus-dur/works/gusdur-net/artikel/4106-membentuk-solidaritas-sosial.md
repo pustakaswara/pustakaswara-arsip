@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:04:17.142Z'
+scraped_at: '2026-12-05T17:29:36.969Z'
 scraper_version: '1.0'
 content_hash: 'sha256:82f723f884ebdb14'
 word_count: 555
 entry_number: 4106
 year: 1997
+first_published_in: 'Harian Media Indonesia, 1 April 1997'
+republished_in:
+  - Buku Islam Negara dan Demokrasi (1999)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1997 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.503Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Media Indonesia, 1 April 1997.
+tts_source_note_added_at: '2026-12-05T17:36:08.585Z'
 ---
-Tulisan tahun 1997 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1997 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Media Indonesia, 1 April 1997.
 
 Solidaritas sosial atau solidaritas antar-sesama manusia pada akhimya akan membentuk masyarakat-masyarakat dan pada gilirannya akan membentuk bangunan-bangunan sosial yang tangguh yang dapat mengayomi manusia. Solidaritas ini kadang kala datang dari pemberian apresiasi seni dan budaya secara benar. Demikian juga dengan ilmu pengetahuan dan teknologi, akan membentuk pula apresiasi seni dan budaya. Sekarang ini kita kesulitan untuk mengikuti “tembang lama” yang terlalu lamban, karena—antara lain—irama hidup kita sudah didera teknologi televisi. Teknologi ini merupakan percepatan dari apresiasi kita terhadap kehidupan. Melalui teknologi kita dikotak-kotakkan dalam waktu yang sudah pas. Akan tetapi teknologi televisi ini juga membentuk sesuatu yang lain, yakni melakukan percepatan pada bagaimana kita memahami kehidupan.
 

@@ -13,19 +13,26 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:03:39.916Z'
+scraped_at: '2026-12-05T17:29:01.267Z'
 scraper_version: '1.0'
 content_hash: 'sha256:d6a526c539d69502'
 word_count: 442
 entry_number: 4256
 year: 1998
+first_published_in: 'Harian Media Indonesia, 15 Desember 1998'
+republished_in:
+  - Buku Membangun Demokrasi (1999)
+  - >-
+    Buku Demokrasi Seolah-olah – Kumpulan Tulisan Gus Dur Tentang Politik &
+    Demokrasi (2023)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.528Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Media Indonesia, 15 Desember 1998.
+tts_source_note_added_at: '2026-12-05T17:36:08.588Z'
 ---
-Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Media Indonesia, 15 Desember 1998.
 
 Dalam sebuah kesempatan sarapan pagi di rumahnya, Presiden BJ. Habibie menyatakan panjang lebar bagaimana ia menegakkan demokrasi di Indonesia. Dari pertemuannya dengan beberapa orang tamu, seperti Graaf Otto Lambsdorf dari Jerman Barat hingga Jiang Zemin dari RRC dalam sidang APEC di Kuala Lumpur, ia menunjukkan betapa luhurnya demokrasi yang ingin ditegakkan oleh bangsa kita. Dikemukakan Habibie sederetan contoh, tentang bagaimana demokrasi ditegakkan di Indonesia di masa-masa lampau.
 

@@ -13,19 +13,25 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:59:42.240Z'
+scraped_at: '2026-12-05T17:25:12.742Z'
 scraper_version: '1.0'
 content_hash: 'sha256:b0dcec6ff60267ea'
 word_count: 785
 entry_number: 4785
 year: 2002
+first_published_in: New York Times
+republished_in:
+  - >-
+    Buku Kumpulan Kolom dan Artikel KH. Abdurrahman Wahid Selama Era Lengser
+    (2002)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.536Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  New York Times.
+tts_source_note_added_at: '2026-12-05T17:36:08.596Z'
 ---
-Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di New York Times.
 
 Dalam Islam, diketahui terdapat trilogi yang sangat terkenal, yaitu Hukum Islam (fiqh), teori Hukum Islam (ushûl al-fiqh), dan Kaidah-Kaidah Hukum Islam (qawa’id al-fiqh). Trilogi itu memberikan legitimasi bagi segala sesuatu yang diliput oleh syari’ah (jalan hidup), yang memberikan legitimasi bagi lain-lainnya. Umpamanya saja, tasawwuf (mistik Islam) memerlukan legitimasinya — terkenal dengan sebutan tarekat yang disahkan (at-turq al-mu’tabarah) yang, di dalam lingkungan Nahdhatul Ulama (NU), gerakan Islam terbesar di dunia dengan pengikut mendekati 90 juta jiwa, berjumlah 45 buah. Jumlah tarekat (tunggal berbunyi tariqah, plural disebut at-turq) itu sangatlah besar karena beranak pinak dari dua tarekat besar; Naqsyabandiyah dan Qadiriyah.
 

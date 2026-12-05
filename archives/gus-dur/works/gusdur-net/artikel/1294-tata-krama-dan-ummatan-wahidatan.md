@@ -13,19 +13,24 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:02:18.128Z'
+scraped_at: '2026-12-05T17:27:43.991Z'
 scraper_version: '1.0'
 content_hash: 'sha256:d16905b8186ff501'
 word_count: 862
 entry_number: 1294
 year: 2002
+first_published_in: 'Majalah Tempo, 22 Desember 2002'
+republished_in:
+  - Buku Islamku Islam Anda Islam Kita (2006)
+  - Buku NU dan Keindonesiaan (2010)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.416Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Majalah Tempo, 22 Desember 2002.
+tts_source_note_added_at: '2026-12-05T17:36:08.511Z'
 ---
-Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo, 22 Desember 2002.
 
 Dalam terbitan perdana sebuah jurnal ilmiah bulanan Nahdlatul Ulama, yang diterbitkan pada 1928 dan bertahan sampai tahun 60-an, KH. M. Hasyim Asy’ari menuliskan fatwa beliau: bahwa kentongan (alat dari kayu yang dipukul hingga berbunyi nyaring) tidak diperkenankan untuk memanggil shalat dalam hukum Islam. Dasar dari pendapatnya itu adalah kelangkaan hadis Nabi; biasanya disebut sebagai tidak adanya teks tertulis (dalil naqli) dalam hal ini.
 

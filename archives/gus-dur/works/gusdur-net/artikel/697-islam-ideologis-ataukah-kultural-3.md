@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:00:47.096Z'
+scraped_at: '2026-12-05T17:26:17.395Z'
 scraper_version: '1.0'
 content_hash: 'sha256:98bb8a73b453b08c'
 word_count: 919
 entry_number: 697
 year: 2002
+first_published_in: 'Harian Kedaulatan Rakyat, 7 Maret 2002'
+republished_in:
+  - Buku Islamku Islam Anda Islam Kita (2006)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.547Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kedaulatan Rakyat, 7 Maret 2002.
+tts_source_note_added_at: '2026-12-05T17:36:08.604Z'
 ---
-Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat, 7 Maret 2002.
 
 Beberapa partai politik masih mencantumkan Islam sebagai asas/dasar organisasinya, begitu juga beberapa perkumpulan lain yang non­politis. Ketika hal itu ditanyakan pada penulis, maka jawabannya adalah biar saja, karena itu adalah ke hendak mereka. Si penanya mengemukakan: aneh sekali, Anda dari dahulu selalu menentang negara Islam, mengapakah partai politik yang berasaskan Islam tidak Anda tolak? Bukankah ini berarti Anda menerima pandangan mereka?
 

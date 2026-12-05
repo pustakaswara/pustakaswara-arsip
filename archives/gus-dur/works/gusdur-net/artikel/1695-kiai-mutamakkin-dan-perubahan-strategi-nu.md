@@ -13,19 +13,24 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:55:06.510Z'
+scraped_at: '2026-12-05T17:20:47.522Z'
 scraper_version: '1.0'
 content_hash: 'sha256:fa6ba6d9faf123a4'
 word_count: 950
 entry_number: 1695
 year: 2004
+first_published_in: website GusDur.Net 2000
+republished_in:
+  - website seputar nu dan gus dur upload tgl 5 Juli 2010
+  - Buku Gus Dur & NU (2023)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.465Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  website GusDur.Net 2000.
+tts_source_note_added_at: '2026-12-05T17:36:08.550Z'
 ---
-Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di website GusDur.Net 2000.
 
 Tahun lalu, penulis diminta menyampaikan makalah dalam sebuah seminar yang diselenggarakan oleh Universitas Islam Negeri (UIN) Syarif Hidayatullah di Ciputat Jakarta. Seminar itu diselenggarakan untuk memperkenalkan buku karangan Zainul Milal Bizawie tentang Kiai Ahmad Mutamakkin. Dalam kesempatan itu, penulis hanya berbicara tentang hal-hal yang mendasar, tanpa mempersiapkan sebuah makalah tertulis. Karena harus berbicara mengenai Kiai Ahmad Mutamakkin dari Kajen, Pati (Jawa Tengah), maka yang dipentingkannya adalah perbedaan dasar beliau dengan para ulama lain dari massa itu. Sebagaimana diketahui, kiai yang hidup dan berkiprah dalam paruh kedua abad ke-18 Masehi, mengalami dua buah macam penguasa. Mereka adalah Amangkurat IV dari Kartasura dan Pakubuwono II di Surakarta Hadiningrat.
 

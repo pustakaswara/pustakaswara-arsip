@@ -151,6 +151,8 @@ export function buildWorkFile(input: BuildWorkFileInput): { frontmatter: WorkFro
     entry_number: entryNum,
     section_original: entry.sectionOriginal,
     year: entry.year,
+    first_published_in: entry.firstPublishedIn,
+    republished_in: entry.republishedIn,
   };
 
   const md = matter.stringify(body, stripUndefined(frontmatter) as unknown as Record<string, unknown>);

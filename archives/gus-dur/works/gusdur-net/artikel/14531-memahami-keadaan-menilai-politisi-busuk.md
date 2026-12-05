@@ -13,19 +13,21 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:55:28.005Z'
+scraped_at: '2026-12-05T17:21:07.654Z'
 scraper_version: '1.0'
 content_hash: 'sha256:eb8e4b968e8f9e26'
 word_count: 976
 entry_number: 14531
 year: 2004
+first_published_in: 'Koran Harian Duta Masyarakat, 05 Januari 2004'
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.452Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Koran Harian Duta Masyarakat, 05 Januari 2004.
+tts_source_note_added_at: '2026-12-05T17:36:08.536Z'
 ---
-Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Koran Harian Duta Masyarakat, 05 Januari 2004.
 
 Banyak orang dalam percakapan dengan penulis selalu menyatakan bahwa selaku mayoritas umat Islam harus berbuat. Mereka mengatakan non-muslim di negeri ini hanya berjumlah 12%. Selebihnya, yaitu 88% penduduk, dapat melakukan hal-hal yang mendasar bagi Islam semata. Mereka melupakan, bahwa kaum muslimin di negeri ini memiliki orientasi yang berbeda-beda. Orientasi ini menjadi berbeda baik karena daerah, struktur masyarakat, mata pencaharian utama maupun hal-hal lain dalam kehidupan mereka. Pada akhirnya, seluruh perbedaan itu memang tidak membuat celah berarti dalam kehidupan masyarakat muslim di negeri kita. Namun cara kehidupan masing-masing yang terjadi, kemudian “menempa” orientasi masing-masing, sehingga menjadi seseuatu yang menetap dan sulit membawa beberapa kelompok kepada cara hidup yang sama. Inilah yang meramu orientasi saling berbeda yang ada.
 

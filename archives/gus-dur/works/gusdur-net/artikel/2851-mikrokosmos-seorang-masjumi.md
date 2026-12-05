@@ -13,19 +13,24 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:08:36.006Z'
+scraped_at: '2026-12-05T17:33:39.247Z'
 scraper_version: '1.0'
 content_hash: 'sha256:447be179a18fab60'
 word_count: 906
 entry_number: 2851
 year: 1983
+first_published_in: 'Majalah Tempo No.22 Th.XIII, 30 Juli 1983'
+republished_in:
+  - Buku Tuhan Tidak Perlu Dibela (1999)
+  - Buku Melawan Melalui Lelucon (2000)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1983 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.486Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Majalah Tempo No.22 Th.XIII, 30 Juli 1983.
+tts_source_note_added_at: '2026-12-05T17:36:08.570Z'
 ---
-Tulisan tahun 1983 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1983 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.22 Th.XIII, 30 Juli 1983.
 
 PERAWAKANNYA sedang dengan raut muka halus, kulit putih bersih, dan rambut yang mulai menipis di bagian depan. Berpakaian safari suit yang sesuai dengan kendaraan yang dipakainya, sebuah Toyota Corolla DX, ia tampak sesuai dengan jabatannya selaku manajer sebuah usaha bisnis patungan dengan penanam modal “kecil” dari salah satu negara Asia (non-Jepang).
 

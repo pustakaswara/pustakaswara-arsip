@@ -13,19 +13,24 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:08:09.134Z'
+scraped_at: '2026-12-05T17:33:12.791Z'
 scraper_version: '1.0'
 content_hash: 'sha256:ba004a7390f11b8a'
 word_count: 695
 entry_number: 2926
 year: 1985
+first_published_in: 'Majalah Tempo No.32 Th.XV, 5 Oktober 1985'
+republished_in:
+  - Buku Kiai Nyentrik Membela Pemerintah (1997)
+  - Buku Melawan Melalui Lelucon (2000)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1985 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.490Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Majalah Tempo No.32 Th.XV, 5 Oktober 1985.
+tts_source_note_added_at: '2026-12-05T17:36:08.573Z'
 ---
-Tulisan tahun 1985 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1985 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.32 Th.XV, 5 Oktober 1985.
 
 KAUM Muslimin Betawi memang lebih dekat dengan budaya Arab dibanding dengan kawasan-kawasan lain. Bukan hanya habib dan sayidnya, semuanya keturunan Nabi Muhammad yang harus dimuliakan dan disegani, yang menjadi sebab. Juga bukan karena di Jakarta sudah ada. Kampung Pekojan yang penuh orang Arab. Ada yang lebih dalam dari itu.
 

@@ -13,19 +13,27 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:05:31.501Z'
+scraped_at: '2026-12-05T17:30:46.622Z'
 scraper_version: '1.0'
 content_hash: 'sha256:3eb4383307d5692f'
 word_count: 707
 entry_number: 8113
 year: 1992
+first_published_in: 'Harian Kompas, 14 Desember 1992'
+republished_in:
+  - Buku Islam Indonesia (1998)
+  - Buku Gus Dur Menjawab Perubahan Zaman (1999)
+  - >-
+    Buku Tuhan Akrab Dengan Mereka_Kumpulan tulisan Gus Dur tentang Toleransi &
+    Keberagaman (2024)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1992 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.552Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kompas, 14 Desember 1992.
+tts_source_note_added_at: '2026-12-05T17:36:08.633Z'
 ---
-Tulisan tahun 1992 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1992 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 14 Desember 1992.
 
 Hubungan antarumat beragama di Indonesia tampaknya kembali mengalami cobaan dan ujian berat dua tahun terakhir ini. Kalau diikuti dengan cermat tampak bahwa hal ini masih akan berlangsung cukup lama.
 

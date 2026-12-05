@@ -13,19 +13,26 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:59:40.734Z'
+scraped_at: '2026-12-05T17:25:11.238Z'
 scraper_version: '1.0'
 content_hash: 'sha256:e84d4769660ca16b'
 word_count: 948
 entry_number: 1313
 year: 2002
+first_published_in: 'Harian Memorandum, 21 Oktober 2002'
+republished_in:
+  - Buku Islamku Islam Anda Islam Kita (2006)
+  - >-
+    Buku Tuhan Akrab Dengan Mereka_Kumpulan tulisan Gus Dur tentang Toleransi &
+    Keberagaman (2024)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.430Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Memorandum, 21 Oktober 2002.
+tts_source_note_added_at: '2026-12-05T17:36:08.518Z'
 ---
-Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Memorandum, 21 Oktober 2002.
 
 Peledakan bom di Denpasar, semakin hari semakin banyak mendapat sorotan. Salah satu hal terpenting, adalah mengetahui siapa yang melakukan, dan mengapa mereka melakukannya. Dikatakan “mereka”, karena jelas sekali peristiwa seperti itu tidak akan mungkin dilakukan oleh seorang diri belaka, sehingga digunakan kata tersebut untuk menunjuk para pelakunya. Sayangnya, hingga hari ini belum dapat disebutkan siapa-siapa pelaku sebenarnya. Jangan-jangan, hasil pemeriksaan tidak akan diumumkan secara jujur, karena menyangkut pejabat yang berada dalam sistem kekuasaan. Bukankah banyak hal di Indonesia selama ini tidak pernah dibongkar sampai tuntas, melainkan ditutup-tutupi dari mata masyarakat?
 

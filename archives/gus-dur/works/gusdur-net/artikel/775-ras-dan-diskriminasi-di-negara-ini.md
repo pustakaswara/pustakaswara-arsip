@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:59:07.826Z'
+scraped_at: '2026-12-05T17:24:39.050Z'
 scraper_version: '1.0'
 content_hash: 'sha256:f649d22456f233fe'
 word_count: 1175
 entry_number: 775
 year: 2003
+first_published_in: 'Harian Memorandum, 15 Februari 2003'
+republished_in:
+  - Buku Islamku Islam Anda Islam Kita (2006)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.550Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Memorandum, 15 Februari 2003.
+tts_source_note_added_at: '2026-12-05T17:36:08.630Z'
 ---
-Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Memorandum, 15 Februari 2003.
 
 Dalam perjalanan ke gedung TVRI saat subuh awal Feb­ruari 2003, penulis mendengar siaran sebuah radio swasta Jakarta yang menyiarkan dialog tentang masalah ras dan diskriminasi. Karena format siarannya dialog interaktif, maka dapat dimengerti jika para pendengar melalui telepon me­ngemukakan pendapat dan pernyataan berbeda­-beda mengenai kedua hal itu. Ada yang menunjuk kepada keterangan etnografis, yang menyatakan orang­-orang di Asia Tenggara, Jepang, Korea, Tiongkok, Amerika Utara, Amerika Tengah, Amerika Selatan mempunyai penduduk asli dari ras Mongol (Mongoloid). Karena itu narasumber pada dialog itu, menolak perbedaan antara kaum asli dan kaum turunan di Indonesia. Menurutnya kita semua ber­asal dari satu turunan dan tidak ada bedanya satu dari yang lain. Maka pembagian kelompok asli dan keturunan di negeri kita ti­dak dapat diterima dari sudut pemikirannya.
 

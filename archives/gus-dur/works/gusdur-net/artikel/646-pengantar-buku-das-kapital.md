@@ -13,19 +13,21 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:52:45.773Z'
+scraped_at: '2026-12-05T17:18:32.510Z'
 scraper_version: '1.0'
 content_hash: 'sha256:3a58d3a456c097fc'
 word_count: 612
 entry_number: 646
 year: 2007
+first_published_in: 'Harian Sindo, 27 Agustus 2007'
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2007 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.546Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Sindo, 27 Agustus 2007.
+tts_source_note_added_at: '2026-12-05T17:36:08.603Z'
 ---
-Tulisan tahun 2007 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2007 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Sindo, 27 Agustus 2007.
 
 Buku Das Kapital ini adalah karya ilmiah yang besar dari Karl Heinrich Marx. Dalam khazanah pemikiran kaum komunis, buku ini sejajar dengan karya Friedrich Engels yang juga ditulis bersama Marx, Manifesto Komunis.
 

@@ -13,19 +13,24 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:10:19.428Z'
+scraped_at: '2026-12-05T17:35:19.494Z'
 scraper_version: '1.0'
 content_hash: 'sha256:966cf96b361b6f81'
 word_count: 848
 entry_number: 2340
 year: 1980
+first_published_in: 'Majalah Tempo No.6 Th.X, 5 April 1980'
+republished_in:
+  - Buku Kiai Nyentrik Membela Pemerintah (1997)
+  - Buku Melawan Melalui Lelucon (2000)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1980 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.469Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Majalah Tempo No.6 Th.X, 5 April 1980.
+tts_source_note_added_at: '2026-12-05T17:36:08.554Z'
 ---
-Tulisan tahun 1980 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1980 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.6 Th.X, 5 April 1980.
 
 ORANGNYA peramah, tetapi lucu. Raut wajahnya sepenuhnya membayangkan kekiaian yang sudah mengalami akulturasi dengan “dunia luar”. Pandangan matanya penuh selidik, tetapi kewaspadaan itu dilembutkan oleh senyum yang khas.
 

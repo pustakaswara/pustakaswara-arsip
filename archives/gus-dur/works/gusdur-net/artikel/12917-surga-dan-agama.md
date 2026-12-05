@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:54:03.658Z'
+scraped_at: '2026-12-05T17:19:47.005Z'
 scraper_version: '1.0'
 content_hash: 'sha256:dde9e5c4b70d42cc'
 word_count: 805
 entry_number: 12917
 year: 2005
+first_published_in: 'Harian Kompas, 02 Desember 2005'
+republished_in:
+  - Buku Gus dur Menjawab Kegelisahan Rakyat (2010)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2005 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.416Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kompas, 02 Desember 2005.
+tts_source_note_added_at: '2026-12-05T17:36:08.511Z'
 ---
-Tulisan tahun 2005 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2005 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 02 Desember 2005.
 
 Beberapa hari setelah tertembaknya Dr. Azahari di Batu, Jawa Timur, Habib Rizieq menyatakan (dalam hal ini membenarkan ungkapan) bahwa pelaku terorisme di Indonesia itu akan masuk surga. Ia menyampaikan rasa simpati dan menilainya sebagai orang yang mati syahid. Pernyataan ini seolah memperkuat pendapat seorang teroris yang direkam dalam kepingan CD, mati dalam pemboman di Bali akan masuk surga. Ini tentu karena si teroris yakin akan hal itu. Dengan demikian jelas bahwa motif tindakannya dianggap melaksanakan ajaran agama Islam. Ungkapan ini sudah tentu dalam membenarkan dan menyetujui tindak kekerasan atas nama Islam. Benarkah demikian?
 

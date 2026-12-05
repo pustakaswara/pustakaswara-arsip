@@ -14,19 +14,24 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:56:21.314Z'
+scraped_at: '2026-12-05T17:21:57.806Z'
 scraper_version: '1.0'
 content_hash: 'sha256:d88b92313d58df60'
 word_count: 2798
 entry_number: 12974
 year: 2004
+first_published_in: >-
+  Buku Memerdekaan Indonesia Kembali – Perjalanan Bangsa dari Soekarno ke
+  Megawati (2004)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.416Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Buku Memerdekaan Indonesia Kembali – Perjalanan Bangsa dari Soekarno ke
+  Megawati (2004).
+tts_source_note_added_at: '2026-12-05T17:36:08.511Z'
 ---
-Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Buku Memerdekaan Indonesia Kembali – Perjalanan Bangsa dari Soekarno ke Megawati (2004).
 
 Alhamdulillah, kita bisa kembali menyongsong Ulang Tahun Kemerdekaan Republik Indonesia yang akan kita peringati besok tanggal 17 Agustus 2004. Konfensi ketatanegaraan yang kita pelihara selama ini, dengan Presiden menyampaikan pidato di hadapan sidang pleno DPR-RI yang terhormat pada setiap tanggal 16 Agustus, adalah sesuatu yang baik. Kesempatan ini bisa kita gunakan bersama untuk melakukan refleksi atas perjalanan kita sebagai bangsa. Besok, usia kemerdekaan kita akan mencapai (59 tahun), tetapi usia kebangsaan Indonesia jauh lebih tua dari itu.
 

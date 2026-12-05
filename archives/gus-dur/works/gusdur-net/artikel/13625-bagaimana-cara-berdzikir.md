@@ -13,19 +13,21 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:59:31.694Z'
+scraped_at: '2026-12-05T17:25:02.256Z'
 scraper_version: '1.0'
 content_hash: 'sha256:10f47b5b37a40e69'
 word_count: 764
 entry_number: 13625
 year: 2002
+first_published_in: 'Koran Duta Masyarakat, 16 September 2002'
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.441Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Koran Duta Masyarakat, 16 September 2002.
+tts_source_note_added_at: '2026-12-05T17:36:08.526Z'
 ---
-Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Koran Duta Masyarakat, 16 September 2002.
 
 Berdzikir kepada Allah SWT, yang diambil dari kata bahasa Arab dzikir, memang mempunyai cara bermacam-macam. Cara yang dipakai tergantung dari makna yang kita ambil dari kata tersebut. Dan dzikir dalam pengertian yang dilakukan secara berulang kali, bahkan ribuan kali, dengan menyebut nama Allah baik setelah sembahyang/ sholat maupun diluar ibadah tersebut. Dzikir yang demikian ini, disebut juga dzikir “lafdz” (dzikir dengan kata-kata), yaitu dengan menyebut nama Allah SWT secara berulang-ulang. Dzikir inilah yang paling banyak dilakukan orang, sehingga seolah-olah yang tidak melakukannya dianggap tidak berdzikir.
 

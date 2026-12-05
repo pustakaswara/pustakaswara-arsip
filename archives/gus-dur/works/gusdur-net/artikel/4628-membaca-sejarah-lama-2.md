@@ -13,19 +13,26 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:02:37.448Z'
+scraped_at: '2026-12-05T17:28:02.397Z'
 scraper_version: '1.0'
 content_hash: 'sha256:3a0b59ba75720331'
 word_count: 501
 entry_number: 4628
 year: 2001
+first_published_in: >-
+  Buku Kumpulan Kolom dan Artikel KH. Abdurrahman Wahid Selama Era Lengser
+  (2002)
+republished_in:
+  - Buku Membaca Sejarah Nusantara (2010)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.531Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Buku Kumpulan Kolom dan Artikel KH. Abdurrahman Wahid Selama Era Lengser
+  (2002).
+tts_source_note_added_at: '2026-12-05T17:36:08.592Z'
 ---
-Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Buku Kumpulan Kolom dan Artikel KH. Abdurrahman Wahid Selama Era Lengser (2002).
 
 Kita hampir selalu melihat perkembangan LSM/NGO (Lembaga Swadaya Masyarakat/Non Govermental Organisation) sebagai fenomena yang baru. Padahal kalau kita simak dengan teliti, sejarah masa lampau kita akan memperlihatkan asal usul LSM pada sejarah masa lampau kita sendiri. Dalam hal ini, kita dapat memulainya dengan kisah pertarungan antara Sultan Hadiwidjaya (Raden Mas Karebet atau Jaka Tingkir) di Pajang melawan menantunya, Sutawidjaya.
 

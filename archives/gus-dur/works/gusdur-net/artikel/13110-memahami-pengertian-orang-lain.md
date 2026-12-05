@@ -13,19 +13,26 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:53:52.681Z'
+scraped_at: '2026-12-05T17:19:36.076Z'
 scraper_version: '1.0'
 content_hash: 'sha256:53fc93c5b53fe20c'
 word_count: 1205
 entry_number: 13110
 year: 2005
+first_published_in: 'Harian Proaksi, 05 Februari 2005'
+republished_in:
+  - Buku Gus Dur Bertutur (2005)
+  - >-
+    Buku Tuhan Akrab Dengan Mereka_Kumpulan tulisan Gus Dur tentang Toleransi &
+    Keberagaman (2024)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2005 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.429Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Proaksi, 05 Februari 2005.
+tts_source_note_added_at: '2026-12-05T17:36:08.517Z'
 ---
-Tulisan tahun 2005 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2005 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Proaksi, 05 Februari 2005.
 
 DALAM satu kesempatan penulis menyampaikan makalah dalam sebuah seminar internasional yang diselenggarakan di Universitas Negeri Syarif Hidayatulah, Ciputat. Tema seminar itu adalah pendidikan perdamaian dan harmoni antarumat manusia. Penulis sengaja memilih topik asal-usul terorisme dalam Islam. Penulis memilih topik itu, karena sebelum merumuskan sesuatu yang diperlukan untuk menyiapkan pendidikan perdamaian, kita harus berusaha untuk mendudukkan permasalannya secara tepat.
 

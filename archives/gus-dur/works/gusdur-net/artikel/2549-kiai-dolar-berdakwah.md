@@ -13,19 +13,24 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:09:45.672Z'
+scraped_at: '2026-12-05T17:34:46.785Z'
 scraper_version: '1.0'
 content_hash: 'sha256:975fded835643303'
 word_count: 669
 entry_number: 2549
 year: 1981
+first_published_in: 'Majalah Tempo No.17 Th.XI, 27 Juni 1981'
+republished_in:
+  - Buku Kiai Nyentrik Membela Pemerintah (1997)
+  - Buku Melawan Melalui Lelucon (2000)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.474Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Majalah Tempo No.17 Th.XI, 27 Juni 1981.
+tts_source_note_added_at: '2026-12-05T17:36:08.558Z'
 ---
-Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.17 Th.XI, 27 Juni 1981.
 
 GERAK-GERIKNYA memang mirip wanita. Serba luwes, termasuk caranya berbicara dan tertawa yang tampak seakan-akan manja. Belum lagi kegemarannya memukulkan tangan pada lengan orang lain yang diajaknya berbicara untuk menekankan suatu ungkapan yang juga sangat luwes, “Ah, masa begitu, Mas!”
 

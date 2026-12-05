@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:02:07.113Z'
+scraped_at: '2026-12-05T17:27:33.507Z'
 scraper_version: '1.0'
 content_hash: 'sha256:140ea2cf76ba7200'
 word_count: 942
 entry_number: 1298
 year: 2002
+first_published_in: 'Harian Suara Pembaruan, 16 Desember 2002'
+republished_in:
+  - Buku Islamku Islam Anda Islam Kita (2006)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.416Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Suara Pembaruan, 16 Desember 2002.
+tts_source_note_added_at: '2026-12-05T17:36:08.511Z'
 ---
-Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Suara Pembaruan, 16 Desember 2002.
 
 Prof. Dr. Azyumardi Azra, Rektor UIN Syarif Hidayatullah di Ciputat menjelaskan dalam dialog dengan para mahasiswa di layar TVRI tanggal 26 Nopember 2002, tentang penyebaran Islam di Nusantara. Ia mengemukakan bahwa Islam disebarkan sejak berabad-abad yang lalu, di seluruh Nusantara dengan berbagai karya para ulama kita dalam pengajian-pengajian. Di antara nama-nama yang disebutkan, terdapat nama Syekh Arsyad Banjari dari Martapura, ia dikirim oleh salah seorang sultan yang berkuasa di kawasan tersebut untuk belajar belasan tahun lamanya di Mekkah. Namun, ia kembali ke Tanah Air dalam abad ke-18 M, dan dikuburkan di Kelampayan, Martapura. Walaupun TVRI hanya menampilkan gambar istana sultan di Martapura, namun sebenarnya saat ini ada pesantren di Kelampayan yang memiliki santri (pelajar) berjumlah belasan ribu orang.
 

@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:55:08.106Z'
+scraped_at: '2026-12-05T17:20:48.997Z'
 scraper_version: '1.0'
 content_hash: 'sha256:90e1b7f843427dc6'
 word_count: 922
 entry_number: 7533
 year: 2004
+first_published_in: 'Harian Proaksi, November 2004'
+republished_in:
+  - Buku Gus Dur Bertutur (2005)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.550Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Proaksi, November 2004.
+tts_source_note_added_at: '2026-12-05T17:36:08.629Z'
 ---
-Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Proaksi, November 2004.
 
 DALAM opininya dengan judul ‘Ekonomi Rakyat Dalam Bahaya’ yang dimuat Kompas (29/10/2004), Prof Dr Mubyarto, Guru Besar Ekonomi dari Universitas Gajah Mada Yogyakarta, mengemukakan sebuah ungkapan yang selalu diulang-ulang oleh para ahli ekonomi. Menurut Mubyarto, pemerintahan Orde Baru membuat dua buah kesalahan utama dalam pengembangan ekonomi kita selama puluhan tahun. Intinya pertama, pengembangan ekonomi didasarkan pada kepentingan usaha-usaha besar. Kedua, yang dikejar terutama adalah angka pertumbuhan ekonomi yang tinggi. Mubyarto mengaitkan kedua hal itu, padahal dalam kenyataan belum tentu demikian. Angka pertumbuhan ekonomi, sebenarnya menunjukkan penggunaan segala sumber ekonomi untuk kepentingan pengelolaan modal, tenaga kerja dan teknologi, dengan pengelolaan oleh pemimpin manajerial yang tidak mau tahu dengan ‘korban rakyat kecil.’ Tapi di negeri-negeri yang menekankan angka pertumbuhan ekonomi, dapat saja terjadi adanya orientasi ‘pembangunan kembar’.
 

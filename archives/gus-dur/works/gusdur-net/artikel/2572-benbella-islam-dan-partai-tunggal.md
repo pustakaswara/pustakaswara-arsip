@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:09:31.824Z'
+scraped_at: '2026-12-05T17:34:33.297Z'
 scraper_version: '1.0'
 content_hash: 'sha256:885629f53621ae2e'
 word_count: 697
 entry_number: 2572
 year: 1981
+first_published_in: 'Majalah Tempo No.28 Th.XI, 12 September 1981'
+republished_in:
+  - Buku Melawan Melalui Lelucon (2000)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.475Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Majalah Tempo No.28 Th.XI, 12 September 1981.
+tts_source_note_added_at: '2026-12-05T17:36:08.558Z'
 ---
-Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.28 Th.XI, 12 September 1981.
 
 SETELAH 20 tahun berada dalam tahanan, bekas Presiden Aljazair Ahmad Benbella mendapat status sebagai orang bebas. Dua puluh tahun bukanlah waktu yang pendek bagi seseorang, apalagi bagi seorang tokoh yang menjadi aktivis gerakan kemerdekaan semenjak usia muda.
 

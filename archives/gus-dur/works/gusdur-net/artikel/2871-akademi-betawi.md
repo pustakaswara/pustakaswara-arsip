@@ -13,19 +13,25 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:07:46.750Z'
+scraped_at: '2026-12-05T17:32:51.606Z'
 scraper_version: '1.0'
 content_hash: 'sha256:c60b9fdfa9609d07'
 word_count: 580
 entry_number: 2871
 year: 1983
+first_published_in: 'Majalah Tempo No.39 Th.XIII, 26 November 1983'
+republished_in:
+  - Buku Tuhan Tidak Perlu Dibela (1999)
+  - Buku Melawan Melalui Lelucon (2000)
+  - 'Buku Pergulatan Negara, Agama dan Kebudayaan (2001)'
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1983 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.488Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Majalah Tempo No.39 Th.XIII, 26 November 1983.
+tts_source_note_added_at: '2026-12-05T17:36:08.571Z'
 ---
-Tulisan tahun 1983 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1983 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.39 Th.XIII, 26 November 1983.
 
 R. Soeprapto mulai dikenal sebagai gubernur yang memiliki visi unik diantara deretan gubernur dan walikota daerah ibukota kita ini. Visinya sangat sederhana: berpegang pada fungsi pemerintahan sebagai pemerintah daerah. Tidak seperti Ali Sadikin yang sering tidak ambil pusing dengan reaksi atau status pemerintah pusat.
 

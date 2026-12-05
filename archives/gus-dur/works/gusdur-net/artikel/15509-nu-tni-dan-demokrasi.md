@@ -13,19 +13,24 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:58:46.473Z'
+scraped_at: '2026-12-05T17:24:18.624Z'
 scraper_version: '1.0'
 content_hash: 'sha256:32af1e7f0d687b8f'
 word_count: 799
 entry_number: 15509
 year: 2003
+first_published_in: 'Harian Duta Masyarakat, 4 November 2003'
+republished_in:
+  - website seputar nu dan gus dur upload tgl 26 Maret 2010
+  - Buku Gus Dur & NU (2023)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.458Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Duta Masyarakat, 4 November 2003.
+tts_source_note_added_at: '2026-12-05T17:36:08.541Z'
 ---
-Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Duta Masyarakat, 4 November 2003.
 
 Dalam sebuah tulisan, penulis pernah menyatakan bahwa NU (Nahdlatul Ulama) memiliki dasar-dasar demokrasi dalam sejarahnya. Pertama, karena NU mendasarkan diri pada hukum Islam (fiqh), otomatis ia memperlakukan semua orang secara sama di hadapan hukum itu sendiri. Kedua, sejak 1952 dalam Muktamar Palembang para jajaran PBNU dipilih secara tebuka oleh para anggotanya. Bahkan, dalam Muktamar 1968 di Bandung, NU memilih KH. M. Bisri Syansuri sebagai Ra’is Aam PBNU, yang beliau tolak karena penghormatan sangat besar kepada kakak ipar beliau KH. A Wahab Hasbullah. Beliau berkeras bahwa selama sang kakak ipar masih hidup, biarlah jabatan orang pertama di lingkungan NU itu dipegang sang kakak ipar dan beliau menjadi wakil Ra’is A‘am.
 

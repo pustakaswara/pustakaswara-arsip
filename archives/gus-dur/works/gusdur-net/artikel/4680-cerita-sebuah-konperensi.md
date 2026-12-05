@@ -13,19 +13,25 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:02:24.737Z'
+scraped_at: '2026-12-05T17:27:50.189Z'
 scraper_version: '1.0'
 content_hash: 'sha256:d08bcad620508734'
 word_count: 757
 entry_number: 4680
 year: 2001
+first_published_in: (Media belum terlacak)
+republished_in:
+  - >-
+    Buku Kumpulan Kolom dan Artikel KH. Abdurrahman Wahid Selama Era Lengser
+    (2002)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.533Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  (Media belum terlacak).
+tts_source_note_added_at: '2026-12-05T17:36:08.593Z'
 ---
-Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di (Media belum terlacak).
 
 Pekan lalu, di Marriott Hotel, Jakarta, telah diselenggarakan sebuah konperensi yang unik untuk pertama kalinya dalam sejarah kaum muslimin, sebuah sidang diselenggarakan untuk mempertemukan berbagai masyarakat Islam dan kaum intelektual muslim dari berbagai negara dalam sebuah sidang. Selama ini, campur tangan pemerintah selalu terjadi, namun kali ini sebuah majelis benar-benar dari kalangan non-pemerintah telah berlangsung. Lebih dari seratus pemuka agama datang, dari berbagai organisasi yang memiliki kredibilitas tinggi dan benar-benar mewakili masyarakat masing-masing, baik yang resmi maupun yang tidak resmi.
 

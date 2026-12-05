@@ -13,19 +13,26 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:01:39.761Z'
+scraped_at: '2026-12-05T17:27:07.453Z'
 scraper_version: '1.0'
 content_hash: 'sha256:46d3288c5baace21'
 word_count: 897
 entry_number: 4852
 year: 2002
+first_published_in: (Media belum terlacak)
+republished_in:
+  - >-
+    Buku Kumpulan Kolom dan Artikel KH. Abdurrahman Wahid Selama Era Lengser
+    (2002)
+  - Buku Membaca Sejarah Nusantara (2010)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.540Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  (Media belum terlacak).
+tts_source_note_added_at: '2026-12-05T17:36:08.597Z'
 ---
-Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di (Media belum terlacak).
 
 Selama ini, kita menganggap wanita/perempuan berperan sebagai pelengkap saja. Padahal, secara sosiologis, antropologis, dan kesejarahan kita sangat menghargai wanita jauh lebih tinggi daripada di kawasan-kawasan Asia Selatan, Asia Barat, dan Timur Tengah. Ini mungkin disebabkan adanya ketentuan hukum Islam (fiqh) formal, bahwa perempuan hanya berhak atas separuh bagian dari pewaris lelaki. Dengan demikian, dilupakan bahwa ketentuan formal tersebut tidak sepenuhnya berjalan karena telah ada kenyataan lapangan dari masa pra-Islam. Kalau hal ini dilupakan, kita hanya melihat masyarakat muslim dari keterangan tertulis kitab-kitab suci dan penalaran formal lebih jauh dari ketentuan-ketentuan tersebut, tanpa meninjau kemungkinan bahwa terdapat kesenjangan sangat besar antara teori dan praktik.
 

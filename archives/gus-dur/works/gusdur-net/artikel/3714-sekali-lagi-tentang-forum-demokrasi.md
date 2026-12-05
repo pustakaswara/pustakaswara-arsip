@@ -13,19 +13,26 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:06:21.115Z'
+scraped_at: '2026-12-05T17:31:34.121Z'
 scraper_version: '1.0'
 content_hash: 'sha256:c01b2944ae1d2478'
 word_count: 2051
 entry_number: 3714
 year: 1991
+first_published_in: 'Majalah Editor, 25 Mei 1991'
+republished_in:
+  - Buku Mengurai Hubungan Agama dan Negara (1999)
+  - >-
+    Buku Tuhan Akrab Dengan Mereka_Kumpulan tulisan Gus Dur tentang Toleransi &
+    Keberagaman (2024)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1991 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.498Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Majalah Editor, 25 Mei 1991.
+tts_source_note_added_at: '2026-12-05T17:36:08.580Z'
 ---
-Tulisan tahun 1991 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1991 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Editor, 25 Mei 1991.
 
 Forum Demokrasi bukanlah suatu organisasi dalam pengertian yang lazim. Dari semula, ia dimaksudkan sebagai perwujudan keprihatinan, dengan menyediakan “ajang” yang terbuka (forum) untuk mencari jalan keluar dari persoalan yang jadi sumber rasa prihatin tersebut. Karena itu, forum ini pada hakikatnya tak mengenal keanggotaan, apalagi keanggotaan tetap dan terikat. Namun, sebagai wahana terbuka, tentunya ia mengenal peserta ataupun pendukung. Dalam hal ini, Forum Demokrasi bersifat inklusif, bersikap merangkul dan mengajak, bukan eksklusif dan menampik. Para penanda tangan pertama pendirian forum ini juga tak lain adalah peserta dan pendukung dalam pengertian yang sama. Hanyalah merupakan kebetulan belaka bahwa ada yang serta mulainya dan yang datang kemudian. Selanjutnya, tak ada lagi yang perlu dibedakan.
 

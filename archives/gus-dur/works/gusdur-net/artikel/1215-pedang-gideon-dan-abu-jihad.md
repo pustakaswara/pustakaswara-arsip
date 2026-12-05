@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:07:00.075Z'
+scraped_at: '2026-12-05T17:32:06.474Z'
 scraper_version: '1.0'
 content_hash: 'sha256:ac0c4148a97a9d0a'
 word_count: 1109
 entry_number: 1215
 year: 1988
+first_published_in: 'Harian Kompas, 22 Juni 1988'
+republished_in:
+  - 'Buku Pergulatan Negara, Agama dan Kebudayaan (2001)'
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1988 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.409Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kompas, 22 Juni 1988.
+tts_source_note_added_at: '2026-12-05T17:36:08.504Z'
 ---
-Tulisan tahun 1988 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1988 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 22 Juni 1988.
 
 Penulis pernah menonton tayangan video berjudul sword of gideon, cerita tentang sebuah regu pemandu yang disiapkan dinas rahasia Israel, Mossad. Regu pemandu itu melakukan pengejaran dan pembasmian sejumlah orang Palestina, yang dinyatakan sebagai otak pembunuhan terhadap para atlet Israel di Olimpiade Munich. Semangatnya adalah pembalasan dendam terhadap kekejian para teroris Palestina itu, tetapi dengan cara yang sama kejinya. Tujuannya adalah menciptakan rasa takut sedemikian rupa sehingga para teroris lain tidak akan berani melakukan pembantaian terhadap orang-orang Yahudi di mana pun.
 

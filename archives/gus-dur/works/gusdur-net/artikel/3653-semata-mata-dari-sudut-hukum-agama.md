@@ -13,19 +13,26 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:06:22.796Z'
+scraped_at: '2026-12-05T17:31:35.624Z'
 scraper_version: '1.0'
 content_hash: 'sha256:d680f2119408414e'
 word_count: 777
 entry_number: 3653
 year: 1991
+first_published_in: 'Harian Kompas, 21 Januari 1991'
+republished_in:
+  - Buku Gus Dur Menjawab Perubahan Zaman (1999)
+  - >-
+    Buku Tuhan Akrab Dengan Mereka_Kumpulan tulisan Gus Dur tentang Toleransi &
+    Keberagaman (2024)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1991 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.497Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kompas, 21 Januari 1991.
+tts_source_note_added_at: '2026-12-05T17:36:08.580Z'
 ---
-Tulisan tahun 1991 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1991 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 21 Januari 1991.
 
 Konflik Teluk, yang sekarang pecah menjadi Perang Teluk, dilihat dari sudut mana pun adalah sebuah tragedi berskala besar, karena berkesudahan pada perusakan besar-besaran, kalau tidak berupa jiwa dalam jumlah sangat besar. Belum lagi trauma psikologis yang diakibatkannya. Dan juga dislokasi sumber-sumber ekonomi dunia yang ditimbulkannya, terutama atas kerugian yang secara komparatif lebih besar lagi bagi negara-negara berkembang daripada bagi negara-negara industri maju.
 

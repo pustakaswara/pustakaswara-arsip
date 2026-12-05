@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:57:01.064Z'
+scraped_at: '2026-12-05T17:22:36.011Z'
 scraper_version: '1.0'
 content_hash: 'sha256:4293113fb82c2b5c'
 word_count: 1275
 entry_number: 13049
 year: 2004
+first_published_in: Harian Proaksi 29 Desember 2004
+republished_in:
+  - Buku Gus Dur Bertutur (2005)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.425Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Proaksi 29 Desember 2004.
+tts_source_note_added_at: '2026-12-05T17:36:08.514Z'
 ---
-Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Proaksi 29 Desember 2004.
 
 PADA saat tulisan ini dikirimkan pada redaksi Harian Proaksi, korban di Meulaboh (Aceh Barat) belum diketahui, apalagi di desa-desa sebelah selatan dan utaranya. Demikian juga Pulau Simeulue dan Pulau Nias yang dikabarkan hanya sedikit yang meninggal, tetapi kira-kira jauh lebih banyak lagi yang hilang terbawa air lautan Samudera Indonesia. Di kota Banda Aceh sendiri, titik yang terletak paling dekat dengan pantai sejauh delapan kilometer dan terjauh 14 kilometer, menurut cerita seseorang, air mencapai ketinggian tujuh meter. Kebetulan pada minggu pagi itu ada perlombaan lari sejauh sepuluh kilometer, dan ribuan orang turut juga menyaksikan perlombaan itu. Juga sedang ada serah terima jabatan di lingkungan Brimob Polri yang dihadiri oleh 300 orang. Di kawasan itu juga ada sebuah satuan TNI, dengan sekitar 300 orang berada di asrama mereka. Semuanya itu turut “disapu bersih” oleh banjir tsunami dan hilang tidak karuan paran-nya, termasuk Komandan Resimen (Danrem) Panglima Daerah militer Aceh sendiri yang kehilangan anak-istri dan hingga tulisan ini dibuat belum ada kabar beritanya.
 

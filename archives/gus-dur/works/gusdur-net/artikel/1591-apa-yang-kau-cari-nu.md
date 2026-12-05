@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:56:34.680Z'
+scraped_at: '2026-12-05T17:22:10.809Z'
 scraper_version: '1.0'
 content_hash: 'sha256:592f300bd3d1a3ca'
 word_count: 897
 entry_number: 1591
 year: 2003
+first_published_in: 'Harian Duta Masyarakat, 7 Agustus 2003'
+republished_in:
+  - website seputar nu dan gus dur upload tgl 9 Januari 2010
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.460Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Duta Masyarakat, 7 Agustus 2003.
+tts_source_note_added_at: '2026-12-05T17:36:08.544Z'
 ---
-Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Duta Masyarakat, 7 Agustus 2003.
 
 Judul di atas penulis ambil dari sebuah karya Asrul Sani –judul aslinya Apa yang Kau Cari Adinda?– yang notabene adalah pendiri LESBUMI (Lembaga Seni Budaya Muslimin Indonesia) bersama Almarhum Usmar Ismail, yang merupakan salah satu organisasi dalam lingkungan NU (Nahdlatul Ulama) menjelang munculnya Orde Baru. Mengapakah judul tersebut digunakan penulis untuk menuliskan artikel ini? Mengapakah penulis sampai pada kesimpulan tersebut? Pertanyaan-pertanyaan di atas memang harus dikemukakan saat ini, karena perkembangan politik kita sampai pada hal-hal tadi. Karena demokrasi kita sampai hari ini baru menghasilkan tegaknya beberapa institusi/lembaga, namun tradisi berdemokrasi belum tumbuh. Padahal kedua hal itu -institusi dan tradisi-, sama-sama diperlukan dalam keseimbangan untuk mengatur berbagai aspek pemerintahan dan aspek kehidupan masyarakat.
 

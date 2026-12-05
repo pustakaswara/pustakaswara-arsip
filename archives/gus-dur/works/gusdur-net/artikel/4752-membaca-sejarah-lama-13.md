@@ -13,19 +13,26 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:01:20.746Z'
+scraped_at: '2026-12-05T17:26:49.227Z'
 scraper_version: '1.0'
 content_hash: 'sha256:dddcad50e5ae9dd2'
 word_count: 816
 entry_number: 4752
 year: 2002
+first_published_in: (Media belum terlacak)
+republished_in:
+  - >-
+    Buku Kumpulan Kolom dan Artikel KH. Abdurrahman Wahid Selama Era Lengser
+    (2002)
+  - Buku Membaca Sejarah Nusantara (2010)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.535Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  (Media belum terlacak).
+tts_source_note_added_at: '2026-12-05T17:36:08.595Z'
 ---
-Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di (Media belum terlacak).
 
 Berbagai karya tulis tentang sejarah masa lalu kita, patut untuk diperhatikan. Sebagai contoh, dapat diambil kasus kedudukan orang kaya di berbagai daerah di negeri kita pada masa silam. Di Aceh, pemerintahan selama masa yang panjang dipegang oleh orang-orang kaya. Dengan melemahnya kedudukan mereka, yang terjadi karena perubahan struktur ekonomi dan perimbangan kekuatan militer, akhirnya mengakibatkan lemahnya pemerintahan kesultanan di daerah tersebut, dan orang-orang Belanda tinggal menyudahi kekuasaan mereka. Itu pun harus dilakukan dengan susah payah, terkenal dengan nama Perang Marsose yang berlangsung selama 40 tahun. Di saat itu, para ulama (Tengku Dayah) dan para panglima (Teuku) memimpin perlawanan terhadap pihak Belanda.
 

@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:03:36.560Z'
+scraped_at: '2026-12-05T17:28:58.330Z'
 scraper_version: '1.0'
 content_hash: 'sha256:0f04a5ae632fcbf3'
 word_count: 945
 entry_number: 4210
 year: 1998
+first_published_in: 'Harian Kompas, 26 November 1998'
+republished_in:
+  - Buku Gus Dur Menjawab Perubahan Zaman (1999)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.506Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kompas, 26 November 1998.
+tts_source_note_added_at: '2026-12-05T17:36:08.587Z'
 ---
-Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 26 November 1998.
 
 Para pemimpin India memang bermacam ragamnya, ada yang seperti Mahatma Gandhi, yang tidak tahan tinggal di istana, memilih tinggal di rumah biasa dan mengenakan kain pembalut tubuh tenunan sendiri. Hasilnya hanya kain yang dibebatkan tubuh tanpa dijahit lebih dahulu. Itu pun ia masih dibunuh orang, karena dianggap masih memiliki karisma besar dan membahayakan paham-paham tertentu.
 

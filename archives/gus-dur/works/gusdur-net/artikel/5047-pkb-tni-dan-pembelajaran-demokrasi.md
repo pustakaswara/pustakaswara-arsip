@@ -13,19 +13,24 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:59:04.680Z'
+scraped_at: '2026-12-05T17:24:36.051Z'
 scraper_version: '1.0'
 content_hash: 'sha256:d113b5bae1efc43f'
 word_count: 943
 entry_number: 5047
 year: 2003
+first_published_in: 'Harian Kompas, 6 Oktober 2003'
+republished_in:
+  - Buku Menyingkap Kemelut PKB (2004)
+  - Buku Gus Dur Menjawab Kegelisahan Rakyat (2007)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.541Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kompas, 6 Oktober 2003.
+tts_source_note_added_at: '2026-12-05T17:36:08.598Z'
 ---
-Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 6 Oktober 2003.
 
 DAPAT dikatakan, 26 September 2003 malam adalah hari bersejarah bagi Partai Kebangkitan Bangsa. Malam itu, DPP PKB mengadakan rapat pleno yang dihadiri banyak orang. Mereka adalah Dewan Syura (Dewan Musyawarah) lengkap, Dewan Tanfidz (Dewan Pelaksana) lengkap, para ketua, lembaga-lembaga, dan departemen-departemen di lingkungan DPP PKB, tetapi hanya 36 orang yang mempunyai hak suara.
 

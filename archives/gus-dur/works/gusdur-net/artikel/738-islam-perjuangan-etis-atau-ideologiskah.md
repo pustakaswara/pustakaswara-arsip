@@ -13,19 +13,26 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:00:59.857Z'
+scraped_at: '2026-12-05T17:26:29.508Z'
 scraper_version: '1.0'
 content_hash: 'sha256:6637220650774d3d'
 word_count: 1272
 entry_number: 738
 year: 2002
+first_published_in: 'Harian Kedaulatan Rakyat, 30 April 2002'
+republished_in:
+  - >-
+    Buku Kumpulan Kolom dan Artikel KH. Abdurrahman Wahid Selama Era Lengser
+    (2002)
+  - Buku Islamku Islam Anda Islam Kita (2006)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.549Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kedaulatan Rakyat, 30 April 2002.
+tts_source_note_added_at: '2026-12-05T17:36:08.606Z'
 ---
-Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat, 30 April 2002.
 
 Pada suatu pagi selepas olahraga jalan-­jalan, penulis diminta oleh sejumlah orang untuk memberikan apa yang mereka namakan “petuah”. Saat itu, ada Kiai Aminullah Muchtar dari Bekasi, sejumlah aktivis NU dan PKB, dan sekelompok pengikut aliran kepercayaan dari Samosir. Dalam kesempatan itu, penulis mengemukakan pentingnya memahami arti yang benar tentang Islam. Karena ditafsirkan secara tidak benar, maka Islam tampil sebagai ajakan untuk menggunakan kekerasan/terorisme dan tidak memperhatikan suara­-suara moderat. Padahal, justru Islam­lah pembawa pesan-­pesan persaudaraan abadi antara umat manusia, bila ditafsirkan secara benar.
 

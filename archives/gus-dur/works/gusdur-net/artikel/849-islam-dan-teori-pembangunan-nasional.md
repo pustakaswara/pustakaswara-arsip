@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:57:37.196Z'
+scraped_at: '2026-12-05T17:23:11.270Z'
 scraper_version: '1.0'
 content_hash: 'sha256:491719806d3dd146'
 word_count: 845
 entry_number: 849
 year: 2003
+first_published_in: 'Harian Memorandum, 30 Juni 2003'
+republished_in:
+  - Buku Islamku Islam Anda Islam Kita (2006)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.553Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Memorandum, 30 Juni 2003.
+tts_source_note_added_at: '2026-12-05T17:36:08.635Z'
 ---
-Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Memorandum, 30 Juni 2003.
 
 Nabi Muhammad Saw bersabda: “Setiap kalian adalah penggembala, dan seorang penggembala akan ditanya tentang gembalaannya” (kullukum râ’in wa kullu râ’in mas’ûlun ‘an ra’îyyatihi). Hal ini merupakan landasan moral bagi setiap warga negara untuk mempertanyakan orientasi dan teori pembangunan nasional yang dipakai di negaranya. Sejauh ini, yang diajukan selalu hanya orientasi pembangunan yang elitis dan teori pembangunan nasional yang sekuler. Sangat sedikit perhatian diberikan pada orientasi dan teori pembangunan nasional yang diambil dari ajaran agama. Padahal, banyak sekali aspek-aspek spiritual yang dapat dijadikan landasan bagi teori pembangunan nasional yang lebih menyeluruh dan orientasi pembangunan yang memiliki sisi keagamaan sangat kuat.
 

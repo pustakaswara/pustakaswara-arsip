@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:58:32.716Z'
+scraped_at: '2026-12-05T17:24:04.948Z'
 scraper_version: '1.0'
 content_hash: 'sha256:cd351d46c6b8dd04'
 word_count: 836
 entry_number: 1586
 year: 2003
+first_published_in: 'Harian Duta Masyarakat, 21 Juli 2003'
+republished_in:
+  - Buku Gus Dur & NU (2023)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.459Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Duta Masyarakat, 21 Juli 2003.
+tts_source_note_added_at: '2026-12-05T17:36:08.543Z'
 ---
-Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Duta Masyarakat, 21 Juli 2003.
 
 Nahdlatul Ulama (NU) adalah organisasi sosial keagamaan yang sangat besar. Pihak-pihak yang berlainan memiliki perkiraan berbeda-beda mengenai jumlah warganya, ada yang mengatakan 35 juta orang, sementara Muhammadiyah memiliki warga 28 juta orang. Tetapi badan intelijen sebuah negara jiran mempunyai data berbeda dari perkiraan di atas. Menurut mereka jumlah warga NU ada 60 juta orang, sedangkan Muhammadiyah 15 juta orang. Sementara badan intelijen kita sendiri memperkirakan angka 90 juta warga NU dan 5 juta orang warga Muhammadiyah. Penulis tidak mengerti mana yang akurat di antara ketiganya, tetapi yang pasti NU memiliki warga berjumlah terbesar saat ini.
 

@@ -13,19 +13,21 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:55:15.876Z'
+scraped_at: '2026-12-05T17:20:56.511Z'
 scraper_version: '1.0'
 content_hash: 'sha256:d5bf99e93deb5f6b'
 word_count: 1085
 entry_number: 14603
 year: 2004
+first_published_in: Harian Kedaulatan Rakyat
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.454Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kedaulatan Rakyat.
+tts_source_note_added_at: '2026-12-05T17:36:08.537Z'
 ---
-Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat.
 
 Sore itu penulis dan istri mengunjungi Prof BJ. Habibie, walaupun sangat terlambat tiba di rumahnya di bilangan Kuningan, ternyata ia masih menunggu. Segera setelah penulis datang, ia dijemput Habibie dan dibawa masuk ke ruang tamu. Di ruang tamu telah ada anak penulis dan para asisten Habibie yaitu Ahmad Watik Pratiknya dan seorang lagi yang penulis lupa namanya. Habibie bercerita kepada kami, tentang pertemuan kami di Jeddah dan kami berdua tawaf mengelilingi Ka’bah bersama-sama. Ketika itu, penulis masih menjadi Presiden RI dan ia bercerita pula bahwa penulis mengatakan kepadanya, bahwa jika penulis telah purnawirawan ingin berkantor seruangan dengan Habibie, paling tidak ruangan kantor kami harus bersebelahan. Dan ia katakan, bahwa ini akan terjadi jika penulis membantunya membangun gedung Iftikhar sebuah organisasi Islam internasional, yang memusatkan kegiatan pada pengembangan teknologi dan ilmu pengetahuan modern.
 

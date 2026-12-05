@@ -13,19 +13,21 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:07:18.034Z'
+scraped_at: '2026-12-05T17:32:23.669Z'
 scraper_version: '1.0'
 content_hash: 'sha256:1521888febaa5fdb'
 word_count: 626
 entry_number: 7997
 year: 1987
+first_published_in: 'Majalah Jakarta Jakarta No.44, Januari 1987'
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1987 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.552Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Majalah Jakarta Jakarta No.44, Januari 1987.
+tts_source_note_added_at: '2026-12-05T17:36:08.632Z'
 ---
-Tulisan tahun 1987 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1987 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Jakarta Jakarta No.44, Januari 1987.
 
 Kalau kita tonton film-film komedi kita, terasa kesan adanya sikap umum tidak memperhatikan aturan pembuatan film yang baik. Kecuali beberapa komedi yang matang (Tiga Dara, Tamu Agung dan Kejarlah Daku Kau Kutangkap), film-film komedi kita umumnya dibuat untuk memenuhi apa yang dianggap sebagai kesenangan penonton. Sebagaimana semua penonton di dunia, para penonton kita juga senang dengan slapstick, seperti saling berlemparan kue dan barang-barang lain yang membuat muka menjadi cemot. Dengan kata lain, kekonyolan adalah kesukaan universal manusia yang normal. Normal dalam arti masih bisa merasakan humor.
 

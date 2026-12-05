@@ -13,19 +13,26 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:01:54.330Z'
+scraped_at: '2026-12-05T17:27:21.429Z'
 scraper_version: '1.0'
 content_hash: 'sha256:32b1a7432258e980'
 word_count: 887
 entry_number: 4802
 year: 2002
+first_published_in: >-
+  Buku Kumpulan Kolom dan Artikel KH. Abdurrahman Wahid Selama Era Lengser
+  (2002)
+republished_in:
+  - Buku Gus Dur & NU (2023)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.537Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Buku Kumpulan Kolom dan Artikel KH. Abdurrahman Wahid Selama Era Lengser
+  (2002).
+tts_source_note_added_at: '2026-12-05T17:36:08.596Z'
 ---
-Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Buku Kumpulan Kolom dan Artikel KH. Abdurrahman Wahid Selama Era Lengser (2002).
 
 Tidak dapat dipungkiri lagi, bahwa kini tantangan melakukan modernisasi dalam NU mengambil bentuk modernisasi sistem pengelolaannya. Warga NU telah banyak yang menggunakan computer untuk urusan sehari-hari, hingga Pengurus Besar Nahdlatul Ulama (PBNU) juga harus melaksanakannya. Di kantor PBNU yang baru, bertingkat Sembilan, terdapat sebuah lift sampai ke basement/lantai dasar. Seiring dengan itu, anak-anak dari pimpinan NU, dari tingkat pusat sampai tingkat dusun banyak yang menguasai berbagai bidang profesi, mengikuti berbagai jenjang pendidikan formal. Pada waktu penulis berbicara di muka pertemuan Ikatan sarjana NU (ISNU)–yang para pesertanya berjumlah sekitar 200 orang lulusan S2 dan peserta S3 di berbagai Universitas. Lebih banyak lagi yang tidak mengikuti pertemuan tersebut, karena kesibukan pekerjaan maupun letak kediaman mereka yang jauh dari Jakarta.
 

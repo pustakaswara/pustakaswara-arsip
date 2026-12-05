@@ -13,19 +13,24 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:04:09.225Z'
+scraped_at: '2026-12-05T17:29:29.352Z'
 scraper_version: '1.0'
 content_hash: 'sha256:a91ccb6022b96ae8'
 word_count: 1235
 entry_number: 4089
 year: 1997
+first_published_in: 'Harian Media Indonesia, 24 Maret 1997'
+republished_in:
+  - Buku Islam Negara dan Demokrasi (1999)
+  - Buku Membangun Demokrasi (1999)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1997 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.503Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Media Indonesia, 24 Maret 1997.
+tts_source_note_added_at: '2026-12-05T17:36:08.585Z'
 ---
-Tulisan tahun 1997 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1997 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Media Indonesia, 24 Maret 1997.
 
 Banyak yang salah memahami kata-kata jihad. Jihad selalu dikonotasikan dengan perang dalam arti fisik. Ada yang bilang, “mendengar jihad itu kayak berada di Koramil, merinding”. Padahal sebenarnya dalam sebuah traktat agama yang sudah 300 tahun umurnya dan diajarkan di pesantren-pesantren, terdapat empat macam jihad.
 

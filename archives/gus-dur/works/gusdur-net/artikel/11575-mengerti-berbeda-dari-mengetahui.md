@@ -13,19 +13,26 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:55:36.113Z'
+scraped_at: '2026-12-05T17:21:15.170Z'
 scraper_version: '1.0'
 content_hash: 'sha256:51b2886d563e4bc2'
 word_count: 935
 entry_number: 11575
 year: 2004
+first_published_in: 'Harian Proaksi, 7 November 2004'
+republished_in:
+  - Buku Gus Dur Bertutur (2005)
+  - >-
+    Buku Tuhan Akrab Dengan Mereka_Kumpulan tulisan Gus Dur tentang Toleransi &
+    Keberagaman (2024)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.402Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Proaksi, 7 November 2004.
+tts_source_note_added_at: '2026-12-05T17:36:08.499Z'
 ---
-Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Proaksi, 7 November 2004.
 
 PADA akhir tahun 2003, penulis diundang ke Beirut, Lebanon, untuk mengikuti Rapat Kerja Regional Timur Tengah yang diadakan oleh Lebanese Institute for Economic and Social Development dan The Centre Lebret yang diikuti oleh sekitar 30 orang peserta dari seluruh kawasan Timur Tengah. Ketika penulis selesai memaparkan sebab-sebab adanya terorisme dari sudut pandangan Islam, kemudian diadakanlah tanya jawab. Pada waktu akhir penyampaian pandangan, ada seorang ibu dari Turki bertanya tentang sesuatu hal yang sangat menarik.
 

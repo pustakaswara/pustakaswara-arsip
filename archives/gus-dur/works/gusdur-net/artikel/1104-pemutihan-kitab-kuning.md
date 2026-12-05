@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:09:17.340Z'
+scraped_at: '2026-12-05T17:34:19.426Z'
 scraper_version: '1.0'
 content_hash: 'sha256:b377a0a61ff31802'
 word_count: 1185
 entry_number: 1104
 year: 1982
+first_published_in: 'Harian Kompas, 14 Agustus 1982'
+republished_in:
+  - Buku Islam Indonesia (1998)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1982 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.400Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kompas, 14 Agustus 1982.
+tts_source_note_added_at: '2026-12-05T17:36:08.497Z'
 ---
-Tulisan tahun 1982 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1982 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 14 Agustus 1982.
 
 Minggu lalu Rektor IAIN Jakarta, Prof Dr Harun Nasution, mengungkapkan sesuatu yang menarik untuk diperhatikan lebih jauh. Dalam wawancaranya menjelang Lustrum V perguruan tinggi yang dipimpinnya, Prof Harun Nasution menolak anggapan bahwa mahasiswa IAIN melakukan peran ‘melestarikan kitab kuning’ dalam kajian pengetahuan agama Islam yang mereka tempuh. Penolakan itu dirangkaikannya dengan rumusan yang dibuatnya sendiri tentang tugas mahasiswa IAIN, yaitu ‘berpikir dinamis dan kreatif’.
 

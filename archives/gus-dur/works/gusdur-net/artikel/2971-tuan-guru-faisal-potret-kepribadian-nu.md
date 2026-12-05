@@ -13,19 +13,25 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:05:16.164Z'
+scraped_at: '2026-12-05T17:30:32.229Z'
 scraper_version: '1.0'
 content_hash: 'sha256:7d5473a9997fd97b'
 word_count: 1250
 entry_number: 2971
 year: 1996
+first_published_in: 'Harian Kompas, 23 Februari 1996'
+republished_in:
+  - Buku Kiai Nyentrik Membela Pemerintah (1997)
+  - Buku Gus Dur Menjawab Perubahan Zaman (1999)
+  - Buku Gus Dur & NU (2023)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1996 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.490Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kompas, 23 Februari 1996.
+tts_source_note_added_at: '2026-12-05T17:36:08.573Z'
 ---
-Tulisan tahun 1996 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1996 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 23 Februari 1996.
 
 DI Nusa Tenggara Barat (NTB) terdapat dua figur ulama besar yang sangat menonjol dan berpengaruh. Yaitu Tuan Guru Zainuddin (Pimpinan Nahdlatul Wathan) dan Tuan Guru Faisal (Rois Syuriah Pengurus Wilayah Nahdlatul Ulama).
 

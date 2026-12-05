@@ -13,19 +13,21 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:57:53.071Z'
+scraped_at: '2026-12-05T17:23:26.857Z'
 scraper_version: '1.0'
 content_hash: 'sha256:113b63e78f2317ea'
 word_count: 1013
 entry_number: 14520
 year: 2003
+first_published_in: 'Koran harian Suara Pembaruan, 30 Agustus 2003'
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.452Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Koran harian Suara Pembaruan, 30 Agustus 2003.
+tts_source_note_added_at: '2026-12-05T17:36:08.535Z'
 ---
-Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Koran harian Suara Pembaruan, 30 Agustus 2003.
 
 Peristiwa manuver-manuver yang dilakukan F-18 Hornet dari angkatan laut AS di atas Pulau Bawean di Jawa Timur dam dua kapal perang AS di kepulauan Natuna, Riau pada masa yang sangat berdekatan, mengandung banyak dimensi. Dimensi pertama dari reaksi itu adalah AS ingin menunjukkan bahwa Indonesia harus menyadari betapa pentingnya arti “pertahanan bersambung” dengan menggunakan alat-alat perang buatan AS. Sedangkan dimensi kedua menunjukkan kemarahan AS. Namun dengan dibelinya Sukhoi dari Eropa Timur oleh pemerintah, dapat kita ambil kesimpulan bahwa manuver militer AS itu berkaitan dengan dimensi kedua tersebut. Seandainya reaksi itu dinyatakan dengan cara lain tentu dapat diterima oleh siapapun, yang menggunakan pikiran waras.
 

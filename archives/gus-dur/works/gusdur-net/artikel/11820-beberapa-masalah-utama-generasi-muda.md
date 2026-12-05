@@ -13,19 +13,26 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:07:49.520Z'
+scraped_at: '2026-12-05T17:32:54.386Z'
 scraper_version: '1.0'
 content_hash: 'sha256:cb39028565213883'
 word_count: 1242
 entry_number: 11820
 year: 1984
+first_published_in: >-
+  Harian Kompas, 22 Maret 1984. Mulanya artikel ini berjudul: Beberapa Masalah
+  Utama Generasi Muda; Gagasan Untuk Pembinaan dalam Pelita IV
+republished_in:
+  - Buku Islam Indonesia (1998)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1984 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.408Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kompas, 22 Maret 1984. Mulanya artikel ini berjudul: Beberapa Masalah
+  Utama Generasi Muda; Gagasan Untuk Pembinaan dalam Pelita IV.
+tts_source_note_added_at: '2026-12-05T17:36:08.503Z'
 ---
-Tulisan tahun 1984 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1984 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 22 Maret 1984. Mulanya artikel ini berjudul: Beberapa Masalah Utama Generasi Muda; Gagasan Untuk Pembinaan dalam Pelita IV.
 
 Pada saat ini tentunya telah hampir dirampungkan sebuah konsep dasar tentang pembinaan generasi muda dalam Pelita IV, nanti Untuk menajamkan perspektif konsep dasar tersebut, masyarakat luas dapat mengajukan berbagai gagasan atas prakarsa sendiri. Sudah tentu sudah sangat lambat untuk mengusulkan sejumlah langkah kongkret, apalagi yang bersifat operasional, untuk dimasukkan ke dalam konsep dasar tersebut.
 

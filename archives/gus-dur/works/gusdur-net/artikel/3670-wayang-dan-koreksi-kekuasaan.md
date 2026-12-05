@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:05:51.887Z'
+scraped_at: '2026-12-05T17:31:06.117Z'
 scraper_version: '1.0'
 content_hash: 'sha256:8bb8f2635450c423'
 word_count: 675
 entry_number: 3670
 year: 1994
+first_published_in: 'Buletin Demos, Oktober 1994'
+republished_in:
+  - 'Buku Pergulatan Negara, Agama dan Kebudayaan (2001)'
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1994 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.498Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Buletin Demos, Oktober 1994.
+tts_source_note_added_at: '2026-12-05T17:36:08.580Z'
 ---
-Tulisan tahun 1994 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1994 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Buletin Demos, Oktober 1994.
 
 Wayang seringkali dilihat sebagai hiburan belaka, untuk mengisi kebutuhan psikologis masyarakat dan alat komunikasi yang merekatkan sesama warga masyarakat. Dengan demikian, wayang berfungsi sebagai pemelihara kohesi masyarakat. Sudah tentu ia bukanlah satu-satunya alat perekat kohesi masyarakat itu, karena ia pun tidak berkembang menjadi lembaga/institusi yang kompleks sehingga tidak memiliki compelling institution (kekuatan pemaksa institusional). Hubungan dalang-penanggap dengan penonton tetap saja merupakan hubungan cair yang berlangsung secara insidental.
 

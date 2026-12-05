@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:03:49.647Z'
+scraped_at: '2026-12-05T17:29:10.622Z'
 scraper_version: '1.0'
 content_hash: 'sha256:83780a0da39ccdd4'
 word_count: 459
 entry_number: 4235
 year: 1998
+first_published_in: 'Harian Duta Masyarakat, 5 Desember 1998'
+republished_in:
+  - Buku Membangun Demokrasi (1999)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.528Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Duta Masyarakat, 5 Desember 1998.
+tts_source_note_added_at: '2026-12-05T17:36:08.588Z'
 ---
-Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Duta Masyarakat, 5 Desember 1998.
 
 Sehari setelah peristiwa Ketapang terjadi, saya mendapat telepon. Perusakan tujuh gereja dan satu ruang asrama oleh sekelompok muslim militan ternyata belum memuaskan. Penelepon itu adalah warga NU dari sebuah kawasan di Ibu Kota, yang mengajukan pertanyaan fundamental: “Mengapa anda tidak membereskan gereja Katolik di Jalan Hasyim Asy’ari?” Pertanyaan ini sangat sederhana, tapi jawabannya bisa panjang.
 

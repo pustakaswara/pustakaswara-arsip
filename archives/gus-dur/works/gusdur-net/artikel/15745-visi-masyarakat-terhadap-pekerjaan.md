@@ -13,19 +13,24 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:10:02.610Z'
+scraped_at: '2026-12-05T17:35:03.794Z'
 scraper_version: '1.0'
 content_hash: 'sha256:5d49960c73dd1550'
 word_count: 3293
 entry_number: 15745
 year: 1982
+first_published_in: 'Majalah Optimis, No.30, Juli 1982 – dengan judul “Bukan Profesi, Bukan Karier”'
+republished_in:
+  - Buku Insya Allah Saya Serius (2024)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1982 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.458Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Majalah Optimis, No.30, Juli 1982 – dengan judul “Bukan Profesi, Bukan
+  Karier”.
+tts_source_note_added_at: '2026-12-05T17:36:08.542Z'
 ---
-Tulisan tahun 1982 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1982 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Optimis, No.30, Juli 1982 – dengan judul “Bukan Profesi, Bukan Karier”.
 
 Mayoritas masyarakat kita belum punya sikap yang jelas terhadap pekerjaan. Di satu pihak ada kerangka kemasyarakatan yang idealistis, di pihak lain desakan mempertahankan kelangsungan hidup fisis mendera secara dahsyat. Dan kemudian mereka kehilangan pegangan untuk menilai pekerjaan.
 

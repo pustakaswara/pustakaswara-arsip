@@ -13,19 +13,24 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:09:50.453Z'
+scraped_at: '2026-12-05T17:34:51.573Z'
 scraper_version: '1.0'
 content_hash: 'sha256:6ede50cac2a8800e'
 word_count: 426
 entry_number: 846
 year: 1981
+first_published_in: 'Majalah Tempo No.42 Th.XI, 19 Desember 1981'
+republished_in:
+  - Buku Tuhan Tidak Perlu Dibela (1999)
+  - Buku Melawan Melalui Lelucon (2000)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.553Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Majalah Tempo No.42 Th.XI, 19 Desember 1981.
+tts_source_note_added_at: '2026-12-05T17:36:08.635Z'
 ---
-Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.42 Th.XI, 19 Desember 1981.
 
 Seorang pejabat tinggi negara kita bercerita di muka umum tentang banyaknya orang Indonesia yang mengobatkan dan memeriksakan gigi mereka di Singapura. Apakah sebabnya karena kita kekurangan dokter gigi, ataukah karena kualitas dokter gigi rendah? Ternyata tidak, karena yang menjadi sebab adalah di Indonesia orang tidak boleh membuka mulut.
 

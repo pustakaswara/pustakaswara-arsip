@@ -13,19 +13,26 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:54:20.044Z'
+scraped_at: '2026-12-05T17:20:02.919Z'
 scraper_version: '1.0'
 content_hash: 'sha256:c61a85c5fe088c84'
 word_count: 934
 entry_number: 7540
 year: 2004
+first_published_in: 'Harian Proaksi, November 2004'
+republished_in:
+  - Buku Gus Dur Bertutur (2005)
+  - >-
+    Buku Tuhan Akrab Dengan Mereka_Kumpulan tulisan Gus Dur tentang Toleransi &
+    Keberagaman (2024)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.550Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Proaksi, November 2004.
+tts_source_note_added_at: '2026-12-05T17:36:08.629Z'
 ---
-Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Proaksi, November 2004.
 
 A HAFIDZ — pemilik usaha ONH plus Haramain — pada Ramadhan 2004 memberangkatkan penulis dan kawan-kawan untuk umroh ke Tanah Suci. Dikatakannya, perhitungan hotel untuk jamaah haji dan umrah dari Indonesia lebih mahal sedikit biaya penginapannya di Saudi Arabia karena sebuah faktor. Sebabnya, adalah karena jamaah Indonesia lebih banyak menggunakan air daripada jamaah negeri-negeri lain. Hal itu karena penziarah Indonesia senang mandi, berwudlu dan mencuci lebih banyak. Ini sekaligus menunjukkan kebenaran pepatah lama lain ‘padang lain belalang’. Hal ini jelas menunjukkan pluralitas dalam cara hidup bangsa muslim. Jadi, kalau kita konsekuen dengan demokrasi, yang berintikan perbedaan cara hidup kita pun harus sanggup memikul biaya perbedaan yang ada sesuatu yang wajar. Inilah yang tidak disadari oleh mereka yang terbiasa dengan cara hidup yang dibawakan oleh pemerintahan Orde Baru, yaitu pola hidup seragam (uniform). Ini justru yang kita hindari.
 

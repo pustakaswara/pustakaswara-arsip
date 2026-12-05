@@ -13,19 +13,21 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:52:32.753Z'
+scraped_at: '2026-12-05T17:18:20.513Z'
 scraper_version: '1.0'
 content_hash: 'sha256:5e5918a4554aa5f5'
 word_count: 285
 entry_number: 606
 year: 2008
+first_published_in: 'Harian Kompas, 3 Januari 2008'
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2008 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.544Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kompas, 3 Januari 2008.
+tts_source_note_added_at: '2026-12-05T17:36:08.602Z'
 ---
-Tulisan tahun 2008 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2008 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 3 Januari 2008.
 
 Berita ini sangat mengejutkan: Mantan Perdana Menteri Pakistan dan Ketua Partai Kekuatan Rakyat (People Power Party/PPP) telah meninggal dunia. Ia terkena tembakan di dada dan ia meninggal dunia pada saat dilarikan ke rumah sakit. Ia meninggal dunia dalam usia yang relatif masih muda: di bawah 60 tahun.
 

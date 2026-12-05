@@ -13,19 +13,26 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:01:23.920Z'
+scraped_at: '2026-12-05T17:26:52.182Z'
 scraper_version: '1.0'
 content_hash: 'sha256:ec3cd0d19b8b3af4'
 word_count: 726
 entry_number: 4747
 year: 2002
+first_published_in: (Media belum terlacak)
+republished_in:
+  - >-
+    Buku Kumpulan Kolom dan Artikel KH. Abdurrahman Wahid Selama Era Lengser
+    (2002)
+  - Buku Membaca Sejarah Nusantara (2010)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.535Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  (Media belum terlacak).
+tts_source_note_added_at: '2026-12-05T17:36:08.595Z'
 ---
-Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di (Media belum terlacak).
 
 Penyerbuan para wali sembilan (wali songo) atas ibu kota Majapahit, adalah kejadian yang sangat menarik untuk diketahui. Karena banyak pelajaran yang dapat ditarik dari peristiwa tersebut. Ia bermula dari serbuan Kusuma Wardani yang memimpin Kadipaten Kediri, salah seorang putera Prabu Brawijaya V, atas prajurit muslim di Troloyo–sekitar satu kilometer dari Trowulan. Kusuma Wardani, menurut spekulasi penulis, marah atas proses Islamisasi keraton Majapahit. Karena kemarahan tersebut, ia memutuskan untuk menyerbu keraton itu dan berhasil mengusir Prabu Brawijaya V yang, selanjutnya, melarikan diri ke Gunung Lawu–sebelah barat Magetan sekarang, dan di sana dikenal dengan sebutan Sunan Lawu.
 

@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:58:24.473Z'
+scraped_at: '2026-12-05T17:23:57.402Z'
 scraper_version: '1.0'
 content_hash: 'sha256:5551d2d63c5e2cba'
 word_count: 1134
 entry_number: 898
 year: 2003
+first_published_in: 'Harian Duta Masyarakat, 24 November 2003'
+republished_in:
+  - website seputar nu dan gus dur upload tgl 29 Desember 2010
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.555Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Duta Masyarakat, 24 November 2003.
+tts_source_note_added_at: '2026-12-05T17:36:08.638Z'
 ---
-Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Duta Masyarakat, 24 November 2003.
 
 Pada Ramadhan lalu penulis berkunjung selama beberapa hari ke Republik Rakyat Tiongkok (RRT). Semula ia mendarat di Guangzhou (dahulu Kanton), dan menginap semalam di kota tersebut, kemudian melanjutkan perjalanan ke Kota Beijing untuk dua malam. Walaupun menurut pihak protokol, penulis hanya dijadwalkan menjadi tamu pada institut masalah-masalah luar negeri (Institute of Foreign Affairs) yang berafiliasi kepada Kementrian Luar Negeri RRT. Namun di Beijing penulis mendapat kehormatan bertemu Jia Qinglin, Politbiro CC-PKT (Central Commitee Partai Komunis Tiongkok), orang keempat yang paling berkuasa di negara tersebut yang juga seorang pejabat tertinggi partai yang tidak menjadi pejabat negara.
 

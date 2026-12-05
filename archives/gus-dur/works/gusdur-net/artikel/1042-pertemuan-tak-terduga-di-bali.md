@@ -13,19 +13,25 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:03:20.629Z'
+scraped_at: '2026-12-05T17:28:43.218Z'
 scraper_version: '1.0'
 content_hash: 'sha256:4fab0c942d465153'
 word_count: 837
 entry_number: 1042
 year: 2001
+first_published_in: (Media belum terlacak)
+republished_in:
+  - >-
+    Buku Kumpulan Kolom dan Artikel KH. Abdurrahman Wahid Selama Era Lengser
+    (2002)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.393Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  (Media belum terlacak).
+tts_source_note_added_at: '2026-12-05T17:36:08.490Z'
 ---
-Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di (Media belum terlacak).
 
 Pukul 05.00 WITA, di ruang tamu Ashram Ghandi milik Ibu Gedong Bagus Oka di bilangan Sanglah, Denpasar. Ketika itu, penulis sedang menunggu keberangkatan ke lapangan terbang Ngurah Rai –sambil minum teh, bertemu dengan putra kedua beliau, yaitu Krisna Bagus Oka. Sebelumnya, dalam sebuah pertemuan di Candi Dasa, Krisna telah mengajukan gugatan. Mengapa Gus Dur selaku seorang mantan presiden di negeri kita masih bersedia dijemput oleh sebuah mobil Mercedez Benz, di samping mobil lainnya berupa mobil Toyota Land Cruiser baru? Bukankah itu pertanda masih adanya elitisme yang diikuti oleh seorang mantan presiden dan menjauhkannya dari rakyat?
 

@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:07:33.491Z'
+scraped_at: '2026-12-05T17:32:38.812Z'
 scraper_version: '1.0'
 content_hash: 'sha256:e3b2e18a0348d32b'
 word_count: 986
 entry_number: 3218
 year: 1987
+first_published_in: 'Harian Kompas, 7 Juli 1987'
+republished_in:
+  - 'Buku Pergulatan Negara, Agama, dan Kebudayaan (2001)'
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1987 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.492Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kompas, 7 Juli 1987.
+tts_source_note_added_at: '2026-12-05T17:36:08.575Z'
 ---
-Tulisan tahun 1987 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1987 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 7 Juli 1987.
 
 Perencanaan makro pembangunan nasional kita telah memasukkan dalam perhitungannya keperluan mengembangkan sumber-sumber daya kultural, di samping sumber-sumber daya sosial-ekonomis. Begitu banyak perangkat lunak (software) disediakan, dari bahan-bahan bacaan Paket Kejar A hingga Pusat Informasi Pesantren, tujuannya tidak lain adalah memungkinkan sumber-sumber daya kultural tersebut.
 

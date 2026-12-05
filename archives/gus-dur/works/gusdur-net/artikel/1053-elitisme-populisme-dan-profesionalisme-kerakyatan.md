@@ -13,19 +13,25 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:02:32.709Z'
+scraped_at: '2026-12-05T17:27:57.748Z'
 scraper_version: '1.0'
 content_hash: 'sha256:97189c2c12423c9b'
 word_count: 593
 entry_number: 1053
 year: 2001
+first_published_in: (Media belum terlacak)
+republished_in:
+  - >-
+    Buku Kumpulan Kolom dan Artikel KH. Abdurrahman Wahid Selama Era Lengser
+    (2002)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.394Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  (Media belum terlacak).
+tts_source_note_added_at: '2026-12-05T17:36:08.491Z'
 ---
-Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di (Media belum terlacak).
 
 Yang dimaksudkan dengan elitisme adalah pandangan, bahwa hanya “cabang atas” masyarakat saja yang tepat pandangannya. Rakyat terlalu bodoh, karena mereka tidak terdidik. Dengan demikian, pengetahuan mereka tidak tersusun dengan baik dan dengan sendirinya pandangan yang dihasilkannya juga tidak baik. Walhasil, rakyat yang bodoh itu hanya sedikit pengetahuannya, tidak seperti para elit yang memerintah.
 

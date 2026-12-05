@@ -13,19 +13,24 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:10:33.494Z'
+scraped_at: '2026-12-05T17:35:33.138Z'
 scraper_version: '1.0'
 content_hash: 'sha256:5a8a98c76f99ab0c'
 word_count: 353
 entry_number: 2576
 year: 1981
+first_published_in: 'Majalah Tempo No.29 Th.XI, 19 September 1981'
+republished_in:
+  - Buku Tuhan Tidak Perlu Dibela (1999)
+  - Buku Melawan Melalui Lelucon (2000)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.475Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Majalah Tempo No.29 Th.XI, 19 September 1981.
+tts_source_note_added_at: '2026-12-05T17:36:08.558Z'
 ---
-Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.29 Th.XI, 19 September 1981.
 
 SEORANG Indonesia berkunjung ke Tunisia sekitar dua tahun yang lalu. Di kota kecil Sidi Youssef, ia berbincang dengan tuan rumahnya. Si orang Tunisia bertanya: “Apakah beda demokrasi negeri Anda dan demokrasi di sini?” Jawabnya: di Tunisia yang memerintah adalah hanya sebuah partai, tetapi dengan tiga buah harian yang saling berlawanan. Sedang di Indonesia, ada tiga organisasi politik, tetapi suara koran hanya satu. Komentar si orang Tunisia: “Wah, sama-sama tidak benar, sama-sama seperti yang berkaki empat. Cuma yang satu kakinya ke atas yang satu lagi berkaki ke bawah!”
 

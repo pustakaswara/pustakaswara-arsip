@@ -13,19 +13,27 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:01:51.295Z'
+scraped_at: '2026-12-05T17:27:18.316Z'
 scraper_version: '1.0'
 content_hash: 'sha256:41cfa7178471d6ed'
 word_count: 1140
 entry_number: 716
 year: 2002
+first_published_in: 'Harian Kompas, 18 April 2002'
+republished_in:
+  - Buku Islamku Islam Anda Islam Kita (2006)
+  - Buku Gus Dur Menjawab Kegelisahan Rakyat (2007)
+  - >-
+    Buku Gus Dur on Religion, Democracy, and Peace (2018) dengan judul: Is There
+    a Concept of an Islamic State?
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.548Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kompas, 18 April 2002.
+tts_source_note_added_at: '2026-12-05T17:36:08.605Z'
 ---
-Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 18 April 2002.
 
 Ada pertanyaan sangat menarik untuk diketahui jawabannya; apakah sebenarnya konsep Islam tentang negara? Sampai seberapa jauhkah hal ini dirasakan oleh kalangan pemikir Islam sendiri? Dan, apakah konsekuensi dari konsep ini jika memang ada? Rangkaian pertanyaan di atas perlu diajukan di sini, karena dalam beberapa tahun terakhir ini banyak diajukan pemikiran tentang Negara Islam, yang berimplikasi pada orang yang tidak menggunakan pemikiran itu dinilai telah meninggalkan Islam.
 

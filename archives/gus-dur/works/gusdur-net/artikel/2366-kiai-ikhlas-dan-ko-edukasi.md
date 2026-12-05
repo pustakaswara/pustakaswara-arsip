@@ -13,19 +13,24 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:10:14.650Z'
+scraped_at: '2026-12-05T17:35:14.827Z'
 scraper_version: '1.0'
 content_hash: 'sha256:648c4c879dc0670b'
 word_count: 659
 entry_number: 2366
 year: 1980
+first_published_in: 'Majalah Tempo No.21 Th.X, 19 Juli 1980'
+republished_in:
+  - Buku Kiai Nyentrik Membela Pemerintah (1997)
+  - Buku Melawan Melalui Lelucon (2000)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1980 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.469Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Majalah Tempo No.21 Th.X, 19 Juli 1980.
+tts_source_note_added_at: '2026-12-05T17:36:08.555Z'
 ---
-Tulisan tahun 1980 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1980 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.21 Th.X, 19 Juli 1980.
 
 Kyai Sobari sudah berusia lebih dari tujuh puluh tahun. Tidak lagi kuat berpergian jauh-jauh dari rumah. Terkena angin sedikit bisa kumat asmanya yang sudah menahun.
 

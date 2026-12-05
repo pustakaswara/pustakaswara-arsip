@@ -13,19 +13,26 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:01:17.686Z'
+scraped_at: '2026-12-05T17:26:46.143Z'
 scraper_version: '1.0'
 content_hash: 'sha256:afbbf8bea8100e89'
 word_count: 851
 entry_number: 4729
 year: 2002
+first_published_in: (Media belum terlacak)
+republished_in:
+  - >-
+    Buku Kumpulan Kolom dan Artikel KH. Abdurrahman Wahid Selama Era Lengser
+    (2002)
+  - Buku Membaca Sejarah Nusantara (2010)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.534Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  (Media belum terlacak).
+tts_source_note_added_at: '2026-12-05T17:36:08.594Z'
 ---
-Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di (Media belum terlacak).
 
 Cerita wayang yang berkisar pada pertempuran fisik antara pihak Pandawa melawan Kurawa, berlangsung di padang Kurusetra. Satria Pandawa, anak Pandu dari Kunthi, merupakan pergulatan antara unsur baik berhadapan dengan unsur buruk/jahat yang ada dalam alam bawah sadar orang Jawa. Jadi, bukannya konsep baik dan buruk ala India, yang menjadi dasar atau sumber asal dari cerita kedua keluarga tersebut. Dengan kata lain, cerita dasar dari India digunakan, tetapi konsep budaya yang dipakai memang benar-benar asli Jawa.
 

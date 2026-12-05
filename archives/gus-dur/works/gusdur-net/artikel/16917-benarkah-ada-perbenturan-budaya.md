@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:54:16.906Z'
+scraped_at: '2026-12-05T17:19:59.501Z'
 scraper_version: '1.0'
 content_hash: 'sha256:4e8a631e1c2d21a2'
 word_count: 1063
 entry_number: 16917
 year: 2004
+first_published_in: website GusDur.Net 2000
+republished_in:
+  - website seputar nu dan gus dur upload tgl 16 Juli 2010
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.464Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  website GusDur.Net 2000.
+tts_source_note_added_at: '2026-12-05T17:36:08.549Z'
 ---
-Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di website GusDur.Net 2000.
 
 Profesor Samuel Huntington mengemukakan gagasannya bahwa sekarang terjadi perbenturan anatara peradaban Islam dengan budaya Barat. Segera pendapatnya berkembang ke seluruh dunia, menjadi perdebatan sangat menarik tentang peradaban modern. Bukankah dibalik bungkus perbenturan antara peradaban itu, sebenarnya dimaksudkan perbenturan antara peradaban Islam dan peradaban Barat modern? Huntington antara lain menyebutkan ciri-ciri khas peradaban Islam, yang membedakannya dari peradaban Barat modern. Perbedaan itu adalah perbedaan klasik antara sebuah peradaban yang bertumpu pada sistem hukum (dalam hal ini hukum Islam/ fiqh) di satu pihak, melawan peradaban barat modern yang bertumpu pada materialisme di pihak lain. Benarkah apa yang dikemukakan Huntington itu? Apakah sikap yang harus kita ambil sebagai seorang muslim dalam hal ini?
 

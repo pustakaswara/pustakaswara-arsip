@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:04:12.476Z'
+scraped_at: '2026-12-05T17:29:32.446Z'
 scraper_version: '1.0'
 content_hash: 'sha256:e23eeff42c995c53'
 word_count: 633
 entry_number: 4102
 year: 1997
+first_published_in: 'Harian Media Indonesia, 24 April 1997'
+republished_in:
+  - Buku Islam Negara dan Demokrasi (1999)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1997 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.503Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Media Indonesia, 24 April 1997.
+tts_source_note_added_at: '2026-12-05T17:36:08.585Z'
 ---
-Tulisan tahun 1997 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1997 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Media Indonesia, 24 April 1997.
 
 Di tengah kecenderungan memanasnya suhu politik, terutama menjelang dilaksanakannya Pemilu 1997 dan Sidang Umum MPR 1998 ada baiknya kita menengok salah satu dimensi kehidupan yang sangat penting namun sering kali diabaikan, yakni unsur kehalusan budi dan rasa. Kalau kita hanya terlalu banyak memberikan perhatian kepada dimensi keyakinan dan kebenaran, maka kehidupan kita akan terasa kering. Kehidupan akan menjadi sangat ideologis, sangat formal, dan sangat sarat dilingkupi oleh aturan-aturan. Padahal tidak tertutup kemungkinan aturan-aturan itu justru akan menjerat manusia dalam pola kehidupan menghadapkan satu dengan yang lain. Apabila manusia terlalu banyak memberikan tempat kepada rasio, kepada ilmu pengetahuan dan teknologi, atau kepada sikap memperhitungkan segala sesuatu an sich, maka dengan sendirinya manusia juga akan mengalami kekeringan batin. Manusia akan mengalami kegalauan perasaan. Karena ilmu pengetahuan dan teknologi pada analisis para pakar terakhir temyata tidak mampu memecahkan segala masalah yang ada. Bahkan kemungkinan ia menjadi tambahan masalah yang baru.
 

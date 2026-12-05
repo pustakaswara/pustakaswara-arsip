@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:59:10.809Z'
+scraped_at: '2026-12-05T17:24:42.119Z'
 scraper_version: '1.0'
 content_hash: 'sha256:6912636dd7a13909'
 word_count: 1210
 entry_number: 891
 year: 2003
+first_published_in: 'Harian Memorandum, 15 September 2003'
+republished_in:
+  - website seputar nu dan gus dur upload tgl 13 April 2010
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.555Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Memorandum, 15 September 2003.
+tts_source_note_added_at: '2026-12-05T17:36:08.637Z'
 ---
-Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Memorandum, 15 September 2003.
 
 Ketika penulis menuju ke Kota Kampen di utara negeri Belanda, Senin (8/9/03) lalu, dengan tujuan ke sebuah restoran di kota kecil itu, guna menghormati pertemuan tahunan yang diselenggarakan oleh Yayasan Kolff. Prof. Dr. Kolff yang namanya dijadikan nama yayasan tersebut dan kini tinggal di Cleveland (AS) itu adalah seorang Belanda yang hidupnya diabdikan kepada kemanusiaan: membuat organ-organ sintetis/buatan untuk menolong manusia. Pada Perang Dunia (PD) II, ia memulai pengembangan jantung buatan (artificial heart) di Negeri Kincir Angin tersebut.
 

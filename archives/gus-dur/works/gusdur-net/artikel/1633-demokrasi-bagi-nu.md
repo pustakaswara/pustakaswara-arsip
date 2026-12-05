@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:54:31.280Z'
+scraped_at: '2026-12-05T17:20:13.751Z'
 scraper_version: '1.0'
 content_hash: 'sha256:f7558a280b6c83c1'
 word_count: 991
 entry_number: 1633
 year: 2004
+first_published_in: 'Harian Duta Masyarakat, 9 Februari 2004'
+republished_in:
+  - website seputar nu dan gus dur upload tgl 7 April 2010
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.462Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Duta Masyarakat, 9 Februari 2004.
+tts_source_note_added_at: '2026-12-05T17:36:08.546Z'
 ---
-Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Duta Masyarakat, 9 Februari 2004.
 
 Ketika Ra’is Aam PBNU (Pengurus Besar Nahdlatul Ulama) KH. A.M Sahal Mahfudz di Kajen mengawinkan putranya Abdul Ghoffar Rozin baru-baru ini, penulis disuruh ikut memberikan sambutan dalam acara tersebut. Banyak orang yang datang, termasuk dari kalangan muda NU sendiri. Ra’is Aam NU yang sekaligus juga adalah Ketua MUI itu mengadakan perhelatan di rumahnya, terutama mengundang sanak saudaranya dari berbagai tempat. Karena penulis termasuk kemenakannya, entah yang ke berapa, maka turut mendapat tugas berbicara. Inilah keistimewaan beliau, berpihak tanpa mengatakan berpihak. Kalau KH. A. Mustofa Bisri diperintahkan menyambut atas nama keluarga pengantin pria, berarti ia mewakili KH. A.M Sahal Mahfudz, yang berarti juga mewakili PBNU. Itu pun diambil yang tengah-tengah, dan bukan golongan tua dan juga bukan golongan muda. Nah, penulis diminta menyambut dengan memberikan selamat kepada kedua mempelai. Ini tidak bisa “dibaca” lain, di luar kenyataan bahwa penulis adalah Ketua Umum Dewan Syura DPP PKB.
 

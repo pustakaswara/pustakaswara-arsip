@@ -13,19 +13,21 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:58:59.574Z'
+scraped_at: '2026-12-05T17:24:31.523Z'
 scraper_version: '1.0'
 content_hash: 'sha256:febc661f32c094c2'
 word_count: 883
 entry_number: 14485
 year: 2003
+first_published_in: 'Koran harian Memorandum, 06 November 2003'
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.451Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Koran harian Memorandum, 06 November 2003.
+tts_source_note_added_at: '2026-12-05T17:36:08.534Z'
 ---
-Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Koran harian Memorandum, 06 November 2003.
 
 Minggu lalu penulis naik pesawat terbang Pelita Air Service dari Gorontalo, tiba di bandara Hassanudin jam 15.00 WITA dan setelah terlambat sekitar 1 jam lamanya baru diberangkatkan kembali dengan pesawat lain milik Pelita Air juga dari Airport Hassanudin di Makasar menuju Jakarta, alasannya, karena pesawatnya datang terlambat dari Sorong, sekian lama juga. Mengapakah pesawat terlambat berangkat dari Sorong, hal itu tidak diterangkan sama sekali oleh pegawai maskapai penerbangan itu di lapangan terbang Hassanudin. Karuan saja jawaban yang dikemukakan asal menjawab itu membuat orang geram, dan “pikiran nakal” penulis mengatakan mengapa perusahaan penerbangan itu tidak dibubarkan saja?
 

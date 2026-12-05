@@ -13,19 +13,24 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:09:54.944Z'
+scraped_at: '2026-12-05T17:34:56.055Z'
 scraper_version: '1.0'
 content_hash: 'sha256:f69d96f95ea1352d'
 word_count: 561
 entry_number: 2606
 year: 1981
+first_published_in: 'Majalah Tempo No.43 Th.XI, 26 Desember 1981'
+republished_in:
+  - Buku Tuhan Tidak Perlu Dibela (1999)
+  - Buku Melawan Melalui Lelucon (2000)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.476Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Majalah Tempo No.43 Th.XI, 26 Desember 1981.
+tts_source_note_added_at: '2026-12-05T17:36:08.566Z'
 ---
-Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.43 Th.XI, 26 Desember 1981.
 
 NASIONALISME, sebagai ideologi, semula hanya berbentuk kesatuan semangat sebuah bangsa. Dinyatakan dalam kerangka negara-bangsa (nation-state), dengan segera ia menggusur ideologi-ideologi lain. Menyalanya semangat untuk memerdekakan diri dari penjajahan merupakan pemberian legitimasi paling ampuh bagi nasionalisme di paro pertama abad kedua puluh ini.
 

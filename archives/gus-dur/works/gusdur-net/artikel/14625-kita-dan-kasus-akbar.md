@@ -13,19 +13,21 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:55:11.118Z'
+scraped_at: '2026-12-05T17:20:52.012Z'
 scraper_version: '1.0'
 content_hash: 'sha256:18737f19ec5f6ba1'
 word_count: 1109
 entry_number: 14625
 year: 2004
+first_published_in: Harian Memorandum
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.455Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Memorandum.
+tts_source_note_added_at: '2026-12-05T17:36:08.538Z'
 ---
-Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Memorandum.
 
 Mahkamah Agung (MA) yang menurut sistem hukum nasional kita sebagai pengambil keputusan terakhir, dalam kasus korupsi uang Bulog sebesar 40 milyar rupiah telah mengeluarkan keputusan Akbar Tanjung bebas dari hukuman, dengan perbandingan suara 4 :1. Walaupun sebelumnya, keputusan Pengadilan Negeri dan Pengadilan Tinggi telah menyatakan ia bersalah atas tuduhan itu. Keputusan MA itu banyak menimbulkan reaksi di masyarakat. Pendukung Golkar, dengan sendirinya bergembira atas keputusan yang berbau politik, sedangkan mereka yang meminta keadilan, menganggap keputusan itu tidak tepat. Beberapa orang pengamat mengatakan, bahwa reaksi menentang keputusan MA itu hanya akan berusia beberapa minggu saja. Setelah itu keadaan akan menjadi adem-ayem, dan kasus itu tidak lagi dibicarakan secara meluas.
 

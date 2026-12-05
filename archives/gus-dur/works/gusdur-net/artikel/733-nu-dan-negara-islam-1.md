@@ -13,19 +13,26 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:58:34.272Z'
+scraped_at: '2026-12-05T17:24:06.462Z'
 scraper_version: '1.0'
 content_hash: 'sha256:63084dceb308fe1c'
 word_count: 1601
 entry_number: 733
 year: 2003
+first_published_in: 'Harian Duta Masyarakat, 23 Februari 2003'
+republished_in:
+  - 'Harian Kedaulatan Rakyat, 1 Maret 2003'
+  - Buku Islamku Islam Anda Islam Kita (2006)
+  - website seputar nu dan gus dur upload tgl 23 Januari 2012
+  - Buku Gus Dur & NU (2023)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.549Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Duta Masyarakat, 23 Februari 2003.
+tts_source_note_added_at: '2026-12-05T17:36:08.606Z'
 ---
-Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Duta Masyarakat, 23 Februari 2003.
 
 Sebuah pertanyaan diajukan kepada penulis: apakah reaksi NU (Nahdlatul Ulama) terhadap gagasan Negara Islam (NI), yang dikembangkan oleh beberapa partai politik yang menggunakan nama tersebut? [1] Pertanyaan ini sangat menarik untuk dikaji terlebih dahulu dan dicarikan jawaban yang tepat atasnya. Ini berarti, keingintahuan akan hubungan NU dan keadaan bernegara yang kita jalani sekarang ini dipersoalkan orang. Dengan kata lain, pendapat NU sekarang bukan hanya menjadi masalah intern organisasi yang didirikan tahun 1926 itu saja, melainkan sudah menjadi “bagian” dari kesadaran umum bangsa kita. Dengan berupaya menjawab pertanyaan tersebut, penulis ingin menjadi bagian dari proses berpikir bangsa ini yang sangat luas. Sebuah keinginan yang pantas­-pantas saja dimiliki seseorang yang sudah sejak lama tergoda oleh gagasan NI.
 

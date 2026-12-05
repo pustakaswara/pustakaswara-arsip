@@ -13,19 +13,26 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:56:26.007Z'
+scraped_at: '2026-12-05T17:22:02.417Z'
 scraper_version: '1.0'
 content_hash: 'sha256:1526ec4d87dd3f5e'
 word_count: 879
 entry_number: 13001
 year: 2004
+first_published_in: 'Harian Proaksi, 10 Desember 2004'
+republished_in:
+  - Buku Gus Dur Bertutur (2005)
+  - >-
+    Buku Tuhan Akrab Dengan Mereka_Kumpulan tulisan Gus Dur tentang Toleransi &
+    Keberagaman (2024)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.417Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Proaksi, 10 Desember 2004.
+tts_source_note_added_at: '2026-12-05T17:36:08.512Z'
 ---
-Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Proaksi, 10 Desember 2004.
 
 MINGGU itu, 8-14 Desember 2004, penulis berada di Australia. Bahkan ketika tulisan ini dikirim ke Jakarta, penulis baru saja kembali dari Universitas Monash, seusai meluncurkan sebuah keprofesoran (chair) dalam bidang kajian antarbudaya dan antaragama. Kajian itu didirikan atas inisiatif Unesco daerah Australia. Dalam hampir semua acara penulis, selalu ditanyakan tentang asal-usul terorisme dan bagaimana cara-cara untuk mengatasinya.
 

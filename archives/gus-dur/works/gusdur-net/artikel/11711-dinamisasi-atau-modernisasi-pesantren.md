@@ -13,19 +13,26 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:10:09.560Z'
+scraped_at: '2026-12-05T17:35:10.273Z'
 scraper_version: '1.0'
 content_hash: 'sha256:2a387cfcc3a246e1'
 word_count: 814
 entry_number: 11711
 year: 1980
+first_published_in: >-
+  Harian Kompas, 16 Juli 1980 Tulisan Ini awalnya berjudul “Yang Diperlukan
+  dinamisasi pesantren, Modernisasi Kurang tepat”
+republished_in:
+  - Buku Islam Indonesia (1998)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1980 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.406Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kompas, 16 Juli 1980 Tulisan Ini awalnya berjudul “Yang Diperlukan
+  dinamisasi pesantren, Modernisasi Kurang tepat”.
+tts_source_note_added_at: '2026-12-05T17:36:08.501Z'
 ---
-Tulisan tahun 1980 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1980 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 16 Juli 1980 Tulisan Ini awalnya berjudul “Yang Diperlukan dinamisasi pesantren, Modernisasi Kurang tepat”.
 
 Dua tahun yang lalu (1977, ed.), Menteri Agama (waktu itu, ed.) Prof. A Mukti Ali mencetuskan gagasan modernisasi pesantren. Karena pengaruhnya yang besar di pedesaan, pesantren harus dapat mengikuti derap langkah modernisasi kehidupan bangsa kita secara keseluruhan. Modernisasi pesantren hendak dicapai dengan melalui sebuah program pendidikan ketrampilan. Program yang oleh kolumnis H. Mahbub Djunaidi dinamai “modnisasi via binatang”, ini pada dasarnya adalah sebuah program pendidikan yang menempatkan ketrampilan dalam susunan sebuah sistim pendidikan yang komprehensif.
 

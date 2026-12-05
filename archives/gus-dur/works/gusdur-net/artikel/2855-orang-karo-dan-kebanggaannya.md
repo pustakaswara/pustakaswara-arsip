@@ -13,19 +13,24 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:08:37.500Z'
+scraped_at: '2026-12-05T17:33:40.719Z'
 scraper_version: '1.0'
 content_hash: 'sha256:d230f7e5512268c9'
 word_count: 726
 entry_number: 2855
 year: 1983
+first_published_in: 'Majalah Tempo No.24 Th.XIII, 13 Agustus 1983'
+republished_in:
+  - Buku Tuhan Tidak Perlu Dibela (1999)
+  - Buku Melawan Melalui Lelucon (2000)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1983 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.486Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Majalah Tempo No.24 Th.XIII, 13 Agustus 1983.
+tts_source_note_added_at: '2026-12-05T17:36:08.570Z'
 ---
-Tulisan tahun 1983 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1983 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.24 Th.XIII, 13 Agustus 1983.
 
 Sehari-hari ia mangkal di depan terminal bis kota Blok M, Kebayoran Baru, Jakarta. Taksi yang dikemudikannya bercat kuning tua, dan ia sendiri memakai seragam biru, “baju kebesaran” sopir President Taxi. Raut wajahnya mengeras, buah pergulatan tidak berkeputusan dengan kehidupan, terombang-ambing antara keharusan memenuhi uang setoran dan tuntutan kebutuhan rumah tangga.
 

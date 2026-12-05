@@ -13,19 +13,24 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:10:11.375Z'
+scraped_at: '2026-12-05T17:35:11.779Z'
 scraper_version: '1.0'
 content_hash: 'sha256:32344b66eec1966c'
 word_count: 1206
 entry_number: 1057
 year: 1980
+first_published_in: 'Majalah Tempo No.3 Th.X, 15 Maret 1980'
+republished_in:
+  - Buku Tuhan Tidak Perlu Dibela (1999)
+  - Buku Melawan Melalui Lelucon (Maret 2000)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1980 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.395Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Majalah Tempo No.3 Th.X, 15 Maret 1980.
+tts_source_note_added_at: '2026-12-05T17:36:08.492Z'
 ---
-Tulisan tahun 1980 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1980 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.3 Th.X, 15 Maret 1980.
 
 Peristiwanya terjadi di sebuah latihan pengembangan masyarakat di pesantren Guluk-Guluk, Sumenep, Madura. Seorang peneliti kelas kakap sedang mengajarkan dasar-dasar penelitian yang harus melandasi pengembangan masyarakat. Sang peneliti merumuskan tujuan akhir dari kerja pengembangan, yakni pemberantasan kemiskinan. Dengan serta merta ia masuk ke dalam perdebatan sengit, dan dia pun diperlakukan sengit oleh para peserta latihan yang berasal dari berbagai pesantren di Jawa Timur itu.
 

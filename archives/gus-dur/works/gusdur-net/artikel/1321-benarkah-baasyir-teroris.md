@@ -13,19 +13,26 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:53:04.461Z'
+scraped_at: '2026-12-05T17:18:49.527Z'
 scraper_version: '1.0'
 content_hash: 'sha256:10ae2d6a39556b8e'
 word_count: 864
 entry_number: 1321
 year: 2006
+first_published_in: 'Harian Duta Masyarakat, Agustus 2006'
+republished_in:
+  - Buku Islamku Islam Anda Islam Kita (2006)
+  - >-
+    Buku Tuhan Akrab Dengan Mereka_Kumpulan tulisan Gus Dur tentang Toleransi &
+    Keberagaman (2024)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2006 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.431Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Duta Masyarakat, Agustus 2006.
+tts_source_note_added_at: '2026-12-05T17:36:08.519Z'
 ---
-Tulisan tahun 2006 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2006 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Duta Masyarakat, Agustus 2006.
 
 Laporan dari berbagai pihak, baik intelejen maupun bukan, menunjukkan bahwa Abu Bakar Ba’asyir termasuk pimpinan Jama’ah Islamiah (JI) di kawasan Asia Tenggara. Dewan Keamanan (DK) Perserikatan Bangsa-Bangsa (PBB) telah memasukkan JI tersebut ke dalam daftar organisasi terorisme intemasional sebagai perkumpulan ke-88. Tetapi kesimpulan tersebut disanggah oleh berbagai kalangan, termasuk para pengamat yang menulis sebuah analisis tentang keputusan DK-PBB itu. Manakah yang benar antara kedua pandangan tersebut? Kita perlu berhati-hati, walaupun pihak Departemen Luar Negeri Departemen Pertahanan-Kepolisian Negara telah mencapai kesimpulan dan mendukung Resolusi DK PBB itu.
 

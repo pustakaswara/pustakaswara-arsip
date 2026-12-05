@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:03:56.187Z'
+scraped_at: '2026-12-05T17:29:17.154Z'
 scraper_version: '1.0'
 content_hash: 'sha256:88d6ee077ae33602'
 word_count: 545
 entry_number: 4130
 year: 1998
+first_published_in: 'Harian Media Indonesia, 9 Januari 1998'
+republished_in:
+  - Buku Membangun Demokrasi (1999)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.504Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Media Indonesia, 9 Januari 1998.
+tts_source_note_added_at: '2026-12-05T17:36:08.585Z'
 ---
-Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Media Indonesia, 9 Januari 1998.
 
 Hadis Nabi Muhammad Saw. mengatakan: “fitnah itu lebih kejam dari pembunuhan (al-fitnatu as syaddu minal qathli)”. Hadis ini dimaksudkan untuk menghindarkan masyarakat dari kebiasaan buruk memfitnah. Karena akibat dari kebiasaan memfitnah akan merenggangkan hubungan dalam waktu berkepanjangan? Apalagi akibatnya tidak hanya terbatas pada pelakunya saja, melainkan juga pada keturunan dan handai taulannya bahkan kelompok atau golongan? Contoh yang klasik adalah gagasan saya yang menyatakan, apakah benar saya menjadi budak Israel dan pecinta orang Kristen?
 

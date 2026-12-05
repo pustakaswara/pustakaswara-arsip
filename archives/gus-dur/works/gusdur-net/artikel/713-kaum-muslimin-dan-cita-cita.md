@@ -13,19 +13,24 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:57:49.878Z'
+scraped_at: '2026-12-05T17:23:23.786Z'
 scraper_version: '1.0'
 content_hash: 'sha256:ea560cae8f5cf911'
 word_count: 988
 entry_number: 713
 year: 2003
+first_published_in: 'Harian Kedaulatan Rakyat, 29 April 2003'
+republished_in:
+  - Buku Islamku Islam Anda Islam Kita (2006)
+  - website seputar nu dan gus dur upload tgl 5 Februari 2010
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.548Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kedaulatan Rakyat, 29 April 2003.
+tts_source_note_added_at: '2026-12-05T17:36:08.605Z'
 ---
-Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat, 29 April 2003.
 
 Soal cita­-cita kaum muslimin, tentu saja harus dipresentasikan dengan mendalam. Ini sesuai dengan kenyataan, bahwa kaum muslimin terbagi dalam dua kelompok besar. Ada kaum muslimin yang menjadi gerakan Islam, ada pula yang hanya ingin menjadi warga negara tempat mereka hidup, tanpa menjadi warga gerakan apa pun di dalamnya. Dalam hal ini sudah tentu harus dikecualikan gerakan yang menyangkut seluruh warga negara, seperti gerakan Pramuka yang menggantikan gerakan kepanduan di masa lampau dalam kehidupan masyarakat Indonesia. Pengecualian ini dilakukan dengan kesadaran penuh karena ia menyangkut kehidupan seluruh warga bangsa, dan dengan demikian tidak memiliki “warna ideologis apa pun”.
 

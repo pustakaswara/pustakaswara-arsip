@@ -13,19 +13,24 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:03:04.741Z'
+scraped_at: '2026-12-05T17:28:28.264Z'
 scraper_version: '1.0'
 content_hash: 'sha256:f25e6775432b9097'
 word_count: 762
 entry_number: 4423
 year: 2000
+first_published_in: 'Harian Kompas, 18 Desember 2000'
+republished_in:
+  - Buku Gus Dur Menjawab Kegelisahan Rakyat (2007)
+  - Buku Gus Dur dan Sepakbola (2014)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2000 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.530Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kompas, 18 Desember 2000.
+tts_source_note_added_at: '2026-12-05T17:36:08.591Z'
 ---
-Tulisan tahun 2000 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2000 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 18 Desember 2000.
 
 Sindhunata telah menguaraikan pendapatnya mengenai jalannya pemerintahan dalam dalam harian Kompas, beberapa hari yang lalu. Inti pendapatnya, sistem bertahan (catenaccio) saja di dalam persepakbolaan Italia sulit untuk dikembangkan di Indonesia dalam perkembangan terakhir ini. Ia mengemukakan, pemerintah dengan sadar haruslah menegakkan demokrasi secara menyeluruh, dan untuk itu sistem bertahan saja tidaklah cukup. Haruslah digunakan sistem menyerang dalam persepakbolaan walaupun tidak jelas strategi mana yang digunakan. Total football-kah atau yang lain?
 

@@ -13,19 +13,26 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:03:07.837Z'
+scraped_at: '2026-12-05T17:28:31.244Z'
 scraper_version: '1.0'
 content_hash: 'sha256:0567fb825523616d'
 word_count: 1170
 entry_number: 4352
 year: 1999
+first_published_in: 'Tabloid Realitas, 4 Maret 1999'
+republished_in:
+  - Buku Membangun Demokrasi (1999)
+  - >-
+    Buku Demokrasi Seolah-olah – Kumpulan Tulisan Gus Dur Tentang Politik &
+    Demokrasi (2023)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1999 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.530Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Tabloid Realitas, 4 Maret 1999.
+tts_source_note_added_at: '2026-12-05T17:36:08.590Z'
 ---
-Tulisan tahun 1999 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1999 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Tabloid Realitas, 4 Maret 1999.
 
 Kasus yang banyak menyita perhatian kita saat ini adalah keseluruhan di Ambon. Tetapi, saya melihat untuk ke depan, hal itu akan segera mereda. Kejadian beberapa waktu terakhir ini, jelas merupakan pelajaran yang sangat mahal. Sehingga, semua itu tidak boleh terulang kembali.
 

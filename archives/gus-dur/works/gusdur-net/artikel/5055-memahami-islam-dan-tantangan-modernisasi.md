@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:58:18.398Z'
+scraped_at: '2026-12-05T17:23:51.170Z'
 scraper_version: '1.0'
 content_hash: 'sha256:1a2f1580881373af'
 word_count: 1022
 entry_number: 5055
 year: 2003
+first_published_in: 'Harian Kedaulatan Rakyat, 1 Oktober 2003'
+republished_in:
+  - website Jurnal Toddoppuli upload tgl 13 Oktober 2015
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.541Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kedaulatan Rakyat, 1 Oktober 2003.
+tts_source_note_added_at: '2026-12-05T17:36:08.598Z'
 ---
-Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat, 1 Oktober 2003.
 
 Banyak cara dapat digunakan dalam memahami agama Islam melalui sejarahnya yang panjang, lebih dari empat belas abad lamanya. Kita harus dapat memahaminya dengan tepat, untuk dapat menghindarkan diri dari kesalahan-kesalahan kesimpulan yang dapat berakibat sangat berat bagi kaum Muslimin pada umumnya. Ambil sebagai contoh, tragedi gedung WTC di New York 11 September 2001. Tindak kekerasan yang ditimpakan atas diri Osama bin Laden, yang belum pernah dibuktikan melalui pengadilan manapun, telah menimbulkan citra di banyak negara bahwa para teroris saat ini “menguasai” dunia Islam. Bahkan lebih jauh, banyak orang di sejumlah negara menggangap Islam adalah agama terorisme, minimal Islam membenarkan penggunaan kekerasan. Ini tentu adalah tuduhan yang tidak benar, tetapi itu dipercayai banyak orang. Dan kalau yang percaya itu adalah seorang presiden, seperti Presiden Bush dari sebuah negara adi kuasa, dalam hal ini Amerika Serikat maka dapat dibayangkan betapa dahsyat akibatnya bagi kaum Muslimin.
 

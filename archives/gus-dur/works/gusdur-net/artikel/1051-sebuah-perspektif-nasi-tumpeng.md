@@ -13,19 +13,25 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:08:43.959Z'
+scraped_at: '2026-12-05T17:33:46.802Z'
 scraper_version: '1.0'
 content_hash: 'sha256:75dff8da0e9e2978'
 word_count: 778
 entry_number: 1051
 year: 1983
+first_published_in: 'Majalah Tempo No.33 Th.XIII, 15 Oktober 1983'
+republished_in:
+  - Buku Tuhan Tidak Perlu Dibela (1999)
+  - Buku Melawan Melalui Lelucon (2000)
+  - website seputar nu dan gus dur upload tgl 18 April 2010
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1983 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.393Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Majalah Tempo No.33 Th.XIII, 15 Oktober 1983.
+tts_source_note_added_at: '2026-12-05T17:36:08.490Z'
 ---
-Tulisan tahun 1983 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1983 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.33 Th.XIII, 15 Oktober 1983.
 
 Seorang ibu dari Semarang punya kasus yang lucu. Setiap tahun ia mendapat undangan ke Istana Merdeka. Mungkin sebagai pahlawan (yang masih hidup) atau keluarganya, mungkin juga karena sebab lain. Nah, pada tahun 1981, ia membungkus nasi tumpeng buatan Istana, dan menyimpannya di rumah – hingga hari ini. Para tentangga tertawa melihat ia menjemur nasi sebungkus itu hingga kering. Biarlah, katanya, yang penting tumpeng sebungkus itu membawa rizki.
 

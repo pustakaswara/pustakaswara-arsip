@@ -13,19 +13,27 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:08:32.940Z'
+scraped_at: '2026-12-05T17:33:36.209Z'
 scraper_version: '1.0'
 content_hash: 'sha256:e053c28ed40daf8c'
 word_count: 618
 entry_number: 2777
 year: 1983
+first_published_in: 'Majalah Tempo No.44 Th.XII, 1 Januari 1983'
+republished_in:
+  - Buku Tuhan Tidak Perlu Dibela (1999)
+  - Buku Melawan Melalui Lelucon (2000)
+  - >-
+    Buku Tuhan Akrab Dengan Mereka_Kumpulan tulisan Gus Dur tentang Toleransi &
+    Keberagaman (2024)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1983 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.478Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Majalah Tempo No.44 Th.XII, 1 Januari 1983.
+tts_source_note_added_at: '2026-12-05T17:36:08.569Z'
 ---
-Tulisan tahun 1983 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1983 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.44 Th.XII, 1 Januari 1983.
 
 KONDEKTUR bis kota memang paling tahu selera orang. Berebut calon penumpang, mereka gunakan siasat yang kreatif. PPD lin 14A, misalnya. punya “variabel” tetap dan tidak tetapnya sendiri. Variabel tetap adalah “Banteng, Banteng, Senen, Senen.” Variabel tidak tetapnya yang justru menarik, kalau ia berangkat dari terminal Blok M di Kebayoran Baru.
 

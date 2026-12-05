@@ -13,19 +13,24 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:05:29.861Z'
+scraped_at: '2026-12-05T17:30:45.087Z'
 scraper_version: '1.0'
 content_hash: 'sha256:d7839e8823438e5b'
 word_count: 1124
 entry_number: 805
 year: 1993
+first_published_in: 'Majalah Kompas, 13 Juni 1993'
+republished_in:
+  - Buku Kiai Nyentrik Membela Pemerintah (1997)
+  - Buku Gus Dur Menjawab Perubahan Zaman (1999)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1993 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.552Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Majalah Kompas, 13 Juni 1993.
+tts_source_note_added_at: '2026-12-05T17:36:08.632Z'
 ---
-Tulisan tahun 1993 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1993 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Kompas, 13 Juni 1993.
 
 Tiga tahun lalu, di sebuah beranda surau di Tambak Beras, Desa Ploso, Kediri, saya berhasil menelusuri Kota Kediri sebelum melihat mobil Gus Miek di sebuah gang, tengah meninggalkan tempat itu. Dalam kecepatan tinggi, mobilnya menuju ke arah selatan dan hanya kami bayangi dari kejauhan. Setelah membelok ke barat dan kemudian ke utara melalui jalan pararel, akhirnya mobil itu berhenti di depan surau tersebut. Gus Miek sudah meninggalkan mobilnya menuju ke surau itu, ketika mobil tumpangan saya sampai. Ia terkejut melihat kedatangan saya, karena dikiranya saya adalah adiknya, Gus Huda. Rupanya, mobil tumpangan saya sama warna dan merek dengan mobil adiknya itu.
 

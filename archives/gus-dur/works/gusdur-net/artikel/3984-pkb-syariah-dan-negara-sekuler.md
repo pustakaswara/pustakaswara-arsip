@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:04:23.524Z'
+scraped_at: '2026-12-05T17:29:43.000Z'
 scraper_version: '1.0'
 content_hash: 'sha256:81e17608486939a0'
 word_count: 1085
 entry_number: 3984
 year: 1998
+first_published_in: 'Harian Kompas, 30 Oktober 1998'
+republished_in:
+  - Buku Mengurai Hubungan Agama dan Negara (1999)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.502Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kompas, 30 Oktober 1998.
+tts_source_note_added_at: '2026-12-05T17:36:08.584Z'
 ---
-Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 30 Oktober 1998.
 
 Sebuah tuduhan besar diajukan oleh H.M. Yusuf Hasyim (YH) dalam peresmian partai yang dipimpinnya, Partai Kebangkitan Umat (PKU), dan dialamatkan ke Partai Kebangkitan Bangsa (PKB), partai yang kebetulan didirikan penulis dan dipimpin Drs. Mathoni Abdul Jalil.
 

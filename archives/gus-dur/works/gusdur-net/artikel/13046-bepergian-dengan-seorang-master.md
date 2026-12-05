@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:54:18.554Z'
+scraped_at: '2026-12-05T17:20:01.013Z'
 scraper_version: '1.0'
 content_hash: 'sha256:2f875ecb50de3845'
 word_count: 1255
 entry_number: 13046
 year: 2004
+first_published_in: Harian Proaksi 26 Desember 2004
+republished_in:
+  - Buku Gus Dur Bertutur (2005)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.425Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Proaksi 26 Desember 2004.
+tts_source_note_added_at: '2026-12-05T17:36:08.514Z'
 ---
-Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Proaksi 26 Desember 2004.
 
 YANG penulis bicarakan di sini adalah bepergian ke Republik Rakyat Tiongkok (RRT) dari pertengahan hingga minggu ketiga Desember 2004. Sedangkan master yang mengikuti adalah Master Chin Kung seorang rohaniawan Budha yang sangat terkenal dengan ceramah-ceramah dan tulisan-tulisannya. Master Chin Kung lahir di provinsi Anhui, sebuah kawasan di Tiongkok Tengah, yang juga adalah provinsi kelahiran Presiden RRT sekarang, Hu Jintao. Master Chin Kung pernah tinggal beberapa tahun lamanya di Amerika Serikat, sebelum lima tahun yang lalu ia menetap di Brisbane kawasan sebelah utara Australia.
 

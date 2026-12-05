@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:04:26.715Z'
+scraped_at: '2026-12-05T17:29:45.919Z'
 scraper_version: '1.0'
 content_hash: 'sha256:5a95c618720e4e7f'
 word_count: 338
 entry_number: 4243
 year: 1998
+first_published_in: 'Harian Media Indonesia, 8 Desember 1998'
+republished_in:
+  - Buku Membangun Demokrasi (1999)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.528Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Media Indonesia, 8 Desember 1998.
+tts_source_note_added_at: '2026-12-05T17:36:08.588Z'
 ---
-Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Media Indonesia, 8 Desember 1998.
 
 Ketika gagasan Dialog Nasional dilontarkan, kontan saja ketua Dewan Pertimbangan Agung (DPA) A.A. Baramuli menjawab tidak perlu. Bukankah sudah ada lembaga pemerintah yang bertugas di tingkat nasional? Apa tugas DPR kalau ada pihak yang masih menginginkan dialog nasional?
 

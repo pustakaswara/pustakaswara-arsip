@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:10:38.173Z'
+scraped_at: '2026-12-05T17:35:37.684Z'
 scraper_version: '1.0'
 content_hash: 'sha256:87f76f102c6f6b23'
 word_count: 1704
 entry_number: 16191
 year: 1981
+first_published_in: 'Majalah Panji Masyarakat No.321, Thn 1981'
+republished_in:
+  - Buku Insya Allah Saya Serius (2024)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.461Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Majalah Panji Masyarakat No.321, Thn 1981.
+tts_source_note_added_at: '2026-12-05T17:36:08.545Z'
 ---
-Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Panji Masyarakat No.321, Thn 1981.
 
 JUDUL di atas mengandaikan satu hal penting yang harus dibuktikan dahulu, sebelum diskusi yang bertanggung jawab dapat berlangsung dengan baik: bahwa zakat memang benar-benar memiliki peranan dalam kehidupan perekonomian. Untuk mengetahuinya, kita harus melihat permasalahannya dari dua sudut pandangan yang sama sekali berlainan. Dari sudut motivatif, zakat mendorong kepada pengambilan sikap hidup tertentu, yang cukup besar nampaknya bagi kehidupan ekonomi sesuatu bangsa atau masyarakat. Zakat tidak hanya memotivasi kaum Muslimin untuk mengeluarkan jumlah tertentu dari hartanya untuk dibagikan kepada mereka yang berhak memperoleh zakat (ashabul asna) melainkan juga mendorong etik ekonomi yang lebih mementingkan karitas bagi mereka yang kurang beruntung nasibnya dan lebih memberikan tekanan untuk memenuhi kebutuhan finansial usaha-usaha keagamaan (pembeayaan pendidikan agama secara swadaya dan seterusnya).
 

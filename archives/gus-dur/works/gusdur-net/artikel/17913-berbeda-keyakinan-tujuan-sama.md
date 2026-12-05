@@ -13,19 +13,21 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:54:21.669Z'
+scraped_at: '2026-12-05T17:20:04.721Z'
 scraper_version: '1.0'
 content_hash: 'sha256:9d366fa9fca43bdf'
 word_count: 735
 entry_number: 17913
 year: 2004
+first_published_in: Gusdur.net
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.467Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Gusdur.net.
+tts_source_note_added_at: '2026-12-05T17:36:08.553Z'
 ---
-Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Gusdur.net.
 
 Beberapa waktu lalu, menjelang pemilu legislatif tahun 2004, beredar VCD (Video Compact Disc) dengan judul “Gus Dur Dibaptis”. Saya tahu nama kedua partai politik yang mengedarkannya termasuk orang yang bertugas, namun tidak perlu dikemukakan dalam artikel ini, siapa mereka itu. Bukankah ini sikap yang diminta oleh Alquran, bersabar dan memaafkan tiap fitnahan? Hal ini kemudian dilanjutkan dengan beredarnya sebuah VCD ceramah agama oleh seorang mantan biarawati yang mendadak serentak mengeluarkan kebenaran mutlak Islam sebagai sebuah agama, dalam sebuah pengajian ibu-ibu yang menyatakan sikap menerima pemberkatan berarti persetujuan kepada tujuan gereja. Untuk klausul ini saya menjawab, bahwa saya sama dengan gereja dalam tujuan melayani kemanusiaan walaupun berbeda keyakinan.
 

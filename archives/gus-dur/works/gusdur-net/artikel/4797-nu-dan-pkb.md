@@ -13,19 +13,25 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:01:52.798Z'
+scraped_at: '2026-12-05T17:27:19.797Z'
 scraper_version: '1.0'
 content_hash: 'sha256:f8d61eaef73fe8a6'
 word_count: 699
 entry_number: 4797
 year: 2002
+first_published_in: (Media belum terlacak)
+republished_in:
+  - >-
+    Buku Kumpulan Kolom dan Artikel KH. Abdurrahman Wahid Selama Era Lengser
+    (2002)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.537Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  (Media belum terlacak).
+tts_source_note_added_at: '2026-12-05T17:36:08.596Z'
 ---
-Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di (Media belum terlacak).
 
 Tak pelak lagi Nahdhatul Ulama (NU) dan Partai Kebangkitan Bangsa (PKB) dalah dua buah entitas yang saling berbeda. Yang satu memainkan peranan non-politik sedangkan yang lain justru menjadi sayap politik. Kenyataan ini yang mendorng adanya perbedaan tajam antara pengurus NU dari berbagai tingkatan, terlepas dari pengurus PKB dari tingkatan yang berbeda-beda pula. Ketidakmampuan melihat perbedaan ini dapat berakibat fatal, di samping memang bertentangan dengan Undang-Undang (UU) partai politik kita.
 

@@ -13,19 +13,26 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:55:09.620Z'
+scraped_at: '2026-12-05T17:20:50.492Z'
 scraper_version: '1.0'
 content_hash: 'sha256:fe5b7bf45690a9c4'
 word_count: 990
 entry_number: 7378
 year: 2004
+first_published_in: 'Harian Proaksi, Oktober 2004'
+republished_in:
+  - Buku Gus Dur Bertutur (2005)
+  - >-
+    Buku Tuhan Akrab Dengan Mereka_Kumpulan tulisan Gus Dur tentang Toleransi &
+    Keberagaman (2024)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.549Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Proaksi, Oktober 2004.
+tts_source_note_added_at: '2026-12-05T17:36:08.606Z'
 ---
-Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Proaksi, Oktober 2004.
 
 Suatu waktu penulis didatangi oleh dua rombongan. Rombongan pertama adalah para pengasuh dan pimpinan Gereja Sang Timur di Ciledug, yang jalan masuknya ditembok oleh oknum-oknum Front Pembela Islam (FPI). Alasan mereka adalah tidak ada izin tertulis, baik dari Walikota Tangerang maupun Lurah Ciledug untuk tempat ibadah. Karenanya, penulis lalu mengeluarkan pernyataan yang meminta agar hal itu diubah, karena bertentangan dengan konstitusi. Demikian juga dengan, tindakan FPI yang mengakibatkan telantarnya anak-anak cacat yang belajar di tempat itu.
 

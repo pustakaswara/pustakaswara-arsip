@@ -13,19 +13,21 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:58:00.941Z'
+scraped_at: '2026-12-05T17:23:34.225Z'
 scraper_version: '1.0'
 content_hash: 'sha256:02fa2614ede407b5'
 word_count: 933
 entry_number: 13677
 year: 2003
+first_published_in: 'Koran Harian Duta Masyarakat, 10 Januari 2003'
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.444Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Koran Harian Duta Masyarakat, 10 Januari 2003.
+tts_source_note_added_at: '2026-12-05T17:36:08.528Z'
 ---
-Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Koran Harian Duta Masyarakat, 10 Januari 2003.
 
 Kitab suci Al-Qur’an mengandung puluhan ayat yang mengajak dan memerintahkan kaum muslimin untuk bersikap sabar. Ayat terkenal sangat banyak jumlahnya, antara lain seperti “Demi masa. Manusia senantiasa dalam kerugian kecuali mereka yang beriman, beramal shaleh, mengajak kepada kebenaran dan menyerukan kesabaran“ (wal as’hri inna al-insana la-fii khusrin illa al-ladzina ammanu wa’a’millu al-Sholihati wa tawa shu bil al-haqqi wa tawashu bi al shabri) jelas dari bunyi ayat, betapa besar tekanan diberikan atas kesabaran bagi kaum muslimin. Karena itu, mereka tidak boleh menggunakan kekerasan dalam memecahkan masalah apapun. Semuanya harus dilakukan dengan negosiasi, seperti firman Allah: (Wa Amruhun syura Bainahum). Kebenaran ini tetap tegak berdiri, walaupun kaum muslimin sering melupakannya.
 

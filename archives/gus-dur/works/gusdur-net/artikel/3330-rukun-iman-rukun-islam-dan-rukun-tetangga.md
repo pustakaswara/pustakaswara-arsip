@@ -13,19 +13,24 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:07:03.418Z'
+scraped_at: '2026-12-05T17:32:09.666Z'
 scraper_version: '1.0'
 content_hash: 'sha256:98a901effacf57dc'
 word_count: 464
 entry_number: 3330
 year: 1988
+first_published_in: Harian Pelita
+republished_in:
+  - Buku Dalam Pelita Hati (1989)
+  - Buku Santri Tanpa Shalat (2023)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1988 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.493Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Pelita.
+tts_source_note_added_at: '2026-12-05T17:36:08.577Z'
 ---
-Tulisan tahun 1988 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1988 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Pelita.
 
 Rukun iman, semua orang sudah tahu. Iman kepada Allah, kepada para malaikat, para utusan Allah, kitab-kitab suci, kepada adanya hari kiamat nanti, dan kepada kepastian nasib di tangan Allah semata- mata Rukun Islam juga jelas, yang pernah belajar agama Islam tahu, syahadat, shalat, zakat, puasa, dan menunaikan ibadah haji bagi yang mampu.
 

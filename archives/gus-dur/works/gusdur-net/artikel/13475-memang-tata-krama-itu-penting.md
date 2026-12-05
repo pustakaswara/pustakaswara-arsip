@@ -13,19 +13,21 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:01:16.130Z'
+scraped_at: '2026-12-05T17:26:44.679Z'
 scraper_version: '1.0'
 content_hash: 'sha256:e09241b3d063ec5d'
 word_count: 914
 entry_number: 13475
 year: 2002
+first_published_in: website GusDur.Net 2000; website islami.co upload tgl 6 November 2018
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.437Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  website GusDur.Net 2000; website islami.co upload tgl 6 November 2018.
+tts_source_note_added_at: '2026-12-05T17:36:08.522Z'
 ---
-Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di website GusDur.Net 2000; website islami.co upload tgl 6 November 2018.
 
 Dalam penerbitan perdana sebuah jurnal ilmiah bulanan NU, yang diterbitkan tahun 1928 dan bertahan sampai tahun 60-an, KH M. Hasyim Asy’ari menuliskan fatwa beliau: bahwa kentongan (alat dari kayu yang dipukul hingga berbunyi nyaring) tidak dapat diperkenankan untuk memanggil sholat dalam hukum Islam. Dasar dari pendapatnya itu adalah kelangkaan hadis Nabi; biasanya disebut sebagai tidak adanya teks tertulis (dalil naqli) dalam hal ini. Dan dalam penerbitan bulan berikutnya, pendapat tersebut disanggah oleh wakil beliau Kyai Faqih dari Maskumambang, Gresik, yang menyatakan bahwa kentongan harus diperkenankan, karena ia dianalogi/ diqi’as-kan kepada beduk sebagai alat pemanggil sholat/ sembahyang. Karena beduk diperkenankan, atas adanya sumber tetulis (dalil naqli) berupa hadis Nabi Muhammad SAW. Mengenai adanya/ digunakannya alat tersebut pada jaman nabi, maka kentonganpun harus diperkenankan.
 

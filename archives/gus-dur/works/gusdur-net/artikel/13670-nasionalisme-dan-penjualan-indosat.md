@@ -13,19 +13,21 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:01:48.136Z'
+scraped_at: '2026-12-05T17:27:15.314Z'
 scraper_version: '1.0'
 content_hash: 'sha256:a0698edb2f318254'
 word_count: 1124
 entry_number: 13670
 year: 2002
+first_published_in: 'Koran Harian Suara Pembaruan, 30 Desember 2002'
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.443Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Koran Harian Suara Pembaruan, 30 Desember 2002.
+tts_source_note_added_at: '2026-12-05T17:36:08.527Z'
 ---
-Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Koran Harian Suara Pembaruan, 30 Desember 2002.
 
 Sehari setelah demo karyawan Indosat, penulis bertemu ketua Majelis Permusyawaratan Rakyat (MPR), Amien Rais, di lapangan terbang Soekarno-Hatta, Cengkareng. Dalam pertemuan itu, ia langsung berbicara tentang penjualan (divestasi) perusahaan tersebut. Dalam pandangannya, kita kehilangan sesuatu yang sangat strategis dalam penjualan perusahaan itu. Dikatakannya, Indosat memiliki arti strategis sangat mendasar dalam kehidupan kita. Kalau penjualan itu terlaksana secara tuntas, maka 83 tahun lagi kita baru akan memperoleh peluang menempatkan satelit di ruang angkasa. Kalau perusahaan ini dibeli oleh sebuah perusahaan di negeri jiran Singapura, maka pemerintah negeri itu dapat saja memblokir penggunaan satelit tersebut oleh negeri kita. Bayangkan, kalau sehari saja Singapura “memacetkan” dukungan satelit kita, betapa kacaunya kehidupan kita sebagai bangsa.
 

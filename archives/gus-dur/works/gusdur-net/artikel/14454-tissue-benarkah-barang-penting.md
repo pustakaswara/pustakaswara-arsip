@@ -13,19 +13,21 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:59:21.687Z'
+scraped_at: '2026-12-05T17:24:52.464Z'
 scraper_version: '1.0'
 content_hash: 'sha256:a4b57b6d185eef84'
 word_count: 981
 entry_number: 14454
 year: 2003
+first_published_in: 'Koran Harian Sinar Harapan, 15 Oktober 2003'
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.449Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Koran Harian Sinar Harapan, 15 Oktober 2003.
+tts_source_note_added_at: '2026-12-05T17:36:08.533Z'
 ---
-Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Koran Harian Sinar Harapan, 15 Oktober 2003.
 
 Richard Wright adalah Novelis A..S berkulit hitam, dan tinggal di New York dengan novelnya yang terkenal “Native Son”, yang terbit tahun empat puluhan. Tetapi bukan novel itu yang menarik perhatian penulis, melainkan kesan-kesan yang didapatnya dari kunjungannya ke tanah air kita dalam dasawarsa 50-an itu, yang tertuang dalam sebuah artikel. Yang menarik perhatian penulis adalah kesimpulannya bahwa orang-orang Indonesia maju dalam hal, namun tidak mau menggunakan tissue untuk membersihkan dubur mereka sehabis buang air. Novelis itu dalam pandangan penulis menunjuk kepada fenomena: maju dalam banyak hal dan prinsipil dalam beberapa soal.
 

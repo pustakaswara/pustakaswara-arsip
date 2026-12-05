@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:03:10.999Z'
+scraped_at: '2026-12-05T17:28:34.187Z'
 scraper_version: '1.0'
 content_hash: 'sha256:047e64a03ad99bb0'
 word_count: 1044
 entry_number: 4367
 year: 1999
+first_published_in: 'Tabloid Realitas, 22 April 1999'
+republished_in:
+  - Buku Membangun Demokrasi (1999)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1999 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.530Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Tabloid Realitas, 22 April 1999.
+tts_source_note_added_at: '2026-12-05T17:36:08.590Z'
 ---
-Tulisan tahun 1999 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1999 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Tabloid Realitas, 22 April 1999.
 
 Kalau selama ini saya menulis mengenai masalah-masalah umum atau masalah nasional, kali ini saya ingin menjelaskan mengenai berbagai masalah yang terkait sangat subjektif, karena di samping saya ikut melahirkan, saya juga merasa bertanggung jawab untuk menjelaskan berbagai masalah yang terkait dengan PKB. Jadi, saya akan menulis masalah-masalah dimana saya ada di dalamnya. Karena itu bisa saja dinilai sangat subjektif.
 

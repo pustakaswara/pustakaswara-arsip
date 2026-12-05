@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:01:49.625Z'
+scraped_at: '2026-12-05T17:27:16.778Z'
 scraper_version: '1.0'
 content_hash: 'sha256:62f426497bd6481c'
 word_count: 933
 entry_number: 729
 year: 2002
+first_published_in: 'Harian Kedaulatan Rakyat, 21 Desember 2002'
+republished_in:
+  - Buku Islamku Islam Anda Islam Kita (2006)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.548Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kedaulatan Rakyat, 21 Desember 2002.
+tts_source_note_added_at: '2026-12-05T17:36:08.606Z'
 ---
-Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat, 21 Desember 2002.
 
 Sebenarnya, terdapat hubungan sangat erat antara kepemimpinan dan konsep negara dalam pandangan Islam. Penulis pernah mengemukakan sebuah sumber tertulis (dalil naqli) dalam pandangan Islam. Adagium itu adalah “Tiada Islam tanpa kelompok, tiada kelompok tanpa kepemimpinan, dan tiada kepemimpinan tanpa ketundukan” (La Islama Illa bi Jama’ah wala Jama’ata Illa bi Imarah wala Imarata Illa Bi Tha’ah).
 

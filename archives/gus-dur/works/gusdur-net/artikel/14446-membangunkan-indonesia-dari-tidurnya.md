@@ -13,19 +13,21 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:58:19.946Z'
+scraped_at: '2026-12-05T17:23:52.801Z'
 scraper_version: '1.0'
 content_hash: 'sha256:90ce32103297c8ce'
 word_count: 995
 entry_number: 14446
 year: 2003
+first_published_in: 'Koran harian Memorandum, 16 Oktober 2003'
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.449Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Koran harian Memorandum, 16 Oktober 2003.
+tts_source_note_added_at: '2026-12-05T17:36:08.533Z'
 ---
-Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Koran harian Memorandum, 16 Oktober 2003.
 
 Krisis multi dimensi yang sedang kita alami sebagai bangsa sudah berjalan bertahun-tahun. Pengangguran semakin bertambah, sudah puluhan juta orang tidak punya pekerjaan, padahal ukuran pengangguran itu sendiri sudah dibuat demikian rupa oleh Biro Pusat statistik (BPS), sehingga orang yang bekerja menggunakan waktu dengan minimal atau memperoleh hasil sangat sedikit dari pekerjaannya dapat disebut menggangur. Penulis tidak tahu, mengapa ukuran demikian sederhana mengenai orang bekerja atau menganggur, dijadikan ukuran oleh BPS. Padahal saat ini, banyak orang yang bekerja dengan waktu minimal tapi penghasilannya dapat lebih tinggi. Mungkin ini sebagai bagian dari penipuan masyarakat oleh sistem Orde Baru di bidang ekonomi, seperti halnya penggunaan bahasa semu: diamankan untuk ditangkap, disesuaikan untuk kenaikan harga dan sebagainya.
 

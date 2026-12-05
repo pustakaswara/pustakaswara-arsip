@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:56:51.343Z'
+scraped_at: '2026-12-05T17:22:27.084Z'
 scraper_version: '1.0'
 content_hash: 'sha256:21dd7ea004c88db4'
 word_count: 907
 entry_number: 1577
 year: 2003
+first_published_in: 'Harian Duta Masyarakat, 23 April 2003'
+republished_in:
+  - website seputar nu dan gus dur upload tgl 18 Januari 2010
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.459Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Duta Masyarakat, 23 April 2003.
+tts_source_note_added_at: '2026-12-05T17:36:08.543Z'
 ---
-Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Duta Masyarakat, 23 April 2003.
 
 Ketika di beberapa tempat, seperti di Medan, terjadi demonstrasi yang diorganisir dan dilaksanakan oleh sejumlah “generasi muda” Nahdlatul Ulama (NU) dan dalam demonstrasi itu dilakukan pengutukan atas penyerbuan tentara Amerika Serikat (AS) terhadap Irak, salah satu di antara tuntutan mereka adalah pemutusan hubungan diplomatik antara RI dengan AS.
 

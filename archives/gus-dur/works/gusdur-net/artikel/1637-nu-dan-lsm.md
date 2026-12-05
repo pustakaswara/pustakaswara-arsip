@@ -13,19 +13,21 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:55:44.361Z'
+scraped_at: '2026-12-05T17:21:22.649Z'
 scraper_version: '1.0'
 content_hash: 'sha256:64da76647f04500b'
 word_count: 1236
 entry_number: 1637
 year: 2004
+first_published_in: 'Harian Kedaulatan Rakyat, 20 Februari 2004'
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.462Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kedaulatan Rakyat, 20 Februari 2004.
+tts_source_note_added_at: '2026-12-05T17:36:08.546Z'
 ---
-Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat, 20 Februari 2004.
 
 Seminggu yang lalu, penulis didatangi oleh Tony Pangcu, seorang aktivis LSM (Lembaga Swadaya Masyarakat) dari Yogyakarta. Ia bertanya pada penulis, adakah rencana untuk menengok tokoh LSM yang waktu itu sedang dirawat di rumah sakit Bethesda, Yogyakarta? Penulis menjawab karena tekanan pekerjaan yang sudah direncanakan sebelumnya, maka penulis bermaksud menengok Mansour Fakih hari Sabtu. Bersama istri dan putri kedua, Zannuba “Yenni” Arifah Chafsoh Wahid, penulis mengunjungi Mansour Fakih, yang sudah tidak sadar enam hari lamanya. Penulis turut mendoakan si sakit dan menemui keluarga Mansour Fakih. Didapatinya, istri Mansour Fakih dan anaknya sangat tabah menghadapi cobaan itu, memiliki kekuatan jiwa yang luar biasa. Sore harinya, penulis kembali ke Jakarta, dan keesokan malamnya (Minggu malam Senin), penulis mendapat interlokal dari Yogyakarta, bahwa Mansour Fakih meninggal dunia. Tokoh itu, meninggal dunia dalam keadaan tidak sadar, dengan ditunggui banyak aktivis LSM yang sejak awal, berada di ruang tunggu rumah sakit tersebut.
 

@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:04:39.680Z'
+scraped_at: '2026-12-05T17:29:57.769Z'
 scraper_version: '1.0'
 content_hash: 'sha256:37e62eebcc6abd96'
 word_count: 504
 entry_number: 4110
 year: 1997
+first_published_in: 'Harian Media Indonesia, 11 April 1997'
+republished_in:
+  - Buku Membangun Demokrasi (1999)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1997 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.503Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Media Indonesia, 11 April 1997.
+tts_source_note_added_at: '2026-12-05T17:36:08.585Z'
 ---
-Tulisan tahun 1997 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1997 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Media Indonesia, 11 April 1997.
 
 Dari perbincangan di kolom ini, pekan lalu, dapat disimpulkan bahwa solidaritas sosial atau solidaritas antar-sesama manusia pada akhirnya akan membentuk masyarakat-masyarakat dan pada gilirannya akan membentuk bangunan-bangunan sosial yang tangguh yang dapat mengayomi manusia. Solidaritas ini kadangkala datang dari pemberian apresiasi seni dan budaya secara benar.
 

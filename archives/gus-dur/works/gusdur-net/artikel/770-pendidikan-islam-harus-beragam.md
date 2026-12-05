@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:02:02.178Z'
+scraped_at: '2026-12-05T17:27:28.826Z'
 scraper_version: '1.0'
 content_hash: 'sha256:e2e1e0d9d37bfea1'
 word_count: 1293
 entry_number: 770
 year: 2002
+first_published_in: 'Harian Kedaulatan Rakyat, 21 Desember 2002'
+republished_in:
+  - Buku Islamku Islam Anda Islam Kita (2006)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.550Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kedaulatan Rakyat, 21 Desember 2002.
+tts_source_note_added_at: '2026-12-05T17:36:08.630Z'
 ---
-Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat, 21 Desember 2002.
 
 Dalam sebuah dialog tentang pendidikan Islam, yang berlangsung di Beirut (Lebanon) tanggal 13-14 Desember 2002 dan diselenggarakan oleh KAS (Konrad Adenauer Stiftung), ternyata disepakati adanya berbagai corak pendidikan agama. Hal ini juga berlaku untuk pendidikan Islam. Ternyata ada beberapa orang yang terus terang mengakui, maupun yang menganggap, pendidikan Islam yang benar haruslah mengajar­kan “formalisasi” Islam. Termasuk dalam barisan ini adalah dekan-dekan Fakultas Syari’ah dan perundang-undangan dari Universitas Al­-Azhar di Kairo. Diskusi tentang mewujudkan “pendidikan Islam yang benar” memang terjadi, tapi tidak ada seorang peserta pun yang menafikan dan mengingkari peranan berbagai corak pendidikan Islam yang telah ada. Penulis sendiri membawakan makalah tentang pondok pesantren sebagai ba­gian dari pendidikan Islam.
 

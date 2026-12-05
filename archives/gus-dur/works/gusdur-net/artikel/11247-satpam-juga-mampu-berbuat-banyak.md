@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:07:08.325Z'
+scraped_at: '2026-12-05T17:32:14.141Z'
 scraper_version: '1.0'
 content_hash: 'sha256:0124746d0a80b988'
 word_count: 472
 entry_number: 11247
 year: 1988
+first_published_in: 'Majalah Amanah No.60, 21 Oktober 1988'
+republished_in:
+  - 'Buku Insya Allah Saya Serius (2024), dengan judul “NU Sebagai Satpam”'
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1988 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.401Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Majalah Amanah No.60, 21 Oktober 1988.
+tts_source_note_added_at: '2026-12-05T17:36:08.497Z'
 ---
-Tulisan tahun 1988 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1988 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Amanah No.60, 21 Oktober 1988.
 
 AMANAH No. 58 (23 Sept. s/d 6 Okt. 1988) mengulas lelucon saya, bahwa NU sekarang berfungsi bagaikan Satpam. Terlihat dalam ucapan itu ketidak setujuan penulisnya (ataukah majalah AMANAH sendiri) atas cetusan pengamatan tersebut. Wajar saja, ada yang tidak setuju. Nabi pun ditentang orang, apalagi hanya seorang ketua ormas saja.
 

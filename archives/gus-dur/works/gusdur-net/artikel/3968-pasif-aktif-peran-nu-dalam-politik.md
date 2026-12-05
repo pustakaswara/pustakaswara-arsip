@@ -13,19 +13,24 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:05:07.678Z'
+scraped_at: '2026-12-05T17:30:24.362Z'
 scraper_version: '1.0'
 content_hash: 'sha256:91bcfc227edaecff'
 word_count: 2561
 entry_number: 3968
 year: 1996
+first_published_in: 'Majalah Aula No.8 Th.XVIII, Agustus 1996'
+republished_in:
+  - Buku Mengurai Hubungan Agama dan Negara (1999)
+  - Buku Gus Dur & NU (2023)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1996 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.502Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Majalah Aula No.8 Th.XVIII, Agustus 1996.
+tts_source_note_added_at: '2026-12-05T17:36:08.584Z'
 ---
-Tulisan tahun 1996 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1996 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Aula No.8 Th.XVIII, Agustus 1996.
 
 Warga Nahdlatul Ulama saat ini dalam suasana persaudaraan, kekeluargaan, dan dalam suasana tenteram. Ini terasa di seluruh jajaran NU segenap penjuru tanah air. Anggota-anggota PBNU yang kita kirim ke mana-mana menyampaikan laporan hal ini, termasuk saya sendiri baru-baru ini ke Kalimantan Barat, ternyata semua berjalan lancar, tidak ada hambatan yang berarti.
 

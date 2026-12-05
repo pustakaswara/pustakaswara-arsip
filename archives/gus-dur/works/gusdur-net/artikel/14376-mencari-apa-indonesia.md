@@ -13,19 +13,21 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:58:21.450Z'
+scraped_at: '2026-12-05T17:23:54.263Z'
 scraper_version: '1.0'
 content_hash: 'sha256:fbeb7f87546e88be'
 word_count: 855
 entry_number: 14376
 year: 2003
+first_published_in: 'Koran harian Memorandum, 07 Agustus 2003'
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.447Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Koran harian Memorandum, 07 Agustus 2003.
+tts_source_note_added_at: '2026-12-05T17:36:08.530Z'
 ---
-Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Koran harian Memorandum, 07 Agustus 2003.
 
 Setelah diguncangkan oleh kematian Marimutu Manimaren yang belum jelas apakah bunuh diri atau bukan, kita lagi-lagi dibuat kaget oleh ledakan bom berukuran sangat besar di Hotel JW. Marriott dan Plasa Mutiara disampingnya, di saat tulisan ini dibuat, 14 orang meninggal dunia, disamping lebih dari 100 orang luka-luka. Ledakan ini jelas mempunyai maksud tertentu, tetapi lagi-lagi tidak jelas motif apa yang mendorongnya. Penulis segera mengeluarkan reaksi berupa sikap mengutuk terorisme itu dan meminta segera diusut hingga tuntas siapa menjadi pelakunya. Hanya dengan tindakan keras seperti itu terorisme dapat dihilangkan dari bumi Indonesia, siapapun yang membuatnya.
 

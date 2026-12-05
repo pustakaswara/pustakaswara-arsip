@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:07:54.633Z'
+scraped_at: '2026-12-05T17:32:58.972Z'
 scraper_version: '1.0'
 content_hash: 'sha256:51f842e91c045a2b'
 word_count: 1211
 entry_number: 11571
 year: 1983
+first_published_in: 'Panji Masyarakat No.393 Th.XXIV, 21 April 1983'
+republished_in:
+  - Buku Insya Allah Saya Serius (2024)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1983 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.402Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Panji Masyarakat No.393 Th.XXIV, 21 April 1983.
+tts_source_note_added_at: '2026-12-05T17:36:08.498Z'
 ---
-Tulisan tahun 1983 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1983 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Panji Masyarakat No.393 Th.XXIV, 21 April 1983.
 
 SEORANG tokoh yang dikenal sebagai ‘pemimpin Islam’, apa pun yang dimaksud dengan istilah tersebut, memberikan sebuah wawancara tentang prestasi yang dicapai para pemimpin Islam selama ini. Secara mudahnya dapat dikemukakan di sini, bahwa ia menilai para pemimpin itu telah gagal in toto (secara keseluruhan), walaupun satu dua ada yang berhasil.
 

@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:03:06.319Z'
+scraped_at: '2026-12-05T17:28:29.770Z'
 scraper_version: '1.0'
 content_hash: 'sha256:de822cc58793aed4'
 word_count: 808
 entry_number: 4321
 year: 1999
+first_published_in: 'Harian Kompas, 7 Januari 1999'
+republished_in:
+  - Buku Gus Dur Menjawab Perubahan Zaman (1999)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1999 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.529Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kompas, 7 Januari 1999.
+tts_source_note_added_at: '2026-12-05T17:36:08.589Z'
 ---
-Tulisan tahun 1999 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1999 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 7 Januari 1999.
 
 Sejak bebera pa waktu lalu, penulis telah mengusulkan sebuah Dialog Nasional. Usul itu bermula dari pikiran bahwa pihak-pihak yang berkepentingan harus diajak mempersiapkan dan menata keadaan. Dari persiapan dan penataan keadaan itu baru bisa dilakukan upaya berarti untuk menyelenggarakan dialog yang sebenarnya di antara semua komponen bangsa. Karenanya, pertemuan pendahuluan itu harus diadakan dengan sesedikit mungkin peserta. Ketika penulis mempertimbangkan hal itu, pertemuan pendahuluan itu sebaiknya hanya meliputi mantan Presiden Soeharto, Presiden Habibie dan Menhankam/Pangab Wiranto. Penulis mengikuti pertemuan pendahuluan itu tidak lain hanya mempersiapkan peluang agar ketiga pihak itu dapat berunding dengan bebas. Penulis menyadari pertemuan pendahuluan itu tidak mudah diselenggarakan.
 

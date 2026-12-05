@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:53:06.191Z'
+scraped_at: '2026-12-05T17:18:51.030Z'
 scraper_version: '1.0'
 content_hash: 'sha256:4940f79a11cee1bd'
 word_count: 1141
 entry_number: 13102
 year: 2005
+first_published_in: 'Harian Proaksi, 27 Januari 2005'
+republished_in:
+  - Buku Gus Dur Bertutur (2005)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2005 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.429Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Proaksi, 27 Januari 2005.
+tts_source_note_added_at: '2026-12-05T17:36:08.517Z'
 ---
-Tulisan tahun 2005 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2005 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Proaksi, 27 Januari 2005.
 
 JUDUL di atas terdengar sangat dramatik, hampir senafas dengan istilah ‘mutiara dalam lumpur’. Seolah-olah bangsa kita sudah demikian rupa bercerai-berai dalam hidup dan tidak mungkin dipersatukan lagi. Bagaikan gelas yang jatuh di lantai, mereka terbagi-bagi dalam sekian banyak lembaga/institusi. Ada yang bernama parpol (partai politik), ada yang berupa ormas (organisasi kemasyarakat) dan LSM (Lembaga Swadaya Masyarakat), dan tidak sedikit pula yang berbentuk organisasi keagamaan. Kemudian yang ‘menangani’ beberapa cabang olah raga, seperti Pelti (Persatuan Tenis Lapangan Indonesia) dan lain-lain perkumpulan. Belum lagi kalau dihitung mereka yang bergerak dan mengaku sebagai penyalur bantuan bencana alam seperti di Nanggroe Aceh Darussalam (NAD). Mudah-mudahan perkumpulan-perkumpulan itu benar-benar menyalurkan, baik bantuan uang maupun barang. Kita berharap semoga segala macam bantuan itu sampai ke tangan mereka yang memerlukan. Penulis menyatakan demikian, karena mendengar masih ada para korban gempa bumi dan gelombang tsunami yang belum dapat bantuan apa-apa.
 

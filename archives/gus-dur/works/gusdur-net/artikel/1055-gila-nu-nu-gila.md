@@ -13,19 +13,26 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:00:10.936Z'
+scraped_at: '2026-12-05T17:25:43.742Z'
 scraper_version: '1.0'
 content_hash: 'sha256:1d987c340e17dfdb'
 word_count: 913
 entry_number: 1055
 year: 2002
+first_published_in: >-
+  Buku Kumpulan Kolom dan Artikel KH. Abdurrahman Wahid Selama Era Lengser
+  (2002)
+republished_in:
+  - Buku Gus Dur & NU (2023)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.394Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Buku Kumpulan Kolom dan Artikel KH. Abdurrahman Wahid Selama Era Lengser
+  (2002).
+tts_source_note_added_at: '2026-12-05T17:36:08.491Z'
 ---
-Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Buku Kumpulan Kolom dan Artikel KH. Abdurrahman Wahid Selama Era Lengser (2002).
 
 Pada suatu malam, setelah jam 01.00 WIB, dokter Fahmi Dja’far Saifuddin menjemput penulis di rumah Jl. Kutilang, Cilandak. Maksudnya, adalah mengajak penulis ke Tanjung Priok, karena ada telepon agar kami berdua saat itu juga pergi ke sana. Penulis nyatakan pada dokter itu, bahwa kalau kita datang sebelum jam 24.00 WIB maka kita dianggap orang gila NU. Dan, kalau di atas jam 24.00 WIB malam maka yang melakukan hal itu adalah NU gila. Dokter kita itu pun tertawa dengan guyonan penulis, tetapi ia terus-menerus membicarakan bagaimana memperbaiki NU. Kerena ia besan penulis, sejak adik penulis -Ir. Sholahuddin Wahid kawin dengan adiknya, maka penulis tidak sampai hati memotong pembicaraannya. Akhirnya, hingga jam 03.00 dini hari, kami berdua baru selesai berbincang-bincang tentang NU, dan jadilah kami berdua orang NU gila.
 

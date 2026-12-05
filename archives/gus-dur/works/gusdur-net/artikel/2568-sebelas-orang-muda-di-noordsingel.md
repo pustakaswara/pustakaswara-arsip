@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:09:59.544Z'
+scraped_at: '2026-12-05T17:35:00.621Z'
 scraper_version: '1.0'
 content_hash: 'sha256:39f5245a6e4a099a'
 word_count: 843
 entry_number: 2568
 year: 1981
+first_published_in: 'Majalah Tempo No.25 Th.XI, 22 Agustus 1981'
+republished_in:
+  - Buku Melawan Melalui Lelucon (2000)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.475Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Majalah Tempo No.25 Th.XI, 22 Agustus 1981.
+tts_source_note_added_at: '2026-12-05T17:36:08.558Z'
 ---
-Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.25 Th.XI, 22 Agustus 1981.
 
 KANTOR yang mereka tempati sederhana saja, di pusat kota, tetapi tidak di daerah bising. Noordsingel memang cukup dekat dengan pusat perbelanjaan, tetapi tidak menjadi bagian darinya. Di Noordsingel inilah terletak kantor lembaga bantuan hukum model Rotterdam di Belanda, lembaga yang secara resmi bernama Advocaten Kollektief Rotterdam.
 

@@ -13,19 +13,29 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:02:29.502Z'
+scraped_at: '2026-12-05T17:27:54.645Z'
 scraper_version: '1.0'
 content_hash: 'sha256:6a8866fbae07ae15'
 word_count: 829
 entry_number: 4607
 year: 2001
+first_published_in: (Media belum terlacak)
+republished_in:
+  - Buku Teroris Serang Islam – Babak Baru Benturan Barat-Islam (2001)
+  - >-
+    Buku Kumpulan Kolom dan Artikel KH. Abdurrahman Wahid Selama Era Lengser
+    (2002)
+  - >-
+    Buku Demokrasi Seolah-olah – Kumpulan Tulisan Gus Dur Tentang Politik &
+    Demokrasi (2023)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.531Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  (Media belum terlacak).
+tts_source_note_added_at: '2026-12-05T17:36:08.591Z'
 ---
-Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di (Media belum terlacak).
 
 Upaya menabrakkan pesawat ke gedung World Trade Center (WTC) di New York dan Pentagon di dekat ibu kota Amerika Serikat, telah melumpuhkan–untuk sementara waktu, urat saraf penting di negeri Paman Sam itu. WTC sebagai pusat saraf ekonomi dan Pentagon sebagai pusat saraf militer Amerika telah melumpuhkan keangkeran negara tersebut dalam tata pergaulan internasional. Di sini jelas, bahwa tidak hanya satu pihak saja yang melakukan perbuatan terkutuk itu, tapi tampaknya beberapa pihak ikut terlibat dalam aksi terorisme internasional.
 

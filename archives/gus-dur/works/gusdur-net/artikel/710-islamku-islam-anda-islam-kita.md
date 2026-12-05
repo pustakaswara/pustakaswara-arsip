@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:57:48.337Z'
+scraped_at: '2026-12-05T17:23:22.283Z'
 scraper_version: '1.0'
 content_hash: 'sha256:6ad32d3782dd7c61'
 word_count: 945
 entry_number: 710
 year: 2003
+first_published_in: 'Harian Kedaulatan Rakyat, 29 April 2003'
+republished_in:
+  - Buku Islamku Islam Anda Islam Kita (2006)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.548Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kedaulatan Rakyat, 29 April 2003.
+tts_source_note_added_at: '2026-12-05T17:36:08.605Z'
 ---
-Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat, 29 April 2003.
 
 Saat membaca kembali makalah­-makalah yang dikirimkan kepada sejumlah penerbitan, disampaikan dalam sekian buah seminar dan dipaparkan dalam sekian banyak diskusi, penulis mendapati pandangan­-pandangannya sendiri tentang Islam yang tengah mengalami perubahan­-perubahan besar. Semula, penulis mengikuti jalan pikiran kaum ekstrimis yang menganggap Islam sebagai alternatif terhadap pola pemikiran “Barat”, seiring dengan kesediaan penulis turut serta dalam gerakan lkhwanul Muslimin [1] di Jombang, dalam tahun­-tahun 50-­an. Kemudian, penulis mempelajari dengan mendalam Nasionalisme Arab di Mesir pada tahun-­tahun 60-­an, dan Sosialisme Arab (al-isytirâkiyyah al-’arâbiyyah) [2] di Baghdad. Sekembali di tanah air, di tahun­-tahun 70­-an penulis melihat Islam sebagai jalan hidup (syarî’ah) yang saling belajar dan saling mengambil berbagai ideologi non­agama, serta berbagai pandangan dari agama­-agama lain.
 

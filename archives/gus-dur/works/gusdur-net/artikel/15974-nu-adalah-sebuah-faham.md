@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:08:10.629Z'
+scraped_at: '2026-12-05T17:33:14.318Z'
 scraper_version: '1.0'
 content_hash: 'sha256:60d086230f82064c'
 word_count: 536
 entry_number: 15974
 year: 1984
+first_published_in: 'Majalah Kiblat No.12 Thn.XXXII, 1984'
+republished_in:
+  - Buku Insya Allah Saya Serius (2024)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1984 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.460Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Majalah Kiblat No.12 Thn.XXXII, 1984.
+tts_source_note_added_at: '2026-12-05T17:36:08.544Z'
 ---
-Tulisan tahun 1984 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1984 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Kiblat No.12 Thn.XXXII, 1984.
 
 MENGAPAKAH NU seringkali disebut oleh para warganya sendiri sebagai ahlu as-sunnah wa al-jamaah? Padahal istilah tersebut sebenarnya berjangkauan jauh lebih luas, tidak hanya sekadar warga NU saja. Semua Muslimin yang bukan Syiah, Mu’tazilah dan Khawari, adalah ahlussunnah, yang seringkali juga disebut sebagai kaum Sunni. Bukankah dengan demikian lalu terjadi pembelokan arti dan maksud sebuah istilah yang sudah baku?
 

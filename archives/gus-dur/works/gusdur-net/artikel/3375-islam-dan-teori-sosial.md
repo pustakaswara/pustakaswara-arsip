@@ -13,19 +13,24 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:06:03.653Z'
+scraped_at: '2026-12-05T17:31:17.246Z'
 scraper_version: '1.0'
 content_hash: 'sha256:0f967eb80d8b86d5'
 word_count: 417
 entry_number: 3375
 year: 1989
+first_published_in: Harian Pelita
+republished_in:
+  - Buku Dalam Pelita Hati (1989)
+  - Buku Santri Tanpa Shalat (2023)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1989 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.495Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Pelita.
+tts_source_note_added_at: '2026-12-05T17:36:08.578Z'
 ---
-Tulisan tahun 1989 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1989 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Pelita.
 
 Beberapa bulan yang laiu penulis dimarahi banyak orang karena “Menyatakan” bahwa Islam tidak mempunyai teori sosial. Setelah itu banyak yang terus-menerus bertanya duduk perkaranya, apa yang dimaksudkan dengan pernyataan tersebut, karena masalahnya lalu dapat dijelaskan secara gamblang, walaupun secara singkat dan seperlunya saja dalam rubrik ini.
 

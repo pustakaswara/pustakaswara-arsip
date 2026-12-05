@@ -13,19 +13,24 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:01:03.178Z'
+scraped_at: '2026-12-05T17:26:32.482Z'
 scraper_version: '1.0'
 content_hash: 'sha256:74dce8982ae27c35'
 word_count: 849
 entry_number: 13471
 year: 2002
+first_published_in: >-
+  website GusDur.Net 2000; website seputar nu dan gus dur upload tgl 5 Februari
+  2010
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.437Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  website GusDur.Net 2000; website seputar nu dan gus dur upload tgl 5 Februari
+  2010.
+tts_source_note_added_at: '2026-12-05T17:36:08.522Z'
 ---
-Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di website GusDur.Net 2000; website seputar nu dan gus dur upload tgl 5 Februari 2010.
 
 Dalam sebuah pengkajian di muka kamera Televisi Republik Indonesia, penulis ditanya melalui telpon, mengapakah Indonesia yang Loh jinawi (memiliki kekayaan alam yang luar biasa) sampai dianggap negara ke-6 di dunia yang paling banyak koruptornya? Dalam memberikan jawaban, penulis menunjuk kepada sistim pemerintah yang salah, sebagaimana yang kita miliki saat ini. Karenanya yang harus di lakukan dalam hal ini, adalah menciptakan sistim pemerintah yang sesuai dengan kebutuhan kita sebagai bangsa, ini adalah jawaban sederhana, yang ingin dikupas lebih jauh dalam tulisan ini kekurangan inilah yang harus diperbaiki untuk kepentingan kita sendiri di masa depan.
 

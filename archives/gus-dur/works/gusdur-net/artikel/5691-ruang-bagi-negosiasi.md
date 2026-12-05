@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:56:22.999Z'
+scraped_at: '2026-12-05T17:21:59.325Z'
 scraper_version: '1.0'
 content_hash: 'sha256:d5fc7ffb7dbdcb84'
 word_count: 997
 entry_number: 5691
 year: 2004
+first_published_in: 'Harian Kompas, 15 April 2004'
+republished_in:
+  - Buku Gus Dur Menjawab Kegelisahan Rakyat (2007)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.542Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kompas, 15 April 2004.
+tts_source_note_added_at: '2026-12-05T17:36:08.600Z'
 ---
-Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 15 April 2004.
 
 SIKAP hampir seluruh parpol peserta pemilu legislatif tahun 2004 sangatlah mengejutkan. Dengan pemungutan suara, mereka menolak hasil-hasil pemilu yang berlangsung pada tanggal 5 April 2004 itu. Segera dilakukan upaya demi upaya untuk menggoyangkan parpol-parpol tersebut dari sikap itu.
 

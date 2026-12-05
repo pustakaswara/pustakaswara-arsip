@@ -13,19 +13,21 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:55:01.307Z'
+scraped_at: '2026-12-05T17:20:43.066Z'
 scraper_version: '1.0'
 content_hash: 'sha256:94f8000daaf0aca0'
 word_count: 990
 entry_number: 14597
 year: 2004
+first_published_in: 'Harian Duta Masyarakat, 5 Januari 2004'
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.454Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Duta Masyarakat, 5 Januari 2004.
+tts_source_note_added_at: '2026-12-05T17:36:08.537Z'
 ---
-Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Duta Masyarakat, 5 Januari 2004.
 
 Dalam 3 tahun terakhir ini, kita sebagai bangsa didera habis-habisan oleh berbagai hal yang menyangkut hidupnya. Krisis multidimensi di berbagai bidang, terus menyelimuti perjalanan kita sebagai bangsa yang terhormat. Memang terkadang seolah-olah kita kehilangan identitas diri, namun di lain pihak ternyata keuletan masyarakat kita mampu mengatasinya dalam waktu yang relatif tidak terlalu lama. Ini di buktikan oleh beberapa kejadian yang menimpa kehidupan kita, seperti terorisme dengan pemboman di Bali, Hotel Marriott (Jakarta), konflik di daerah Ternate dan Poso (Sulawesi Tengah), ternyata hal itu tidak menimbulkan huru-hara bagi bangsa kita sebagaimana diharapkan oleh para pelakunya. Dunia luar boleh panik atas kejadian-kejadian di atas, namun kehidupan bangsa kita berjalan terus tanpa banyak gangguan.
 

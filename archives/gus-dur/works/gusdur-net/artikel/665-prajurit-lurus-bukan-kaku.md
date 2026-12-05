@@ -13,19 +13,21 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:53:28.206Z'
+scraped_at: '2026-12-05T17:19:12.666Z'
 scraper_version: '1.0'
 content_hash: 'sha256:2bdd41e8cf5ffae0'
 word_count: 773
 entry_number: 665
 year: 2007
+first_published_in: 'Harian Sindo, 6 Agustus 2007'
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2007 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.546Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Sindo, 6 Agustus 2007.
+tts_source_note_added_at: '2026-12-05T17:36:08.604Z'
 ---
-Tulisan tahun 2007 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2007 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Sindo, 6 Agustus 2007.
 
 Haris Sudarno seorang purnawirawan Mayjen TNI, terakhir menjadi anggota DPR dari Fraksi ABRI. Dulunya, dia pernah menjadi Panglima Kodam V Brawijaya di Jawa Timur. Suatu waktu, dia menerima laporan para komandan korem di bawahnya, Komandan Korem di Madiun Kolonel Luhut B. Panjaitan.
 

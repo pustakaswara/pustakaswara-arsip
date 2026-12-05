@@ -101,19 +101,36 @@ const DEFAULT_NOTES: Record<string, Record<string, string>> = {
   },
 };
 
-// Bangun note Gus Dur per-file berdasarkan frontmatter (year jika ada).
+// Bangun note Gus Dur per-file berdasarkan frontmatter (year + first_published_in
+// jika ada). Tetap ringkas — 1 kalimat, maksimal 2 jika ada sumber publikasi.
 function pickNoteGusDur(fm: Record<string, any>, category: string): string {
   const year = typeof fm.year === 'number' ? fm.year : undefined;
-  // Pilih kata kerja sesuai kategori
-  const verb: Record<string, string> = {
-    artikel: 'Tulisan ini',
-    wawancara: 'Wawancara ini',
-    transkrip: 'Transkrip lisan ini',
-    pidato: 'Pidato ini',
+  const firstPub = typeof fm.first_published_in === 'string' && fm.first_published_in.trim()
+    ? fm.first_published_in.trim()
+    : undefined;
+  // Pilih subjek sesuai kategori
+  const subject: Record<string, string> = {
+    artikel: 'Tulisan',
+    wawancara: 'Wawancara',
+    transkrip: 'Transkrip lisan',
+    pidato: 'Pidato',
   };
-  const subject = verb[category] || 'Karya ini';
-  const yearClause = year ? `Tulisan tahun ${year} Masehi ini ` : `${subject} `;
-  return `${yearClause}ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.`;
+  const noun = subject[category] || 'Karya';
+
+  // Bangun kalimat utama
+  let main: string;
+  if (year) {
+    main = `${noun} tahun ${year} Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.`;
+  } else {
+    main = `${noun} ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.`;
+  }
+
+  // Tambah info sumber publikasi pertama kalau ada (klausa tambahan, tetap 1 kalimat)
+  if (firstPub) {
+    main = main.replace(/\.$/, `, pertama kali dimuat di ${firstPub}.`);
+  }
+
+  return main;
 }
 
 // Previous note versions that this script may have written. Used to make
@@ -138,6 +155,12 @@ const LEGACY_NOTES_TO_STRIP: string[] = [
   'Hikmah ini diucapkan oleh Ali bin Abi Thalib pada abad ke-7 Masehi atau abad ke-1 Hijriah, kemudian dikumpulkan oleh Syarif ar-Radhi dalam kitab Nahj al-Balagha yang diselesaikan pada bulan Rajab tahun 400 Hijriah atau sekitar tahun 1010 Masehi, pada akhir abad ke-4 Hijriah atau abad ke-10 hingga ke-11 Masehi.',
   'Kumpulan kutipan ini diucapkan oleh Ali bin Abi Thalib pada abad ke-7 Masehi atau abad ke-1 Hijriah, kemudian dikumpulkan oleh Syarif ar-Radhi dalam kitab Nahj al-Balagha yang diselesaikan pada bulan Rajab tahun 400 Hijriah atau sekitar tahun 1010 Masehi, pada akhir abad ke-4 Hijriah atau abad ke-10 hingga ke-11 Masehi.',
   'Karya ini berasal dari Ali bin Abi Thalib pada abad ke-7 Masehi atau abad ke-1 Hijriah, kemudian dikumpulkan oleh Syarif ar-Radhi dalam kitab Nahj al-Balagha yang diselesaikan pada bulan Rajab tahun 400 Hijriah atau sekitar tahun 1010 Masehi, pada akhir abad ke-4 Hijriah atau abad ke-10 hingga ke-11 Masehi.',
+  // v4-GusDur-long (panjang + berbelit, sebelum diringkas)
+  'Tulisan ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.',
+  'Wawancara ini dilakukan oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.',
+  'Transkrip lisan ini diucapkan oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.',
+  'Pidato ini disampaikan oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.',
+  'Karya ini ditulis oleh K.H. Abdurrahman Wahid atau Gus Dur, Presiden Republik Indonesia ke-4 yang menjabat tahun 1999 sampai 2001 Masehi, pada periode aktifnya sebagai cendekiawan dan tokoh masyarakat sepanjang hayatnya yaitu tahun 1940 sampai 2009 Masehi atau abad ke-20 hingga ke-21 Masehi, dihimpun dalam arsip daring GusDur.Net yang dikelola oleh Yayasan Jaringan Gusdurian.',
   // Also include current notes (for when re-running to refresh)
   ...Object.values(DEFAULT_NOTES['Nahj al-Balagha'] || {}),
 ];

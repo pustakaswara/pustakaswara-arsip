@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:00:07.444Z'
+scraped_at: '2026-12-05T17:25:40.728Z'
 scraper_version: '1.0'
 content_hash: 'sha256:d3730866ba1e1ba1'
 word_count: 932
 entry_number: 871
 year: 2002
+first_published_in: 'Harian Kedaulatan Rakyat, 22 Juni 2002'
+republished_in:
+  - Buku Islamku Islam Anda Islam Kita (2006)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.554Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kedaulatan Rakyat, 22 Juni 2002.
+tts_source_note_added_at: '2026-12-05T17:36:08.636Z'
 ---
-Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat, 22 Juni 2002.
 
 Dalam tiga dasawarsa terakhir ini, beberapa pemikir mengemukakan apa yang mereka namakan sebagai teori ekonomi Islam. Semula, gagasan tersebut berangkat dari dalam tiga dasawarsa terakhir ini, beberapa pemikir ajaran formal Islam mengenai riba dan asuransi, yang berintikan penolakan terhadap bunga bank sebagai riba, dan praktik asuransi yang bersandar pada sifat “untung-untungan”. Ditambahkan dalam kedua hal itu, penolakan pada persaingan bebas (laisses faire) sebagai sistem ekonomi yang banyak digunakan. Intinya dalam hal ini adalah sikap melindungi yang lemah dan membatasi yang kuat seperti dalam pandangan Islam.
 

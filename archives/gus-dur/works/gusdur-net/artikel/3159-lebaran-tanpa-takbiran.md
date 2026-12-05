@@ -13,19 +13,27 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:05:00.801Z'
+scraped_at: '2026-12-05T17:30:18.388Z'
 scraper_version: '1.0'
 content_hash: 'sha256:d2c619f520cf8f79'
 word_count: 709
 entry_number: 3159
 year: 1994
+first_published_in: 'Majalah Tempo No.4 Th.XXIV, 26 Maret 1994'
+republished_in:
+  - Buku Tuhan Tidak Perlu Dibela (1999)
+  - Buku Melawan Melalui Lelucon (2000)
+  - >-
+    Buku Tuhan Akrab Dengan Mereka_Kumpulan tulisan Gus Dur tentang Toleransi &
+    Keberagaman (2024)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1994 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.491Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Majalah Tempo No.4 Th.XXIV, 26 Maret 1994.
+tts_source_note_added_at: '2026-12-05T17:36:08.574Z'
 ---
-Tulisan tahun 1994 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1994 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.4 Th.XXIV, 26 Maret 1994.
 
 SUATU hal yang langka selama hampir 50 tahun Indonesia merdeka telah terjadi selama tiga tahun berturut-turut terjadi dua Idul Fitri. Pekan lalu, Nahdlatul Ulama (NU) berbeda dengan pemerintah dalam menetapkan jatuhnya 1 Syawal alias Idul Fitri itu.
 

@@ -13,19 +13,26 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:55:31.233Z'
+scraped_at: '2026-12-05T17:21:10.594Z'
 scraper_version: '1.0'
 content_hash: 'sha256:821fcdd38d1c1a43'
 word_count: 925
 entry_number: 7386
 year: 2004
+first_published_in: 'Harian Proaksi, Oktober 2004'
+republished_in:
+  - Buku Gus Dur Bertutur (2005)
+  - >-
+    Buku Tuhan Akrab Dengan Mereka_Kumpulan tulisan Gus Dur tentang Toleransi &
+    Keberagaman (2024)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.549Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Proaksi, Oktober 2004.
+tts_source_note_added_at: '2026-12-05T17:36:08.628Z'
 ---
-Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Proaksi, Oktober 2004.
 
 BADAN Pekerja Kongres Kebudayaan (BPKK) menyelenggarakan sebuah diskusi tentang rekonsiliasi. Para pegiat budaya ini telah berkali-kali mengadakan kegiatan pada berbagai tempat di negeri ini, yang terakhir adalah kongres kebudayaan yang berlangsung tahun lalu di Bukit Tinggi (Sumatera Barat). Dari forum itu lahirlah BPKK yang selanjutnya menjadi pelaksana keputusan-keputusan kongres. Dengan demikian diharapkan budayawan akan menjadi lebih arif lagi, karena dua hal. Pertama, keputusan demi keputusan akan diikuti oleh pelaksanaan yang jelas. Maka masalah-masalah yang dibicarakan dalam sebuah kongres akan memiliki urut-urutan yang pasti, sehingga tidak lagi berputar-putar pada hal-hal yang sama dari kongres ke kongres. Kedua, kita lalu dapat melihat hasil-hasil berbagai kongres kebudayaan itu berkembang dan bertambah lama semakin kompleks dan rumit.
 

@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:04:31.524Z'
+scraped_at: '2026-12-05T17:29:50.319Z'
 scraper_version: '1.0'
 content_hash: 'sha256:0f80eee04759e7a2'
 word_count: 678
 entry_number: 4184
 year: 1998
+first_published_in: 'Harian Duta Masyarakat, 9 Oktober 1998'
+republished_in:
+  - Buku Membangun Demokrasi (1998)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.505Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Duta Masyarakat, 9 Oktober 1998.
+tts_source_note_added_at: '2026-12-05T17:36:08.586Z'
 ---
-Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Duta Masyarakat, 9 Oktober 1998.
 
 Dalam ruang opini sebuah harian terkemuka di ibukota (edisi, 15/8 1998) dimuat sebuah tulisan Drs. Kwik Kian Gie yang cukup menarik. Tulisan itu, berupa pembahasan atas sebuah TAP MPR, tentang ekonomi kerakyatan sebagai hasil Sidang Istimewa (SI 1998).
 

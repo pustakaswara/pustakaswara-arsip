@@ -13,19 +13,21 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:54:48.903Z'
+scraped_at: '2026-12-05T17:20:30.878Z'
 scraper_version: '1.0'
 content_hash: 'sha256:2ee6fde059950c56'
 word_count: 1124
 entry_number: 1782
 year: 2004
+first_published_in: 'Harian Kedaulatan Rakyat, 28 Januari 2004'
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.467Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kedaulatan Rakyat, 28 Januari 2004.
+tts_source_note_added_at: '2026-12-05T17:36:08.552Z'
 ---
-Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat, 28 Januari 2004.
 
 Peter Mansfield, dalam bukunya History of the Middle East, menyatakan bahwa Islam memang sejak kelahirannya tidak mengemukakan konsep tentang sebuah negara. Namun, seluruh bangunan hukum, tradisi, dan ajaran-ajaran Islam bertumpu pada kekuasaan negara untuk mengatur kehidupan individu menurut garis-garis yang jelas. Mereka harus kawin berdasarkan aturan-aturan tertentu, membagi waris juga menurut aturan-aturan tertentu. Mereka harus taat pada pimpinan, seluruhnya merupakan acuan kenegaraan. Tidak heranlah, jika kaum muslimin banyak yang berpendapat, bahwa Negara Islam itu harus didirikan oleh mereka.
 

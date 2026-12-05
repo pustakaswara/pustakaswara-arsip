@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:59:53.067Z'
+scraped_at: '2026-12-05T17:25:28.170Z'
 scraper_version: '1.0'
 content_hash: 'sha256:107b6f476dce2a12'
 word_count: 959
 entry_number: 1581
 year: 2003
+first_published_in: 'Harian Duta Masyarakat, 1 Mei 2003'
+republished_in:
+  - website seputar nu dan gus dur upload tgl 26 Maret 2010
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.459Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Duta Masyarakat, 1 Mei 2003.
+tts_source_note_added_at: '2026-12-05T17:36:08.543Z'
 ---
-Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Duta Masyarakat, 1 Mei 2003.
 
 Akhir-akhir ini sering terdengar pertanyaan, benarkah Si Fulan warga NU (Nahdlatul Ulama)? Karena orang yang bersangkutan tidak pernah menjadi pengurus NU, maka dipandang tidak layak untuk mencalonkannya sebagai warga NU bagi jabatan walikota/bupati/gubernur atau wakilnya oleh PKB (Partai Kebangkitan Bangsa).
 

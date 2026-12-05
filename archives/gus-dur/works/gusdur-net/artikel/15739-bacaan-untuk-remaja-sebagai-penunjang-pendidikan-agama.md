@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:08:20.896Z'
+scraped_at: '2026-12-05T17:33:24.440Z'
 scraper_version: '1.0'
 content_hash: 'sha256:7b5546c6b8f98932'
 word_count: 645
 entry_number: 15739
 year: 1982
+first_published_in: 'Majalah Kiblat, No.14 Thn.XXX, 1982'
+republished_in:
+  - Buku Insya Allah Saya Serius (2024)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1982 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.458Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Majalah Kiblat, No.14 Thn.XXX, 1982.
+tts_source_note_added_at: '2026-12-05T17:36:08.542Z'
 ---
-Tulisan tahun 1982 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1982 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Kiblat, No.14 Thn.XXX, 1982.
 
 Hubungan antara bacaan remaja dan pendidikan agama sebenarnya tidak berwatak suplementer, sebagaimana kesan pertama kalau disinggung tentang peranannya sebagai penunjang. Hubungan antara keduanya sebenarnya berwatak komplementer, yaitu saling mengisi dan memperkuat satu sama lain. Dengan demikian, antara keduanya tidaklah sepenuhnya sama dalam orientasi, materi dan visi atau wawasan. Yang benar-benar dapat dipersamakan mungkin adalah tujuan idealnya, yaitu menanamkan kesadaran penuh akan kebenaran agama, dalam hal kaum muslimin, kebenaran agama Islam. Kesadaran itu dapat tercermin pada pola perilaku pribadi maupun berkelompok dari anak didik (dan setelah selesai dari pendidikan nantinya), dapat dilihat dari pengetahuan agama yang dimilikinya, atau dapat juga dalam cara yang dipakainya untuk memahami kehidupan melalui sudut pandangan Islam.
 

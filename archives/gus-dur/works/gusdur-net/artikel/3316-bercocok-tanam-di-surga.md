@@ -13,19 +13,25 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:06:34.314Z'
+scraped_at: '2026-12-05T17:31:46.434Z'
 scraper_version: '1.0'
 content_hash: 'sha256:40d4d30190fa41ad'
 word_count: 533
 entry_number: 3316
 year: 1988
+first_published_in: Harian Pelita
+republished_in:
+  - Buku Dalam Pelita Hati (1989)
+  - 'Buku Pergulatan Negara, Agama dan Kebudayaan (2001)'
+  - Buku Santri Tanpa Shalat (2023)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1988 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.493Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Pelita.
+tts_source_note_added_at: '2026-12-05T17:36:08.576Z'
 ---
-Tulisan tahun 1988 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1988 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Pelita.
 
 Al Qur’an menyatakan, “Barangsiapa menginginkan panenan (baik) di akherat, akan Ku tambah panenannya itu (berlipat ganda) (man kana yuridu hartal akhirah nazid lahu fi harthih)”. Timbul pertanyaan, apakah gerangan yang dimaksudkan Allah di sini? Apakah kita masih harus bekerja keras lagi, bercocok-tanam di sawah pada hari akherat nanti?
 

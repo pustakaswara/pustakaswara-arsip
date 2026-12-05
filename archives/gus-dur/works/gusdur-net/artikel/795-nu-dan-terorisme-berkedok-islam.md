@@ -13,19 +13,25 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:58:38.890Z'
+scraped_at: '2026-12-05T17:24:11.242Z'
 scraper_version: '1.0'
 content_hash: 'sha256:60133052ca32399a'
 word_count: 1521
 entry_number: 795
 year: 2003
+first_published_in: 'Harian Duta Masyarakat, 12 April 2003'
+republished_in:
+  - Buku Islamku Islam Anda Islam Kita (2006)
+  - Buku Gus Dur & NU (2023)
+  - Buku Tuhan Akrab Dengan Mereka (2024)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.551Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Duta Masyarakat, 12 April 2003.
+tts_source_note_added_at: '2026-12-05T17:36:08.631Z'
 ---
-Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Duta Masyarakat, 12 April 2003.
 
 Dalam sebuah konferensi internasional, penulis diminta memaparkan pandangannya mengenai terorisme yang tengah terjadi, seperti peledakan bom di Bali dan perbuatan-perbuatan lain yang serupa. Penulis jadi teringat pada penggunaan nama Islam dalam kerusuhan-kerusuhan di Ambon dan Poso, serta peristiwa terbunuhnya para ulama dalam jumlah besar dalam kasus “santet di Banyuwangi”. Tentu saja penulis menjadi terperangah oleh banyaknya tindakan-tindakan yang dilakukan atas nama Islam di atas.
 

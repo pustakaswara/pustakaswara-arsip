@@ -13,19 +13,26 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:02:13.395Z'
+scraped_at: '2026-12-05T17:27:39.512Z'
 scraper_version: '1.0'
 content_hash: 'sha256:52f056bc22f892d9'
 word_count: 1072
 entry_number: 1324
 year: 2002
+first_published_in: 'Harian Duta Masyarakat, 22 Oktober 2002'
+republished_in:
+  - Buku Islamku Islam Anda Islam Kita (2006)
+  - >-
+    Buku Tuhan Akrab Dengan Mereka_Kumpulan tulisan Gus Dur tentang Toleransi &
+    Keberagaman (2024)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.431Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Duta Masyarakat, 22 Oktober 2002.
+tts_source_note_added_at: '2026-12-05T17:36:08.519Z'
 ---
-Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Duta Masyarakat, 22 Oktober 2002.
 
 Pada saat tulisan ini dibuat, terjadi perbedaan pendapat tajam mengenai kasus peledakan bom di Bali. Adakah itu ulah Abu Bakar Ba’asyir atau tidak. Yang terlibat perbedaan ini adalah para pejabat pemerintah melawan “orang luar” seperti Emha Ainun Nadjib dan Dr. Adnan Buyung Nasution, SH. Pemerintah beralasan penangkapan Abu Bakar Ba’asyir, adalah usaha mencari bukti hukum adakah orang itu terlibat dengan peledakan bom tersebut atau tidak. Karena itulah, Abu Bakar Ba’asyir diambil dari Rumah Sakit PKU di Solo, dan dipindahkan ke Rumah Sakit Polri di Kramat Jati, Jakarta. Diharapkan dengan demikian, penyelidikan dapat segera dimulai oleh aparat kepolisian, dengan harapan persoalannya akan segera diketahui dan orang itu akan dibawa ke pengadilan kalau ada bukti ia bersalah.
 

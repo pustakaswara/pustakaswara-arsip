@@ -13,19 +13,24 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:54:40.773Z'
+scraped_at: '2026-12-05T17:20:22.914Z'
 scraper_version: '1.0'
 content_hash: 'sha256:acbc4fa481150cad'
 word_count: 1012
 entry_number: 1646
 year: 2004
+first_published_in: 'Harian Memorandum, 22 Juni 2004'
+republished_in:
+  - Buku Islam Nusantara (2015)
+  - Buku Gus Dur & NU (2023)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.463Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Memorandum, 22 Juni 2004.
+tts_source_note_added_at: '2026-12-05T17:36:08.547Z'
 ---
-Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Memorandum, 22 Juni 2004.
 
 Pada pertengahan minggu yang lalu, Ikatan Pelajar Putri Nahdlatul Ulama (IPPNU) menyelenggarakan pertemuan pra-Rakernas, yang berlangsung di Gedung Kantor PBNU. Penulis diminta berceramah tentang paham kebangsaan di kalangan warga NU. Dalam sambutan sebelumnya, Prof. Cecep Syarifudin, salah seorang Ketua PBNU periode ini, menceritakan bagaimana KH. M Hasyim As’yari dalam tahun 1943, menyampaikan kepada Laksamana Maeda dari pemerintahan kependudukan Jepang bahwa, mendiang Soekarno adalah pilihan NU untuk melakukan negosiasi tentang kemerdekaan Indonesia dari tangan Jepang. Ini sebenarnya adalah bagian dari perjanjian lisan secara diam-diam antara pemerintah pendudukan Jepang di satu pihak, dengan para pemimpin Indonesia, di pihak lain. Mereka berjanji, jika tentara Sekutu mendarat ke Kepulauan Jepang, tanah-tanah jajahannya akan memperoleh kemerdekaan.
 

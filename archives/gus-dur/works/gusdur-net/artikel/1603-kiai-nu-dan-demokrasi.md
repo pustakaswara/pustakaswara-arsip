@@ -13,19 +13,21 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:58:05.465Z'
+scraped_at: '2026-12-05T17:23:38.654Z'
 scraper_version: '1.0'
 content_hash: 'sha256:9ebbf8afadcd4839'
 word_count: 1078
 entry_number: 1603
 year: 2003
+first_published_in: 'Harian Duta Masyarakat, 28 Oktober 2003'
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.461Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Duta Masyarakat, 28 Oktober 2003.
+tts_source_note_added_at: '2026-12-05T17:36:08.544Z'
 ---
-Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Duta Masyarakat, 28 Oktober 2003.
 
 Menjelang bulan puasa tahun ini, penulis diminta menutup konferensi NU cabang Kudus yang menghasilkan pergantian pengurus PCNU (Pengurus Cabang Nahdlatul Ulama) kabupaten tersebut, setelah selama 3 (tiga) periode (15 tahun) ketua tanfidziyahnya dijabat seorang teman yang juga adalah direktur SMU Al-Ma’ruf. Teman itu merasa, bahwa tiga periode ini sudah terlalu lama, hingga ia menyusun kekuatan di belakang orang yang kini menggantikannya. Ini adalah tradisi yang umum terjadi di kalangan dewan pelaksana (tanfidziyah) NU. Tapi hal itu tak berlaku bagi pemimpin dewan agama (syuriah), yang jarang diganti dan selalu dipilih kembali sampai mereka meninggal dunia. KH. Hasyim Asy’ari menjadi Ra’is Akbar, sejak didirikan tahun 1926 hingga tahun 1947. KH. A. Wahab Hasbullah menjadi Ra’is ‘Aam dari tahun 1947 hingga 1972, dan KH. Bisri Syansuri dipilih dalam kedudukan yang sama dari tahun 1972 hingga meninggalnya tahun 1980.
 

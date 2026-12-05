@@ -13,19 +13,21 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:56:18.152Z'
+scraped_at: '2026-12-05T17:21:54.812Z'
 scraper_version: '1.0'
 content_hash: 'sha256:b716757b422292a1'
 word_count: 1033
 entry_number: 14646
 year: 2004
+first_published_in: Harian Duta Masyarakat
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.456Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Duta Masyarakat.
+tts_source_note_added_at: '2026-12-05T17:36:08.538Z'
 ---
-Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Duta Masyarakat.
 
 Semangat reformasi yang dulu menggerakkan para mahasiswa pada tahun 1998 untuk bergerak menumbangkan pemerintahan Orde Baru, lima tahun kemudian tampak seperti sebuah perjuangan yang kehilangan momentum. Para mahasiswa dan intelektual yang tergabung dalam gerakan reformasi kini tinggal termanggu menyaksikan bertapa reformasi yang berarti demokratisasi, sedikit demi sedikit dicuri oleh parpol yang menguasai DPR dan MPR di Senayan. Reformasi telah berubah arah tidak lagi berarti demokratisasi, sebuah proses yang semakin lama semakin kabur pengertianya. Reformasi akhirnya menjadi serangkaian perubahan dalam sistem politik kita untuk kepentingan parpol-parpol yang berkuasa dan cenderung digunakan untuk membela mereka yang berkuasa.
 

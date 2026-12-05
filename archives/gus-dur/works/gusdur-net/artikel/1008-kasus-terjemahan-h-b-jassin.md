@@ -13,19 +13,24 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:09:03.291Z'
+scraped_at: '2026-12-05T17:34:05.728Z'
 scraper_version: '1.0'
 content_hash: 'sha256:8b49cfe8a49aab4b'
 word_count: 528
 entry_number: 1008
 year: 1982
+first_published_in: 'Majalah Tempo No.25 Th.XII, 21 Agustus 1982'
+republished_in:
+  - Buku Tuhan Tidak Perlu Dibela (1999)
+  - Buku Melawan Melalui Lelucon (2000)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1982 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.389Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Majalah Tempo No.25 Th.XII, 21 Agustus 1982.
+tts_source_note_added_at: '2026-12-05T17:36:08.485Z'
 ---
-Tulisan tahun 1982 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1982 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.25 Th.XII, 21 Agustus 1982.
 
 Akhirnya, terjemahan Al-Qur’an yang dilakukan H.B. Jassin jadi juga terbit cetakan keduanya. ‘Bacaan Mulia’, Penerbit Yayasan (23 Januari 1942, Jakarta, 1982, xxxviii + 891 halaman).
 

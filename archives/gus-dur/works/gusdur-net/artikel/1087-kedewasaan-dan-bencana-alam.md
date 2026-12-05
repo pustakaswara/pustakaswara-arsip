@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:53:41.684Z'
+scraped_at: '2026-12-05T17:19:25.445Z'
 scraper_version: '1.0'
 content_hash: 'sha256:bb628bfc7c3ddf4b'
 word_count: 1130
 entry_number: 1087
 year: 2005
+first_published_in: 'Proaksi, 28 Januari 2005'
+republished_in:
+  - Buku Gus Dur Bertutur (2005)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2005 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.399Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Proaksi, 28 Januari 2005.
+tts_source_note_added_at: '2026-12-05T17:36:08.496Z'
 ---
-Tulisan tahun 2005 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2005 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Proaksi, 28 Januari 2005.
 
 Radio swasta Jakarta News FM pada tanggal 25 Januari 2005 malam hari menyiarkan laporan tentang banjir di kawasan Kampung Melayu. Dalam siaran itu, penyiarnya menyebutkan sikap seorang warga kawasan itu, entah penduduk biasa atau seorang pejabat pemerintah di tingkat kelurahan, yang menyatakan pentingnya mempersiapkan agar para pengungsi dapat ditampung sebaik-baiknya, kalau perlu di bangunan Perguruan Katholik Santa Maria.
 

@@ -13,19 +13,26 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:01:44.382Z'
+scraped_at: '2026-12-05T17:27:11.911Z'
 scraper_version: '1.0'
 content_hash: 'sha256:c68957e836bff9fe'
 word_count: 829
 entry_number: 4856
 year: 2002
+first_published_in: >-
+  Buku Kumpulan Kolom dan Artikel KH. Abdurrahman Wahid Selama Era Lengser
+  (2002)
+republished_in:
+  - Buku Gus Dur & NU (2023)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.540Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Buku Kumpulan Kolom dan Artikel KH. Abdurrahman Wahid Selama Era Lengser
+  (2002).
+tts_source_note_added_at: '2026-12-05T17:36:08.597Z'
 ---
-Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Buku Kumpulan Kolom dan Artikel KH. Abdurrahman Wahid Selama Era Lengser (2002).
 
 Ketika Muhammadiyah didirikan pada tahun 1912, KH. M. Hasyim Asy’ari dari Tebuireng, Jombang, menanyakan siapa pendirinya. Mendengar jawaban KH. Ahmad Dahlan, beliau ganti bertanya, adakah orang itu santri yang bersama beliau mengaji pada KH. Sholeh Darat (Semarang)? Ketika memperoleh kepastian bahwa KH. Ahmad Dahlan itu adalah orang yang dimaksud tersebut, beliau mengatakan tentu Muhammadiyah organisasi yang baik, karena tokoh pendiri tersebut adalah orang baik. Hal ini dapat kita benarkan, kalau kita ikuti sejarah Muhammadiyah. Tekanan pada pendidikan, kesehatan dan kegiatan-kegiatan sosial menunjukkan hal itu dengan nyata.
 

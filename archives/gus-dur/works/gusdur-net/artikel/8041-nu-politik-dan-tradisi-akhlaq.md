@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:06:19.551Z'
+scraped_at: '2026-12-05T17:31:32.509Z'
 scraper_version: '1.0'
 content_hash: 'sha256:70495331c9599d50'
 word_count: 723
 entry_number: 8041
 year: 1989
+first_published_in: 'Harian Surya, 14 November 1989'
+republished_in:
+  - Buku Ke Mana NU (1989)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1989 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.552Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Surya, 14 November 1989.
+tts_source_note_added_at: '2026-12-05T17:36:08.632Z'
 ---
-Tulisan tahun 1989 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1989 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Surya, 14 November 1989.
 
 NU MAU dibawa ke mana? NU itu bukan sekedar paguyuban atau sebuah tradisi kultural. NU adalah bagian yang secara sadar dikembangkan para eksponennya dulu.
 

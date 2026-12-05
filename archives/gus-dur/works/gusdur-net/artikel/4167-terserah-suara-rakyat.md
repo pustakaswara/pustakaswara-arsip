@@ -13,19 +13,29 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:04:34.775Z'
+scraped_at: '2026-12-05T17:29:53.325Z'
 scraper_version: '1.0'
 content_hash: 'sha256:a222337795b5646f'
 word_count: 995
 entry_number: 4167
 year: 1998
+first_published_in: 'Harian Media Indonesia, 23 Oktober 1998'
+republished_in:
+  - Buku Memilih partai Islam (1998)
+  - Buku Islam Negara dan Demokrasi (1999)
+  - Buku Membangun Demokrasi (1999)
+  - Buku KH. A. Wahid Hasyim dalam Pandangan Dua Putranya (2015)
+  - >-
+    Buku Demokrasi Seolah-olah – Kumpulan Tulisan Gus Dur Tentang Politik &
+    Demokrasi (2023)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.505Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Media Indonesia, 23 Oktober 1998.
+tts_source_note_added_at: '2026-12-05T17:36:08.586Z'
 ---
-Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Media Indonesia, 23 Oktober 1998.
 
 Dalam harian Media Indonesia edisi 17 Oktober 1998, dimuat artikel karya Ir. Salahuddin Wahid, salah seorang pendiri Partai Kebangkitan Umat (PKU). Walaupun katanya ia bermaksud mengadakan koreksi terhadap penulis, dalam kenyataan ia tidak pernah menghubungi penulis dalam kaitan mendirikan partai tersebut. Padahal, menurutnya, ini adalah koreksi.
 

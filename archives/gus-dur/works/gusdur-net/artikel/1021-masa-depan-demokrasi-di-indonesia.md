@@ -13,19 +13,25 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:03:59.497Z'
+scraped_at: '2026-12-05T17:29:20.075Z'
 scraper_version: '1.0'
 content_hash: 'sha256:16ea30bf25c4e271'
 word_count: 1074
 entry_number: 1021
 year: 1998
+first_published_in: 'Harian Kompas, 1 September 1998'
+republished_in:
+  - Buku Mengurai Hubungan Agama dan Negara (1999)
+  - Buku Jika Rakyat Berkuasa (1999)
+  - Buku Gus Dur Menjawab Perubahan Zaman (1999)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.391Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kompas, 1 September 1998.
+tts_source_note_added_at: '2026-12-05T17:36:08.487Z'
 ---
-Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 1 September 1998.
 
 Oleh : K.H. Abdurrahman Wahid
 

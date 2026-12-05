@@ -13,19 +13,26 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:01:19.211Z'
+scraped_at: '2026-12-05T17:26:47.625Z'
 scraper_version: '1.0'
 content_hash: 'sha256:e20bfff9c589038e'
 word_count: 756
 entry_number: 4738
 year: 2002
+first_published_in: (Media belum terlacak)
+republished_in:
+  - >-
+    Buku Kumpulan Kolom dan Artikel KH. Abdurrahman Wahid Selama Era Lengser
+    (2002)
+  - Buku Membaca Sejarah Nusantara (2010)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.535Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  (Media belum terlacak).
+tts_source_note_added_at: '2026-12-05T17:36:08.594Z'
 ---
-Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di (Media belum terlacak).
 
 Fahien yang beragama Budha menuliskan pengalaman dan penglihatannya dalam perjalanan dari daratan China — melalui laut, ke India. Ia singgah di pulau Sumatra dan bercerita tentang kerajaan Sriwijaya. Dari tulisan Fahien itu, didapati bahwa kerajaan Sriwijaya mengikuti agama Budha Tanpa menyebutkan hakikat kerajaan tersebut, kita lalu tahu, bahwa Sriwijaya adalah kerajaan maritim pada waktu itu. Yang tidak jelas, tidak diceritakan Fahien, adalah asal usul kerajaan tersebut: Tulang Bawang di daerah Lampungkah atau Jambi.
 

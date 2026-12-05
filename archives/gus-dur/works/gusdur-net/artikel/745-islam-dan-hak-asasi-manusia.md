@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:00:24.299Z'
+scraped_at: '2026-12-05T17:25:55.713Z'
 scraper_version: '1.0'
 content_hash: 'sha256:04e969b332961dd9'
 word_count: 805
 entry_number: 745
 year: 2002
+first_published_in: 'Harian Kedaulatan Rakyat, 23 Mei 2002'
+republished_in:
+  - Buku Islamku Islam Anda Islam Kita (2006)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.549Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kedaulatan Rakyat, 23 Mei 2002.
+tts_source_note_added_at: '2026-12-05T17:36:08.628Z'
 ---
-Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat, 23 Mei 2002.
 
 Tulisan-­tulisan yang menyatakan Islam melindungi Hak Asasi Manusia (HAM), seringkali menyebut Islam sebagai agama yang paling demokratis. Pernyataan itu, seringkali tidak sesuai dengan kenyataan yang terjadi. Justru di negeri­-negeri muslimlah terjadi banyak pelanggaran yang berat atas HAM, termasuk di Indonesia. Kalau kita tidak mau mengakui hal ini, berarti kita melihat Islam sebagai acuan ideal namun sama sekali tidak tersangkut dengan HAM. Dalam keadaan demikian, klaim Islam sebagai agama pelindung HAM hanya akan terasa kosong saja, tidak memiliki pelaksanaan dalam praktek kehidupan.
 

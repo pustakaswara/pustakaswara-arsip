@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:55:23.138Z'
+scraped_at: '2026-12-05T17:21:03.152Z'
 scraper_version: '1.0'
 content_hash: 'sha256:15264c5cdf86894d'
 word_count: 1003
 entry_number: 7382
 year: 2004
+first_published_in: 'Harian Proaksi, Oktober 2004'
+republished_in:
+  - Buku Gus Dur Bertutur (2005)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.549Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Proaksi, Oktober 2004.
+tts_source_note_added_at: '2026-12-05T17:36:08.606Z'
 ---
-Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Proaksi, Oktober 2004.
 
 DI NEGERI ini dahulu ada film yang terkenal berjudul Apa yang Kau Cari Palupi? karya sineas Asrul Sani, sementara di Amerika Serikat tahun-tahun 50-an terbit novel sangat laris karya Budd Schulberg What Makes Sammy Run?, yang kemudian dijadikan film. Maka pembentukan kabinet Susilo Bambang Yudhoyono, dengan nama Kabinet Indonesia Bersatu juga menimbulkan pertanyaan seperti pada judul tulisan ini. Mengapakah ada pertanyaan seperti itu? Karena begitu hebat pertentangan yang terjadi dalam pembentukannya, yang dalam beberapa hari saja sudah diketahui oleh kalangan pers dan sebagainya. Bahkan, orang-orang seperti penulis pun akhirnya juga tahu dalam beberapa hari saja. Tahu, bahwa ada pertentangan hebat dalam pembentukannya yang tidak berjalan mulus. Kita lalu tahu, bahwa SBY ternyata ‘kalah gertak’ dari Muhammad Jusuf Kalla (MJK).
 

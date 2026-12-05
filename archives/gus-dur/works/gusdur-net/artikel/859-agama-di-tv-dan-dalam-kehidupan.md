@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:59:26.959Z'
+scraped_at: '2026-12-05T17:24:57.612Z'
 scraper_version: '1.0'
 content_hash: 'sha256:1867d424f0e3cf57'
 word_count: 877
 entry_number: 859
 year: 2002
+first_published_in: 'Harian Kedaulatan Rakyat, 2 April 2002'
+republished_in:
+  - Buku Islamku Islam Anda Islam Kita (2006)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.554Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kedaulatan Rakyat, 2 April 2002.
+tts_source_note_added_at: '2026-12-05T17:36:08.635Z'
 ---
-Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat, 2 April 2002.
 
 Pada suatu hari yang cerah, penulis memasuki ruang tunggu lapangan terbang Cengkareng, jam 05.30 WIB pagi. Sambil menunggu saat penerbangan pertama ke Yogyakarta, penulis mendengarkan siaran TV di ruang tunggu itu. Seorang penceramah agama sedang menjawab pertanyaan-pertanyaan yang diajukan para pemirsa melalui telepon, ketika dihadapkan pada masalah-masalah hukum Islam (fiqh), di saat menjalankan ibadah haji. Salah seorang pemirsa menanyakan; apakah sebuah tindakan yang dilakukan jama’ah haji dapat dimasukkan dalam kategori perbuatan yang merusak ihram atau tidak.
 

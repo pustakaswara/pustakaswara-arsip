@@ -13,19 +13,24 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:09:56.538Z'
+scraped_at: '2026-12-05T17:34:57.538Z'
 scraper_version: '1.0'
 content_hash: 'sha256:61aa990b09c76ad0'
 word_count: 469
 entry_number: 2511
 year: 1981
+first_published_in: 'Majalah Tempo No.4 Th.XI, 28 Maret 1981'
+republished_in:
+  - Buku Tuhan Tidak Perlu Dibela (1999)
+  - Buku Melawan Melalui Lelucon (2000)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.471Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Majalah Tempo No.4 Th.XI, 28 Maret 1981.
+tts_source_note_added_at: '2026-12-05T17:36:08.556Z'
 ---
-Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.4 Th.XI, 28 Maret 1981.
 
 Beberapa waktu yang lalu, sewaktu sekian halaman majalah ini ’dihitamkan’, segera orang menjadi ribut. Sehingga akhirnya muncul sebuah ‘kuis imajiner’ sebagai berikut:
 

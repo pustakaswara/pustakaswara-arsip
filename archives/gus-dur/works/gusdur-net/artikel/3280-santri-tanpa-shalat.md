@@ -13,19 +13,24 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:07:06.608Z'
+scraped_at: '2026-12-05T17:32:12.607Z'
 scraper_version: '1.0'
 content_hash: 'sha256:bcb19b9fb0807d5d'
 word_count: 516
 entry_number: 3280
 year: 1988
+first_published_in: Harian Pelita
+republished_in:
+  - Buku Dalam Pelita Hati (1989)
+  - Buku Santri Tanpa Shalat (2023)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1988 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.492Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Pelita.
+tts_source_note_added_at: '2026-12-05T17:36:08.575Z'
 ---
-Tulisan tahun 1988 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1988 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Pelita.
 
 DALAM pengembaraan rohani saya selama dua tahun terakhir, banyak saya jumpai hal-hal aneh. Bukan karena super natural, tetapi karena situasi kulturalnya. Salah satu di antaranya adalah pertemuan dengan seorang tokoh lokal dari kalangan kepercayaan terhadap Tuhan Yang Maha Esa, yang kita sebut saja mbah X. Tinggalnya di sebuah tempat yang cukup jauh dari ibukota kabupatennya, tetapi di jalur utama lalu-lintas propinsi, di Jawa Tengah.
 

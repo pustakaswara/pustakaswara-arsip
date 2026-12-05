@@ -13,19 +13,21 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:02:08.677Z'
+scraped_at: '2026-12-05T17:27:35.019Z'
 scraper_version: '1.0'
 content_hash: 'sha256:72c72d5f155e3c9b'
 word_count: 860
 entry_number: 13635
 year: 2002
+first_published_in: 'Koran Duta Masyarakat, 02 November 2002'
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.441Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Koran Duta Masyarakat, 02 November 2002.
+tts_source_note_added_at: '2026-12-05T17:36:08.526Z'
 ---
-Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Koran Duta Masyarakat, 02 November 2002.
 
 Di Moskow, terjadi penyanderaan atas ratusan orang Rusia oleh para pejuang muslim Chechnya. Mereka melakukan hal itu, karena ingin mendirikan sebuah negara Islam di kawasan tersebut, yang ditentang oleh Presiden Rusia Vladimir Putin. Dalam penyanderaan tersebut, serta dalam tindak kekerasan dahulu pejuang-pejuang Islam di Chechnya itu “berhasil”; membuat matinya ribuan warga negara, yang oleh Rusia dianggap sebagai warga negaranya. Ini menimbulkan pertanyaan benarkah yang terjadi itu sebuah pembunuhan masal, ataukah harga yang harus dibayar untuk sebuah perjuangan kemerdekaan? Kalau kematian itu dianggap sebagai korban pembunuhan masal, sudah tentu harus dilarang menurut pandangan Islam.
 

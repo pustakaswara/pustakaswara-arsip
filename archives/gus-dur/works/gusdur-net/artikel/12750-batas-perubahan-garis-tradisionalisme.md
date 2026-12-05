@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:54:13.834Z'
+scraped_at: '2026-12-05T17:19:56.413Z'
 scraper_version: '1.0'
 content_hash: 'sha256:b75f337a5a6cc9be'
 word_count: 1009
 entry_number: 12750
 year: 2004
+first_published_in: 'Proaksi, 11 November 2004'
+republished_in:
+  - Buku Gus Dur Bertutur (2005)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.410Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Proaksi, 11 November 2004.
+tts_source_note_added_at: '2026-12-05T17:36:08.506Z'
 ---
-Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Proaksi, 11 November 2004.
 
 SEWAKTU ibadah umroh di Mekkah penulis singgah ke rumah Dr Muhammad Allawi Al-Maliki di Mekkah dengan tujuan untuk takziah menyatakan duka cita atas meninggalnya beliau. Penulis ditemui oleh putra beliau Ahmad dan sang adik Abbas. Penulis memerlukan untuk melakukan hal itu, karena kakek penulis almarhum KH M Hasyim As’yari dan kakek beliau Sayyid Abbas Al-Maliki adalah teman seperguruan yang saling membantu untuk belajar bersama-sama. Cucu beliau almarhum Muhammad Allawi Al-Maliki adalah pengasuh pesantren di kota suci itu, lulusan (dan mendapat gelar doktor dari) Universitas Al-Azhar di Kairo, Mesir. Dalam kunjungan itu, penulis disertai KH Aminullah Muchtar dari pesantren Al-Nur, kota Bekasi. Sebenarnya, penulis dua tahun lebih tua dari Muhammad Allawi Al-Maliki, namun almarhum memang tidak dapat mengekang diri dalam soal makan daging kambing dan akhirnya meninggal dunia karena serangan jantung.
 

@@ -13,19 +13,25 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:03:48.001Z'
+scraped_at: '2026-12-05T17:29:09.118Z'
 scraper_version: '1.0'
 content_hash: 'sha256:687e87cde25c6d49'
 word_count: 955
 entry_number: 4156
 year: 1998
+first_published_in: 'Harian Media Indonesia, 19 Oktober 1998'
+republished_in:
+  - Buku Politik Demi Tuhan (1999)
+  - Buku Islam Negara dan Demokrasi (1999)
+  - Buku Membangun Demokrasi (1999)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.504Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Media Indonesia, 19 Oktober 1998.
+tts_source_note_added_at: '2026-12-05T17:36:08.586Z'
 ---
-Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Media Indonesia, 19 Oktober 1998.
 
 Seorang wartawan Filipina beragama Katolik bertanya kepada saya tentang sesuatu yang mengejutkan. Pertanyaannya mengejutkan karena tidak biasa ditanyakan oleh wartawan seperti dia. “Menurut Anda, mungkinkah Islam Indonesia menjadi titik perhatian dunia Islam di kawasan ini di kemudian hari?” Mungkin yang dimaksudkan “Islam Indonesia” adalah Islam yang tidak menjadi bagian dari kehidupan negara, karena Islam di Indonesia bukanlah agama negara seperti di tempat lain. Sementara itu perjuangan Islam di tempat lain, tampaknya, justru untuk menegakkan syari’ah Islam sebagai sumber kehidupan hukum di dalamnya.
 

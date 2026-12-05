@@ -13,19 +13,21 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:57:11.213Z'
+scraped_at: '2026-12-05T17:22:45.532Z'
 scraper_version: '1.0'
 content_hash: 'sha256:77893a2ab6cdd7d1'
 word_count: 902
 entry_number: 1011
 year: 2003
+first_published_in: 'Harian Kedaulatan Rakyat, 5 November 2003'
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.390Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kedaulatan Rakyat, 5 November 2003.
+tts_source_note_added_at: '2026-12-05T17:36:08.486Z'
 ---
-Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat, 5 November 2003.
 
 Melihat kepada kenyataan, orang sangat khawatir akan terjadinya penyeragaman di mana-mana, paling tidak dalam hal selera. Berbagai macam waralaba makanan cepat saji (fast food) internasional yang banyak terdapat di negeri ini merupakan contoh paling gampang. Kalau fast food adalah lambang penyeragaman selera di bidang pangan, maka jeans merupakan penyeragaman selera di bidang pakaian. Belum lagi kalau melihat proses penyeragaman dengan memunculkan “tokoh-tokoh” seperti Rambo dan Terminator dalam film-film yang disajikan kepada kita. Ini lebih menakutkan karena menunjukkan adanya penyeragaman selera di bidang hiburan, yaitu kekerasan dipuja sebagai “penyelesaian masalah.” Dikombinasikan dengan “penjajaan” buku komik dan sebagainya dari luar negeri, maka terjadi proses pendangkalan yang sangat dahsyat: orang tidak tahu lagi akan masa lampau dirinya, dan hanya melihat pada masa kini dan masa yang akan datang.
 

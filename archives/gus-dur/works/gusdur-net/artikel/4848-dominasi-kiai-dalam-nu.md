@@ -13,19 +13,26 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:00:05.687Z'
+scraped_at: '2026-12-05T17:25:39.224Z'
 scraper_version: '1.0'
 content_hash: 'sha256:da6694f473b0ae60'
 word_count: 671
 entry_number: 4848
 year: 2002
+first_published_in: >-
+  Buku Kumpulan Kolom dan Artikel KH. Abdurrahman Wahid Selama Era Lengser
+  (2002)
+republished_in:
+  - Buku Gus Dur & NU (2023)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.540Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Buku Kumpulan Kolom dan Artikel KH. Abdurrahman Wahid Selama Era Lengser
+  (2002).
+tts_source_note_added_at: '2026-12-05T17:36:08.597Z'
 ---
-Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Buku Kumpulan Kolom dan Artikel KH. Abdurrahman Wahid Selama Era Lengser (2002).
 
 Ketika mengetahui dengan pasti, bahwa M. Natsir selaku Ketua Umum Partai Masyumi memutuskan, bahwa kekuasaan tertinggi dalam partai ada di tangan Dewan Partai, Ra’is ‘Am PBNU mengambil keputusannya sendiri. Ra’is ‘Am KH A. Wahab Chasbullah memerintahkan kepada ketua umum PBNU, KH A. Wahid Hasyim agar mengatur keluarnya NU dari partai tersebut. Hal itu terjadi dalam muktamar NU di Palembang tahun 1952, yang sekaligus menunjukkan dominasi ulama di lingkungan NU.
 

@@ -13,19 +13,24 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:10:21.112Z'
+scraped_at: '2026-12-05T17:35:21.006Z'
 scraper_version: '1.0'
 content_hash: 'sha256:73a2208a507c91cc'
 word_count: 671
 entry_number: 2387
 year: 1980
+first_published_in: 'Majalah Tempo No.30 Th.X, 20 September 1980'
+republished_in:
+  - Buku Kiai Nyentrik Membela Pemerintah (1997)
+  - Buku Melawan Melalui Lelucon (2000)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1980 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.469Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Majalah Tempo No.30 Th.X, 20 September 1980.
+tts_source_note_added_at: '2026-12-05T17:36:08.555Z'
 ---
-Tulisan tahun 1980 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1980 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.30 Th.X, 20 September 1980.
 
 KIAI Abdul Razaq Makmun adalah profil tersendiri di antara “barisan” kiai di kalangan kaum Betawi. Kalau para kiai lain getol melancarkan serangan gencar pada hal-hal yang modern, kiai dari “Golongan Tegalparang” ini justru memakai pendekatan serba ringan. Kalau para kiai lain menunjukkan kata-kata tajam, Kiai Razaq justru tidak pernah menyinggung-nyinggung perbedaan agama. Kalau para kiai lain sibuk mengutuk berbagai penyimpangan dari ajaran agama, seperti kasus judi beberapa tahun yang lalu, Kiai Razaq justru jarang menyoroti soal-soal hangat seperti itu.
 

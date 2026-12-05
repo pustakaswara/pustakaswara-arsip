@@ -13,19 +13,25 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:02:30.988Z'
+scraped_at: '2026-12-05T17:27:56.142Z'
 scraper_version: '1.0'
 content_hash: 'sha256:2d93575d36a9db97'
 word_count: 528
 entry_number: 4638
 year: 2001
+first_published_in: (Media belum terlacak)
+republished_in:
+  - >-
+    Buku Kumpulan Kolom dan Artikel KH. Abdurrahman Wahid Selama Era Lengser
+    (2002)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.531Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  (Media belum terlacak).
+tts_source_note_added_at: '2026-12-05T17:36:08.592Z'
 ---
-Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di (Media belum terlacak).
 
 Selama ini, ekonomi kita masih didasarkan pada sikap mengutamakan usaha-usaha besar dan menganaktirikan Usaha Kecil dan Menengah (UKM). Sikap ini, dimulai dari kebijaksanaan Benteng (perusahaan pribumi) di zaman Soekarno. Akibatnya segala macam kredit diberikan pada usaha besar, dan sedikit sekali perhatian diberikan pada UKM.
 

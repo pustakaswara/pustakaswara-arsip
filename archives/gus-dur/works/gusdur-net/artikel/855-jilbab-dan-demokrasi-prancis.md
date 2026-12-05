@@ -13,19 +13,21 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:54:51.997Z'
+scraped_at: '2026-12-05T17:20:33.873Z'
 scraper_version: '1.0'
 content_hash: 'sha256:534df20c6ad89a74'
 word_count: 1129
 entry_number: 855
 year: 2004
+first_published_in: 'Harian Sinar Harapan, 1 Maret 2004'
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.553Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Sinar Harapan, 1 Maret 2004.
+tts_source_note_added_at: '2026-12-05T17:36:08.635Z'
 ---
-Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Sinar Harapan, 1 Maret 2004.
 
 Beberapa waktu yang lalu, Parlemen Prancis mengesahkan sebuah undang-undang yang melarang pemakaian jilbab (hijab) di lembaga pendidikan dan lembaga milik pemerintah negara anggur itu. Dengan suara mendukung 494 melawan 36, parlemen menerima rancangan undang-undang tersebut, yang lebih dulu disetujui oleh pemerintahan Prancis. Karuan saja hal itu menimbulkan reaksi cukup hebat di kalangan kaum muslimin seluruh dunia. Padahal, undang-undang yang disahkan parlemen itu tidak dikhususkan bagi orang-orang Islam saja, yang sekarang merupakan kelompok kedua terbesar di negeri tersebut. Undang-undang yang ditujukan kepada semua pihak, menyatakan bahwa sekolah-sekolah negeri dan semua lembaga milik negara tidak memperkenankan penggunaan “simbol” yang berhubungan dengan agama tertentu. Berarti ia juga berlaku bagi penganut Katolik dan Yahudi Orthodok yang menggunakan tutup kepala kecil (kippa) untuk menyatakan keyakinan mereka. Lain halnya, jika pemakaian jilbab/hijab itu dilakukan oleh sekolah-sekolah dan lembaga swasta itu.
 

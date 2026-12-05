@@ -13,19 +13,25 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:02:53.610Z'
+scraped_at: '2026-12-05T17:28:17.605Z'
 scraper_version: '1.0'
 content_hash: 'sha256:ab0c0843c09a980a'
 word_count: 754
 entry_number: 4780
 year: 2002
+first_published_in: (Media belum terlacak)
+republished_in:
+  - >-
+    Buku Kumpulan Kolom dan Artikel KH. Abdurrahman Wahid Selama Era Lengser
+    (2002)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.536Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  (Media belum terlacak).
+tts_source_note_added_at: '2026-12-05T17:36:08.595Z'
 ---
-Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di (Media belum terlacak).
 
 Kata “Ulama” memiliki arti bermacam-macam pada zaman yang berbeda-beda, juga oleh pihak yang berlain-lainan. Dalam bahasa Arab modern, kata “Ulama” digunakan untuk menunjuk kepada para ahli, seperti ulama ath-thib (ahli kedokteran, seorang dokter) dan Ulama an-nawawi (ahli nuklir). Di negara kita, hingga saat ini, kata tersebut digunakan untuk menunjukkan pada seorang ahli agama, dan di kalangan NU kata tersebut berarti seorang ahli agama yang memiliki atau memimpin pondok pesantren. Dalam sepuluh tahun terakhir ini, kata tersebut di lingkungan NU juga berarti para pemimpin pondok pesantren, baik yang menguasai ilmu-ilmu keagamaan maupun tidak.
 

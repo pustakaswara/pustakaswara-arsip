@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:55:24.618Z'
+scraped_at: '2026-12-05T17:21:04.636Z'
 scraper_version: '1.0'
 content_hash: 'sha256:28e1eff8c5bf39a6'
 word_count: 926
 entry_number: 13497
 year: 2004
+first_published_in: 'koran Harian Sinar Harapan, 08 Juni 2004'
+republished_in:
+  - nunline (30 Oktober 2018)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.438Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  koran Harian Sinar Harapan, 08 Juni 2004.
+tts_source_note_added_at: '2026-12-05T17:36:08.523Z'
 ---
-Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di koran Harian Sinar Harapan, 08 Juni 2004.
 
 Yang dimaksudkan dengan TKI dalam tulisan ini, adalah tenaga kerja Indonesia. Misalnya TKI yang bekerja di Saudi Arabia (SA) dan negeri-negeri Arab lainnya, seperti di Kuwait dan negara-negara lain di kawasan Teluk Arab. Pada umumnya, mereka bekerja sebagai pembantu rumah tangga, sopir atau bekerja kasar lainnya. Kita sudah banyak mendengar tentang mereka, bahkan belum lama ini suasana dibuat geger oleh seorang TKI perempuan yang membunuh majikannya di sebuah negara Teluk.
 

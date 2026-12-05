@@ -13,19 +13,21 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:59:20.160Z'
+scraped_at: '2026-12-05T17:24:51.005Z'
 scraper_version: '1.0'
 content_hash: 'sha256:11c5a51d370b1477'
 word_count: 906
 entry_number: 877
 year: 2003
+first_published_in: 'Harian Kedaulatan Rakyat, 28 Oktober 2003'
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.554Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kedaulatan Rakyat, 28 Oktober 2003.
+tts_source_note_added_at: '2026-12-05T17:36:08.637Z'
 ---
-Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat, 28 Oktober 2003.
 
 Dalam sebuah dialog antaragama di Tana Toraja pada Senin kemarin, oleh seorang mahasiswi Sekolah Tinggi Teologi di Rante Pao penulis ditanya pandangannya tentang beberapa keputusan syariatisasi hukum oleh beberapa Dewan Perwakilan Rakyat Daerah. Penulis menjawab bahwa dalam sebuah sidang kabinet sebelum ia lengser, diputuskan bahwa proses itu tidak boleh bertentangan dengan konstitusi/Undang-Undang Dasar yang kita miliki, dengan kata lain yang terjadi adalah proses menasionalisasikan sebagian dari hukum syariah. Dan proses syariatisasi hukum nasional itu berarti tetap adanya pemihakan kepada konstitusi, walaupun nama syariah masih dipakai. Penulis mengatakan, William Shakespeare pernah menyatakan: apa artinya sebuah nama (what is name)?
 

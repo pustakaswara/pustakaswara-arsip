@@ -13,19 +13,28 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:06:11.762Z'
+scraped_at: '2026-12-05T17:31:24.953Z'
 scraper_version: '1.0'
 content_hash: 'sha256:b647a4313c61240c'
 word_count: 10533
 entry_number: 3418
 year: 1989
+first_published_in: 'Majalah Amanah, 28 Januari 1989'
+republished_in:
+  - >-
+    Buku Kiai Bisri Syansuri Pecinta Fiqh Sepanjang Hayat (Januari 1989)
+    (Januari 2010)
+  - (Januari 1989)
+  - (Januari 2010)
+  - Buku Biografi 5 Rais ‘Am Nahdlatul Ulama (1995)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1989 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.497Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Majalah Amanah, 28 Januari 1989.
+tts_source_note_added_at: '2026-12-05T17:36:08.579Z'
 ---
-Tulisan tahun 1989 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1989 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Amanah, 28 Januari 1989.
 
 Bayi yang dilahirkan Mariah, istri Syansuri, 28 Dzulhijjah 1304 H (sekira 18 September 1886) di desa Tayu diberi nama Bisri. Anak pertama mereka bernama Mas’ud, seorang anak lelaki sesuai dengan harapan keluarga di daerah itu pada umumnya. Yang kedua adalah seorang anak perempuan, bernama Sumiyati. Bisri adalah anak ketiga, dan setelah itu masih ada lagi dua anak lain dilahirkan dalam keluarga ini, yaitu Muhdi dan Syafa’atun.
 

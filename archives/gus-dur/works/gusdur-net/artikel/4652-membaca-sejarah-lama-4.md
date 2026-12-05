@@ -13,19 +13,26 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:02:40.611Z'
+scraped_at: '2026-12-05T17:28:05.394Z'
 scraper_version: '1.0'
 content_hash: 'sha256:28042d1c2fe16d69'
 word_count: 566
 entry_number: 4652
 year: 2001
+first_published_in: (Media belum terlacak)
+republished_in:
+  - >-
+    Buku Kumpulan Kolom dan Artikel KH. Abdurrahman Wahid Selama Era Lengser
+    (2002)
+  - Buku Membaca Sejarah Nusantara (2010)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.532Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  (Media belum terlacak).
+tts_source_note_added_at: '2026-12-05T17:36:08.592Z'
 ---
-Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di (Media belum terlacak).
 
 Sultan Agung Hanyokro Kusumo adalah tokoh sejarah yang sangat menarik. Di satu pihak, ia menggambarkan seorang penguasa yang mempersatukan seluruh bangsa kita di bawah sebuah sistem kekuasaan yang membawakan kesejahteraan bagi para warganya. Sementara di sisi lain, ia menggambarkan seorang penguasa yang dikungkung oleh tradisinya sendiri dan didera oleh sistem yang ditegakkannya. Uraian selanjutnya akan menjelaskan tokoh sejarah yang patut kita kagumi.
 

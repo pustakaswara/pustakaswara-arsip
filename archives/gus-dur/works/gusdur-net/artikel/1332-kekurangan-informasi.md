@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:53:21.665Z'
+scraped_at: '2026-12-05T17:19:06.602Z'
 scraper_version: '1.0'
 content_hash: 'sha256:0c9e938f52394225'
 word_count: 1126
 entry_number: 1332
 year: 2006
+first_published_in: 'Harian Memorandum, Agustus 2006'
+republished_in:
+  - Buku Islamku Islam Anda Islam Kita (2006)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2006 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.432Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Memorandum, Agustus 2006.
+tts_source_note_added_at: '2026-12-05T17:36:08.520Z'
 ---
-Tulisan tahun 2006 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2006 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Memorandum, Agustus 2006.
 
 Pertemuan itu diadakan di sebuah kuil/gereja milik sebuah agama baru di Jepang, pecahan dari agama Buddha. Dari pihak penulis, hadir Konsul Jenderal Republik Indonesia (Konjen Rl) untuk daerah Kansai, Hupudio Supaidi. Dari pihak Jepang datang berpuluh-puluh agamawan dari berbagai agama, termasuk tokoh-tokoh Kristen Protestan-Katolik serta seorang peserta wanita dari Partai Komunis Jepang. Ia juga termasuk seorang legislator lokal yang menjadi anggota dewan kota (town consellor) dari Sakai, yang berpenduduk sekitar 800 ribu jiwa. Sakai adalah kota satelit di Osaka, Jepang, yang sekarang sedang berusaha menjadi sebuah provinsi/prefectures sendiri, lepas dari Osaka.
 

@@ -13,19 +13,21 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:54:05.354Z'
+scraped_at: '2026-12-05T17:19:48.503Z'
 scraper_version: '1.0'
 content_hash: 'sha256:946e7783ca569ce1'
 word_count: 996
 entry_number: 1770
 year: 2005
+first_published_in: gusdur.net
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2005 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.466Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  gusdur.net.
+tts_source_note_added_at: '2026-12-05T17:36:08.551Z'
 ---
-Tulisan tahun 2005 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2005 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di gusdur.net.
 
 Dalam apa yang dinamakan ‘Muktamar Sukolilo’ di Surabaya baru-baru ini, kubu Alwi Shihab mengalami permasalahan yang cukup serius. Pertama, KH. Abdullah Faqih dari Pondok Pesantren (Ponpes) Langitan di Tuban, menyatakan siap bertemu penulis kapan saja. Penulis mensyaratkan pertemuan itu harus diselenggarakan di luar ponpes tersebut, karena ‘biang kerok’ persoalan antara beliau dan penulis, terletak pada salah seorang putra beliau yaitu Gus Ubed. Selain itu dalam forum tersebut, KH. Idris Marzuki dan Ponpes Lirboyo mendahului pulang ke Kediri karena kecewa tokoh yang ingin dijadikan Ketua Umum Dewan Tanfidz Saifullah Yusuf tidak bersedia menempati posisi itu, dan malah ‘mengatur’ agar Choirul Anam yang terpilih. Dengan kepulangannya itu, KH. Idris Marzuki dianggap akan menekuni ponpes yang dipimpinnya, dan bukannya aktif dalam kegiatan politik seperti yang dilakukannya dua tahun terakhir ini.
 

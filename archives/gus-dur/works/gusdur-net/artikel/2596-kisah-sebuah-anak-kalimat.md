@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:09:47.298Z'
+scraped_at: '2026-12-05T17:34:48.436Z'
 scraper_version: '1.0'
 content_hash: 'sha256:c63af97762c852e7'
 word_count: 723
 entry_number: 2596
 year: 1981
+first_published_in: 'Majalah Tempo No.36 Th.XI, 7 November 1981'
+republished_in:
+  - Buku Melawan Melalui Lelucon (2000)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.476Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Majalah Tempo No.36 Th.XI, 7 November 1981.
+tts_source_note_added_at: '2026-12-05T17:36:08.564Z'
 ---
-Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.36 Th.XI, 7 November 1981.
 
 TUJUH buah kata ternyata menjadi seluruh kandungan sebuah tesis untuk mendapat gelar M.A. Kemudian, dialih bahasakan setelah diperbaiki dan dikembangkan di sana sini. Dan diterbitkan dalam cara dan bentuk yang biasa-biasa saja (lihat Buku). Padahal, ketujuh kata itu membentuk sebuah anak kalimat yang pernah mengguncangkan kehidupan bernegara kita semua. Yang dipertikaikan dua puluh tahun lamanya, kalau dihitung keputusan pemerintah sekarang ini untuk menghilangkannya dari “peredaran”.
 

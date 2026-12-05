@@ -13,19 +13,26 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:53:37.376Z'
+scraped_at: '2026-12-05T17:19:21.184Z'
 scraper_version: '1.0'
 content_hash: 'sha256:f6c274d8aa5b2712'
 word_count: 872
 entry_number: 5685
 year: 2004
+first_published_in: 'Harian Kompas, 26 Maret 2004'
+republished_in:
+  - Buku Gus Dur Menjawab Kegelisahan Rakyat (2007)
+  - >-
+    Buku Demokrasi Seolah-olah – Kumpulan Tulisan Gus Dur Tentang Politik &
+    Demokrasi (2023)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.542Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kompas, 26 Maret 2004.
+tts_source_note_added_at: '2026-12-05T17:36:08.599Z'
 ---
-Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 26 Maret 2004.
 
 TULISAN ini terilhami film Apa Yang Kau Cari Palupi, garapan sineas (alm) Asrul Sani. Baru-baru ini sebuah radio swasta niaga di Jakarta membahas tindakan sekelompok orang yang tidak akan memberikan suara dalam pemilu mendatang. Selama dasawarsa terakhir ini, fenomena itu dinamai golput alias golongan putih.
 

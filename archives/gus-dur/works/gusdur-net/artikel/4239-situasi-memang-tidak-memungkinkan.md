@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:04:29.879Z'
+scraped_at: '2026-12-05T17:29:48.842Z'
 scraper_version: '1.0'
 content_hash: 'sha256:c42f70ca5113b031'
 word_count: 1310
 entry_number: 4239
 year: 1998
+first_published_in: 'Harian Kompas, 5 Desember 1998'
+republished_in:
+  - Buku Gus Dur Menjawab Perubahan Zaman (1999)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.528Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kompas, 5 Desember 1998.
+tts_source_note_added_at: '2026-12-05T17:36:08.588Z'
 ---
-Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 5 Desember 1998.
 
 Rubrik Asal Asul dalam harian ini, Minggu 29 November 1998, mengetengahkan sesuatu yang menarik. Tulisan berjudul “Orang Biasa Tidak Perlu Bingung” menunjukkan pada sebuah keadaan yang mewarnai kehidupan politik kita dewasa ini. Salah satu di antaranya adalah keadaan yang ditimbulkan oleh pernyataan dari beberapa orang yang berkumpul di Ciganjur beberapa waktu lalu.
 

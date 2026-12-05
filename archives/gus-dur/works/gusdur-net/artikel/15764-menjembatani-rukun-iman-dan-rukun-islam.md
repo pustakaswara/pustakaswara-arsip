@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:06:18.026Z'
+scraped_at: '2026-12-05T17:31:31.012Z'
 scraper_version: '1.0'
 content_hash: 'sha256:193ed91e19c9016d'
 word_count: 1681
 entry_number: 15764
 year: 1989
+first_published_in: 'Majalah Amanah No.89, 1-4 Desember 1989'
+republished_in:
+  - Buku Insya Allah Saya Serius (2024)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1989 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.459Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Majalah Amanah No.89, 1-4 Desember 1989.
+tts_source_note_added_at: '2026-12-05T17:36:08.542Z'
 ---
-Tulisan tahun 1989 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1989 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Amanah No.89, 1-4 Desember 1989.
 
 Kenapa umat Islam tidak begitu peduli dengan masalah-masalah sosial, padahal ayat-ayat tentang itu demikian banyak dan jelas? Mengapa misalnya perjuangan dengan harta tidak banyak dilakukan, padahal hampir dalam semua ayat tentang jihad, perjuangan dengan harta benda disebut lebih dahulu sebelum jihad dengan jiwa (perang)? Pertanyaan ini juga perlu direnungkan kalangan NU.
 

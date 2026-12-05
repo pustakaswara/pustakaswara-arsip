@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:58:26.163Z'
+scraped_at: '2026-12-05T17:23:58.877Z'
 scraper_version: '1.0'
 content_hash: 'sha256:c48a7c1495153fb6'
 word_count: 1124
 entry_number: 13483
 year: 2003
+first_published_in: 'Harian Duta Masyarakat, 25 April 2003'
+republished_in:
+  - website seputar nu dan gus dur upload tgl 17 Februari 2010
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.437Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Duta Masyarakat, 25 April 2003.
+tts_source_note_added_at: '2026-12-05T17:36:08.523Z'
 ---
-Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Duta Masyarakat, 25 April 2003.
 
 Beberapa bulan yang lalu, ketika penulis sampai di Gringsing, Batang, Jawa Tengah, datang Kyai Muhaimiman Gunardho dari Parakan (Temanggung) beliau bertanya pada penulis: seorang fungsionaris PBNU telah menimbulkan kegelisahan warga NU di pantai utara Jawa Tengah, karena menyatakan tidak ada hubungan antara NU dan PKB. Bagaimanakah kita –orang-orang PKB– harus bersikap terhadap hal itu? Penulis ganti bertanya, apakah sudah dijelaskan bahwa hubungan organisatoris antara keduanya itu tidak ada? Sedangkan hubungan historis dan fungsional antara keduanya masih tetap ada? Kyai Muhaiminan Gunardho menjawab hal itu tidak diterangkan. Penulis melanjutkan bertanya: Kyai bermaksud menang pemilu ataukah menang berdebat? Kyai Muhaiminan Gunardho menjawab: menang pemilu. Maka penulis menjawab: kalau begitu, kyai tidak perlu menjawab “keterangan” fungsionaris PBNU tersebut, melainkan menitikberatkan tabligh kyai guna memenangkan PKB dalam pemilu yang akan datang.
 

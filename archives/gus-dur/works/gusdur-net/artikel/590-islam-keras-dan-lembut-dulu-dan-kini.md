@@ -13,19 +13,21 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:00:53.659Z'
+scraped_at: '2026-12-05T17:26:23.357Z'
 scraper_version: '1.0'
 content_hash: 'sha256:87421d8217dce3df'
 word_count: 795
 entry_number: 590
 year: 2002
+first_published_in: 'Harian Kedaulatan Rakyat, 15 April 2002'
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.543Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kedaulatan Rakyat, 15 April 2002.
+tts_source_note_added_at: '2026-12-05T17:36:08.601Z'
 ---
-Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat, 15 April 2002.
 
 Ketika berada di Washington DC, penulis menghadiri Konvensi American Jewish Committee (AJC). Mengapakah hal itu penulis lakukan, padahal AJC adalah sebuah organisasi yang mungkin tidak disenangi jumlah sangat besar kaum muslimin? Jawabannya sederhana saja: bahwa kalau tidak kita terangkan pada mereka, mereka tetap tidak akan tahu selamannya tentang sisi-sisi lembut dari Islam. Mereka hanya tahu kelompok-kelompok teroris dan kelompok-kelompok keras lain dalam Islam. Karena itulah penulis menerima undangan mereka untuk berbicara dalam Konvensi/Konggres organisasi tersebut pada tanggal 8 dan 9 Mei tahun ini (2002-red).
 

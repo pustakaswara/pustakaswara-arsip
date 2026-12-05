@@ -13,19 +13,25 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:03:23.770Z'
+scraped_at: '2026-12-05T17:28:46.200Z'
 scraper_version: '1.0'
 content_hash: 'sha256:fc76c53363324a4f'
 word_count: 840
 entry_number: 4694
 year: 2001
+first_published_in: (Media belum terlacak)
+republished_in:
+  - >-
+    Buku Kumpulan Kolom dan Artikel KH. Abdurrahman Wahid Selama Era Lengser
+    (2002)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.533Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  (Media belum terlacak).
+tts_source_note_added_at: '2026-12-05T17:36:08.593Z'
 ---
-Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di (Media belum terlacak).
 
 Adalah sebuah kenyataan yang tak terbantahkan, bahwa kita mendiami sebuah kawasan yang sangat kaya raya dengan sumber-sumber alam yang melimpah. Hutan yang dulunya menjadi paru-paru dunia, kini hancur porak-poranda akibat salah urus dan ketamakan yang luar biasa. Laut dengan segenap kekayaan yang dikandungnya, yang diperkirakan mampu menghasilkan 30 milyar dollar AS per tahun melalui hasil perikanan yang dijual begitu saja, ternyata menjadi ajang penyelundupan serta penjarahan yang telah merugikan negara. Bahan-bahan pertambangan yang diobral besar-besaran bagi kepentingan segelintir orang, telah menjadi lahan subur bagi kegiatan KKN dalam dan luar negeri.
 

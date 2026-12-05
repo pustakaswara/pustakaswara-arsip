@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:55:41.149Z'
+scraped_at: '2026-12-05T17:21:19.651Z'
 scraper_version: '1.0'
 content_hash: 'sha256:2bcec57dc1d42ad2'
 word_count: 1079
 entry_number: 5989
 year: 2004
+first_published_in: 'Harian Proaksi, Oktober 2004'
+republished_in:
+  - Buku Gus Dur Bertutur (2005)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.544Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Proaksi, Oktober 2004.
+tts_source_note_added_at: '2026-12-05T17:36:08.601Z'
 ---
-Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Proaksi, Oktober 2004.
 
 APA yang ingin dibicarakan dalam tulisan ini sebenarnya telah dibahas dalam beberapa artikel penulis. Karena ditanyai berkali-kali oleh orang, maka penulis membahas sekali lagi hal-hal tersebut dalam sebuah artikel yang ada di tangan pembaca kali ini. Itupun hanya masalah terpenting, yaitu hubungan NU (dan dengan sendirinya PKB) dengan faham kebangsaan. Inilah apa yang oleh kawankawan penulis, terutama Soetardjo Surjoguritno anggota DPR-RI dari PDI-P sebagai ‘gerakan Islam yang nasionalistik’. Penamaan ini memang tepat, sesuai dengan kenyataan, seperti Nahdlatul Ulama (NU) yang dalam Muktamar Asembagus (Situbondo), mengubah asasnya dari Islam menjadi kebangsaan. Keputusan itu tampak seperti oportunisme politik. Namun sebenarnya perubahan itu punya cerita panjang yang tidak diketahui orang. karena itu tulisan ini bermaksud memberikan gambaran yang sebenarnya.
 

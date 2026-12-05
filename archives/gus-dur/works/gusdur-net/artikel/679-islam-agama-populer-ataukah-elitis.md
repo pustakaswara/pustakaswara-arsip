@@ -13,19 +13,24 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:00:37.542Z'
+scraped_at: '2026-12-05T17:26:08.419Z'
 scraper_version: '1.0'
 content_hash: 'sha256:e5e4fb055af4f668'
 word_count: 994
 entry_number: 679
 year: 2002
+first_published_in: 'Harian Kedaulatan Rakyat, 30 April 2002'
+republished_in:
+  - Buku Islamku Islam Anda Islam Kita (2006)
+  - Buku Gus Dur Menjawab Kegelisahan rakyat (2007)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.547Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kedaulatan Rakyat, 30 April 2002.
+tts_source_note_added_at: '2026-12-05T17:36:08.604Z'
 ---
-Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat, 30 April 2002.
 
 Pada tahun­ 50­an dan 60­an, di Mesir terjadi perdebatan sengit tentang bahasa dan sastra Arab, antara para eksponen modernisasi dan eksponen tradisionalisasi. Dr. Thaha Husein [1], salah seorang tuna netra yang pernah menjabat menteri pendidikan dan pengajaran serta pelopor modernisasi, menganggap bahasa dan sastra Arab harus mengalami moderni­sasi, jika diinginkan ia dapat menjadi wahana bagi perubahan­-perubahan sosial di jaman modern ini. Ia menganggap bahasa dan sastra Arab yang digunakan secara klise oleh sajak-­sajak puja (al-madh) seperti bahasa yang digunakan dalam dzibâ’iyyah dan al-barzanji [2] sebagai dekadensi bahasa yang justru akan memperkuat tradisionalisme dan menentang pembaharuan. Dari pendapat ini dan dari tangan Dr. Thaha Husein, lahirlah pa­ra pembaharu sastra dan bahasa Arab yang kita kenal sekarang ini.
 

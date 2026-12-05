@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:02:59.162Z'
+scraped_at: '2026-12-05T17:28:22.739Z'
 scraper_version: '1.0'
 content_hash: 'sha256:8fe88a02d2a14639'
 word_count: 822
 entry_number: 4197
 year: 1998
+first_published_in: 'Harian Jawa Pos, 22 November 1998'
+republished_in:
+  - Buku Membangun Demokrasi (1999)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.505Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Jawa Pos, 22 November 1998.
+tts_source_note_added_at: '2026-12-05T17:36:08.587Z'
 ---
-Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Jawa Pos, 22 November 1998.
 
 Beberapa tahun yang lalu, saya ditanya oleh seorang wartawan Palestina. Inti pertanyaan itu, mengapa saya mendirikan Forum Demokrasi (Fordem) bersama agamawan-agamawan lain. Saya mengerti bahwa pertanyaan itu timbul karena gerakan demokrasi di kalangan mereka juga tumbuh dalam gerakan agama, Hammas.
 

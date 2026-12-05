@@ -13,19 +13,24 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:09:34.918Z'
+scraped_at: '2026-12-05T17:34:36.401Z'
 scraper_version: '1.0'
 content_hash: 'sha256:aa0513196d2dd10a'
 word_count: 826
 entry_number: 2490
 year: 1981
+first_published_in: 'Majalah Tempo No.1 Th.XI, 7 Maret 1981'
+republished_in:
+  - Buku Kiai Nyentrik Membela Pemerintah (1997)
+  - Buku Melawan Melalui Lelucon (2000)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.471Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Majalah Tempo No.1 Th.XI, 7 Maret 1981.
+tts_source_note_added_at: '2026-12-05T17:36:08.556Z'
 ---
-Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.1 Th.XI, 7 Maret 1981.
 
 Wajahnya mencerminkan kekerasan hati, kesan yang timbul dari tekukan rahangnya yang tampak sangat nyata. Mirip wajah Jack Palance yang sedang menggertakkan gigi menghadapi Alan Ladd dalam film Shane dari masa dua puluhan tahun yang lalu. Bahkan ada sedikit kesan kebengisan pada wajahnya itu, tetapi yang bercampur dengan ketampanan yang masih tersisa dari masa mudanya.
 

@@ -13,19 +13,21 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:52:49.094Z'
+scraped_at: '2026-12-05T17:18:35.474Z'
 scraper_version: '1.0'
 content_hash: 'sha256:7b58bcd482b29a0c'
 word_count: 728
 entry_number: 585
 year: 2008
+first_published_in: 'Harian Sindo, 18 Januari 2008'
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2008 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.543Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Sindo, 18 Januari 2008.
+tts_source_note_added_at: '2026-12-05T17:36:08.600Z'
 ---
-Tulisan tahun 2008 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2008 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Sindo, 18 Januari 2008.
 
 Habib Saggaf, pemimpin Pondok Pesantren Al-Ashriyyah Nurul Iman di Parung, Bogor, yang bercerita bahwa ia pertama kali mengetahui tentang perlunya menghargai pluralitas dari penulis artikel ini. Kemudian itu terbukti pada waktu dia harus mendirikan usaha roti untuk makan ribuan santrinya yang kebanyakan yatim piatu.
 

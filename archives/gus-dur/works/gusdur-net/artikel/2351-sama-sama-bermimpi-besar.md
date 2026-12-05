@@ -13,19 +13,24 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:10:30.478Z'
+scraped_at: '2026-12-05T17:35:30.177Z'
 scraper_version: '1.0'
 content_hash: 'sha256:21c434be79e9f90b'
 word_count: 754
 entry_number: 2351
 year: 1980
+first_published_in: 'Majalah Tempo No.12 Th.X, 17 Mei 1980'
+republished_in:
+  - Buku Tuhan Tidak Perlu Dibela (1999)
+  - Buku Melawan Melalui Lelucon (2000)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1980 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.469Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Majalah Tempo No.12 Th.X, 17 Mei 1980.
+tts_source_note_added_at: '2026-12-05T17:36:08.554Z'
 ---
-Tulisan tahun 1980 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1980 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.12 Th.X, 17 Mei 1980.
 
 PAGI itu, dalam perjalanan sejak pukul enam dari kota Banyuwangi ke Pesantren Blokagung, kami berdua melihat di dekat kota kecil Jajak ada bendera setengah tiang berkibar. Istriku bertanya, siapa yang meninggal dunia.
 

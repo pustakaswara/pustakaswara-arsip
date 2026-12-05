@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:59:01.358Z'
+scraped_at: '2026-12-05T17:24:33.017Z'
 scraper_version: '1.0'
 content_hash: 'sha256:a1402b56f6cea41b'
 word_count: 1093
 entry_number: 1336
 year: 2003
+first_published_in: 'Harian Memorandum, 8 Maret 2003'
+republished_in:
+  - Buku Islamku Islam Anda Islam Kita (2006)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.433Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Memorandum, 8 Maret 2003.
+tts_source_note_added_at: '2026-12-05T17:36:08.521Z'
 ---
-Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Memorandum, 8 Maret 2003.
 
 Pada akhir Februari hingga awal Maret 2003 ini, penulis berada di Washington DC, Amerika Serikat (AS), guna menghadiri sebuah konferensi perdamaian untuk kawasan Timur Tengah. Undangan sebagai peserta konferensi, diberikan oleh IIFWP (Interreligious and International Federation for World Peace, Federasi Internasional Antar Agama untuk Perdamaian Dunia), yang berkedudukan di New York. Mengapakah penulis jauh-jauh mengikuti konferensi tersebut, padahal hampir setiap hari demonstrasi-demonstrasi di tanah air, menuntut turun/lengsernya pasangan Megawati-Hamzah Haz? Penulis memutuskan pergi ke negara Paman Sam itu, karena dua alasan. Pertama, karena perkembangan dalam negeri baru mencapai titik kulminasi setelah minggu kedua bulan Maret 2003. Kedua, karena persiapan-persiapan perang yang dilakukan oleh Amerika Serikat (AS) dan Inggris sudah berjalan sangat jauh, -saat tulisan ini dibuat- dengan dikirimnya 198.000 pasukan AS dan 40.000 tentara Inggris ke kawasan tersebut, berarti pencegahan perang lebih terasa urgensinya di kawasan Timur Tengah saat ini.
 

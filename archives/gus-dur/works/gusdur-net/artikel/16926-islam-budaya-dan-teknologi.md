@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:57:42.284Z'
+scraped_at: '2026-12-05T17:23:16.348Z'
 scraper_version: '1.0'
 content_hash: 'sha256:18fa92bb8ad4b7ca'
 word_count: 771
 entry_number: 16926
 year: 2003
+first_published_in: 'Harian Duta Masyarakat, 19 Agustus 2003'
+republished_in:
+  - website seputar nu dan gus dur upload tgl 5 Februari 2010
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.465Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Duta Masyarakat, 19 Agustus 2003.
+tts_source_note_added_at: '2026-12-05T17:36:08.549Z'
 ---
-Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Duta Masyarakat, 19 Agustus 2003.
 
 PADA suatu pagi, penulis duduk di kursi depan kendaraan yang dinaikinya. Suara dari kaset terdengar memenuhi kabin kendaraan, mengalunkan bermacam shalawat yang didendangkan anak-anak dengan dipimpin seorang dewasa. Berbagai shalawat didendangkan, termasuk shalawat/pujian semasa menunggu datangyan imam di masjid/musala. Dibawakan versi lengkap dari pujian “Illahi Lastu” yang biasanya hanya diperdengarkan dua baris/bait bahasa Arab saja. Kira-kira dua jam berkendara dari tempat tinggal penulis di jalan Paso ke Hotel Marriott guna melakukan doa bersama dengan sejumlah kiai dan para agamawan lain. Dalam mendengarkan kaset shalawat dan pujian, penulis lagi-lagi dihadapkan kepada sebuah gambaran tentang masyarakat kita dewasa ini, yaitu antara dendang tradisional tapi menggunakan alat-alat sound system yang sangat canggih.
 

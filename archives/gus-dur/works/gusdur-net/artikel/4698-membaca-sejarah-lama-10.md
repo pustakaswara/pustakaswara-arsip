@@ -13,19 +13,26 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:02:35.864Z'
+scraped_at: '2026-12-05T17:28:00.716Z'
 scraper_version: '1.0'
 content_hash: 'sha256:7e29192da7b9ad8a'
 word_count: 755
 entry_number: 4698
 year: 2001
+first_published_in: (Media belum terlacak)
+republished_in:
+  - >-
+    Buku Kumpulan Kolom dan Artikel KH. Abdurrahman Wahid Selama Era Lengser
+    (2002)
+  - Buku Membaca Sejarah Nusantara (2010)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.533Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  (Media belum terlacak).
+tts_source_note_added_at: '2026-12-05T17:36:08.594Z'
 ---
-Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di (Media belum terlacak).
 
 Dr Mattulada dari Makasar telah menggambarkan adat siri orang Bugis dalam sebuah karya tulisnya. Di situ tergambar betapa kebutuhan berpegang pada kehormatan (siri) merupakan tulang punggung sistem etika orang Bugis. Apabila kehormatan mereka dilanggar, tidak segan-segan mereka menggunakan kekerasan, untuk mempertahankan diri dengan badik (pisau). dan jadilah sebuah pemeo “orang Bugis senang dengan kekerasan”, seperti halnya dengan orang Madura yang mempraktikkan carok.
 

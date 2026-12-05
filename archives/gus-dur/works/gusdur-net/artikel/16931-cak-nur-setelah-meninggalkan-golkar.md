@@ -13,7 +13,7 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:57:09.507Z'
+scraped_at: '2026-12-05T17:22:44.068Z'
 scraper_version: '1.0'
 content_hash: 'sha256:ac34f99e404b1cd8'
 word_count: 933
@@ -23,7 +23,7 @@ tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.465Z'
+tts_source_note_added_at: '2026-12-05T17:36:08.550Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 

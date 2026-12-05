@@ -13,19 +13,24 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:06:10.070Z'
+scraped_at: '2026-12-05T17:31:23.391Z'
 scraper_version: '1.0'
 content_hash: 'sha256:4495e90600169fb4'
 word_count: 392
 entry_number: 3379
 year: 1989
+first_published_in: Harian Pelita
+republished_in:
+  - Buku Dalam Pelita Hati (1989)
+  - Buku Santri Tanpa Shalat (2023)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1989 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.496Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Pelita.
+tts_source_note_added_at: '2026-12-05T17:36:08.578Z'
 ---
-Tulisan tahun 1989 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1989 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Pelita.
 
 Dalam Al-Qur’an ada ayat tentang sikap orang Kristen dan Yahudi terhadap Nabi Muhammad SAW. Ayat itu, antara lain berbunyi ‘Dan orang-orang Yahudi serta Nasrani tidak akan rela kepadamu, sampai kau ikuti agama mereka (wa lan tardha’ankal yahud wa lan nashara hatta tattabi’a millatahum).
 

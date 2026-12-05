@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:09:58.010Z'
+scraped_at: '2026-12-05T17:34:59.018Z'
 scraper_version: '1.0'
 content_hash: 'sha256:e6c5e284ea90def9'
 word_count: 640
 entry_number: 16181
 year: 1981
+first_published_in: 'Majalah Optimus No.17 Th.II, 26 Juni 1981'
+republished_in:
+  - Buku Insya Allah Saya Serius (2024)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.461Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Majalah Optimus No.17 Th.II, 26 Juni 1981.
+tts_source_note_added_at: '2026-12-05T17:36:08.545Z'
 ---
-Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Optimus No.17 Th.II, 26 Juni 1981.
 
 K.H. Abdurrahman Wahid
 

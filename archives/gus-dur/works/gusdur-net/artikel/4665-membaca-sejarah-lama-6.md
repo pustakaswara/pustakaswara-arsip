@@ -13,19 +13,26 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:02:43.579Z'
+scraped_at: '2026-12-05T17:28:08.376Z'
 scraper_version: '1.0'
 content_hash: 'sha256:986f074ca437bdd5'
 word_count: 654
 entry_number: 4665
 year: 2001
+first_published_in: (Media belum terlacak)
+republished_in:
+  - >-
+    Buku Kumpulan Kolom dan Artikel KH. Abdurrahman Wahid Selama Era Lengser
+    (2002)
+  - Buku Membaca Sejarah Nusantara (2010)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.532Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  (Media belum terlacak).
+tts_source_note_added_at: '2026-12-05T17:36:08.593Z'
 ---
-Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di (Media belum terlacak).
 
 Dalam buku-buku sejarah selalu dikemukakan, pendiri Majapahit adalah Raden Wijaya. Ia adalah menantu Kertanegara dari kerajaan Singosari. Bahwa ia mendirikan kerajaan baru dekat desa Tarik (sekitar Krian, sekarang) adalah kenyataan sejarah yang tak terbantahkan. Begitulah kata buku-buku sejarah, yang berdasarkan literatur agung seperti Negara Kertagama dan sebagainya.
 

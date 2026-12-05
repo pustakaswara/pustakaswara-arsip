@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:58:02.434Z'
+scraped_at: '2026-12-05T17:23:35.699Z'
 scraper_version: '1.0'
 content_hash: 'sha256:0a7c4ce5132ee45e'
 word_count: 1040
 entry_number: 1693
 year: 2003
+first_published_in: 'Harian Memorandum, 26 September 2003'
+republished_in:
+  - Buku Gus Dur & NU (2023)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.465Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Memorandum, 26 September 2003.
+tts_source_note_added_at: '2026-12-05T17:36:08.549Z'
 ---
-Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Memorandum, 26 September 2003.
 
 KH. Bisri Syansuri termasuk seorang pendiri NU (Nahdlatul Ulama) di tahun 1926, dan kakek penulis dari jalur ibu. Orang alim kelahiran Tayu Wetan (Pati) dan dikuburkan di Denanyar (Jombang). Itu, terkenal sebagai Rais Aam PBNU (1972-1980), setelah menjadi wakil Rais Aam PBNU di bawah KH. A. Wahab Hasbullah dari Tambakberas (Jombang), yang terletak 4 kilometer jauhnya. Beliau terkenal sebagai pengamal sumber-sumber tertulis (Adillah Naqliyah) dan senantiasa memilih “pendapat yang keras” dalam fikih/hukum Islam, berbeda dari sang kakak ipar KH. A. Wahab Hasbullah, yang sangat terkenal dengan pendapat-pendapatnya yang “longgar”, sehingga dari kontras pendapat dua tokoh itu NU memperoleh faedah sangat besar.
 

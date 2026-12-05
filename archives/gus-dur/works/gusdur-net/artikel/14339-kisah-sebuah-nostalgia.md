@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:58:08.473Z'
+scraped_at: '2026-12-05T17:23:41.645Z'
 scraper_version: '1.0'
 content_hash: 'sha256:7640fdf8688679a2'
 word_count: 868
 entry_number: 14339
 year: 2003
+first_published_in: 'Harian Kedaulatan Rakyat, 1 Mei 2003'
+republished_in:
+  - website seputar nu dan gus dur upload tgl 11 Februari 2010
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.446Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kedaulatan Rakyat, 1 Mei 2003.
+tts_source_note_added_at: '2026-12-05T17:36:08.529Z'
 ---
-Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat, 1 Mei 2003.
 
 Ketika masih berusia 15 tahun, untuk pertama kalinya penulis meyaksikan sebuah kampaye Pemilihan Umum (Pemilu). Ketika itu, partai NU (Nahdlatul Ulama) mengelar kampanye di alun-alun utara kota Jogyakarta. Di atas panggung, sederetan juru kampanye mengajak para pemilih yang berjumlah puluhan ribu orang, di samping Kyai Asnawi dari Kudus, yang membawakan sebuah salawat Nabi Muhammad SAW dan diikuti para hadirin. Dan hanya bermodalkan hal itu, partai NU menjadi pemenang ke-3 dalam pemilu, paling tidak secara nasional. Tema utama dari kampanye tersebut adalah sesuatu yang sangat simplistik: menangkanlah partai NU, jika ingin Islam menang.
 

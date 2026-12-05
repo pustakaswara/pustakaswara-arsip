@@ -13,19 +13,26 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:02:46.728Z'
+scraped_at: '2026-12-05T17:28:11.518Z'
 scraper_version: '1.0'
 content_hash: 'sha256:391908e5550f4e27'
 word_count: 703
 entry_number: 4676
 year: 2001
+first_published_in: (Media belum terlacak)
+republished_in:
+  - >-
+    Buku Kumpulan Kolom dan Artikel KH. Abdurrahman Wahid Selama Era Lengser
+    (2002)
+  - Buku Membaca Sejarah Nusantara (2010)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.532Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  (Media belum terlacak).
+tts_source_note_added_at: '2026-12-05T17:36:08.593Z'
 ---
-Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di (Media belum terlacak).
 
 Perkembangan bahasa Nasional kita, bahasa Indonesia, memperlihatkan sesuatu yang sangat menarik. Jika dikaji dengan teliti bahasa ini dinyatakan sebagai bahasa Nasional kita oleh Kongres Pemuda tahun 1928. Sekarang ia telah menjadi alat pemersatu kita sebagai bangsa dan menjadi alat komunikasi yang efektif di kawasan ini, di saat bahasa Inggris menjadi sebuah alat komunikasi Internasional–yang mau tak mau harus kita kuasai juga.
 

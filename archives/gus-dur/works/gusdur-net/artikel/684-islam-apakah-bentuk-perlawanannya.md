@@ -13,19 +13,25 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:00:40.735Z'
+scraped_at: '2026-12-05T17:26:11.419Z'
 scraper_version: '1.0'
 content_hash: 'sha256:18492eaf5a963ef8'
 word_count: 967
 entry_number: 684
 year: 2002
+first_published_in: 'Harian Kompas, 15 Mei 2002'
+republished_in:
+  - Buku Islamku Islam Anda Islam Kita (2006)
+  - Buku Gus Dur Menjawab Kegelisahan Rakyat (2007)
+  - Buku NU dan Keindonesiaan (2010)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.547Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kompas, 15 Mei 2002.
+tts_source_note_added_at: '2026-12-05T17:36:08.604Z'
 ---
-Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 15 Mei 2002.
 
 Pada pertengahan bulan Mei 2002, penulis menyampaikan penilaiannya atas diri KH. A. Mutamakkin dalam sebuah seminar yang berlangsung di IAIN (UIN, red) Syarif Hi­dayatullah, Ciputat. Pendapat itu dikemukakan dalam seminar untuk menyambut terbitnya sebuah buku [1] tentang diri beliau, yang memang benar-­benar merupakan karya berbobot ilmiah dan melihat peranan beliau dari berbagai sudut pandang. Baik dari aspek epistemologis, kesejarahan maupun aspek sosiologis. Karya tersebut memerlukan sebuah penanganan serius yang harus diteruskan oleh para peneliti lainnya.
 

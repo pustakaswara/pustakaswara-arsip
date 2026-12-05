@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:08:18.713Z'
+scraped_at: '2026-12-05T17:33:22.138Z'
 scraper_version: '1.0'
 content_hash: 'sha256:55f1cfc72e69fe85'
 word_count: 751
 entry_number: 2935
 year: 1985
+first_published_in: 'Majalah Tempo No.43 Th.XV, 21 Desember 1985'
+republished_in:
+  - Buku Melawan Melalui Lelucon (2000)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1985 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.490Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Majalah Tempo No.43 Th.XV, 21 Desember 1985.
+tts_source_note_added_at: '2026-12-05T17:36:08.573Z'
 ---
-Tulisan tahun 1985 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1985 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.43 Th.XV, 21 Desember 1985.
 
 Di tahun-tahun lima puluhan, beredar terjemahan noveler Damon Runyon, Hantu dan Daniel Webster. Isinya tetang seorang Amerika abad lalu yang menggadaikan jiwanya kepada setan agar berhasil gemilang dalam profesi. Diakhir masa gadai, sang setan datang untuk menagih : orang itu harus hidup dalam bentuk lain. Menjadi kupu yang ditaruh dalam sebuah tabung, mengutuki nasibnya yang jelek, menjadi hamba setan.
 

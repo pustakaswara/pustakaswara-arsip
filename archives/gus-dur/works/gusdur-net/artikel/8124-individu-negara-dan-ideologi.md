@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:04:53.018Z'
+scraped_at: '2026-12-05T17:30:10.895Z'
 scraper_version: '1.0'
 content_hash: 'sha256:1fc17b3a74cbcc0a'
 word_count: 2097
 entry_number: 8124
 year: 1994
+first_published_in: 'Harian Kompas, 4 Februari 1994'
+republished_in:
+  - Buku Gus Dur Menjawab Perubahan Zaman (1999)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1994 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.552Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kompas, 4 Februari 1994.
+tts_source_note_added_at: '2026-12-05T17:36:08.634Z'
 ---
-Tulisan tahun 1994 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1994 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 4 Februari 1994.
 
 Hubungan antara warga negara sebagai individu dan negara sebagai kolektivitas pemerintahan kembali mencuat ke permukaan, sebagai isu perdebatan dan refleksi pemikiran, dalam beberapa tahun terakhir ini. Manifestasi dari munculnya hal itu tampak jelas dalam perdebatan yang berlangsung antara negara-negara berindustri maju sebagai pemberi bantuan atau mitra dagang di satu pihak dan negara-negara berkembang di pihak lain dalam tahun-tahun terakhir.
 

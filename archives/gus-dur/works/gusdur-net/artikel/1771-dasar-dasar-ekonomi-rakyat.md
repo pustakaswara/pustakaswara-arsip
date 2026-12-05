@@ -13,19 +13,25 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:02:26.409Z'
+scraped_at: '2026-12-05T17:27:51.686Z'
 scraper_version: '1.0'
 content_hash: 'sha256:7d49ae8d87c770ae'
 word_count: 799
 entry_number: 1771
 year: 2001
+first_published_in: (Media belum terlacak)
+republished_in:
+  - >-
+    Buku Kumpulan Kolom dan Artikel KH. Abdurrahman Wahid Selama Era Lengser
+    (2002)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.466Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  (Media belum terlacak).
+tts_source_note_added_at: '2026-12-05T17:36:08.551Z'
 ---
-Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di (Media belum terlacak).
 
 Ajakan untuk mengembangkan ekonomi rakyat diajukan oleh penulis dalam berbagai kesempatan di muka para warga Partai Kebangkitan Bangsa (PKB). Ajakan itu ternyata mendapat sambutan yang luar biasa karena ia datang tepat pada pada waktunya –kalau tidak malah sudah terlambat. Antusiasme menerima ajakan ini dapat diketahui dari reaksi mereka maupun dari ungkapan kata-kata mereka.
 

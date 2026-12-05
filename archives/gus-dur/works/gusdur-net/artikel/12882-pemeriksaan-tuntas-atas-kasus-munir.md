@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:56:08.618Z'
+scraped_at: '2026-12-05T17:21:45.741Z'
 scraper_version: '1.0'
 content_hash: 'sha256:c3ccb410a0310cae'
 word_count: 1095
 entry_number: 12882
 year: 2004
+first_published_in: 'Proaksi, 21 November 2004'
+republished_in:
+  - Buku Gus Dur Bertutur (2005)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.413Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Proaksi, 21 November 2004.
+tts_source_note_added_at: '2026-12-05T17:36:08.508Z'
 ---
-Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Proaksi, 21 November 2004.
 
 SAAT itu tiap Sabtu pagi antara jam 07.00-09.00 WIB, penulis diwawancarai dan terlibat dalam dialog interaktif dengan para pendengar, melalui radio Jakarta News FM. Dalam wawancara Sabtu pagi itu, penulis ditanyai oleh sang penyiar bagaimana pendapatnya mengenai kemungkinan dibentuknya tim penyelidikan mengenai kasus pejuang hak asasi manusia (HAM) almarhum Munir. Penulis menyatakan, melihat ‘keharusan’ adanya penelitian dan penyelidikan atas kasus tersebut. Ketika menyatakan hal itu di muka mikrofon milik radio niaga tersebut, terbayang di mata penulis almarhum Munir yang duduk di balik meja tulis kecil milik Kontras, di Gedung Lembaga Bantuan Hukum (LBH) di Jakarta Pusat. Dengan kesederhanaannya almarhum Munir merupakan idola penulis sebagai pejuang gigih yang akhirnya mengorbankan jiwa untuk perjuangan yang diyakininya.
 

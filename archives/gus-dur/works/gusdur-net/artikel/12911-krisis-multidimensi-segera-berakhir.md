@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:55:12.663Z'
+scraped_at: '2026-12-05T17:20:53.515Z'
 scraper_version: '1.0'
 content_hash: 'sha256:e89832eeebef2b06'
 word_count: 1049
 entry_number: 12911
 year: 2004
+first_published_in: 'Proaksi, 08 Desember 2004'
+republished_in:
+  - Buku Gus Dur Bertutur (2005)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.415Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Proaksi, 08 Desember 2004.
+tts_source_note_added_at: '2026-12-05T17:36:08.510Z'
 ---
-Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Proaksi, 08 Desember 2004.
 
 KRISIS multidimensi yang kita alami, menurut beberapa orang ahli sudah menunjukkan tanda-tanda akan segera berakhir. Dalam hal ini, penulis bepegang kepada firman Allah: “Allah tidak akan menerapkan atas sebuah kaum apa yang mereka tidak kuat lakukan (Laa yukallifullahi nafsan illa wus’aha)“. Kalau bangsa dan negara lain dalam menghadapi krisis-multidimensi yang sedemikian itu, sudah tentu akan tercabik-cabik menjadi beberapa buah negara. Inilah yang menjadi kehendak berbagai pihak di dalam dan luar negeri atas bangsa kita. Tetapi ternyata hal ini tidak terjadi, sampai hari ini kita tetap menjadi bangsa dan negara yang satu, utuh. Kita dapat kembalikan kenyataan ini kepada berbagai hal, namun kesemuanya itu dikalahkan oleh kenyataan Allah tidak menghendaki kita terbagi-bagi menjadi beberapa negara. Namun, ada juga yang menganggapnya memang keadaan ini berproses demikian tanpa campur tangan Tuhan.
 

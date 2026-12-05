@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:57:02.590Z'
+scraped_at: '2026-12-05T17:22:37.487Z'
 scraper_version: '1.0'
 content_hash: 'sha256:7465e3d4491ef2ef'
 word_count: 1067
 entry_number: 12906
 year: 2004
+first_published_in: 'Proaksi, 06 Desember 2004'
+republished_in:
+  - Buku Gus Dur Bertutur (2005)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.415Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Proaksi, 06 Desember 2004.
+tts_source_note_added_at: '2026-12-05T17:36:08.510Z'
 ---
-Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Proaksi, 06 Desember 2004.
 
 TANGGAL 25 Oktober 2004 malam DPP PKB (Dewan Pengurus Pusat Partai Kebangkitan Bangsa) mengadakan rapat pleno yang dihadiri oleh 2/3 anggota. Tanpa dinyana-nyana, masuknya Prof DR Alwi Shihab dan Drs Syaifullah Yusuf ke dalam kabinet Susilo Bambang Yudhoyono (SBY) mendapat reaksi sangat besar dari para peserta rapat. Dirumuskan oleh media massa, bahwa profesor kita itu mewakili PKB dalam kabinet itu sebagai Menko Kesra. Padahal, hal ini tidak pernah dibicarakan oleh forum formal manapun di lingkungan DPP PKB. Walaupun penulis tidak mengeluarkan reaksi apa-pun dalam rapat itu kecuali pada pembukaan menguraikan kedatangannya ke tempat penulis untuk menyampaikan bahwa ia ditelepon oleh M Jusuf Kalla dan diminta menjadi menteri. Sedangkan Syaifullah Yusuf belum pernah datang sekalipun untuk membicarakan penunjukannya itu.
 

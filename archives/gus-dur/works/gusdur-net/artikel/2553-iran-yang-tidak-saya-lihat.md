@@ -13,19 +13,24 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:09:41.025Z'
+scraped_at: '2026-12-05T17:34:42.282Z'
 scraper_version: '1.0'
 content_hash: 'sha256:71bae91a47e02815'
 word_count: 761
 entry_number: 2553
 year: 1981
+first_published_in: 'Majalah Tempo No.19 Th.XI, 11 Juli 1981'
+republished_in:
+  - Buku Tuhan Tidak Perlu Dibela (1999)
+  - Buku Melawan Melalui Lelucon (2000)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.475Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Majalah Tempo No.19 Th.XI, 11 Juli 1981.
+tts_source_note_added_at: '2026-12-05T17:36:08.558Z'
 ---
-Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.19 Th.XI, 11 Juli 1981.
 
 ORANG punya perkiraan masing-masing tentang perkembangan di Iran. Untuk mewakili aspirasi aneka pendapat dari mereka yang tidak melihat sendiri perkembangan di sana, penulis ingin menyajikan persepsinya sendiri — yang untuk lebih “sip”-nya akan dibuat dengan cara tanya jawab.
 

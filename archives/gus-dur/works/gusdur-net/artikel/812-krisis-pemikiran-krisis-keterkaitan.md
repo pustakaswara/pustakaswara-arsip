@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:07:21.051Z'
+scraped_at: '2026-12-05T17:32:26.645Z'
 scraper_version: '1.0'
 content_hash: 'sha256:d62001e771cbd726'
 word_count: 940
 entry_number: 812
 year: 1987
+first_published_in: 'Harian Kompas, 7 Juli 1987'
+republished_in:
+  - 'Buku Pergulatan Negara, Agama dan Kebudayaan (2001)'
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1987 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.552Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kompas, 7 Juli 1987.
+tts_source_note_added_at: '2026-12-05T17:36:08.634Z'
 ---
-Tulisan tahun 1987 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1987 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 7 Juli 1987.
 
 Tengara saya, yang kemudian diperkuat Emha Ainun Nadjib, mengenai krisis pemikiran besar dalam kehidupan kita dewasa ini ternyata mendapat perhatian luas. Beberapa pemikir dan pengamat mengajukan visi yang berbeda-beda mengenai masalah itu, tapi tak seorang pun di antara mereka yang menolak adanya krisis itu sendiri.
 

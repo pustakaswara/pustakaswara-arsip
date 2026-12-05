@@ -13,19 +13,25 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:09:39.393Z'
+scraped_at: '2026-12-05T17:34:40.841Z'
 scraper_version: '1.0'
 content_hash: 'sha256:cf2f95c0b0b13221'
 word_count: 789
 entry_number: 2524
 year: 1981
+first_published_in: 'Majalah Tempo No.9 Th.XI, 2 Mei 1981'
+republished_in:
+  - Buku Mengurai Hubungan Agama dan Negara (1999)
+  - Buku Tuhan Tidak Perlu Dibela (1999)
+  - Buku Melawan Melalui Lelucon (2000)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.472Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Majalah Tempo No.9 Th.XI, 2 Mei 1981.
+tts_source_note_added_at: '2026-12-05T17:36:08.557Z'
 ---
-Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.9 Th.XI, 2 Mei 1981.
 
 ISTILAH “imam” memiliki arti berlain-lainan dalam perkembangan sejarah Islam. Bermula dari arti sederhana saja: anutan yang berada di muka. Dalam wujud konkret, yang paling sering kita lihat, ia pemimpin ibadah salat. Sering disenyawakan dengan jabatan pengelolaan tempat ibadah: imam masjid, imam langgar, dan sebagainya.
 

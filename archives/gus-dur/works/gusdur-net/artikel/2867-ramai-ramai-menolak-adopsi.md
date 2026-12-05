@@ -13,19 +13,24 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:08:39.144Z'
+scraped_at: '2026-12-05T17:33:42.208Z'
 scraper_version: '1.0'
 content_hash: 'sha256:2b4c87f3a24f00de'
 word_count: 726
 entry_number: 2867
 year: 1983
+first_published_in: 'Majalah Tempo No.36 Th.XIII, 5 November 1983'
+republished_in:
+  - Buku Tuhan Tidak Perlu Dibela (1999)
+  - Buku Melawan Melalui Lelucon (2000)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1983 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.488Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Majalah Tempo No.36 Th.XIII, 5 November 1983.
+tts_source_note_added_at: '2026-12-05T17:36:08.571Z'
 ---
-Tulisan tahun 1983 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1983 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.36 Th.XIII, 5 November 1983.
 
 BERBEDA dengan oom senang, pamor bapak angkat masih cukup tinggi dalam masyarakat kita. Mulai dari bisnis industri macam-macam hingga bisnis olahraga, semuanya memakai bapak angkat. Bahkan, pemerintah turut mencanangkan sistem pengembangan suatu sektor kehidupan masyarakat dengan menggunakan bapak angkat Peringatan para cendekiawan, bahwa sistem bapak angkat nantinya akan macet di tangan anak emas, sering tidak dihiraukan.
 

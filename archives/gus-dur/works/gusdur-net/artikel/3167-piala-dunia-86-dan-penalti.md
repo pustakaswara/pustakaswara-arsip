@@ -13,19 +13,24 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:07:25.673Z'
+scraped_at: '2026-12-05T17:32:31.153Z'
 scraper_version: '1.0'
 content_hash: 'sha256:522b0585b90a60e4'
 word_count: 1098
 entry_number: 3167
 year: 1986
+first_published_in: 'Harian Kompas, 27 Juni 1986'
+republished_in:
+  - Buku Pandangan Gus Dur Terhadap Sepakbola (2000)
+  - Buku Gus Dur dan Sepakbola (2014)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1986 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.491Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kompas, 27 Juni 1986.
+tts_source_note_added_at: '2026-12-05T17:36:08.574Z'
 ---
-Tulisan tahun 1986 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1986 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 27 Juni 1986.
 
 Masalah sudah dipertikaikan sejak Piala Dunia 1982 di Spanyol. Ketika kesebelasan Prancis kalah dari tim Jerman Barat dalam semifinal, lewat adu penalti. Tidaklah adil, kesebelasan yang penampilannya jauh lebih baik dan menggairahkan justru dikalahkan secara demikian. Itupun oleh kesebelasan yang dianggap tidak mengesankan. Kelebihan stamina dan kecerdikan siasat sajalah yang berperan, bukannya permainan bolanya sendiri. Jerman Barat mengandalkan kemampuan bertahan. Setelah bertanding dengan hasil seri dan waktu bertanding tambahan 2×15 menit, kemenangan diselesaikan melalui kehebatan para penendang bola penalti dan kebolehan penjaga gawang sendiri, Harald Schumacher.
 

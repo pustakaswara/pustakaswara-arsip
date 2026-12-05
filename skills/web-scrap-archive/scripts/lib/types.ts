@@ -19,6 +19,11 @@ export interface ScrapedEntry {
   // source page (e.g. WordPress "Arsip Tahun: YYYY" on gusdur.net). Used to
   // make per-file TTS source notes more specific.
   year?: number;
+  // Bibliographic metadata from gusdur.net "Catatan Tulisan" widget:
+  //   - firstPublishedIn: e.g. "Majalah Tempo No.49 Th.XII, 5 Februari 1983"
+  //   - republishedIn: e.g. ["Tuhan Tidak Perlu Dibela (1999)", "Melawan Melalui Lelucon (2000)"]
+  firstPublishedIn?: string;
+  republishedIn?: string[];
 }
 
 export interface IndexEntry {
@@ -63,6 +68,9 @@ export interface WorkFrontmatter {
   // page when available, e.g. WordPress "Arsip Tahun"). Used by add-source-note
   // to produce per-file TTS notes with a concrete year instead of a range.
   year?: number;
+  // Bibliographic metadata (gusdur.net "Catatan Tulisan" widget):
+  first_published_in?: string;
+  republished_in?: string[];
 }
 
 // Frontmatter shape (Type B — quote collection)

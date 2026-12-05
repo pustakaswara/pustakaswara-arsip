@@ -14,19 +14,24 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:05:25.151Z'
+scraped_at: '2026-12-05T17:30:40.341Z'
 scraper_version: '1.0'
 content_hash: 'sha256:e058f48e969d58f7'
 word_count: 916
 entry_number: 3775
 year: 1993
+first_published_in: 'Harian Jawa Pos, 6 April 1993'
+republished_in:
+  - Buku Islam Indonesia (1998)
+  - Buku Mencari Pemimpin Umat (1999)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1993 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.499Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Jawa Pos, 6 April 1993.
+tts_source_note_added_at: '2026-12-05T17:36:08.581Z'
 ---
-Tulisan tahun 1993 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1993 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Jawa Pos, 6 April 1993.
 
 Dalam beberapa tahun terakhir ini sempat terjadi perbedaan antara pemimpin Islam dan NU mengenai penetapan waktu ‘Idul Fitri, atau yang lebih dikenal dengan istilah logat Betawi sebagai Lebaran. Orang langsung mempertanyakan, mengapa NU sampai bersikap demikian? Bukankah dahulu tidak pernah demikian? Atau, itu disebabkan keinginan agar berbeda dengan pemerintah? Ataukah karena Pengurus Besar Syuriah NU sekarang serba galak?
 

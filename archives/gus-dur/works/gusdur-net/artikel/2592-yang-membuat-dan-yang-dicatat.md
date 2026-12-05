@@ -13,19 +13,24 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:10:36.543Z'
+scraped_at: '2026-12-05T17:35:36.209Z'
 scraper_version: '1.0'
 content_hash: 'sha256:60241b51bb3ed15d'
 word_count: 685
 entry_number: 2592
 year: 1981
+first_published_in: 'Majalah Tempo No.35 Th.XI, 31 Oktober 1981'
+republished_in:
+  - Buku Tuhan Tidak Perlu Dibela (1999)
+  - Buku Melawan Melalui Lelucon (2000)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.476Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Majalah Tempo No.35 Th.XI, 31 Oktober 1981.
+tts_source_note_added_at: '2026-12-05T17:36:08.559Z'
 ---
-Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.35 Th.XI, 31 Oktober 1981.
 
 DUNIA politik Amerika Serikat mempunyai kisah unik yang sering diulang-ulang. Seorang muda berbakat dan memiliki kepemimpinan potensial berhasil meraih kedudukan sebagai anggota Kongres. Atau menjadi senator negara bagian. Kemudian, menanjak menjadi senator nasional Setelah cukup lama, menjadi eksekutif dalam jabatan gubemur negara bagiannya. Pola lokal, nasional, kemudian kembali ke daerah mematangkan kepribadiannya. Hingga, akhirnya, ia dipandang potensial menjadi presiden.
 

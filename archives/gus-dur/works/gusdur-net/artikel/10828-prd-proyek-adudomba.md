@@ -13,19 +13,21 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:05:14.293Z'
+scraped_at: '2026-12-05T17:30:30.790Z'
 scraper_version: '1.0'
 content_hash: 'sha256:85f3d498f04630df'
 word_count: 1558
 entry_number: 10828
 year: 1996
+first_published_in: 'Majalah Aula No.9 Th.XVIII, September 1996'
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1996 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.398Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Majalah Aula No.9 Th.XVIII, September 1996.
+tts_source_note_added_at: '2026-12-05T17:36:08.496Z'
 ---
-Tulisan tahun 1996 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1996 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Aula No.9 Th.XVIII, September 1996.
 
 Ini bukan pembedahan peristiwa 27 Juli. Sebab versi saya berbeda dengan yang lain. Termasuk mengenai soal PRD (Partai Rakyat Demokratik). Saya tahu PRD digerakkan oleh sekelompok orang yang berada di sebuah organisasi Islam. Sehingga sebenarnya saya menganggap Pem-PKI-an PRD itu hanya alasan pemerintah untuk bisa dilakukan tindakan terhadap mereka yang terlibat. Termasuk para pemrakarsanya, yang dari organisasi Islam.
 

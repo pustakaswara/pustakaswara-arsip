@@ -13,19 +13,27 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:05:32.999Z'
+scraped_at: '2026-12-05T17:30:48.122Z'
 scraper_version: '1.0'
 content_hash: 'sha256:3b9380f83f7fbe84'
 word_count: 3543
 entry_number: 3752
 year: 1992
+first_published_in: 'Majalah Editor No.20 Th.V, 1 Februari 1992'
+republished_in:
+  - Buku Islam Indonesia (1998)
+  - Buku Mengurai Hubungan Agama dan Negara (1999)
+  - >-
+    Buku Demokrasi Seolah-olah – Kumpulan Tulisan Gus Dur Tentang Politik &
+    Demokrasi (2023)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1992 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.498Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Majalah Editor No.20 Th.V, 1 Februari 1992.
+tts_source_note_added_at: '2026-12-05T17:36:08.580Z'
 ---
-Tulisan tahun 1992 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1992 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Editor No.20 Th.V, 1 Februari 1992.
 
 Dua puluh lima tahun pertama Orde Baru menunjukkan gambaran menarik tentang perkembangan hubungan Islam dan sistem kekuasaan. Selama kurun waktu itu, telah terjadi perkembangan gerakan Islam yang berlawanan arah akibat ambivalensi kebijakan-kebijakan pemerintah. Di satu pihak, dapat disaksikan bahwa sebagai kekuatan politik formal, yang Islam telah berhasil digusur dari panggung politik oleh kebijakan “dealiranisasi” atau dekonfesionalisasi yang dilakukan pemerintah. Sedangkan di pihak lain, kekuatan politik informal Islam berkembang dengan baik.
 

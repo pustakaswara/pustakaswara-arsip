@@ -13,19 +13,26 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:01:29.929Z'
+scraped_at: '2026-12-05T17:26:58.381Z'
 scraper_version: '1.0'
 content_hash: 'sha256:1500ea49cdb78f60'
 word_count: 677
 entry_number: 4813
 year: 2002
+first_published_in: (Media belum terlacak)
+republished_in:
+  - >-
+    Buku Kumpulan Kolom dan Artikel KH. Abdurrahman Wahid Selama Era Lengser
+    (2002)
+  - Buku Membaca Sejarah Nusantara (2010)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.537Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  (Media belum terlacak).
+tts_source_note_added_at: '2026-12-05T17:36:08.596Z'
 ---
-Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di (Media belum terlacak).
 
 Penafsiran atas sejarah, dapat dibagi dalam dua hal, yaitu penafsiran umum yang dapat terjadi atas sejarah semua bangsa, seperti yang dilakukan Arnold Y. Toynbee dalam A Study of History yang kolosal itu (sebelas jilid). Sebaliknya, ada yang hanya mengkhususkan diri pada kerangka analisis khusus untuk sebuah kelompok manusia saja. Contoh dari pendekatan khusus ini adalah karya O. Spengler, yaitu Untergang des Abenlandes yang hanya khusus membicarakan bangsa-bangsa Barat. Menurut analisisnya, sebuah bangsa akan menempuh masa formatif, masa dewasa, dan masa lanjut. Dan, menurutnya lagi, “bangsa-bangsa Barat” sudah berada di usia lanjut dan berada di masa senja, tinggal menunggu kehancurannya.
 

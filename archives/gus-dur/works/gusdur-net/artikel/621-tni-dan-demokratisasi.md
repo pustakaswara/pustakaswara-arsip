@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:59:43.911Z'
+scraped_at: '2026-12-05T17:25:14.241Z'
 scraper_version: '1.0'
 content_hash: 'sha256:c69ddc4ca59a28c2'
 word_count: 915
 entry_number: 621
 year: 2003
+first_published_in: 'Harian Kompas, 29 Agustus 2003'
+republished_in:
+  - Buku Gus Dur Menjawab Kegelisahan Rakyat (2007)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.545Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kompas, 29 Agustus 2003.
+tts_source_note_added_at: '2026-12-05T17:36:08.602Z'
 ---
-Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 29 Agustus 2003.
 
 Selama lebih dari 30 tahun TNI pernah berkuasa di negeri ini. Wajarlah kalau sekarang kecurigaan selalu diarahkan kepadanya. Segala macam hal yang menunjukkan pada melemahnya pemerintahan dan tereduksinya kebebasan bagi masyarakat sipil (civil society), selalu dianggap sebagai “upaya TNI” untuk berkuasa kembali. Dalam hal ini, penulis berpendapat hendaknya kita berhati-hati dengan tidak melakukan generalisasi atas TNI sebagai lembaga. Memang ada oknum yang mengejar ambisi pribadi, seperti memandang peranan TNI dalam politik sangat diperlukan untuk kelangsungan hidup bangsa ini. Namun kenyataannya, peranan seperti itu tidak akan pernah bisa. Karena struktur serta hirarki TNI sendiri, yang bertopang atas ketundukan mutlak kepada atasan, tidak memungkinkan TNI untuk berperan demokratis tanpa kehadiran pihak sipil dalam pengendalian keadaan. Oleh karena itulah demokratisasi itu sendiri haruslah dilakukan bangsa ini bersama, termasuk ditopang oleh kemauan TNI sebagai institusi.
 

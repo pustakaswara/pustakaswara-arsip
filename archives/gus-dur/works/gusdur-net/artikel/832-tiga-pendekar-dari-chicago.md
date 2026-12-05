@@ -13,19 +13,24 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:05:47.233Z'
+scraped_at: '2026-12-05T17:31:01.608Z'
 scraper_version: '1.0'
 content_hash: 'sha256:8918dfa87375b46a'
 word_count: 702
 entry_number: 832
 year: 1993
+first_published_in: 'Majalah Tempo No.4 Th.XXIII, 27 Maret 1993'
+republished_in:
+  - Buku Tuhan Tidak Perlu Dibela (1999)
+  - Buku Melawan Melalui Lelucon (2000)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1993 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.553Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Majalah Tempo No.4 Th.XXIII, 27 Maret 1993.
+tts_source_note_added_at: '2026-12-05T17:36:08.634Z'
 ---
-Tulisan tahun 1993 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1993 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.4 Th.XXIII, 27 Maret 1993.
 
 Generasi pertama cendekiawan muslim dari Universitas Chicago ada tiga orang, yaitu Nurcholish Madjid, Amien Rais, dan Ahmad Syafi’i Ma’arif. Hingga kini, merekalah yang dianggap mewakili angkatan pertama itu, karena belum muncul generasi keduanya.
 

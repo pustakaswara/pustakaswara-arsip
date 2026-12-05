@@ -13,19 +13,21 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:53:34.162Z'
+scraped_at: '2026-12-05T17:19:17.909Z'
 scraper_version: '1.0'
 content_hash: 'sha256:1810c8cec46da995'
 word_count: 974
 entry_number: 14620
 year: 2004
+first_published_in: Harian Memorandum
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.455Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Memorandum.
+tts_source_note_added_at: '2026-12-05T17:36:08.538Z'
 ---
-Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Memorandum.
 
 Keputusan Majelis Kasasi yang dibentuk Mahkamah Agung (MA) untuk membebaskan Ir. Akbar Tandjung, menunjukkan dengan jelas kepada kita, bahwa sebuah kejadian politik dapat saja mengakibatkan perubahan jalanya sebuah proses kultural. Proses kultural/budaya dalam kasus ini, berupa pemberian hukuman atas sebuah kesalahan yang diambil sebuah Pengadilan Negeri dan dikokohkan oleh sebuah Pengadilan Tinggi, dianulir begitu saja oleh Mahkamah Agung atas dasar pertimbangan-pertimbangan politik. Kita terpaksa menyimpulkan sendiri adanya pertimbangan politis dalam kasus ini, karena alasan-alasan hukum yang dikeluarkan Majelis Kasasi tidak meyakinkan siapapun. Bukan hanya materinya saja, tetapi prosedur penundaan pengumuman berkali-kali oleh Majelis itu, menunjukkan kenyataan demikian.
 

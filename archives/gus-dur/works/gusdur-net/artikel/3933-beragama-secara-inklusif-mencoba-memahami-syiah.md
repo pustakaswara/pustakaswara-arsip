@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:04:07.700Z'
+scraped_at: '2026-12-05T17:29:27.898Z'
 scraper_version: '1.0'
 content_hash: 'sha256:eae2592fed7cee8d'
 word_count: 2292
 entry_number: 3933
 year: 1996
+first_published_in: 'Majalah Aula No.I Th.XVIII, Januari 1996'
+republished_in:
+  - Buku Mengurai Hubungan Agama dan Negara (1999)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1996 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.501Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Majalah Aula No.I Th.XVIII, Januari 1996.
+tts_source_note_added_at: '2026-12-05T17:36:08.584Z'
 ---
-Tulisan tahun 1996 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1996 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Aula No.I Th.XVIII, Januari 1996.
 
 Sampai saat ini di antara kita tampaknya masih ada kesalahpahaman dalam memandang paham Syi’ah. Di satu sisi, kita menuntut adanya dalil untuk menerima Syi’ah tapi kita menolak memberikan dalil kenapa kita menerima Sunni. Kalau kita merujuk pada masa Ibnu Babawaih yang satu kurun dengan Imam Abu Hamid al-Ghazali, akidah Syi’ah adalah akidah Sunni plus imamah. Ibnu Babawaih juga mengakui adanya sifat dua puluh dan sebagainya. Jadi, persis sama dengan al-Ghazali, karena imam Ghazali juga mengakui Imamah.
 

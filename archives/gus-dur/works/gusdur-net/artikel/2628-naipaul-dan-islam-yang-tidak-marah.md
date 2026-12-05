@@ -13,19 +13,27 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:09:09.711Z'
+scraped_at: '2026-12-05T17:34:11.657Z'
 scraper_version: '1.0'
 content_hash: 'sha256:d3b41b45f603fe64'
 word_count: 792
 entry_number: 2628
 year: 1982
+first_published_in: 'Majalah Tempo No.49 Th.XI, 6 Februari 1982'
+republished_in:
+  - Buku Tuhan Tidak Perlu Dibela (1999)
+  - Buku Melawan Melalui Lelucon (2000)
+  - >-
+    Buku Tuhan Akrab Dengan Mereka_Kumpulan tulisan Gus Dur tentang Toleransi &
+    Keberagaman (2024)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1982 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.477Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Majalah Tempo No.49 Th.XI, 6 Februari 1982.
+tts_source_note_added_at: '2026-12-05T17:36:08.567Z'
 ---
-Tulisan tahun 1982 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1982 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.49 Th.XI, 6 Februari 1982.
 
 Kunjungan V.S. Naipaul ke tempat “bangsa muslim” Asia di tahun 1979 ternyata membawanya pada sesuatu yang dicari sejak semula: Islam yang marah.
 

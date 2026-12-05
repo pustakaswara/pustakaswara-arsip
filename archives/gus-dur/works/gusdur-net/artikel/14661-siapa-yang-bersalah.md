@@ -13,19 +13,21 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:56:53.010Z'
+scraped_at: '2026-12-05T17:22:28.555Z'
 scraper_version: '1.0'
 content_hash: 'sha256:01799e7c17fcc137'
 word_count: 923
 entry_number: 14661
 year: 2004
+first_published_in: Harian Memorandum
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.456Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Memorandum.
+tts_source_note_added_at: '2026-12-05T17:36:08.539Z'
 ---
-Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Memorandum.
 
 Komite Pemilihan Umum (KPU) dalam pandangan penulis melakukan dengan sengaja dua hal yang sebenarnya bertentangan UUD 1945. Ini tentu adalah pendapat pribadi penulis, dan orang lain dapat saja mengajukan pandangan yang berbeda. Negara kita adalah negara hukum, sehingga setiap pihak dapat saja menyampaikan pendapat, terserah kepada rakyat untuk menilainya dalam jangka panjang. Alat untuk itu adalah melalui pemilihan umum; yaitu adalah penciptaan secara demokratis pihak yang berkuasa. Presiden Bush di Amerika Serikat adalah contoh terbaik yang dapat dikemukakan saat ini. Walaupun dalam pendapat umum ia dikalahkan, tapi karena terpilih 4 tahun untuk berkuasa di Gedung Putih. Karenanya, wewenangnya mengambil keputusan hanya dapat disanggah secara politis melalui hasil pemilu bulan November yang akan datang. Kita tidak tahu, upaya menolak keputusannya secara politis akan dibenarkan atau ditolak oleh rakyat AS sendiri.
 

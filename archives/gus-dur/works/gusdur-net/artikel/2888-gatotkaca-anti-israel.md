@@ -13,19 +13,24 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:07:58.069Z'
+scraped_at: '2026-12-05T17:33:01.938Z'
 scraper_version: '1.0'
 content_hash: 'sha256:c393803c09c4fe7d'
 word_count: 344
 entry_number: 2888
 year: 1984
+first_published_in: 'Majalah Tempo No.47 Th.XIII, 21 Januari 1984'
+republished_in:
+  - Buku Tuhan Tidak Perlu Dibela (1999)
+  - Buku Melawan Melalui Lelucon (2000)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1984 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.489Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Majalah Tempo No.47 Th.XIII, 21 Januari 1984.
+tts_source_note_added_at: '2026-12-05T17:36:08.571Z'
 ---
-Tulisan tahun 1984 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1984 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.47 Th.XIII, 21 Januari 1984.
 
 Slogan itu tertulis pada jalan aspal, di muka sebuah gedung di Jalan Thamrin, Jakarta. Lucu juga: tokoh dunia wayang dihadapkan pada sebuah negara modern.
 

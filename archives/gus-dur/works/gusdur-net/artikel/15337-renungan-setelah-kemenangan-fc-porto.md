@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:07:28.830Z'
+scraped_at: '2026-12-05T17:32:34.267Z'
 scraper_version: '1.0'
 content_hash: 'sha256:8a34e95be4130836'
 word_count: 667
 entry_number: 15337
 year: 1987
+first_published_in: 'Harian Kompas, 6 Juni 1987'
+republished_in:
+  - Buku Pandangan Gus Dur Terhadap Sepak Bola (2000)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1987 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.457Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kompas, 6 Juni 1987.
+tts_source_note_added_at: '2026-12-05T17:36:08.540Z'
 ---
-Tulisan tahun 1987 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1987 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 6 Juni 1987.
 
 Pertandingan final Champions Cup di Wina menjelang Lebaran pekan lalu memang mengasyikkan Pertandingan antara FC Bayern Munchen dan FC Porto di Stadion Pratar di Wina itu bukan hanya berupa pertarungan kebolehan memainkan bola oleh para pemain saja, tapi lebih-lebih lagi adalah pertempuran dua strategi yang disusun oleh para manajer masing-masing. Adu otak antara dua manajer yang satu mewakili juara Jerman Barat dan yang satunya lagi mencerminkan kepintaran merancang pertandingan oleh manajer kesebelasan juara Portugal tahun lalu.
 

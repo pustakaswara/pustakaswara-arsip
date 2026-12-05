@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:56:15.033Z'
+scraped_at: '2026-12-05T17:21:51.830Z'
 scraper_version: '1.0'
 content_hash: 'sha256:bb8116ed7f2c8081'
 word_count: 981
 entry_number: 12894
 year: 2004
+first_published_in: 'Proaksi, 28 November 2004'
+republished_in:
+  - Buku Gus Dur Bertutur (2005)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.414Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Proaksi, 28 November 2004.
+tts_source_note_added_at: '2026-12-05T17:36:08.509Z'
 ---
-Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Proaksi, 28 November 2004.
 
 Nahdlatul Ulama (NU) membuka muktamarnya yang ke-31 di kota Solo. Sesuatu yang sangat penting terjadi dalam ‘forum’ tersebut, walau tampak di permukaan hanya mengenai perebutan kepemimpinan yang biasa terjadi dalam sebuah muktamar/kongres/munas sebuah organisasi. Muktamar itu dibuka SBY (Susilo Bambang Yudoyono), sebelum ia melanjutkan perjalanan ke Laos untuk menghadiri KTT ASEAN.
 

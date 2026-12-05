@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:59:25.370Z'
+scraped_at: '2026-12-05T17:24:56.117Z'
 scraper_version: '1.0'
 content_hash: 'sha256:77c78b9a9eea3fe5'
 word_count: 888
 entry_number: 567
 year: 2002
+first_published_in: 'Harian Memorandum, 22 Juli 2002'
+republished_in:
+  - Buku Islamku Islam Anda Islam Kita (2006)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.542Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Memorandum, 22 Juli 2002.
+tts_source_note_added_at: '2026-12-05T17:36:08.599Z'
 ---
-Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Memorandum, 22 Juli 2002.
 
 Dalam kitab suci al-Qur’ân disebutkan: “masuklah kalian ke dalam Islam (kedamaian) secara penuh” (udkhulû fi al-silmi kâffah) (QS al-Baqarah (2): 128). Di sinilah terletak perbedaan pendapat sangat fundamental di antara kaum muslimin. Kalau kata “al-silmi” diterjemahkan menjadi kata Islam, dengan sendirinya harus ada sebuah entitas Islam formal, dengan keharusan menciptakan sistem yang islami. Sedangkan mereka yang menerjemahkan kata tersebut dengan kata sifat kedamaian, menunjuk pada sebuah entitas universal, yang tidak perlu dijabarkan oleh sebuah sistem tertentu, termasuk sistem islami.
 

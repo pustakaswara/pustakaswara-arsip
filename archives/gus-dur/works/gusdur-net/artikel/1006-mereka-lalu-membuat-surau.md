@@ -13,19 +13,27 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:08:34.497Z'
+scraped_at: '2026-12-05T17:33:37.760Z'
 scraper_version: '1.0'
 content_hash: 'sha256:39688ad6c9d918ec'
 word_count: 670
 entry_number: 1006
 year: 1983
+first_published_in: 'Majalah Tempo No.49 Th.XII, 5 Februari 1983'
+republished_in:
+  - Buku Tuhan Tidak Perlu Dibela (1999)
+  - Buku Melawan Melalui Lelucon (2000)
+  - >-
+    Buku Tuhan Akrab Dengan Mereka_Kumpulan tulisan Gus Dur tentang Toleransi &
+    Keberagaman (2024)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1983 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.386Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Majalah Tempo No.49 Th.XII, 5 Februari 1983.
+tts_source_note_added_at: '2026-12-05T17:36:08.482Z'
 ---
-Tulisan tahun 1983 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1983 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.49 Th.XII, 5 Februari 1983.
 
 Secara berurutan, selama hampir sepuluh tahun, sejumlah mahasiswa kita yang belajar di kawasan Timur Tengah datang ke Eropa Barat. Ada yang telah tamat dan menyelesaikan studi di Al-Azhar, Universitas Islam Madinah, atau Universitas Baghdad, ada pula yang drop out. Semua itu selain mereka yang pulang ke tanah air atau yang tetap di Timur Tengah.
 

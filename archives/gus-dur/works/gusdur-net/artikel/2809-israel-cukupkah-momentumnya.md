@@ -13,19 +13,24 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:08:04.301Z'
+scraped_at: '2026-12-05T17:33:08.199Z'
 scraper_version: '1.0'
 content_hash: 'sha256:c03e09c06d541f76'
 word_count: 759
 entry_number: 2809
 year: 1983
+first_published_in: 'Majalah Tempo No.2 Th.XIII, 12 Maret 1983'
+republished_in:
+  - Buku Tuhan Tidak Perlu Dibela (1999)
+  - Buku Melawan Melalui Lelucon (2000)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1983 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.479Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Majalah Tempo No.2 Th.XIII, 12 Maret 1983.
+tts_source_note_added_at: '2026-12-05T17:36:08.569Z'
 ---
-Tulisan tahun 1983 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1983 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.2 Th.XIII, 12 Maret 1983.
 
 KOMISI Kahan yang dibentuk pemerintah Israel untuk menyelidiki pembantaian para pengungsi Palestina di Beirut Barat telah menyelesaikan kerjanya.
 

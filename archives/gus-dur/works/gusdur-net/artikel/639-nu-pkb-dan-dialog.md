@@ -13,19 +13,21 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:52:42.686Z'
+scraped_at: '2026-12-05T17:18:29.498Z'
 scraper_version: '1.0'
 content_hash: 'sha256:9d5dbbc66816a7ac'
 word_count: 762
 entry_number: 639
 year: 2008
+first_published_in: 'Harian Sindo, 15 Februari 2008'
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2008 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.545Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Sindo, 15 Februari 2008.
+tts_source_note_added_at: '2026-12-05T17:36:08.603Z'
 ---
-Tulisan tahun 2008 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2008 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Sindo, 15 Februari 2008.
 
 Nahdlatul Ulama (NU) dalam tulisan ini adalah perkumpulan agama yang berdiri sejak 1926. Namun NU telah beraktivitas sejak 1913 ketika KH A Wahab Chasbullah dari Tambak Beras, Jombang, mendirikan Syarikat Islam (SI) cabang Mekkah.
 

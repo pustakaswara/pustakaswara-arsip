@@ -13,19 +13,26 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:02:42.088Z'
+scraped_at: '2026-12-05T17:28:06.874Z'
 scraper_version: '1.0'
 content_hash: 'sha256:837346888210c957'
 word_count: 598
 entry_number: 4660
 year: 2001
+first_published_in: (Media belum terlacak)
+republished_in:
+  - >-
+    Buku Kumpulan Kolom dan Artikel KH. Abdurrahman Wahid Selama Era Lengser
+    (2002)
+  - Buku Membaca Sejarah Nusantara (2010)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.532Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  (Media belum terlacak).
+tts_source_note_added_at: '2026-12-05T17:36:08.592Z'
 ---
-Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di (Media belum terlacak).
 
 Sebuah pertempuran dengan berbagai penafsiran. Yang dimaksudkan adalah perang Bubad yang terjadi antara kerajaan Sunda di Jawa Barat, melawan Majapahit di kawasan mereka sendiri. Hal itu berlangsung ketika rombongan tentara Sunda itu berada dalam perjalanan dari Sunda ke keraton Majapahit. Saat itu, pasukan Hayam Wuruk menyerang rombongan pengantin puteri Sunda yang sedianya akan menjadi Permaisurinya.
 

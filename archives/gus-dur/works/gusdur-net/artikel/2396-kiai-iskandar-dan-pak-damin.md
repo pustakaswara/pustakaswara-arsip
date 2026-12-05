@@ -13,19 +13,24 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:10:16.312Z'
+scraped_at: '2026-12-05T17:35:16.438Z'
 scraper_version: '1.0'
 content_hash: 'sha256:c9872373ee3ce650'
 word_count: 912
 entry_number: 2396
 year: 1980
+first_published_in: 'Majalah Tempo No.32 Th.X, 4 Oktober 1980'
+republished_in:
+  - Buku Kiai Nyentrik Membela Pemerintah (1997)
+  - Buku Melawan Melalui Lelucon (2000)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1980 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.470Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Majalah Tempo No.32 Th.X, 4 Oktober 1980.
+tts_source_note_added_at: '2026-12-05T17:36:08.555Z'
 ---
-Tulisan tahun 1980 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1980 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.32 Th.X, 4 Oktober 1980.
 
 KIAI Iskandar masih muda, walaupun sering dituakan oleh orang-orang sekitarnya. Dalam umur belum tiga puluh tahun sudah jadi “lurah pondok” di Pesantren Lirboyo. Ini tanda kepercayaan almarhum Kiai Marzuki dan Kiai Makhrus kepadanya.
 

@@ -13,19 +13,21 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:57:14.227Z'
+scraped_at: '2026-12-05T17:22:48.519Z'
 scraper_version: '1.0'
 content_hash: 'sha256:b4c9f5b655a321dc'
 word_count: 860
 entry_number: 931
 year: 2003
+first_published_in: 'Harian Kedaulatan Rakyat, 12 November 2003'
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.556Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kedaulatan Rakyat, 12 November 2003.
+tts_source_note_added_at: '2026-12-05T17:36:08.641Z'
 ---
-Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat, 12 November 2003.
 
 Demokrasi adalah keadaan tertentu yang memiliki beberapa ciri, antara lain harus bertumpu pada kedaulatan hukum dan memberikan perlakuan yang sama pada semua warga negara di hadapan undang-undang. Ini harus ditunjang oleh kemerdekaan berbicara, kebebasan berpikir, dan sikap menghormati pluralitas pandangan. Lebih jauh lagi, ia berarti keharusan memelihara dan melindungi hak-hak pihak minoritas dalam kehidupan berbangsa dan bernegara. Jadi semua hal itu mengacu kepada kepentingan umum yaitu kepentingan bersama sebagai bangsa dan negara. Dalam keadaan demokrasi itu berjalan sepenuhnya, orang tidak memiliki ketakutan akan berpendapat atau berkelakuan yang aneh-aneh. Kepentingan bangsa ditentukan oleh mayoritas pemberi suara dalam pemilihan umum yang diandaikan menjadi wahana “kedaulatan rakyat”.
 

@@ -13,19 +13,26 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:01:36.498Z'
+scraped_at: '2026-12-05T17:27:04.360Z'
 scraper_version: '1.0'
 content_hash: 'sha256:609063ee50ae7b09'
 word_count: 781
 entry_number: 4833
 year: 2002
+first_published_in: (Media belum terlacak)
+republished_in:
+  - >-
+    Buku Kumpulan Kolom dan Artikel KH. Abdurrahman Wahid Selama Era Lengser
+    (2002)
+  - Buku Membaca Sejarah Nusantara (2010)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.539Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  (Media belum terlacak).
+tts_source_note_added_at: '2026-12-05T17:36:08.597Z'
 ---
-Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di (Media belum terlacak).
 
 Sewaktu penulis ke Tapanuli Selatan (Tap-Sel), baru-baru ini, ia diterima oleh seorang raja adat yang memberikan kain ulos dan tutup kepala kepadanya, di samping menjamu makan siang secara adat. Setelah itu, ia ikut serta dalam mobil yang ditumpangi, hingga di sebuah pesantren di atas tanah miliknya, seluas sepuluh hektare dan disediakan bagi sebuah pembangunan pesantren di atas. Ia bercerita pada penulis tentang impiannya mengenai pesantren itu. Yang menarik adalah apa yang diperhatikan penulis; sebagai raja yang memimpin adat, ia justru dengan kata-katanya mencoba menghubungkan hukum adat dan pendidikan Islam. Untuk itu, ia mendirikan sebuah pesantren yang mau tidak mau merupakan sebuah gerakan agama, berbentuk lembaga pendidikan.
 

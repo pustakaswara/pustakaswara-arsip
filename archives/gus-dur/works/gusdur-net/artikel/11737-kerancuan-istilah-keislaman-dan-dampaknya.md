@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:06:42.249Z'
+scraped_at: '2026-12-05T17:31:53.965Z'
 scraper_version: '1.0'
 content_hash: 'sha256:2e58447072d2a19f'
 word_count: 1089
 entry_number: 11737
 year: 1988
+first_published_in: 'Harian Kompas, 25 Mei 1988'
+republished_in:
+  - Buku Islam Indonesia (1998)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1988 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.407Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kompas, 25 Mei 1988.
+tts_source_note_added_at: '2026-12-05T17:36:08.501Z'
 ---
-Tulisan tahun 1988 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1988 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 25 Mei 1988.
 
 Hampir-hampir tidak dipercaya, lembaga terhormat seperti Majelis Ulama Indonesia (MUI) terjebak dalam istilah yang sama sekali salah. Didengungkan melalui Munas III MUI tiga tahun lalu (1986, ed.), bahwa perlu dilakukan dakwah bi al-hal. Maksudnya adalah dakwah dengan melakukan hal-hal konkret dalam memperbaiki kehidupan masyarakat. Dengan meningkatkan pendapatan masyarakat berpenghasilan rendah. Dengan memperbaiki gizi keluarga. Dengan melestarikan lingkungan alam. Dengan membentuk jaringan usaha baru bagi golongan ekonomi lemah. Pokoknya sebagai upaya perbaikan nasib orang miskin dan bodoh.
 

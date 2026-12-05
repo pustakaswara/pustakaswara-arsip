@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:58:41.970Z'
+scraped_at: '2026-12-05T17:24:14.213Z'
 scraper_version: '1.0'
 content_hash: 'sha256:5e0cf226f54167d9'
 word_count: 937
 entry_number: 1615
 year: 2003
+first_published_in: 'Harian Duta Masyarakat, 10 November 2003'
+republished_in:
+  - Buku Gus Dur & NU (2023)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.461Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Duta Masyarakat, 10 November 2003.
+tts_source_note_added_at: '2026-12-05T17:36:08.545Z'
 ---
-Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Duta Masyarakat, 10 November 2003.
 
 Dalam berbagai kesempatan, penulis mengemukakan beberapa aspek dari pengembangan demokrasi di negeri kita. Segera timbul reaksi yang tajam dari berbagai orang teman, yang melihat terlalu jauh menuntut komitmen NU untuk membela demokrasi yang dinyatakan penulis. Mereka beranggapan, penulis terlalu jauh mengaitkan demokrasi kepada kemerdekaan. Seolah-olah, dalam pandangan mereka, penulis menyatakan tiada kemerdekaan tanpa demokrasi dan tiada demokrasi tanpa kemerdekaan. Padahal, kedua-duanya tidaklah sama dalam pandangan mereka. Malaysia dan Singapura, dalam kenyataan telah merdeka walaupun tidak menegakkan demokrasi sepenuhnya. Dengan kata lain, sebuah negara yang merdeka sudah dapat berdiri dengan efektif tanpa demokrasi, dan tidak berarti kemerdekaan dan demokrasi itu merupakan dua sisi yang sama dari sebuah mata uang yang satu.
 

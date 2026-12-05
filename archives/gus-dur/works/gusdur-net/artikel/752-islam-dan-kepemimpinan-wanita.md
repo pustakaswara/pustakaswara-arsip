@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:00:25.861Z'
+scraped_at: '2026-12-05T17:25:57.241Z'
 scraper_version: '1.0'
 content_hash: 'sha256:83aec6ec9a714c6f'
 word_count: 1350
 entry_number: 752
 year: 2002
+first_published_in: 'Harian Kedaulatan Rakyat, 27 Mei 2002'
+republished_in:
+  - Buku Islamku Islam Anda Islam Kita (2006)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.550Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kedaulatan Rakyat, 27 Mei 2002.
+tts_source_note_added_at: '2026-12-05T17:36:08.628Z'
 ---
-Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat, 27 Mei 2002.
 
 Sejumlah pemimpin partai­-partai politik Islam, beberapa tahun yang lalu, menyatakan bahwa kepemimpinan wanita tidak tepat dalam pandangan agama. Dasar anggapan itu adalah ungkapan al-Qurân “Lelaki lebih tegak atas wanita (al-rijâlu qawwâmûna ‘alâ al-nisâ)” (QS. an-­Nisa [4]:34), yang dapat diartikan menjadi dua macam. Pertama, lelaki bertanggung jawab fisik atas keselamatan wanita; dan kedua, lelaki lebih pantas menjadi pemimpin negara. Ternyata para pemimpin partai politik Islam di atas memilih pendapat kedua itu, terbukti dari ucapan mereka di muka umum. Anggapan bahwa wanita lebih lemah, yang menjadi pendapat dunia Islam pada umumnya selama ini, dalam kenyataan justru menunjukkan sebaliknya.
 

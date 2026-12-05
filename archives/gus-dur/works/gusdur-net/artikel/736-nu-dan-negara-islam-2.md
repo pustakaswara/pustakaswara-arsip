@@ -13,19 +13,26 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:58:35.832Z'
+scraped_at: '2026-12-05T17:24:08.115Z'
 scraper_version: '1.0'
 content_hash: 'sha256:fe6c41bfa00db52b'
 word_count: 1202
 entry_number: 736
 year: 2003
+first_published_in: 'Harian Duta Masyarakat, 24 Maret 2003'
+republished_in:
+  - 'Harian Kedaulatan Rakyat, 29 Maret 2003'
+  - Buku Islamku Islam Anda Islam Kita (2006)
+  - website seputar nu dan gus dur upload tgl 23 Januari 2012
+  - Buku Gus Dur & NU (2023)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.549Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Duta Masyarakat, 24 Maret 2003.
+tts_source_note_added_at: '2026-12-05T17:36:08.606Z'
 ---
-Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Duta Masyarakat, 24 Maret 2003.
 
 Ketika berada di Makassar pada minggu ketiga bulan Februari 2003, penulis diwawancarai oleh TVRI di studio televisi kawasan tersebut, yang di-relay oleh studio-­studio TVRI seluruh Indonesia Timur. Penulis memulai wawancara itu dengan menyatakan, menyadari sepenuhnya bahwa masih cukup kuat sekelompok orang yang menginginkan negara Islam (NI). Pengaruh almarhum Kahar Mudzakar [1] yang dinyatakan meninggal dalam paruh kedua tahun 60-­an ternyata masih besar. Karenanya, penulis menyatakan dalam wawancara tersebut, pembicaraan sebaiknya ditekankan pada pembahasan tentang pembentukan NI di Sulawesi Selatan itu. Penulis menyatakan, bahwa ia menganggap tidak ada kewajiban mendirikan NI, tapi ia juga tidak memusuhi orang-­orang yang berpikiran seperti itu.
 

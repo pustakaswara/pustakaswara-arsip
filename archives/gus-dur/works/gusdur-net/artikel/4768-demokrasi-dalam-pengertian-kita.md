@@ -13,19 +13,28 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:59:59.576Z'
+scraped_at: '2026-12-05T17:25:34.740Z'
 scraper_version: '1.0'
 content_hash: 'sha256:b360cc66960f3348'
 word_count: 720
 entry_number: 4768
 year: 2002
+first_published_in: (Media belum terlacak)
+republished_in:
+  - >-
+    Buku Kumpulan Kolom dan Artikel KH. Abdurrahman Wahid Selama Era Lengser
+    (2002)
+  - >-
+    Buku Demokrasi Seolah-olah – Kumpulan Tulisan Gus Dur Tentang Politik &
+    Demokrasi (2023)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.536Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  (Media belum terlacak).
+tts_source_note_added_at: '2026-12-05T17:36:08.595Z'
 ---
-Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di (Media belum terlacak).
 
 Kata “demokrasi” memiliki arti yang berbeda-beda bagi bangsa-bangsa yang berlainan pada masa yang tidak sama. Bagi para pemikir di negara-negara yang maju (advanced countries) dalam teknologi, kata itu dianggap bermakna demokrasi liberal. Ada yang bersifat negara kesatuan, dengan kekuasaan pemerintahan pusat yang besar, seperti di Perancis maupun yang bersifat federatif, seperti di Amerika Serikat dan Australia. Tetapi, ada pula yang menggunakan kata itu dalam arti berbeda, yaitu dengan adanya kekuatan-kekuatan politik yang tidak bertentangan, melainkan berbeda pandangan saja, seperti di Israel.
 

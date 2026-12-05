@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:57:15.761Z'
+scraped_at: '2026-12-05T17:22:50.010Z'
 scraper_version: '1.0'
 content_hash: 'sha256:b9367c0744b4505e'
 word_count: 1281
 entry_number: 14400
 year: 2003
+first_published_in: 'Harian Memorandum, 2 Agustus 2003'
+republished_in:
+  - website seputar nu dan gus dur upload tgl 18 Januari 2010
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.447Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Memorandum, 2 Agustus 2003.
+tts_source_note_added_at: '2026-12-05T17:36:08.531Z'
 ---
-Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Memorandum, 2 Agustus 2003.
 
 Penulis adalah warga NU (Nahdlatul ‘Ulama) lahir di lingkungan pesantren dan berfikir dengan paradigma pesantren. Klaim ini tidaklah spektakuler atau main-main, karena hal itu adalah gambaran dari kenyataan yang semakin lama semakin menampakkan diri dalam kehidupan kita sebagai bangsa. Apalagi bagi masa depan seorang pengamat sekaligus “pemain” seperti penulis, ini adalah perkembangan yang sudah tampak dengan jelas. Bukankah dengan demikian prospek PKB (Partai Kebangkitan Bangsa) yang merupakan partai yang dibidani oleh NU menjadi tampak semakin mengembirakan? Hal tersebut ditambah lagi dengan data-data yang tadinya dianggap sebagai hal yang gampang ditutupi, sekarang mulai tampak kenyataan.
 

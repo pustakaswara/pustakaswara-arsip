@@ -13,19 +13,21 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:57:26.542Z'
+scraped_at: '2026-12-05T17:23:00.471Z'
 scraper_version: '1.0'
 content_hash: 'sha256:fdf3bbbd54f53e10'
 word_count: 1096
 entry_number: 13699
 year: 2003
+first_published_in: 'Koran Harian Media Indonesia, 27 Januari 2003'
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.445Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Koran Harian Media Indonesia, 27 Januari 2003.
+tts_source_note_added_at: '2026-12-05T17:36:08.528Z'
 ---
-Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Koran Harian Media Indonesia, 27 Januari 2003.
 
 Dalam editorialnya tanggal 25 Januari 2003, harian ini menyatakan anggapan seharusnya pemerintah tidak perlu diganti. Megawati Soekarnoputri selaku Kepala Negara dan sekaligus Kepala Pemerintahan harus dipertahankan terus hingga Pemilihan Umum yang akan datang. Argumentasi yang dikemukakan untuk mendukung pandangan ini adalah, bahwa negeri kita telah dua kali mengalami pergantian pimpinan (dalam hal ini Presiden) dalam waktu sangat singkat.
 

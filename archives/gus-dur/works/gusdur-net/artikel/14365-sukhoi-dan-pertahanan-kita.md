@@ -13,19 +13,21 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:59:17.031Z'
+scraped_at: '2026-12-05T17:24:48.046Z'
 scraper_version: '1.0'
 content_hash: 'sha256:59fca4bf70cb5f1a'
 word_count: 815
 entry_number: 14365
 year: 2003
+first_published_in: 'Koran Sinar Harapan, 06 Juli 2003'
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.447Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Koran Sinar Harapan, 06 Juli 2003.
+tts_source_note_added_at: '2026-12-05T17:36:08.530Z'
 ---
-Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Koran Sinar Harapan, 06 Juli 2003.
 
 Ketika peluncuran buku biografi dan situs pribadi versi Inggris penulis di hotel Borobudur baru-baru ini, ada tanggapan yang dikemukakan dari kalangan intern TNI (Tentara Nasional Indonesia) maupun dari luar. Dalam sambutannya atas biografi penulis yang ditulis oleh Greg Barton, Letjen (purn) TNI Agus Widjojo mengemukakan adanya informasi, bahwa penulis sebagai Presiden pada waktu itu akan mengangkat Agus Wirahadikusumah sebagai KASAD, ini menimbulkan reaksi di kalangan TNI-AD. Kemudian penulis dalam sambutannya menyatakan, hal itu sebagai missinformasi. Dalam kenyataan, memang Presiden justru mengangkat bapak Tyasno Sudarto sebagai KSAD. Karena penulis beranggapan, Agus Wirahadikusumah memang berpikiran maju, tetapi “terlalu maju” bagi kawan-kawannya dalam TNI-AD.
 

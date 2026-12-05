@@ -13,19 +13,21 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:56:05.373Z'
+scraped_at: '2026-12-05T17:21:42.794Z'
 scraper_version: '1.0'
 content_hash: 'sha256:abfe2ba5d661feec'
 word_count: 1074
 entry_number: 14590
 year: 2004
+first_published_in: 'Koran Harian Kedaulatan Rakyat, 19 Januari 2004'
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.453Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Koran Harian Kedaulatan Rakyat, 19 Januari 2004.
+tts_source_note_added_at: '2026-12-05T17:36:08.536Z'
 ---
-Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Koran Harian Kedaulatan Rakyat, 19 Januari 2004.
 
 Semasa masih menjadi Presiden negeri ini, penulis mendengar kedatangan Paul Krugman seorang ekonom terkemuka yang mengajar di sebuah universitas papan atas A.S, datang ke Jakarta untuk sebuah seminar. Segera penulis, melalui orang-orang tertentu, mengundang ia datang ke Istana. Karena penulis pernah bertanya kepada Datuk Seri Dr. Mahathir Mohamad, Perdana Menteri Malaysia waktu itu, mengapa ia berani menarik Malaysia keluar dari IMF (Dana Moneter Internasional) ? Jawabnya, ia mengikuti nasehat Paul Krugman . Penulis sangat tertarik pada orang ini, yang kemudian menjadi kolumnis pada The International Herald Tribune yang terbit di New York. Ia menyatakan kepada penulis, Malaysia dapat keluar dari IMF, karena memiliki birokrasi yang kecil dan bersih (lean and clean bureaucratie). Sebaliknya Indonesia, katanya, birokrasinya sangat besar dan bobrok. Karena itu janganlah keluar dari IMF, sambungnya.
 

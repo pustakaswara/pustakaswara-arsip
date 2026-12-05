@@ -13,19 +13,25 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:02:03.719Z'
+scraped_at: '2026-12-05T17:27:30.452Z'
 scraper_version: '1.0'
 content_hash: 'sha256:8fdb25952873a733'
 word_count: 772
 entry_number: 4717
 year: 2002
+first_published_in: (Media belum terlacak)
+republished_in:
+  - >-
+    Buku Kumpulan Kolom dan Artikel KH. Abdurrahman Wahid Selama Era Lengser
+    (2002)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.533Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  (Media belum terlacak).
+tts_source_note_added_at: '2026-12-05T17:36:08.594Z'
 ---
-Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di (Media belum terlacak).
 
 Seorang tokoh senior Jepang menghubungi penulis. Ternyata, Perdana Menteri Koizume mengajukan pertanyaan yang sama sekali tidak terduga. Bila Jepang menerima tugas mengirimkan pasukan-pasukan perdamaian di bawah Perserikatan Bangsa-Bangsa (PBB) ke Afghanistan, dapatkah hal itu diterima oleh kaum muslimin di seluruh dunia? Penulis menjawab, yang diminta oleh kaum muslimin yang rasional adalah kerangka multilateral, seperti PBB, dalam pencarian kaum teroris yang dituduhkan atas diri Osamah Bin Laden. Kalau ini benar, tentu kehadiran Jepang dalam pasukan pemelihara perdamaian akan berjalan wajar, selama tidak bertentangan dengan Undang-Undang Jepang sendiri.
 

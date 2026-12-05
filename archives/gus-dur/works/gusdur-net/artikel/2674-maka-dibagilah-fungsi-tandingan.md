@@ -13,19 +13,24 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:09:08.227Z'
+scraped_at: '2026-12-05T17:34:10.157Z'
 scraper_version: '1.0'
 content_hash: 'sha256:38c7cc6288cd301c'
 word_count: 785
 entry_number: 2674
 year: 1982
+first_published_in: 'Majalah Tempo No.4 Th.XII, 27 Maret 1982'
+republished_in:
+  - Buku Tuhan Tidak Perlu Dibela (1999)
+  - Buku Melawan Melalui Lelucon (2000)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1982 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.477Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Majalah Tempo No.4 Th.XII, 27 Maret 1982.
+tts_source_note_added_at: '2026-12-05T17:36:08.567Z'
 ---
-Tulisan tahun 1982 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1982 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.4 Th.XII, 27 Maret 1982.
 
 LEBANON saat ini adalah bangsa, bukan hanya negara, yang terpecah belah dalam pengelompokan kecil-kecil, bagai remukan kaca yang tidak beraturan dari sebuah cermin yang dahulunya indah. Terlebih-lebih bagi negara lain yang berwajah bopeng. Ia adalah satu-satunya negara Arab demokratis, dalam artian perwakilan rakyat penuh kekuasaan dan kemerdekaan bicara dijamin penuh. Kehidupan mencerminkan pluralitas dalam artian sebenarnya. Kosmopolitanisme menjadi orientasi.
 

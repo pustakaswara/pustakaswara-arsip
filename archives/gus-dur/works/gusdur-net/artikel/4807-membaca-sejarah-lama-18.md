@@ -13,19 +13,26 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:01:28.448Z'
+scraped_at: '2026-12-05T17:26:56.901Z'
 scraper_version: '1.0'
 content_hash: 'sha256:df34322dc734f69e'
 word_count: 931
 entry_number: 4807
 year: 2002
+first_published_in: (Media belum terlacak)
+republished_in:
+  - >-
+    Buku Kumpulan Kolom dan Artikel KH. Abdurrahman Wahid Selama Era Lengser
+    (2002)
+  - Buku Membaca Sejarah Nusantara (2010)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.537Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  (Media belum terlacak).
+tts_source_note_added_at: '2026-12-05T17:36:08.596Z'
 ---
-Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di (Media belum terlacak).
 
 Dalam bukunya Heretical Imperative, Peter Burger, dari Boston University, mengemukakan sesuatu yang sangat menarik. Ia menggambarkan seorang petani Jawa, yang sedang mencangkul di sawah yang kemudian menghentikan ayunan cangkulnya, untuk sekadar memandang pesawat terbang Garuda yang sedang menderu 25 ribu kaki di atas kepalanya. Boleh jadi, ia kagum pada teknologi modern yang dapat menciptakan pesawat seperti itu, dengan lebih dari seratus penumpang di dalamnya. Tetapi, mungkin juga ia justru teringat, kepada mitos mengenai burung Garuda, yang menjadi kendaraan Dewa Wisnu nun-jauh di atas. Dalam hal ini, terjadi mistifikasi suatu hal yang dalam pandangan sejarah tidak pernah ada.
 

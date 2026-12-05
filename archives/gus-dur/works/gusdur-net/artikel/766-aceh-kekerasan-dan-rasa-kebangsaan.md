@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:56:29.809Z'
+scraped_at: '2026-12-05T17:22:06.194Z'
 scraper_version: '1.0'
 content_hash: 'sha256:7a75ebbb2aae7f85'
 word_count: 915
 entry_number: 766
 year: 2003
+first_published_in: 'Harian Suara Pembaruan, 13 April 2003'
+republished_in:
+  - Buku Islamku Islam Anda Islam Kita (2006)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.550Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Suara Pembaruan, 13 April 2003.
+tts_source_note_added_at: '2026-12-05T17:36:08.629Z'
 ---
-Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Suara Pembaruan, 13 April 2003.
 
 Dalam berbagai pernyataan, sejumlah pejabat pemerintah pekan lalu menyatakan, sikap pihak Gerakan Aceh Merdeka (GAM) [1] menunjukkan tidak mau berunding dengan RI. Dengan demikian GAM harus dianggap sebagai musuh bersenjata dan harus diserang. Kapolri bahkan menyatakan, Polri akan menambah personil di kawasan itu guna menghadapi setiap kemungkinan. Bentuk-bentuk lain tindakan fisik yang akan dilakukan terhadap GAM disuarakan secara bergantian, umumnya oleh para pejabat tinggi kita. Ini merupakan pertanda ketidaksabaran mereka untuk berunding dan akan kembalinya penyelesaian konflik di Aceh ke arena perjuangan bersenjata melawan GAM. Konsekuensi dari pandangan tersebut, jelas tidak hanya menyangkut pemerintah saja, melainkan seluruh bangsa.
 

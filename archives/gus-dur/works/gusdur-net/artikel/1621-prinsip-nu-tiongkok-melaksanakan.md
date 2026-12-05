@@ -13,19 +13,21 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:59:06.337Z'
+scraped_at: '2026-12-05T17:24:37.501Z'
 scraper_version: '1.0'
 content_hash: 'sha256:9b7dbf4549e4b76f'
 word_count: 909
 entry_number: 1621
 year: 2003
+first_published_in: 'Harian Duta Masyarakat, 27 November 2003'
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.462Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Duta Masyarakat, 27 November 2003.
+tts_source_note_added_at: '2026-12-05T17:36:08.546Z'
 ---
-Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Duta Masyarakat, 27 November 2003.
 
 Sebelumnya penulis sampaikan Selamat Iedul Fitri 1424 H, maaf lahir dan batin kepada seluruh pembaca harian ini. Dalam kunjungannya ke Tiongkok baru-baru ini, penulis bertemu banyak orang dari berbagai lapisan. Dari pejabat pemerintah, aktivis PKT (Partai Komunis Tiongkok), pengusaha, dan kaum profesional seperti guru dan sebagainya, hingga pegawai usaha angkutan penerbangan di Guangzhou (dahulu disebut Nanking) yang terletak di delta Sungai Mutiara. Mereka semua menunjukkan prinsip yang sama: “penghargaan pada yang lama dan keberanian mengambil yang baru” (al muhatzatu a’la al qadimi al shalih wa al akhdzu bi al zadid al ashlah).
 

@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:04:45.113Z'
+scraped_at: '2026-12-05T17:30:03.215Z'
 scraper_version: '1.0'
 content_hash: 'sha256:10904e91fa946f82'
 word_count: 724
 entry_number: 15362
 year: 1994
+first_published_in: 'Harian Kompas, 5 Juli 1994'
+republished_in:
+  - Buku Pandangan Gus Dur Terhadap Sepak Bola (2000)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1994 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.457Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kompas, 5 Juli 1994.
+tts_source_note_added_at: '2026-12-05T17:36:08.541Z'
 ---
-Tulisan tahun 1994 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1994 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 5 Juli 1994.
 
 Terlemparnya Argentina dari kompetisi Piala Dunia 1994 memang mengejutkan, walaupun tidak mengherankan. Mengejutkan, karena Argentina termasuk lima besar yang menguasai kompetisi akbar itu selama dua dasawarsa terakhir ini. Penampilannya dalam ronde pertama Piala Dunia 1994 juga cukup baik. Bahkan masih memperlihatkan keangkeran tersendiri. Dua ujung tombak Batistuta dan Caniggia bermain cemerlang, didukung Maradona sebagai pembagi bola.
 

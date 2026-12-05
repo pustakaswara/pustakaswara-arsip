@@ -13,19 +13,21 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:55:55.768Z'
+scraped_at: '2026-12-05T17:21:33.767Z'
 scraper_version: '1.0'
 content_hash: 'sha256:cadb0058d77aa304'
 word_count: 992
 entry_number: 1629
 year: 2004
+first_published_in: 'Harian Duta Kampus, 30 Januari 2004'
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.462Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Duta Kampus, 30 Januari 2004.
+tts_source_note_added_at: '2026-12-05T17:36:08.546Z'
 ---
-Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Duta Kampus, 30 Januari 2004.
 
 Peter Mansfield dalam bukunya History of The Middle East, menceritakan bagaimana responsi berbagai bangsa muslim di Timur-Tengah terhadap negara sekuler. Ada yang menerima negara tersebut setengah hati, ada pula yang sepenuhnya. Ini seperti juga di Indonesia, yang pada tanggal 18 Agustus 1945 mengeluarkan Piagam Jakarta dari Undang-Undang Dasar NKRI. Namun demikian, masih ada yang menerima pemisahan negara dari agama (dalam hal ini Islam) setengah hati, dan ada pula yang menerimanya secara bersungguh-sungguh. Yang menerima setengah hati, dan kemudian hari menjadi partai Islam seperti PPP dan PBB. Sedangkan yang menerima gagasan tersebut sepenuh hati adalah PKB dan PAN, walaupun di dalam kedua partai itu juga masih ada yang berpendapat perlunya negara Islam. Namun secara resmi keduanya bukanlah partai Islam, dan ini tidak berarti kaum muslimin di dalamnya meninggalkan syariah Islam. Kedua-duanya masih menganggap/menerima peranan syariah dalam menentukan orientasi ke depan. Dengan demikian, syariah masih berlaku, walaupun tidak diundangkan dalam produk-produk negara.
 

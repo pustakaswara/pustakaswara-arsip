@@ -182,6 +182,51 @@ export const adapter: Adapter = {
       $content = $article;
     }
 
+    // === Extract "Catatan Tulisan" bibliographic widget from sidebar ===
+    // Structure:
+    //   <section class="widget ... widget_catatan_tulisan ...">
+    //     <h2>Catatan Tulisan</h2>
+    //     <p>Ditulis pada tahun<b> 1983</b></p>
+    //     <p>Pertama kali dipublikasikan di:</p>
+    //     <ul><li><strong>Majalah Tempo No.49 Th.XII, 5 Februari 1983</strong></li></ul>
+    //     <p>Dipublikasikan kembali di dalam:</p>
+    //     <ul><li>...</li><li>...</li></ul>
+    //   </section>
+    let firstPublishedIn: string | undefined;
+    let republishedIn: string[] | undefined;
+    let catatanYear: number | undefined;
+    const $catatan = $('section.widget_catatan_tulisan').first();
+    if ($catatan.length) {
+      // "Ditulis pada tahun <b>YYYY</b>"
+      $catatan.find('p').each((_, p) => {
+        const t = cleanText($(p).text());
+        const m = t.match(/ditulis pada tahun\s*(\d{4})/i);
+        if (m) catatanYear = parseInt(m[1], 10);
+      });
+      // Find the two <ul> blocks: first = first published, second = republished
+      const $uls = $catatan.find('ul');
+      if ($uls.length >= 1) {
+        // First <ul> = first publication
+        const items1: string[] = [];
+        $uls.eq(0).find('li').each((_, li) => {
+          const t = cleanText($(li).text());
+          if (t) items1.push(t);
+        });
+        if (items1.length) firstPublishedIn = items1.join('; ');
+      }
+      if ($uls.length >= 2) {
+        // Second <ul> = republished in (books)
+        const items2: string[] = [];
+        $uls.eq(1).find('li').each((_, li) => {
+          const t = cleanText($(li).text());
+          if (t) items2.push(t);
+        });
+        if (items2.length) republishedIn = items2;
+      }
+    }
+    // Prefer year from Catatan Tulisan (more specific) over "Arsip Tahun"
+    const finalYear = catatanYear ?? year;
+
     const blocks: Block[] = [];
 
     $content.children().each((_, el) => {
@@ -244,7 +289,9 @@ export const adapter: Adapter = {
       blocks,
       entryNumber: postId, // use post ID as a stable identifier
       metaDescription: year ? `Tahun: ${year}` : undefined,
-      year,
+      year: finalYear,
+      firstPublishedIn,
+      republishedIn,
     };
   },
 };

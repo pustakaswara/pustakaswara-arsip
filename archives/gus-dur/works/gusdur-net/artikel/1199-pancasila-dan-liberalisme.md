@@ -13,19 +13,24 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:07:22.640Z'
+scraped_at: '2026-12-05T17:32:28.114Z'
 scraper_version: '1.0'
 content_hash: 'sha256:3f8ba289ff80209a'
 word_count: 997
 entry_number: 1199
 year: 1987
+first_published_in: 'Harian Kompas, 21 Juli 1987'
+republished_in:
+  - Buku Islam Indonesia (1998)
+  - 'Buku Pergulatan Negara, Agama dan Kebudayaan (2001)'
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1987 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.408Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kompas, 21 Juli 1987.
+tts_source_note_added_at: '2026-12-05T17:36:08.503Z'
 ---
-Tulisan tahun 1987 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1987 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 21 Juli 1987.
 
 Dalam beberapa tahun terakhir ini, semakin sering dikemukakan oleh para pejabat teras negara kita bahwa Pancasila menolak demokrasi liberal. Pernyataan tidak hanya dikeluarkan secara perorangan oleh para pejabat tinggi pemerintahan, termasuk oleh Kepala Negara, melainkan dirumuskan secara formal dalam materi penataran P4. Dengan demikian, tidak dapat diragukan lagi bahwa penolakan atas demokrasi liberal itu sudah menjadi pandangan baku dan sikap mendasar dari pemerintah.
 

@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:00:22.643Z'
+scraped_at: '2026-12-05T17:25:54.212Z'
 scraper_version: '1.0'
 content_hash: 'sha256:79a77277e1e9a9cb'
 word_count: 651
 entry_number: 842
 year: 2002
+first_published_in: 'Harian Sinar Harapan, 30 Juni 2002'
+republished_in:
+  - Buku Islamku Islam Anda Islam Kita (2006)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.553Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Sinar Harapan, 30 Juni 2002.
+tts_source_note_added_at: '2026-12-05T17:36:08.635Z'
 ---
-Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Sinar Harapan, 30 Juni 2002.
 
 Globalisasi ekonomi dunia, saat ini sering diartikan sebagai persaingan terbuka, ketundukan mutlak pada kompetisi dan penerimaan total atas “kebenaran” tata niaga internasional yang diwakili oleh World Trade Organisation (WTO). Benarkah dan cukupkah hal ini, menjadi perhatian kita melalui tulisan ini. Dalam uraian ini, akan tampak bagaimana pandangan tentang hal-hal tersebut, dan dimaksudkan akan tercapai kejelasan mengenai hal ini dalam uraian berikut.
 

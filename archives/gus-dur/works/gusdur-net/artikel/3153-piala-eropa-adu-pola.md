@@ -13,19 +13,25 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:05:40.903Z'
+scraped_at: '2026-12-05T17:30:55.516Z'
 scraper_version: '1.0'
 content_hash: 'sha256:ac59acb364d71e90'
 word_count: 596
 entry_number: 3153
 year: 1992
+first_published_in: 'Majalah Tempo No.17 Th.XXII, 27 Juni 1992'
+republished_in:
+  - Buku Tuhan Tidak Perlu Dibela (1999)
+  - Buku Melawan Melalui Lelucon (2000)
+  - Buku Gus Dur dan Sepakbola (2014)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1992 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.491Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Majalah Tempo No.17 Th.XXII, 27 Juni 1992.
+tts_source_note_added_at: '2026-12-05T17:36:08.574Z'
 ---
-Tulisan tahun 1992 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1992 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.17 Th.XXII, 27 Juni 1992.
 
 Piala Eropa tahun ini diwarnai oleh banyak hal. Ada yang bersifat teknis, dan juga ada yang bukan. Sangat menarik menelusuri satu dua ‘warna’ dominan dari kompetisi akbar hari ini.
 

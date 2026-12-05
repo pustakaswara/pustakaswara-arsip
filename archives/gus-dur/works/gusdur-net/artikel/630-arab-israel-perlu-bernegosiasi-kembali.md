@@ -13,19 +13,23 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T16:53:01.049Z'
+scraped_at: '2026-12-05T17:18:46.478Z'
 scraper_version: '1.0'
 content_hash: 'sha256:32d7396f2b81dbcb'
 word_count: 482
 entry_number: 630
 year: 2006
+first_published_in: 'Harian Kompas, 28 September 2006'
+republished_in:
+  - Buku Gus Dur Menjawab Kegelisahan Rakyat (2007)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2006 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.545Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Kompas, 28 September 2006.
+tts_source_note_added_at: '2026-12-05T17:36:08.602Z'
 ---
-Tulisan tahun 2006 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2006 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 28 September 2006.
 
 Keseimbangan teror antara bangsa Israel dan Palestina kini ada dalam kenyataan berikut: Hezbollah dan Israel sama-sama mengajukan klaim akan kemenangan politik mereka. Pemimpin Hezbollah mengklaim kemenangan dicapai dengan bukti pasukannya tidak hancur oleh serangan militer Israel ke Lebanon Selatan.
 

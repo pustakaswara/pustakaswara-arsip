@@ -13,19 +13,25 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:02:27.893Z'
+scraped_at: '2026-12-05T17:27:53.152Z'
 scraper_version: '1.0'
 content_hash: 'sha256:4cad7af2f0e86d6c'
 word_count: 571
 entry_number: 4433
 year: 2001
+first_published_in: (Media belum terlacak)
+republished_in:
+  - >-
+    Buku Kumpulan Kolom dan Artikel KH. Abdurrahman Wahid Selama Era Lengser
+    (2002)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.531Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  (Media belum terlacak).
+tts_source_note_added_at: '2026-12-05T17:36:08.591Z'
 ---
-Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di (Media belum terlacak).
 
 Peringatan natal, lebaran, dan tahun baru beberapa waktu lalu, memang unik. Suasana kegembiraan tidak meluap seperti tahun lalu, bahkan kelesuan terasa menghantui pasar-pasar kita. Dari hasil survei di beberapa pasar seluruh Indonesia menunjukkan bahwa hanya pakaian anak-anak yang banyak diminati. Sementara, pasar-pasar swalayan di berbagai kota terlanjur membeli suplai barang secara besar-besaran, namun tidak terjual.
 

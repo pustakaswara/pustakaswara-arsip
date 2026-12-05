@@ -13,19 +13,27 @@ category: artikel
 language: id
 language_original: id
 topics: []
-scraped_at: '2026-12-05T17:04:18.655Z'
+scraped_at: '2026-12-05T17:29:38.463Z'
 scraper_version: '1.0'
 content_hash: 'sha256:69d2665fdec4c6e1'
 word_count: 1257
 entry_number: 4176
 year: 1998
+first_published_in: 'Harian Media Indonesia, 5 November 1998'
+republished_in:
+  - Buku Islam Negara dan Demokrasi (1999)
+  - Buku Membangun Demokrasi (1999)
+  - >-
+    Buku Demokrasi Seolah-olah – Kumpulan Tulisan Gus Dur Tentang Politik &
+    Demokrasi (2023)
 tts_source_note: true
 tts_source_note_text: >-
   Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
-  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
-tts_source_note_added_at: '2026-12-05T17:11:01.505Z'
+  Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
+  Harian Media Indonesia, 5 November 1998.
+tts_source_note_added_at: '2026-12-05T17:36:08.586Z'
 ---
-Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Media Indonesia, 5 November 1998.
 
 Mesir memiliki sejarah yang panjang, mungkin terpanjang dalam sejarah umat manusia. Sejak para fir’aun (faraoh) mengaku menjadi wakil Tuhan di muka bumi, negeri kuno ini hampir 6.000 tahun mengalami pertentangan hubungan antara agama dan negara. Seperti kata sejarah ekonomi, Charles Issawi, agama pun dipakai sebagai pembenar kekuasaan birokrasi. Mula-mula Fir’aun menjadi wakil Tuhan dengan kekuasaan.
 
