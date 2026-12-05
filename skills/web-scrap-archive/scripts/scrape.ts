@@ -36,9 +36,11 @@ import {
 } from './lib/save';
 import type { Adapter, ArchiveIndexEntry } from './lib/types';
 import { adapter as alIslamAdapter } from './adapters/al-islam-org';
+import { adapter as gusdurNetAdapter } from './adapters/gusdur-net';
 
 const ADAPTERS: Record<string, Adapter> = {
   'al-islam-org': alIslamAdapter,
+  'gusdur-net': gusdurNetAdapter,
 };
 
 interface Args {
@@ -100,14 +102,15 @@ async function modeFull(args: Args): Promise<void> {
     collectionSlug: collection,
     category,
     author: String(args.author || 'Ali bin Abi Thalib'),
-    authorArabic: String(args['author-arabic'] || 'علي بن أبي طالب'),
-    authorRole: String(args['author-role'] || 'Khalifah ke-4'),
-    authorDates: String(args['author-dates'] || '599-661 CE'),
-    sourceName: String(args['source-name'] || 'Nahj al-Balagha'),
-    sourceCollector: String(args['source-collector'] || 'Syarif ar-Radhi'),
+    authorArabic: args['author-arabic'] ? String(args['author-arabic']) : undefined,
+    authorRole: String(args['author-role'] || ''),
+    authorDates: String(args['author-dates'] || ''),
+    sourceName: String(args['source-name'] || ''),
+    sourceCollector: args['source-collector'] ? String(args['source-collector']) : undefined,
     sourceSection: String(args['source-section'] || ''),
-    sourcePublisher: String(args['source-publisher'] || 'al-islam.org'),
+    sourcePublisher: String(args['source-publisher'] || ''),
     languageOriginal: String(args['language-original'] || 'ar'),
+    languageContent: String(args['language-content'] || ''),
     topics: args.topics as string[] | undefined,
   });
   // patch source_url
@@ -181,14 +184,15 @@ async function modeBatch(args: Args): Promise<void> {
         collectionSlug: collection,
         category,
         author: String(args.author || 'Ali bin Abi Thalib'),
-        authorArabic: String(args['author-arabic'] || 'علي بن أبي طالب'),
-        authorRole: String(args['author-role'] || 'Khalifah ke-4'),
-        authorDates: String(args['author-dates'] || '599-661 CE'),
-        sourceName: String(args['source-name'] || 'Nahj al-Balagha'),
-        sourceCollector: String(args['source-collector'] || 'Syarif ar-Radhi'),
+        authorArabic: args['author-arabic'] ? String(args['author-arabic']) : undefined,
+        authorRole: String(args['author-role'] || ''),
+        authorDates: String(args['author-dates'] || ''),
+        sourceName: String(args['source-name'] || ''),
+        sourceCollector: args['source-collector'] ? String(args['source-collector']) : undefined,
         sourceSection: String(args['source-section'] || ''),
-        sourcePublisher: String(args['source-publisher'] || 'al-islam.org'),
+        sourcePublisher: String(args['source-publisher'] || ''),
         languageOriginal: String(args['language-original'] || 'ar'),
+        languageContent: String(args['language-content'] || ''),
         topics: args.topics as string[] | undefined,
       });
       built.frontmatter.source_url = e.url;

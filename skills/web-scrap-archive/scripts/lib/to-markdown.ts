@@ -98,6 +98,7 @@ export interface BuildWorkFileInput {
   sourceSection?: string;
   sourcePublisher?: string;
   languageOriginal: string;
+  languageContent?: string;
   topics?: string[];
 }
 
@@ -139,7 +140,7 @@ export function buildWorkFile(input: BuildWorkFileInput): { frontmatter: WorkFro
     source_section: input.sourceSection,
     source_publisher: input.sourcePublisher,
     category: input.category,
-    language: 'en',
+    language: input.languageContent || input.languageOriginal,
     language_original: input.languageOriginal,
     topics: input.topics ?? [],
     scraped_at: new Date().toISOString(),
