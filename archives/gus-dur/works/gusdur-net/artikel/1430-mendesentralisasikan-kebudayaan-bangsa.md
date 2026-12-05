@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Jawa Pos, 9 November 1992.
 tts_source_note_added_at: '2026-12-05T17:36:08.529Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.200Z'
 ---
 Tulisan tahun 1992 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Jawa Pos, 9 November 1992.
+
+# Mendesentralisasikan Kebudayaan Bangsa
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Kebudayaan sebuah bangsa pada hakekatnya adalah kenyataan yang majemuk atau pluralistik. Hanya sebuah masyarakat yang kecil dapat berkembang tanpa memiliki pluralitas budaya sama sekali, seperti pada masyarakat suku-suku terpencil yang tidak mampu mengembangkan pola hidup. Dari titik tolak yang sudah jelas bahwa pengembangan sebuah pola kehidupan yang diseragamkan atau dengan kata lain sentralisasi adalah sesuatu yang sebenarnya tidak berbudaya. Tetapi, justru hakekat berkembangnya sebuah kebudayaan seperti ini yang semenjak sejarah umat manusia senantiasa dilupakan.
 

@@ -29,8 +29,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Majalah Aula, Juli 1986.
 tts_source_note_added_at: '2026-12-05T17:36:08.503Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.154Z'
 ---
 Tulisan tahun 1986 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Aula, Juli 1986.
+
+# Konsep Islam Tentang Manusia dan Implikasinya Bagi Pendidikan
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Islam memperlakukan manusia sebagai kesatuan yang utuh. Ada persambungan yang jelas antara sisi keduniaan dan sisi keakhiratan dalam konseptualisasinya tentang kehidupan dalam kaitan yang jelas, Kenyataan mutlak yang tidak bisa ditawar lagi adalah kebahagiaan atau kesengsaraan di akhirat. Sehingga akhirat adalah kehidupan yang lebih baik dan lebih langgeng (khair wa abqa).
 

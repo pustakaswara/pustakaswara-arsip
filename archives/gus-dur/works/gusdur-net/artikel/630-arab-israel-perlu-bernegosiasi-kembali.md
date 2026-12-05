@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kompas, 28 September 2006.
 tts_source_note_added_at: '2026-12-05T17:36:08.602Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.541Z'
 ---
 Tulisan tahun 2006 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 28 September 2006.
+
+# Arab-Israel Perlu Bernegosiasi Kembali
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Keseimbangan teror antara bangsa Israel dan Palestina kini ada dalam kenyataan berikut: Hezbollah dan Israel sama-sama mengajukan klaim akan kemenangan politik mereka. Pemimpin Hezbollah mengklaim kemenangan dicapai dengan bukti pasukannya tidak hancur oleh serangan militer Israel ke Lebanon Selatan.
 

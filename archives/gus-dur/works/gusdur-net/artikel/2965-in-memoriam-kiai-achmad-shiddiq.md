@@ -33,8 +33,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Suara Pembaruan, 14 September 1987.
 tts_source_note_added_at: '2026-12-05T17:36:08.573Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.374Z'
 ---
 Tulisan tahun 1991 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Suara Pembaruan, 14 September 1987.
+
+# In Memoriam: K.H. Achmad Siddiq
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Sudah sejak beberapa bulan sejumlah ulama berfirasat tajam mengingatkan penulis; bahwa NU akan kehilangan lagi seorang ulama besar. Bahkan Kiai Dahlan Trenggalek agak eksplisit: NU jangan bergantung hanya kepada satu orang, siapapun orangnya. Bahkan Kiai seampuh Kiai Ahmad Siddiq pun hanya seorang manusia belaka, yang dapat dipanggil Tuhan sewaktu-waktu. Kiai Hamin Jazuli Ploso (Kediri), alias Gus Miek, memberi isyarat tanggal 16 Desember yang lalu, agar NU mempersiapkan calon Rais Aam baru.
 

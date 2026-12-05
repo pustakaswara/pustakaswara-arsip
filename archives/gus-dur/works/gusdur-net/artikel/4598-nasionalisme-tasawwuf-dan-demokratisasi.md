@@ -34,8 +34,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kompas, 2 April 2001.
 tts_source_note_added_at: '2026-12-05T17:36:08.591Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.451Z'
 ---
 Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 2 April 2001.
+
+# Nasionalisme, Tasawwuf, dan Demokratisasi
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Karya penulis yang dimuat harian Kompas beberapa waktu lalu, berjudul ‘Tasawwuf dan Kebatinan/Kejawen’, ternyata mendapat tanggapan dari saudara M. Luqman Hakiem. Tanggapan itu, berjudul ‘Tasawwuf dan Proses Demokratisasi’ patut memperoleh tanggapan balik dari penulis yang hendak disampaikan di bawah ini. Tentu saja penulis belum membahas segi-segi peristilahan resmi dari Wahdatul Wujud ataupun segi-segi resmi dari Kebatinan/Kejawen, karena untuk memberikan jawaban di atas diperlukan waktu lama.
 

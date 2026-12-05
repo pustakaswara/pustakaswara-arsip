@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kedaulatan Rakyat, 14 Februari 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.603Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.543Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat, 14 Februari 2003.
+
+# Islam: Pokok dan Rincian
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Para penganjur “negara Islam” selalu menggunakan dua firman Allah Swt dalam kitab suci al-Qur’ân sebagai landasan bagi pemikiran mereka. Di satu pihak, mereka selalu mengemukakan bahwa kitab suci tersebut menyatakan; “Masukilah Islam/kedamaian secara keseluruhan (udkhulû fî alsilmi kâffah)” (QS al-Baqarah [2]:208), yang jelas-jelas harus ditafsirkan dengan mengambil Islam tidaklah boleh sepotong-potong belaka.
 

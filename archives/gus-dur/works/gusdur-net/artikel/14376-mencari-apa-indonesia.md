@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Koran harian Memorandum, 07 Agustus 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.530Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.203Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Koran harian Memorandum, 07 Agustus 2003.
+
+# Mencari Apa Indonesia?
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Setelah diguncangkan oleh kematian Marimutu Manimaren yang belum jelas apakah bunuh diri atau bukan, kita lagi-lagi dibuat kaget oleh ledakan bom berukuran sangat besar di Hotel JW. Marriott dan Plasa Mutiara disampingnya, di saat tulisan ini dibuat, 14 orang meninggal dunia, disamping lebih dari 100 orang luka-luka. Ledakan ini jelas mempunyai maksud tertentu, tetapi lagi-lagi tidak jelas motif apa yang mendorongnya. Penulis segera mengeluarkan reaksi berupa sikap mengutuk terorisme itu dan meminta segera diusut hingga tuntas siapa menjadi pelakunya. Hanya dengan tindakan keras seperti itu terorisme dapat dihilangkan dari bumi Indonesia, siapapun yang membuatnya.
 

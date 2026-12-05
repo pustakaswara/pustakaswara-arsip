@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kompas, 5 Juli 1994.
 tts_source_note_added_at: '2026-12-05T17:36:08.541Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.267Z'
 ---
 Tulisan tahun 1994 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 5 Juli 1994.
+
+# Argentina Menuju Kematangan
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Terlemparnya Argentina dari kompetisi Piala Dunia 1994 memang mengejutkan, walaupun tidak mengherankan. Mengejutkan, karena Argentina termasuk lima besar yang menguasai kompetisi akbar itu selama dua dasawarsa terakhir ini. Penampilannya dalam ronde pertama Piala Dunia 1994 juga cukup baik. Bahkan masih memperlihatkan keangkeran tersendiri. Dua ujung tombak Batistuta dan Caniggia bermain cemerlang, didukung Maradona sebagai pembagi bola.
 

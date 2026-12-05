@@ -30,8 +30,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   (Media belum terlacak).
 tts_source_note_added_at: '2026-12-05T17:36:08.595Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.471Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di (Media belum terlacak).
+
+# Ulama dan Demokratisasi di Indonesia
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Kata “Ulama” memiliki arti bermacam-macam pada zaman yang berbeda-beda, juga oleh pihak yang berlain-lainan. Dalam bahasa Arab modern, kata “Ulama” digunakan untuk menunjuk kepada para ahli, seperti ulama ath-thib (ahli kedokteran, seorang dokter) dan Ulama an-nawawi (ahli nuklir). Di negara kita, hingga saat ini, kata tersebut digunakan untuk menunjukkan pada seorang ahli agama, dan di kalangan NU kata tersebut berarti seorang ahli agama yang memiliki atau memimpin pondok pesantren. Dalam sepuluh tahun terakhir ini, kata tersebut di lingkungan NU juga berarti para pemimpin pondok pesantren, baik yang menguasai ilmu-ilmu keagamaan maupun tidak.
 

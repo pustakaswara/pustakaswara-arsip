@@ -31,8 +31,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   (Media belum terlacak).
 tts_source_note_added_at: '2026-12-05T17:36:08.596Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.475Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di (Media belum terlacak).
+
+# Membaca Sejarah Lama (18)
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Dalam bukunya Heretical Imperative, Peter Burger, dari Boston University, mengemukakan sesuatu yang sangat menarik. Ia menggambarkan seorang petani Jawa, yang sedang mencangkul di sawah yang kemudian menghentikan ayunan cangkulnya, untuk sekadar memandang pesawat terbang Garuda yang sedang menderu 25 ribu kaki di atas kepalanya. Boleh jadi, ia kagum pada teknologi modern yang dapat menciptakan pesawat seperti itu, dengan lebih dari seratus penumpang di dalamnya. Tetapi, mungkin juga ia justru teringat, kepada mitos mengenai burung Garuda, yang menjadi kendaraan Dewa Wisnu nun-jauh di atas. Dalam hal ini, terjadi mistifikasi suatu hal yang dalam pandangan sejarah tidak pernah ada.
 

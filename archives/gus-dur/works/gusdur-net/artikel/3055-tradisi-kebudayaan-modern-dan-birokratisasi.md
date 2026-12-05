@@ -29,8 +29,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Majalah Tempo No.14 Th.XVI, 31 Mei 1986.
 tts_source_note_added_at: '2026-12-05T17:36:08.574Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.376Z'
 ---
 Tulisan tahun 1986 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.14 Th.XVI, 31 Mei 1986.
+
+# Tradisi, Kebudayaan Modern, dan Birokratisasi
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 SUDAH lebih dari 50 tahun lalu Polemik Kebudayaan berlangsung, tapi masih juga dipertentangkan antara tradisi dan kebudayaan modern. Sutan Takdir Alisjahbana masih juga menggebu-gebu dalam hal itu, dan lawan polemiknya dahulu juga masih tetap pada persoalan yang sama. Mereka masih ada yang menolak kebudayaan modern dan tetap mengagung-agungkan masa lampau Sriwijaya, Majapahit, dan Mataram sebagai “ukuran baku” kebesaran masa lampau bangsa kita.
 

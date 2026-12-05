@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Koran Harian Duta Masyarakat, 01 Juni 2002.
 tts_source_note_added_at: '2026-12-05T17:36:08.525Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.193Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Koran Harian Duta Masyarakat, 01 Juni 2002.
+
+# Islam Dan Fungsi Keadilan
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Dalam tulisan-tulisan terdahulu, tampak jelas bahwa Islam tidak mementingkan bentuk kelembagaan, melainkan fungsi-fungsi lembaga. Karena itu, Islam tidak mengenal konsep tentang negara, melainkan tentang fungsi-fungsi negara. Dengan demikian, sebuah konsep negara bangsa (nation-state) menjadi sama nilainya dengan negara Islam. Pentingnya fungsi tersebut, akan dibicarakan dalam tulisan ini. Karenanya, prinsip pentingnya fungsi harus sudah dimiliki ketika membahas tulisan ini.
 

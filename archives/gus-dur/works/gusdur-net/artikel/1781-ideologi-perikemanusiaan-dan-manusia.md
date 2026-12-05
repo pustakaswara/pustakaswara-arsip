@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kedaulatan Rakyat, 5 Januari 2004.
 tts_source_note_added_at: '2026-12-05T17:36:08.552Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.302Z'
 ---
 Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat, 5 Januari 2004.
+
+# Ideologi, Perikemanusiaan, dan Manusia
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Di waktu jaya-jayanya pemerintahan Orde Baru, penulis dan teman-teman mendirikan Forum Demokrasi. Dalam forum itu bergabung aneka ragam manusia dengan ideologi masing-masing. Ada yang berideologi sosialistik, nasionalistik, dan bahkan berideologi humanistik (perikemanusiaan). Forum ini oleh sementara kalangan intern, dianggap tidak efisien dan kurang mencapai hasil.
 

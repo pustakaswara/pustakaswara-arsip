@@ -29,8 +29,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Media Indonesia, 24 Maret 1997.
 tts_source_note_added_at: '2026-12-05T17:36:08.585Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.429Z'
 ---
 Tulisan tahun 1997 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Media Indonesia, 24 Maret 1997.
+
+# Dari Merinding Sampai Kata “Awas!”
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Banyak yang salah memahami kata-kata jihad. Jihad selalu dikonotasikan dengan perang dalam arti fisik. Ada yang bilang, “mendengar jihad itu kayak berada di Koramil, merinding”. Padahal sebenarnya dalam sebuah traktat agama yang sudah 300 tahun umurnya dan diajarkan di pesantren-pesantren, terdapat empat macam jihad.
 

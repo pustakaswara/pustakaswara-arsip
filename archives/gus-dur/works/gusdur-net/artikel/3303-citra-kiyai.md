@@ -29,8 +29,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Pelita.
 tts_source_note_added_at: '2026-12-05T17:36:08.576Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.380Z'
 ---
 Tulisan tahun 1988 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Pelita.
+
+# Citra Kiyai
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Hukum agama (fiqh) memang memegang peranan sangat penting dalam kehidupan dalam kaum muslimin. Hukum agama mengatur pola kehidupan seorang muslim maupun masyarakatnya secara menyeluruh, melalui mekanisme halal-haram dan sebagainya. Watak ‘aturan kolektif’ inilah yang membedakan kehidupan kaum muslimin dari sistem-sistem kehidupan yang lain.
 

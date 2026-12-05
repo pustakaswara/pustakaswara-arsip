@@ -31,8 +31,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Tabloid Realitas, 8 April 1999.
 tts_source_note_added_at: '2026-12-05T17:36:08.590Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.449Z'
 ---
 Tulisan tahun 1999 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Tabloid Realitas, 8 April 1999.
+
+# Menuju Indonesia Baru
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Dalam tulisan saya di tabloid Realitas edisi 21 saya ungkapkan bahwa Pemilu 1999 merupakan awal segalanya serta merupakan jalan menuju Indonesia baru. Ternyata, tulisan itu mendapat perhatian sejumlah teman. Mereka bertanya Indonesia baru itu gembaran konkretnya bagaimana. Mereka tidak yakin, pascapemilu nanti, kondisi negara kita akan menjadi baik, mengingat kondisinya saat ini yang masih parah.
 

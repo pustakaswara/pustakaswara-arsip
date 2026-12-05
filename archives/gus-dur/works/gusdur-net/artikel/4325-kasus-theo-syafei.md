@@ -31,8 +31,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Media Indonesia, 9 Januari 1999.
 tts_source_note_added_at: '2026-12-05T17:36:08.590Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.448Z'
 ---
 Tulisan tahun 1999 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Media Indonesia, 9 Januari 1999.
+
+# Kasus Theo Syafe’i
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Beberapa waktu lalu beredar transkrip pidato Mayjend. (Purn.) Theo Syafe’i yang isinya membuat beberapa kalangan umat Islam berang. Dalam transkrip yang beredar itu dinyatakan bahwa Theo Syafe’i telah mendiskreditkan sebagian umat Islam. Dalam transkrip rekaman itu, digambarkan Theo Syafe’i menghina Islam.
 

@@ -31,8 +31,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kedaulatan Rakyat, 30 April 2002.
 tts_source_note_added_at: '2026-12-05T17:36:08.606Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.562Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat, 30 April 2002.
+
+# Islam: Perjuangan Etis atau Ideologis?
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Pada suatu pagi selepas olahraga jalan-­jalan, penulis diminta oleh sejumlah orang untuk memberikan apa yang mereka namakan “petuah”. Saat itu, ada Kiai Aminullah Muchtar dari Bekasi, sejumlah aktivis NU dan PKB, dan sekelompok pengikut aliran kepercayaan dari Samosir. Dalam kesempatan itu, penulis mengemukakan pentingnya memahami arti yang benar tentang Islam. Karena ditafsirkan secara tidak benar, maka Islam tampil sebagai ajakan untuk menggunakan kekerasan/terorisme dan tidak memperhatikan suara­-suara moderat. Padahal, justru Islam­lah pembawa pesan-­pesan persaudaraan abadi antara umat manusia, bila ditafsirkan secara benar.
 

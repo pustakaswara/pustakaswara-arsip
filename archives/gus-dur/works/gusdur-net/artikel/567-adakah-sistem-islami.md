@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Memorandum, 22 Juli 2002.
 tts_source_note_added_at: '2026-12-05T17:36:08.599Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.485Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Memorandum, 22 Juli 2002.
+
+# Adakah Sistem Islami?
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Dalam kitab suci al-Qur’ân disebutkan: “masuklah kalian ke dalam Islam (kedamaian) secara penuh” (udkhulû fi al-silmi kâffah) (QS al-Baqarah (2): 128). Di sinilah terletak perbedaan pendapat sangat fundamental di antara kaum muslimin. Kalau kata “al-silmi” diterjemahkan menjadi kata Islam, dengan sendirinya harus ada sebuah entitas Islam formal, dengan keharusan menciptakan sistem yang islami. Sedangkan mereka yang menerjemahkan kata tersebut dengan kata sifat kedamaian, menunjuk pada sebuah entitas universal, yang tidak perlu dijabarkan oleh sebuah sistem tertentu, termasuk sistem islami.
 

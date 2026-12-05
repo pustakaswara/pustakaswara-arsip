@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Memorandum, Agustus 2006.
 tts_source_note_added_at: '2026-12-05T17:36:08.520Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.184Z'
 ---
 Tulisan tahun 2006 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Memorandum, Agustus 2006.
+
+# Kekurangan Informasi
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Pertemuan itu diadakan di sebuah kuil/gereja milik sebuah agama baru di Jepang, pecahan dari agama Buddha. Dari pihak penulis, hadir Konsul Jenderal Republik Indonesia (Konjen Rl) untuk daerah Kansai, Hupudio Supaidi. Dari pihak Jepang datang berpuluh-puluh agamawan dari berbagai agama, termasuk tokoh-tokoh Kristen Protestan-Katolik serta seorang peserta wanita dari Partai Komunis Jepang. Ia juga termasuk seorang legislator lokal yang menjadi anggota dewan kota (town consellor) dari Sakai, yang berpenduduk sekitar 800 ribu jiwa. Sakai adalah kota satelit di Osaka, Jepang, yang sekarang sedang berusaha menjadi sebuah provinsi/prefectures sendiri, lepas dari Osaka.
 

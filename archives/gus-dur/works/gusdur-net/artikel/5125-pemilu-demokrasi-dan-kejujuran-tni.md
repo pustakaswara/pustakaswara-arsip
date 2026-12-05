@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kompas, 13 Desember 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.599Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.484Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 13 Desember 2003.
+
+# Pemilu, Demokrasi, dan Kejujuran TNI
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 ARTIKEL “PKB, TNI, dan Pembelajaran Demokrasi” (Kompas, 6/10) masih memunculkan berbagai reaksi Ada yang setuju, ada yang tidak dengan keadaan yang diperkirakan penulis. Yang mengherankan, reaksi yang tidak setuju justru kecil jumlahnya.
 

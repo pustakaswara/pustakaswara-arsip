@@ -29,8 +29,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Majalah Tempo No.30 Th.X, 20 September 1980.
 tts_source_note_added_at: '2026-12-05T17:36:08.555Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.307Z'
 ---
 Tulisan tahun 1980 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.30 Th.X, 20 September 1980.
+
+# Kiai Razaq yang Terbakar
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 KIAI Abdul Razaq Makmun adalah profil tersendiri di antara “barisan” kiai di kalangan kaum Betawi. Kalau para kiai lain getol melancarkan serangan gencar pada hal-hal yang modern, kiai dari “Golongan Tegalparang” ini justru memakai pendekatan serba ringan. Kalau para kiai lain menunjukkan kata-kata tajam, Kiai Razaq justru tidak pernah menyinggung-nyinggung perbedaan agama. Kalau para kiai lain sibuk mengutuk berbagai penyimpangan dari ajaran agama, seperti kasus judi beberapa tahun yang lalu, Kiai Razaq justru jarang menyoroti soal-soal hangat seperti itu.
 

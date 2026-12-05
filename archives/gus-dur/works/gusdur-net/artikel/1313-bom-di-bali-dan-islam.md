@@ -31,8 +31,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Memorandum, 21 Oktober 2002.
 tts_source_note_added_at: '2026-12-05T17:36:08.518Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.181Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Memorandum, 21 Oktober 2002.
+
+# Bom di Bali dan Islam
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Peledakan bom di Denpasar, semakin hari semakin banyak mendapat sorotan. Salah satu hal terpenting, adalah mengetahui siapa yang melakukan, dan mengapa mereka melakukannya. Dikatakan “mereka”, karena jelas sekali peristiwa seperti itu tidak akan mungkin dilakukan oleh seorang diri belaka, sehingga digunakan kata tersebut untuk menunjuk para pelakunya. Sayangnya, hingga hari ini belum dapat disebutkan siapa-siapa pelaku sebenarnya. Jangan-jangan, hasil pemeriksaan tidak akan diumumkan secara jujur, karena menyangkut pejabat yang berada dalam sistem kekuasaan. Bukankah banyak hal di Indonesia selama ini tidak pernah dibongkar sampai tuntas, melainkan ditutup-tutupi dari mata masyarakat?
 

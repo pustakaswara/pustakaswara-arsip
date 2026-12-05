@@ -31,8 +31,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Proaksi 16 Desember 2004.
 tts_source_note_added_at: '2026-12-05T17:36:08.513Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.171Z'
 ---
 Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Proaksi 16 Desember 2004.
+
+# Peranan Para Pendahulu
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 DALAM kunjungan penulis ke Australia, penulis mampir juga ke Melbourne. Di sini penulis dijamu oleh Wali Kota Melbourne dan Gubernur Victoria. Tetapi, yang lebih penting adalah kunjungan penulis ke sebuah kota satelit sekitar 25 kilometer dari kota Melbourne. Kota satelit itu penuh dengan orang Turki yang memiliki sebuah sekolah cukup besar yang menampung para pelajar tanpa membeda-bedakan asal-usul mereka. Di sekolah yang cukup baik perawatannya itu, diberikan pelajaran sesuai kurikulum yang ada, yang dalam bahasa salah seorang pemimpin komunitas Turki disebut ilmu pengetahuan duniawi. Kurikulum “materialistik” seperti itu ditambah dengan orientasi akhlak ajaran-ajaran Islam. Sehingga campuran antara ‘hal-hal duniawi’ yang ada dalam kurikulum pemerintah, digabung dengan sebuah mata pelajaran keislaman, seperti pengertian yang benar tentang Islam. Perpaduan antara mata pelajaran ‘materialistik dan studi keislaman yang didukung akhlak — mencerminkan keyakinan agama — menjadi sebuah kurikulum lokal.
 

@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Memorandum, 5 Mei 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.529Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.201Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Memorandum, 5 Mei 2003.
+
+# Nu Dan Capres
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Akhir-akhir ini penulis sering diberitahu teman-teman, bahwa Kyai Hasyim Muzadi telah membentuk berbagai “Tim Sukses” untuk memenangkan pencalonan sebagai Presiden/ Wakil Presiden RI tahun 2004 nanti. Bahkan salah seorang teman menyatakan, beliau dan sejumlah Kyai di Jawa Tengah sangat gelisah dengan hal itu. Ketika penulis menanyakan apa pendapat teman itu sendiri, ia menjawab akan sowan kepada Kyai Abdullah Faqih di Langitan, Widang (Tuban). Penulis langsung menyatakan, kalau kesampaian jadi ke Langitan, harap disampaikan kepada beliau permintaan saya, agar Pak Hasyim diberitahu saya tidak keberatan ia menjadi Capres/Cawapres. Menurut Undang-Undang Dasar 1945 yang kita gunakan saat ini, ia mempunyai hak untuk itu.
 

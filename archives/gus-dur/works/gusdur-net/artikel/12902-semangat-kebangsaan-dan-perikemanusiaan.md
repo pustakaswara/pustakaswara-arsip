@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Proaksi, 06 Desember 2004.
 tts_source_note_added_at: '2026-12-05T17:36:08.510Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.166Z'
 ---
 Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Proaksi, 06 Desember 2004.
+
+# Semangat Kebangsaan dan Perikemanusiaan
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 DALAM minggu pertama bulan Desember 2004, penulis berada di New Delhi (India) untuk sebuah persinggahan sehari di tempat itu. Di Hotel Taj Palace yang terletak dekat lapangan terbang, penulis bertemu David Danieli, Duta Besar Israel untuk India. Ia dahulu adalah Duta Besar untuk Singapura selama empat tahun. Ia mengikuti dari dekat perkembangan politik di Indonesia dan Malaysia, serta Filipina. Baru beberapa bulan lalu ia dipindahkan ke India tentunya antara lain mengamat-amati perkembangan keadaan ‘kawasan Islam’ seperti Bangladesh, Pakistan, dan Afganishtan (tentunya juga kawasan Asia Tengah seperti Kazakhstan) dan sebagainya. Dalam pertemuan yang hanya beberapa menit itu, ia menyatakan terima kasih kepada penulis tentang berbagai tindakan dan keputusan penulis, yang juga menguntungkan Israel.
 

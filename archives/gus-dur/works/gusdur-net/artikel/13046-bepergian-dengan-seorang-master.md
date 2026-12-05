@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Proaksi 26 Desember 2004.
 tts_source_note_added_at: '2026-12-05T17:36:08.514Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.174Z'
 ---
 Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Proaksi 26 Desember 2004.
+
+# Bepergian Dengan Seorang Master
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 YANG penulis bicarakan di sini adalah bepergian ke Republik Rakyat Tiongkok (RRT) dari pertengahan hingga minggu ketiga Desember 2004. Sedangkan master yang mengikuti adalah Master Chin Kung seorang rohaniawan Budha yang sangat terkenal dengan ceramah-ceramah dan tulisan-tulisannya. Master Chin Kung lahir di provinsi Anhui, sebuah kawasan di Tiongkok Tengah, yang juga adalah provinsi kelahiran Presiden RRT sekarang, Hu Jintao. Master Chin Kung pernah tinggal beberapa tahun lamanya di Amerika Serikat, sebelum lima tahun yang lalu ia menetap di Brisbane kawasan sebelah utara Australia.
 

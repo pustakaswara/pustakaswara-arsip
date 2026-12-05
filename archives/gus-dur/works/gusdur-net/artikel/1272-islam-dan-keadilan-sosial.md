@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Memorandum, 20 Mei 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.505Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.158Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Memorandum, 20 Mei 2003.
+
+# Islam dan Keadilan Sosial
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Salah satu ketentuan dasar yang dibawakan Islam adalah keadilan, baik yang bersifat perorangan maupun dalam kehidupan politik. Keadilan adalah tuntutan mutlak dalam Islam, baik rumusan “hendaklah kalian bertindak adil” (an ta’dilû) maupun keharusan “menegakkan keadilan” (kûnû qawwâmîna bi al-qisthi), berkali-kali dikemukakan dalam kitab suci al-Qurân. Dengan meminjam dua buah kata sangat populer dalam peristilahan kaum muslimin di atas, UUD 45 mengemukakan tujuan bernegara: menegakkan keadilan dan mencapai kemakmuran. Masyarakat adil dan makmur merupakan tujuan bernegara Kesatuan Republik Indonesia (NKRI). Kalau negara lain mengemukakan kemakmuran dan kemerdekaan (prosperity and liberty) sebagai tujuan, maka negara kita lebih menekankan prinsip keadilan daripada prinsip kemerdekaan itu.
 

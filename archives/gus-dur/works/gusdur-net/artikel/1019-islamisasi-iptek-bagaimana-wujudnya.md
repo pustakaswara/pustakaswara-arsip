@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kedaulatan Rakyat, 17 November 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.486Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.133Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat, 17 November 2003.
+
+# Islamisasi IPTEK, Bagaimana Wujudnya?
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Dalam beberapa puluh tahun terakhir ini, banyak orang berbicara tentang proses “mengislamkan” ilmu pengetahuan dan teknologi. Pembahasan mengenai hal itu selalu berbarengan dengan penuturan bahwa Iptek modern atau “buatan barat” bersifat sangat materialistis dan tidak mengandung spirit/jiwa agama. Karena ini dianggap salah, maka Islam datang sebagai “koreksi” atas kesalahan tersebut. Ini berkesesuaian dengan fungsi Islam sebagai agama terakhir yang diturunkan Allah untuk melakukan ‘koreksi’ atas agama-agama terdahulu.
 

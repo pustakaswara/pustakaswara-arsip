@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Proaksi, November 2004.
 tts_source_note_added_at: '2026-12-05T17:36:08.629Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.565Z'
 ---
 Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Proaksi, November 2004.
+
+# Kisah Sebuah Pertentangan Lama
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 DALAM opininya dengan judul ‘Ekonomi Rakyat Dalam Bahaya’ yang dimuat Kompas (29/10/2004), Prof Dr Mubyarto, Guru Besar Ekonomi dari Universitas Gajah Mada Yogyakarta, mengemukakan sebuah ungkapan yang selalu diulang-ulang oleh para ahli ekonomi. Menurut Mubyarto, pemerintahan Orde Baru membuat dua buah kesalahan utama dalam pengembangan ekonomi kita selama puluhan tahun. Intinya pertama, pengembangan ekonomi didasarkan pada kepentingan usaha-usaha besar. Kedua, yang dikejar terutama adalah angka pertumbuhan ekonomi yang tinggi. Mubyarto mengaitkan kedua hal itu, padahal dalam kenyataan belum tentu demikian. Angka pertumbuhan ekonomi, sebenarnya menunjukkan penggunaan segala sumber ekonomi untuk kepentingan pengelolaan modal, tenaga kerja dan teknologi, dengan pengelolaan oleh pemimpin manajerial yang tidak mau tahu dengan ‘korban rakyat kecil.’ Tapi di negeri-negeri yang menekankan angka pertumbuhan ekonomi, dapat saja terjadi adanya orientasi ‘pembangunan kembar’.
 

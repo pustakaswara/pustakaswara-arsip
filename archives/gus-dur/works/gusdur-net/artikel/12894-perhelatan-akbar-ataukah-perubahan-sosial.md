@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Proaksi, 28 November 2004.
 tts_source_note_added_at: '2026-12-05T17:36:08.509Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.165Z'
 ---
 Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Proaksi, 28 November 2004.
+
+# Perhelatan Akbar ataukah Perubahan Sosial
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Nahdlatul Ulama (NU) membuka muktamarnya yang ke-31 di kota Solo. Sesuatu yang sangat penting terjadi dalam ‘forum’ tersebut, walau tampak di permukaan hanya mengenai perebutan kepemimpinan yang biasa terjadi dalam sebuah muktamar/kongres/munas sebuah organisasi. Muktamar itu dibuka SBY (Susilo Bambang Yudoyono), sebelum ia melanjutkan perjalanan ke Laos untuk menghadiri KTT ASEAN.
 

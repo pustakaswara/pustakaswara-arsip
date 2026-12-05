@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kedaulatan Rakyat, 26 Agustus 2002.
 tts_source_note_added_at: '2026-12-05T17:36:08.552Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.301Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat, 26 Agustus 2002.
+
+# Islam dan Dialog antar-Agama
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Charles Torrey dalam disertasi doktornya di Universitas Heidelburg tahun 1880­an, mengemukakan bahwa al­-Qur’an mempunyai keistimewaan, berupa penggunaan istilah-­istilah profesi untuk menyatakan keyakinan agama. Disebutkannya ayat; “Barang siapa memberikan pinjaman yang baik pada Allah, maka akan diberi imbalan berlipat ganda (man dzal ladzi yuqridu Allâha qardlan hasanan fa yudhâ’ifahu)” (QS al-Baqarah (2): 245), yang berarti bukan sebuah transaksi kredit melainkan pelaksanaan amal kebajikan. Contoh lain adalah: “Barang siapa menghendaki panenan yang baik di akhirat, akan Kutambahi panenannya (man kâna yurîdu hartsa al-âkhirati nazid lahu fî-hartsihi)” (QS al-Syura [42]: 20) – yang lagi-­lagi menggunakan kata panenan sebagai penunjuk kepada amal kebajikan/amal saleh.
 

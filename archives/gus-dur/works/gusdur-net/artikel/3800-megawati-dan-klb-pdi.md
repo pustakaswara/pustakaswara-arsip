@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kompas, 10 Desember 1993.
 tts_source_note_added_at: '2026-12-05T17:36:08.581Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.393Z'
 ---
 Tulisan tahun 1993 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 10 Desember 1993.
+
+# Megawati dan KLB PDI
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Kongres Luar Biasa (KLB) Partai Demokrasi Indonesia (PDI) berakhir tanpa hasil yang diharapkan. Forum tertinggi partai berlambang kepala banteng itu secara praktisnya berakhir dengan kegagalan dan orang tetap tidak tahu bagaimana kemelut PDI akan diselesaikan.
 

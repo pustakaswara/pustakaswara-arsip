@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kedaulatan Rakyat.
 tts_source_note_added_at: '2026-12-05T17:36:08.537Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.257Z'
 ---
 Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat.
+
+# Kunjungan dan Harapan
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Sore itu penulis dan istri mengunjungi Prof BJ. Habibie, walaupun sangat terlambat tiba di rumahnya di bilangan Kuningan, ternyata ia masih menunggu. Segera setelah penulis datang, ia dijemput Habibie dan dibawa masuk ke ruang tamu. Di ruang tamu telah ada anak penulis dan para asisten Habibie yaitu Ahmad Watik Pratiknya dan seorang lagi yang penulis lupa namanya. Habibie bercerita kepada kami, tentang pertemuan kami di Jeddah dan kami berdua tawaf mengelilingi Ka’bah bersama-sama. Ketika itu, penulis masih menjadi Presiden RI dan ia bercerita pula bahwa penulis mengatakan kepadanya, bahwa jika penulis telah purnawirawan ingin berkantor seruangan dengan Habibie, paling tidak ruangan kantor kami harus bersebelahan. Dan ia katakan, bahwa ini akan terjadi jika penulis membantunya membangun gedung Iftikhar sebuah organisasi Islam internasional, yang memusatkan kegiatan pada pengembangan teknologi dan ilmu pengetahuan modern.
 

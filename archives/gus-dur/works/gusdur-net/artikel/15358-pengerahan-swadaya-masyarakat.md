@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kompas, 6 Juni 1987.
 tts_source_note_added_at: '2026-12-05T17:36:08.541Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.266Z'
 ---
 Tulisan tahun 1987 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 6 Juni 1987.
+
+# Pengerahan Swadaya Masyarakat
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Tetapi swadaya itu sendiri tidak akan dapat dikerahkan secara optimal bagi pencapaian sasaran-sasaran pembangunan nasional jika tidak dilakukan kebijaksanaan yang tepat untuk melakukan pengerahan itu sendiri. Untuk menentukan kebijaksanaan mendorong pengerahan swadaya masyarakat secara optimal dan berdaya guna secara tepat tentunya pihak yang biasa melakukan hal itulah yang seharusnya diajak berbicara. Sudah tiba saatnya pemerintah melakukan lembaga-lembaga pengembangan swadaya masyarakat (LPSM) dan lembaga-lembaga swadaya masyarakat (LSM) secara dewasa bukan hanya secara protokoler belaka seperti selama ini dilakukan.
 

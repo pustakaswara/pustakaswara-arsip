@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   gusdur.net.
 tts_source_note_added_at: '2026-12-05T17:36:08.492Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.140Z'
 ---
 Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di gusdur.net.
+
+# Mengapa Saya Golput?
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Kita semua tahu, bahwa dalam pemilu capres-cawapres 20 September 2004 nanti, terdapat dua pasangan: Megawati Soekarnoputri (M) – Hasyim Muzadi (H) di satu sisi dan Susilo Bambang Yudhoyono (SBY) – M. Jusuf Kalla (MJK). Tiap kali ditanya orang, penulis menyatakan tidak akan memilih pasangan mana pun sikap ini dinamai golongan putih atau golput.
 

@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Duta Masyarakat, 8 Agustus 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.544Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.276Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Duta Masyarakat, 8 Agustus 2003.
+
+# NU: Di mana Kesetiaanmu?
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Begitu pemilihan Gubernur Jawa Timur diumumkan hasilnya, segera beberapa orang tokoh Nahdlatul Ulama (NU) mengutus para pengikut mereka untuk berdemonstrasi ke kantor Dewan Pimpinan Wilayah (DPW) Partai Kebangkitan Bangsa (PKB) Jawa Timur, menuntut pengunduran diri Ketua Dewan Tanfidz DPW PKB Jatim. Dalam demonstrasi itu mereka menyatakan kemarahan atas kegagalan PKB dalam pemilihan Gubernur Jatim tanggal 17 Juli 2003 lalu. Dalam hal ini, tidak dilihat apa sebab-sebab sampai terjadi hasil seperti itu. Dua hal sangat mencolok segera tampak di permukaan fraksi PDI-Perjuangan (PDI-P) dalam DPRD Jatim, ternyata mengalami intimidasi di satu pihak, sedangkan di pihak lain cukup banyak anggota fraksi PKB yang “membelot”. Sebagian karena mengikuti sejumlah tokoh yang sudah termakan money politic, sebagian lagi karena merasa tidak akan bisa menjadi calon lagi dalam pemilu yang akan datang.
 

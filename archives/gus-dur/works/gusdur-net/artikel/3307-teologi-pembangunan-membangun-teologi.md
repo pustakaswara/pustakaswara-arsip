@@ -29,8 +29,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Pelita.
 tts_source_note_added_at: '2026-12-05T17:36:08.576Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.381Z'
 ---
 Tulisan tahun 1988 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Pelita.
+
+# Teologi Pembangunan, Membangun Teologi
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Peneliti Moeslim Abdurrachman, MA pernah mengajukan pertanyaan menarik kepada saya. Di lokasi penelitiannya di Belanakan (entah benar-benar ada atau fiktif, tidak penting bagi saya), para buruh tambak tidak pernah bersholat Subuh. Sebabnya karena mereka jam tiga pagi sudah harus masuk tambak udang, mencari udang bagi para majikan atau pemilik tambak. Para pemilik tambak itu justru haji-haji yang taat melaksanakan peribadatan murni sehari-hari. Mereka membuat masjid yang baik, menjadi pengurus NU (Nahdlatul Ulama) dan sebagainya. Berjuang secara nyata bagi kepentingan agama. Jelas bahan bagi ahli surga nanti.
 

@@ -31,8 +31,14 @@ tts_source_note_text: >-
   Majalah Panji Masyarakat No.403 Thn 1983 dengan judul “Pemerataan Pemikiran
   Keagamaan: Gambaran Awal tentang Pembaharuan”.
 tts_source_note_added_at: '2026-12-05T17:36:08.543Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.273Z'
 ---
 Tulisan tahun 1983 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Panji Masyarakat No.403 Thn 1983 dengan judul “Pemerataan Pemikiran Keagamaan: Gambaran Awal tentang Pembaharuan”.
+
+# Gambaran Awal tentang Pembaruan
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Dalam dialog antara tradisi dan modernisasi agama menunjukkan pola interaksi yang tidak sama dengan lingkungan sekitarnya dari satu ke lain tempat. Peter Berger membagi reaksi yang dapat dikemukakan oleh tradisi agama terhadap tantangan modernisasi, yaitu (1) menegaskan kembali otoritas tradisi dengan menolak kenyataan yang berlangsung; (2) melakukan proses sekularisasi tradisi itu sendiri, dan (3) merasakan kembali penghayatan tradisi semula (Berger, 1980, xi). Menurut pendapatnya, modernitas telah membawa agama kepada sebuah krisis yang sangat spesifik, ditandai oleh sekularitas dan lebih penting lagi oleh pluralisme. Otoritas tradisi agama mendapatkan tantangan keras dari ilmu pengetahuan. Ketiga jenis respon di atas untuk kepentingan sosiologis dikategorikan oleh Berger menjadi deduksi, reduksi dan induksi.
 

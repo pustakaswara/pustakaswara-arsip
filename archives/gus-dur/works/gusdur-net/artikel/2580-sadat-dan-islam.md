@@ -29,8 +29,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Majalah Tempo No.31 Th.XI, 3 Oktober 1981.
 tts_source_note_added_at: '2026-12-05T17:36:08.559Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.335Z'
 ---
 Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.31 Th.XI, 3 Oktober 1981.
+
+# Sadat dan Islam
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 PRESIDEN Mesir Muhammad Anwar Sadat memiliki latar belakang keagamaan yang kuat. Ia lahir dalam keluarga pimpinan tarekat terbesar di Mesir, keluarga Al-Sadat yang memimpin dunia tarekat selama berabad-abad lamanya.
 

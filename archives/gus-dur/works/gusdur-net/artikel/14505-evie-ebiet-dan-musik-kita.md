@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Koran harian Memorandum, 17 November 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.534Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.250Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Koran harian Memorandum, 17 November 2003.
+
+# Evie, Ebiet, dan Musik Kita
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Penulis adalah salah seorang diantara sekian banyak penggemar musik Ebiet. G Ade. Lagu-lagunya penulis ikuti dan di mobil selalu ada CD atau kaset lagu-lagu Ebiet. Apakah itu balada perjuangan ayahnya, yang penulis tidak tahu masih hidupkah atau tidak. Tentang penderitaan beliau, tentang sosok diri beliau orang yang setia terhadap perjuangan dan menanggung beban masyarakat setelah menginjak masa tua, terekam dengan sangat baik dalam lagu Ebiet. Begitu juga, ketika Ebiet menceritaka pertemuannya dengan seorang anak yang kedua orang tuanya mati menjadi korban bencana alam. Tidak hanya bercerita tentang fenomena itu, melainkan juga tentang kemurkaan Tuhan atau sikap tak acuh dari alam, karena kesembronoan manusia.
 

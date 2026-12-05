@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Koran harian Suara Pembaruan, 30 Agustus 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.535Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.253Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Koran harian Suara Pembaruan, 30 Agustus 2003.
+
+# Kedaulatan Bukanlah Khayalan
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Peristiwa manuver-manuver yang dilakukan F-18 Hornet dari angkatan laut AS di atas Pulau Bawean di Jawa Timur dam dua kapal perang AS di kepulauan Natuna, Riau pada masa yang sangat berdekatan, mengandung banyak dimensi. Dimensi pertama dari reaksi itu adalah AS ingin menunjukkan bahwa Indonesia harus menyadari betapa pentingnya arti “pertahanan bersambung” dengan menggunakan alat-alat perang buatan AS. Sedangkan dimensi kedua menunjukkan kemarahan AS. Namun dengan dibelinya Sukhoi dari Eropa Timur oleh pemerintah, dapat kita ambil kesimpulan bahwa manuver militer AS itu berkaitan dengan dimensi kedua tersebut. Seandainya reaksi itu dinyatakan dengan cara lain tentu dapat diterima oleh siapapun, yang menggunakan pikiran waras.
 

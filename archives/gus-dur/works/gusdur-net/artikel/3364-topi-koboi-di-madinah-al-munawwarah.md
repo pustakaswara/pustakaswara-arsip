@@ -29,8 +29,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Pelita.
 tts_source_note_added_at: '2026-12-05T17:36:08.577Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.383Z'
 ---
 Tulisan tahun 1988 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Pelita.
+
+# Topi Koboi di Madinah Al-Munawwarah
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Sewaktu melaksanakan ibadah haji tahun (Masehi) ini, penulis melihat sesuatu yang menarik sewaktu di Madinah. Di kota Nabi kita yang tercinta itu, tampak di tengah hari sesosok tubuh tinggi besar, berjalan bersama para jama’ah haji lain. Menuju masjid Nabawi. Orang yang akan bershalat zuhur itu mengenakan sesuatu yang lain dari orang-orang disekitarnya. Kalau yang lain menggunakan sorban atau peci hitam. Dilindungi dengan payung, ia menggunakan ‘sombrero’.
 

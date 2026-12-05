@@ -30,8 +30,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   (Media belum terlacak).
 tts_source_note_added_at: '2026-12-05T17:36:08.596Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.472Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di (Media belum terlacak).
+
+# NU dan PKB
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Tak pelak lagi Nahdhatul Ulama (NU) dan Partai Kebangkitan Bangsa (PKB) dalah dua buah entitas yang saling berbeda. Yang satu memainkan peranan non-politik sedangkan yang lain justru menjadi sayap politik. Kenyataan ini yang mendorng adanya perbedaan tajam antara pengurus NU dari berbagai tingkatan, terlepas dari pengurus PKB dari tingkatan yang berbeda-beda pula. Ketidakmampuan melihat perbedaan ini dapat berakibat fatal, di samping memang bertentangan dengan Undang-Undang (UU) partai politik kita.
 

@@ -29,8 +29,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Sinar Harapan, 17 Juni 2002.
 tts_source_note_added_at: '2026-12-05T17:36:08.523Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.188Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Sinar Harapan, 17 Juni 2002.
+
+# Indonesia-Muangthai: Sebuah Kemungkinan Memperluas Kerjasama
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Seorang yang dekat dengan Perdana Menteri Thaksin Shinawatra (dibaca, Cinawat) mengatakan pada penulis tentang ketidakmengertian orang-orang Thai tentang tidak terlaksananya dua buah masalah pokok yang telah disepakati antara Muangthai dan Indonesia. Yang pernah dicapai antara Perdana Menteri Thaksin dengan penulis, dalam kapasitas sebagai Presiden Republik Indonesia. Tanpa pelaksanaan kedua hal itu, yang terjadi adalah keraguan dari pihak Muangthai, benarkah orang Indonesia serius dalam melaksanakan hal-hal yang telah disepakati? Jika dapat berjalan dengan lancar, maka sekaligus akan merupakan terobosan.
 

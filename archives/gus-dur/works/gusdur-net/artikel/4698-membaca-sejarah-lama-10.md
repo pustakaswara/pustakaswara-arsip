@@ -31,8 +31,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   (Media belum terlacak).
 tts_source_note_added_at: '2026-12-05T17:36:08.594Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.458Z'
 ---
 Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di (Media belum terlacak).
+
+# Membaca Sejarah Lama (10)
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Dr Mattulada dari Makasar telah menggambarkan adat siri orang Bugis dalam sebuah karya tulisnya. Di situ tergambar betapa kebutuhan berpegang pada kehormatan (siri) merupakan tulang punggung sistem etika orang Bugis. Apabila kehormatan mereka dilanggar, tidak segan-segan mereka menggunakan kekerasan, untuk mempertahankan diri dengan badik (pisau). dan jadilah sebuah pemeo “orang Bugis senang dengan kekerasan”, seperti halnya dengan orang Madura yang mempraktikkan carok.
 

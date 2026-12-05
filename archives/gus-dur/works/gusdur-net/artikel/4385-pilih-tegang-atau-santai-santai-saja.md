@@ -32,8 +32,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Media Indonesia, 3 Maret 1997.
 tts_source_note_added_at: '2026-12-05T17:36:08.590Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.450Z'
 ---
 Tulisan tahun 1997 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Media Indonesia, 3 Maret 1997.
+
+# Pilih Tegang atau Santai-Santai Saja?
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Memasuki 1997 terdapat dua buah orientasi yang sedang berbenturan. Secara analitis kita dapat melihat dua pola. Pola pertama adalah untuk menjadikan Islam sebagai bendera politik. Pola kedua adalah pola yang menjadikan Islam sebagai kekuatan sosial-kultural.
 

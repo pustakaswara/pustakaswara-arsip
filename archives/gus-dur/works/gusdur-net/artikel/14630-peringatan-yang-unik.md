@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kedaulatan Rakyat.
 tts_source_note_added_at: '2026-12-05T17:36:08.538Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.259Z'
 ---
 Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat.
+
+# Peringatan yang Unik
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Kata peringatan dapat diartikan sebagai rangkaian kalimat untuk mengingatkan orang agar tidak melakukan sesuatu hal. Seperti peringatan: jangan memegang kabel listrik yang tidak terbungkus/telanjang. Tetapi kata peringatan dapat juga diartikan sebagai upacara memperingati sesuatu hal di masa lampau, yang penting untuk diketahui orang sekarang. Arti kedua inilah yang digunakan dalam tulisan ini, yaitu peringatan hari tertembaknya Mahatma Gandhi di Raj Ghat, New Delhi. Puncak peringatan itu menghadirkan ratusan ribu manusia untuk memperingati kebesaran sang Mahatma. Karena diberi petunjuk oleh mendiang Ibu Gedong Oka, penulis menjadi pengikut ajaran Gandhi sejak tahun 70-an dan sejak dahulu memproklamirkan diri sebagai Muslim pengikut Gandhi. Karena ajaran-ajarannya, sangat bersesuaian dengan keyakinan Islam yang disandang oleh penulis.
 

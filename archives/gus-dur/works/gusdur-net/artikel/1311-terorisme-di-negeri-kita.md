@@ -31,8 +31,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Memorandum, 12 Oktober 2002.
 tts_source_note_added_at: '2026-12-05T17:36:08.517Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.179Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Memorandum, 12 Oktober 2002.
+
+# Terorisme di Negeri Kita
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Terorisme memang merajalela di negeri kita, tanpa ada tindakan yang jelas dari pemerintah dalam waktu setahun terakhir ini. Seharusnya, ada tindakan yang jelas dari pemerintah untuk memberantas dan mengikis habis terorisme ini. Namun, yang terjadi adalah sebaliknya. Para teroris semakin lama semakin merajalela, dan mendorong masyarakat untuk menganggapnya sebagai buatan luar negeri yang tidak dapat diatasi. Akhirnya, terorisme ini mengalami eskalasi luar biasa, dan terjadilan peledakan tiga buah bom berkekuatan sangat tinggi di Bali. Korban yang berjatuhan sangat besar, berjumlah di atas 200 jiwa, ini menurut laporan media massa sendiri.
 

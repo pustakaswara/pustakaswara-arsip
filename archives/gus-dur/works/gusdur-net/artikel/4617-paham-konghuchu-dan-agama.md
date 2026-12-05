@@ -30,8 +30,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   (Media belum terlacak).
 tts_source_note_added_at: '2026-12-05T17:36:08.591Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.452Z'
 ---
 Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di (Media belum terlacak).
+
+# Paham Konghuchu dan Agama
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Paham Konghuchu (Konfusionisme) adalah sebuah kenyataan sejarah yang dibawa ke sini (Indonesia–red) oleh bangsa Tionghoa dari tanah air mereka, sejak berabad-abad yang lalu. Orang-orang keturunan Tionghoa di datangkan oleh pemerintahan kolonialis Belanda ke Nusantara untuk menggali tambang, membuka tanah-tanah pertanian dan mengolah hutan. Mereka datang kesini dalam gelombang kedua, karena dibutuhkan untuk mengolah daerah-daerah kosong yang masih merupakan tanah-tanah perawan (virgin lands).
 

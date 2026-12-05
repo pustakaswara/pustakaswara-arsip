@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Koran harian Duta Masyarakat, 05 Januari 2004.
 tts_source_note_added_at: '2026-12-05T17:36:08.536Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.254Z'
 ---
 Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Koran harian Duta Masyarakat, 05 Januari 2004.
+
+# Lika-Liku Penetapan CALEG
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Sekarang ini kita sedang berada dalam proses penetapan Calon Legislatif (Caleg) untuk pemilu bulan April yang akan datang. Tahap pertama, yaitu penyusunan Caleg oleh pimpinan parpol yang turut dalam pemilu itu (ada 24 parpol). Disusul nanti, antara sembilan atau sembilan belas Januari 2004, pimpinan parpol akan menyampaikan daftar baru, setelah ada saran-saran perbaikan dari KPU. Pada akhir Januari, daftar calon tetap sudah sampai di tangan KPU. Untuk diumumkan tanggal 1 Februari 2004. Sekaranglah masanya orang mengajukan protes kepada pimpinan parpol masing-masing, sementara KPU mengadakan penelitiannya sendiri. Hal-hal yang disoroti tentu bersifat teknis, kecuali keikutsertaan dalam organisasi terlarang, seperti Partai Komunis Indonesia. Walaupun ini tentunya adalah keadaan yang tidak adil, namun sebelum TAP MPRS No. 25 tahun 1966 dicabut, dapat dimengerti jika hambatan-hambatan politis seperti itu masih saja ada.
 

@@ -29,8 +29,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Majalah Kompas, 13 Juni 1993.
 tts_source_note_added_at: '2026-12-05T17:36:08.632Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.572Z'
 ---
 Tulisan tahun 1993 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Kompas, 13 Juni 1993.
+
+# Gus Miek: Wajah Sebuah Kerinduan
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Tiga tahun lalu, di sebuah beranda surau di Tambak Beras, Desa Ploso, Kediri, saya berhasil menelusuri Kota Kediri sebelum melihat mobil Gus Miek di sebuah gang, tengah meninggalkan tempat itu. Dalam kecepatan tinggi, mobilnya menuju ke arah selatan dan hanya kami bayangi dari kejauhan. Setelah membelok ke barat dan kemudian ke utara melalui jalan pararel, akhirnya mobil itu berhenti di depan surau tersebut. Gus Miek sudah meninggalkan mobilnya menuju ke surau itu, ketika mobil tumpangan saya sampai. Ia terkejut melihat kedatangan saya, karena dikiranya saya adalah adiknya, Gus Huda. Rupanya, mobil tumpangan saya sama warna dan merek dengan mobil adiknya itu.
 

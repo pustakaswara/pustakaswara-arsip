@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Sinar Harapan, 31 Desember 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.496Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.144Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Sinar Harapan, 31 Desember 2003.
+
+# Natal dan Pesannya
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Banyak pesan pada Hari Raya Natal, mulai dari pesan perdamaian, turut merasakan penderitaan kaum miskin dan pesan perikemanusiaan, tetapi tahun 2003 lalu justru banyak pesan anti-terorisme. Ini dapat dimengerti karena tahun sebelumnya, memang banyak terjadi tindak kekerasan berwujud terorisme terutama di negeri-negeri Barat yang sudah terbiasa dengan keteraturan dan kejelasan posisi masing-masing kelompok.
 

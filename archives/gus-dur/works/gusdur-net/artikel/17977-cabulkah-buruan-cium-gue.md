@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Gusdur.net.
 tts_source_note_added_at: '2026-12-05T17:36:08.553Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.303Z'
 ---
 Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Gusdur.net.
+
+# Cabulkah “Buruan Cium Gue”?
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Petanyaan di atas dikemukakan banyak orang kepada penulis, setelah Kiai Abdullah Gymnastiar (Aa’ Gym) mengeluarkan keterangan kepada publik memprotes peredaran film dengan judul di atas. Pendapat tokoh itu segera ditanggapi masyarakat luas sebagai “larangan” untuk mengedarkannya.
 

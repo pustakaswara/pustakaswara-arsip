@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kedaulatan Rakyat, 29 April 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.605Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.559Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat, 29 April 2003.
+
+# Islamku, Islam Anda, Islam Kita
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Saat membaca kembali makalah­-makalah yang dikirimkan kepada sejumlah penerbitan, disampaikan dalam sekian buah seminar dan dipaparkan dalam sekian banyak diskusi, penulis mendapati pandangan­-pandangannya sendiri tentang Islam yang tengah mengalami perubahan­-perubahan besar. Semula, penulis mengikuti jalan pikiran kaum ekstrimis yang menganggap Islam sebagai alternatif terhadap pola pemikiran “Barat”, seiring dengan kesediaan penulis turut serta dalam gerakan lkhwanul Muslimin [1] di Jombang, dalam tahun­-tahun 50-­an. Kemudian, penulis mempelajari dengan mendalam Nasionalisme Arab di Mesir pada tahun-­tahun 60-­an, dan Sosialisme Arab (al-isytirâkiyyah al-’arâbiyyah) [2] di Baghdad. Sekembali di tanah air, di tahun­-tahun 70­-an penulis melihat Islam sebagai jalan hidup (syarî’ah) yang saling belajar dan saling mengambil berbagai ideologi non­agama, serta berbagai pandangan dari agama­-agama lain.
 

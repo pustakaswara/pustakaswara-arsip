@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Gusdur.net Old (Naskah Asli).
 tts_source_note_added_at: '2026-12-05T17:36:08.529Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.200Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Gusdur.net Old (Naskah Asli).
+
+# Kita dan Keahlian
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Sebuah radio akhir-akhir ini menyiarkan iklan niaga dari sebuah bank kita yang terkenal. Dalam iklan radio itu, suara seorang pria terdengar menyatakan kepada pasangannya, mereka dapat kawin keesokan harinya. Kepada sang wanita dia menyatakan, permohonan kredit yang diajukannya kepada bank itu ternyata telah diserahkan dengan sangat cepat. Tadinya diperkirakan selama hampir setahun, dan dengan demikian pernikahan mereka harus menunggu setahun pula. Dengan memperoleh fasilitas kredit cepat itu, mereka dapat mengadakan pernikahan keesokan harinya. Kita tahu akan hal itu, karena sang pria menyebutkan kata pernikahan dan penghulu, sedangkan pasangannya berkali-kali hanya menyatakan “besok”, yang akhirnya disudahi dengan ungkapan “sekarang aja yuk”.
 

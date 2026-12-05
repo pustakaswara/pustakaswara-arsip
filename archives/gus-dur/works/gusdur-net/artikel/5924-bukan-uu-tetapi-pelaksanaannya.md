@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kompas, 10 Juli 2004.
 tts_source_note_added_at: '2026-12-05T17:36:08.601Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.502Z'
 ---
 Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 10 Juli 2004.
+
+# Bukan UU, Tetapi Pelaksanaannya
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 DR. Arief Budiman, seorang dosen pada Universitas Melbourne, Australia, adalah seorang intelektual Indonesia yang sangat dihormati oleh para ahli tentang negeri ini, baik di dalam maupun luar negeri. Sewaktu tulisan ini dibuat, ia berada di Indonesia dan tinggal di rumahnya di dekat Universitas Kristen Satya Wacana, di Salatiga, Jawa Tengah.
 

@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Sinar Harapan, 31 Juli 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.598Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.481Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Sinar Harapan, 31 Juli 2003.
+
+# Pemilihan Lima Gubernur dan Tradisi Demokrasi
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Apa yang dapat dicatat dari hasil pemilihan Gubernur Banten, DKI Jakarta, dan Jawa Barat? Menurut undang-undang yang ada, ada permainan uang, penggunaan APBD, dan intimidasi fisik kepada sebagian anggota DPRD provinsi. Tapi, hasil yang dicapai diterima baik oleh yang kalah maupun masyarakat.
 

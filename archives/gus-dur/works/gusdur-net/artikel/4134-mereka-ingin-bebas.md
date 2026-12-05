@@ -31,8 +31,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Media Indonesia, 1 Maret 1998.
 tts_source_note_added_at: '2026-12-05T17:36:08.585Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.439Z'
 ---
 Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Media Indonesia, 1 Maret 1998.
+
+# Mereka Ingin Bebas
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Gerakan Islam di Mesir terkenal paling gigih. Gerakan Islam di sini adalah mereka yang menghendaki adanya masyarakat Islam yang moralistik dan menolak gagasan negara sekuler. Artinya, mendasarkan kehidupan masyarakat pada ajaran, akhlak, dan hukum Islam. Gerakan-gerakan itu semula bejumlah sangat banyak, namun lambat laun dikoordinasikan oleh Al-Ikhwanu Al-Muslimun, berada di luar pemerintahan, dan tidak terikat oleh tatanan yang ada. Artinya mereka juga tidak terikat pada kepentingan birokrasi agama. Sehingga, beberapa kali terjadi peristiwa besar yang kita tidak tahu apakah bermula dari gerakan Al-Ikhwanu Al-Muslimun, atau justru dibikin oleh birokrasi untuk melumpuhkan mereka. Polanya sama, yaitu merosotnya kualitas akhlak secara umum dan lahirnya pembaharuan pemikiran di kalangan kaum nasionalis. Jadi, tidak pernah jelas siapa yang memulai, walaupun keadaannya secara umum dapat dikatakan sama.
 

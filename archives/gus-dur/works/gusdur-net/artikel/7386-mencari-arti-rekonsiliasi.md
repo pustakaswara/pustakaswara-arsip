@@ -31,8 +31,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Proaksi, Oktober 2004.
 tts_source_note_added_at: '2026-12-05T17:36:08.628Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.563Z'
 ---
 Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Proaksi, Oktober 2004.
+
+# Mencari Arti Rekonsiliasi
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 BADAN Pekerja Kongres Kebudayaan (BPKK) menyelenggarakan sebuah diskusi tentang rekonsiliasi. Para pegiat budaya ini telah berkali-kali mengadakan kegiatan pada berbagai tempat di negeri ini, yang terakhir adalah kongres kebudayaan yang berlangsung tahun lalu di Bukit Tinggi (Sumatera Barat). Dari forum itu lahirlah BPKK yang selanjutnya menjadi pelaksana keputusan-keputusan kongres. Dengan demikian diharapkan budayawan akan menjadi lebih arif lagi, karena dua hal. Pertama, keputusan demi keputusan akan diikuti oleh pelaksanaan yang jelas. Maka masalah-masalah yang dibicarakan dalam sebuah kongres akan memiliki urut-urutan yang pasti, sehingga tidak lagi berputar-putar pada hal-hal yang sama dari kongres ke kongres. Kedua, kita lalu dapat melihat hasil-hasil berbagai kongres kebudayaan itu berkembang dan bertambah lama semakin kompleks dan rumit.
 

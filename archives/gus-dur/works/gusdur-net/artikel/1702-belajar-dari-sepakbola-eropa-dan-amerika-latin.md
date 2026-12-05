@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Tabloid Bola Minggu I, Agustus 1991.
 tts_source_note_added_at: '2026-12-05T17:36:08.550Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.298Z'
 ---
 Tulisan tahun 1991 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Tabloid Bola Minggu I, Agustus 1991.
+
+# Belajar dari Sepakbola Eropa dan Amerika Latin
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Akan menarik kalau kita bandingkan Piala Juara (Champions Cup) di Eropa dengan Piala Amerika (Copa America). Perbandingan seperti itu akan membawa pelajaran-pelajaran berharga bagi persepakbolaan kita, yang saat ini sedang dalam keadaan runyam.
 

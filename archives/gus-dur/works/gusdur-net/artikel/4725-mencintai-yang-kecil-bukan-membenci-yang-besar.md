@@ -30,8 +30,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   (Media belum terlacak).
 tts_source_note_added_at: '2026-12-05T17:36:08.594Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.460Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di (Media belum terlacak).
+
+# Mencintai yang Kecil, Bukan Membenci yang Besar
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Mudah sekali bagi sesorang untuk menyamakan dua hal yang berbeda. Seorang anak dapat mencintai ibu atau ayahnya, tanpa harus menentang salah satu dari keduanya. Kenyataan yang sederhana ini dapat saja dibelokkan ke arah lain: ia lebih dekat pada salah seorang dari keduanya, tanpa harus membenci salah satu dari mereka. Hal ini, jarang diperhatikan orang karena memang lebih mudah melihat sesuatu dari sudut hitam atau putih, bukan dari sesuatu yang mempersatukan mereka.
 

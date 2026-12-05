@@ -31,8 +31,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   (Media belum terlacak).
 tts_source_note_added_at: '2026-12-05T17:36:08.596Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.475Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di (Media belum terlacak).
+
+# Membaca Sejarah Lama (19)
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Penafsiran atas sejarah, dapat dibagi dalam dua hal, yaitu penafsiran umum yang dapat terjadi atas sejarah semua bangsa, seperti yang dilakukan Arnold Y. Toynbee dalam A Study of History yang kolosal itu (sebelas jilid). Sebaliknya, ada yang hanya mengkhususkan diri pada kerangka analisis khusus untuk sebuah kelompok manusia saja. Contoh dari pendekatan khusus ini adalah karya O. Spengler, yaitu Untergang des Abenlandes yang hanya khusus membicarakan bangsa-bangsa Barat. Menurut analisisnya, sebuah bangsa akan menempuh masa formatif, masa dewasa, dan masa lanjut. Dan, menurutnya lagi, “bangsa-bangsa Barat” sudah berada di usia lanjut dan berada di masa senja, tinggal menunggu kehancurannya.
 

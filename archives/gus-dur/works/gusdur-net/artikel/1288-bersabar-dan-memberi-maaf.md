@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Memorandum, 20 Februari 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.508Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.162Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Memorandum, 20 Februari 2003.
+
+# Bersabar dan Memberi Maaf
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Dalam kitab suci al-Qur’ân dinyatakan: “Demi masa, manusia selalu merugi, kecuali mereka yang beriman, beramal shaleh, berpegang kepada kebenaran dan berpegang kepada kesabaran” (Wa al ‘ashri inna al–insâna la fî khusrin illâ al-ladzîna ‘âmanû wa ‘amillu al-shâlihâthi wa tawâshau bi al-haqqi wa tawâshau bi al-shab) (QS al-Ashr (103):1-3). Ayat tersebut mengharuskan kita senantiasa menyerukan kebenaran namun tanpa kehilangan kesabaran. Dengan kata lain, kebenaran barulah ada artinya, kalau kita juga memiliki kesabaran. Kadang kala kebenaran itu baru dapat ditegakkan secara bertahap, seperti halnya demokrasi. Di sinilah rasa pentingnya arti kesabaran.
 

@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kompas, 30 Oktober 1998.
 tts_source_note_added_at: '2026-12-05T17:36:08.584Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.400Z'
 ---
 Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 30 Oktober 1998.
+
+# PKB, Syariah, dan “Negara Sekuler”
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Sebuah tuduhan besar diajukan oleh H.M. Yusuf Hasyim (YH) dalam peresmian partai yang dipimpinnya, Partai Kebangkitan Umat (PKU), dan dialamatkan ke Partai Kebangkitan Bangsa (PKB), partai yang kebetulan didirikan penulis dan dipimpin Drs. Mathoni Abdul Jalil.
 

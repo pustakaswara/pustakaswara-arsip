@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian The Jakarta Post, 14 April 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.522Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.187Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian The Jakarta Post, 14 April 2003.
+
+# Dapatkah Kita Hindarkan Perang Dunia Ketiga?
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Judul dan sekaligus pertanyaan di atas, dapat dijawab dengan berbagai cara. Secara historis, perang dunia kedua berakhir dengan kalahnya Adolf Hitler dan Jenderal Tojo (Jepang) pada tahun 1945. Peperangan yang terjadi setelah itu secara umum dapat dianggap sebagai perang kemerdekaan, setidak-tidaknya dari kaca mata negara-negara yang memerdekakan diri dari penjajahan. Namun anehnya, perang Arab-Israel dalam tahun 1948, hanya oleh orang-orang Israel saja dianggap sebagai perang kemerdekaan. Karena orang-orang Israel melihat gerakan-gerakan Hagana, yang dipimpin Menachem Begin sebagai upaya mencapai kemerdekaan, sedangkan sejarah dunia tidak mau mencatatnya demikian.
 

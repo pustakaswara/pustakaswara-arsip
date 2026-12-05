@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Proaksi, 11 November 2004.
 tts_source_note_added_at: '2026-12-05T17:36:08.506Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.159Z'
 ---
 Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Proaksi, 11 November 2004.
+
+# Batas Perubahan, Garis Tradisionalisme
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 SEWAKTU ibadah umroh di Mekkah penulis singgah ke rumah Dr Muhammad Allawi Al-Maliki di Mekkah dengan tujuan untuk takziah menyatakan duka cita atas meninggalnya beliau. Penulis ditemui oleh putra beliau Ahmad dan sang adik Abbas. Penulis memerlukan untuk melakukan hal itu, karena kakek penulis almarhum KH M Hasyim As’yari dan kakek beliau Sayyid Abbas Al-Maliki adalah teman seperguruan yang saling membantu untuk belajar bersama-sama. Cucu beliau almarhum Muhammad Allawi Al-Maliki adalah pengasuh pesantren di kota suci itu, lulusan (dan mendapat gelar doktor dari) Universitas Al-Azhar di Kairo, Mesir. Dalam kunjungan itu, penulis disertai KH Aminullah Muchtar dari pesantren Al-Nur, kota Bekasi. Sebenarnya, penulis dua tahun lebih tua dari Muhammad Allawi Al-Maliki, namun almarhum memang tidak dapat mengekang diri dalam soal makan daging kambing dan akhirnya meninggal dunia karena serangan jantung.
 

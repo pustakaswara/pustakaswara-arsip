@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Mimbar Ulama No.53 Th.VI, 1981.
 tts_source_note_added_at: '2026-12-05T17:36:08.500Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.148Z'
 ---
 Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Mimbar Ulama No.53 Th.VI, 1981.
+
+# Pengembangan Pengajian Kitab Di Pondok Pesantren
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Mengapakah perlu diberikan perhatian kepada masalah pengajian kitab di lingkungan pesantren? Jawaban terhadap pertanyaan yang demikian sederhana, ternyata tidak semudah yang disangka untuk dirumuskan dengan baik. Masalah pengajian kitab di pondok pesantren ternyata menyangkut hal-hal lain yang cukup mendasar bagi kehidupan pondok pesantren. Dapatkah sebuah pondok pesantren yang tidak mengajarkan kitab-kitab konvensional (al-kutub al-qadimah yang dikenal dengan sebutan kitab kuning) masih dapat dianggap pondok pesantren? Kalau dapat, lalu di manakah pentingnya kedudukan pengajaran kitab-kitab di lingkungan pondok pesantren, karena ternyata tokoh dengan kitab-kitab baru yang nonkonvensional, ia masih dianggap pondok pesantren juga? Kalau memang sudah didapatkan kejelasan di mana urgensi pengajaran kitab-kitab konvensional itu, akan timbul pertanyaan lain: mengapakah ia perlu dikembangkan? Sudah tidak memadaikah apa yang diajarkan selama ini? Mengapa sampai terjadi demikian? Dan sekian banyak pertanyaan lagi, yang semuanya sulit dijawab.
 

@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kompas, 04 Maret 2006.
 tts_source_note_added_at: '2026-12-05T17:36:08.519Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.182Z'
 ---
 Tulisan tahun 2006 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 04 Maret 2006.
+
+# Dangdut di Antara Dua Pesohor
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 KITA semua tahu, bahwa H. Rhoma Irama adalah Raja Dangdut sejak lama. Sudah lebih dari 15 tahun namanya kondang sebagai pemuka musik dangdut di negeri kita. Dengan gayanya sendiri, ia telah berhasil menegakkan jenis musik tersebut, yang kini merajai belantika musik di Nusantara. Pada intinya, nama H. Rhoma Irama sejajar dengan naik-turunnya pamor musik tersebut di negeri kita.
 

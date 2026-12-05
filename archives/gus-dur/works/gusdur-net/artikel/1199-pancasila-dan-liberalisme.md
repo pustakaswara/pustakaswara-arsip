@@ -29,8 +29,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kompas, 21 Juli 1987.
 tts_source_note_added_at: '2026-12-05T17:36:08.503Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.155Z'
 ---
 Tulisan tahun 1987 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 21 Juli 1987.
+
+# Pancasila dan Liberalisme
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Dalam beberapa tahun terakhir ini, semakin sering dikemukakan oleh para pejabat teras negara kita bahwa Pancasila menolak demokrasi liberal. Pernyataan tidak hanya dikeluarkan secara perorangan oleh para pejabat tinggi pemerintahan, termasuk oleh Kepala Negara, melainkan dirumuskan secara formal dalam materi penataran P4. Dengan demikian, tidak dapat diragukan lagi bahwa penolakan atas demokrasi liberal itu sudah menjadi pandangan baku dan sikap mendasar dari pemerintah.
 

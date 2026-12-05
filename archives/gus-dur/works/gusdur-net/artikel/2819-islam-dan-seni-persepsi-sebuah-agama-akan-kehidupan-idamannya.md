@@ -32,8 +32,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Berita Buana, 26 April 1983.
 tts_source_note_added_at: '2026-12-05T17:36:08.569Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.367Z'
 ---
 Tulisan tahun 1983 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Berita Buana, 26 April 1983.
+
+# Islam dan Seni: Persepsi Sebuah Agama Akan Kehidupan Idamannya
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Sebenarnya, telah banyak dibicarakan tentang kaitan langsung antara Islam dan dunia seni, seperti dapat ditelaah dari buku-buku sejarah kesenian, beberapa ensiklopedia utama dan pengantar berbagai pameran dan pertunjukan kesenian Islam. Dalam telaahan seperti itu, dapat dijumpai inventarisasi jenis-jenis kesenian yang berkembang dalam masyarakat-masyarakat muslim di seluruh penjuru dunia, kesenian mana yang sulit berkembang, dan apa yang menghalangi perkembangannya. Namun, dirasa tetap ada keperluan akan sebuah pembahasan kembali hubungan antara Islam dan seni, guna memungkinkan penyorotan secara tajam atas dua aspek penting yang selama ini kurang diperhatikan. Diharapkan, dengan pembahasan yang diarahkan seperti ini, guna memperoleh ketegasan secara tuntas atas kedua aspek tersebut, akan diperoleh pengertian lebih mendalam akan kaitan sebenarnya antara Islam dan seni, di balik gambaran sepintas dan masih bergerak di permukaan, yang kita miliki selama ini. Kedua aspek yang dimaksudkan di atas adalah:
 

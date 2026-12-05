@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Proaksi, 16 Desember 2004.
 tts_source_note_added_at: '2026-12-05T17:36:08.512Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.171Z'
 ---
 Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Proaksi, 16 Desember 2004.
+
+# Asimilasi, Pluralitas dan Ekonomi
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 SEBUAH pertanyaan yang selalu dihadapi penulis dalam diskusi tentang keadaan ekonomi adalah: tidakkah asimilasi antara golongan Tionghoa dan golongan-golongan lain di Indonesia, berarti hilangnya pluralitas dalam jangka panjang? Kegairahan menjadi sebuah bangsa, akan menghilangkan perbedaan-perbedaan antargolongan, yang biasa disebut asimilasi? Tetapi, kalau tidak terjadi hal itu, kita akan menyaksikan golongan Tionghoa, menguasai perekonomian kita, seperti yang kita lihat saat ini? Keseluruhan pertanyaan-pertanyaan itu memang benar, dan itu berarti kita harus berhati-hati mengembangan pandangan mengenai pluralitas dan asimilasi, khususnya di bidang bisnis. Langkah yang baik di bidang tersebut, dapat menjadi ‘racun’ bagi pengembangan ekonomi kita sebagai bangsa di kemudian hari. Karena itu penulis berpandangan kita harus menghindari asimilasi sebagai sebuah rekayasa.
 

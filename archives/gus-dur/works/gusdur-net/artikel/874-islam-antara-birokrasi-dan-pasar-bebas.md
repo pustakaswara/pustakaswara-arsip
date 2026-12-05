@@ -31,8 +31,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kedaulatan Rakyat.
 tts_source_note_added_at: '2026-12-05T17:36:08.636Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.578Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat.
+
+# Islam: Antara Birokrasi dan Pasar Bebas
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Dalam menguraikan sejarah ekonomi bangsa-bangsa Timur Tengah, Charles Issawi menunjuk kepada Bangsa Mesir. Bangsa ini sulit melepaskan diri dari birokrasi pemerintahan, karena tradisi sejarah itu yang menunjukkan kekuatan mereka semenjak ribuan tahun yang lalu. Dimulai dengan Fir’aun/Paraoh yang menjadi manifestasi kekuasaan Tuhan di muka bumi, melalui para sultan yang menjadi wakilnya dan kekuasaan kaum imperialis yang luar biasa, birokrasi pemerintah menjadi sesuatu yang kokoh dengan adanya Sosialisme Arab di bawah Gamal Abdel Naser. Birokrasi pemerintahan mengembangkan diri begitu rupa, hingga kepentingan kepentingannya seringkali disamakan dengan kepentingan rakyat banyak, sebuah hal yang secara perlahan-lahan tapi pasti sedang merasuki kehidupan kita sebagai bangsa.
 

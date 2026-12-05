@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Koran Harian Media Indonesia, 27 Januari 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.528Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.199Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Koran Harian Media Indonesia, 27 Januari 2003.
+
+# Haruskah ada Pergantian Pemerintahan?
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Dalam editorialnya tanggal 25 Januari 2003, harian ini menyatakan anggapan seharusnya pemerintah tidak perlu diganti. Megawati Soekarnoputri selaku Kepala Negara dan sekaligus Kepala Pemerintahan harus dipertahankan terus hingga Pemilihan Umum yang akan datang. Argumentasi yang dikemukakan untuk mendukung pandangan ini adalah, bahwa negeri kita telah dua kali mengalami pergantian pimpinan (dalam hal ini Presiden) dalam waktu sangat singkat.
 

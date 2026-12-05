@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Duta Masyarakat, 16 November 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.545Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.278Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Duta Masyarakat, 16 November 2003.
+
+# NU, Lain Dulu Lain Sekarang
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Dewasa ini, di tingkat “elite” NU (Nahdlatul Ulama) sedang mengalami gejolak yang cukup besar. KH. Hasyim Muzadi (Ketua Umum PBNU) dan beberapa orang pemimpin NU lainnya (termasuk KH. Said Aqil Siradj) dari PB Syuriah NU secara terbuka telah menyatakan antara NU dan PKB (Partai Kebangkitan Bangsa) tidak ada hubungan apa pun. Padahal dalam kenyataan PKB didirikan atas perintah PBNU beberapa tahun yang lalu. Sebenarnya, PKB adalah sayap politik bagi warga NU karena NU sendiri bukanlah parpol, namun memiliki hubungan historis, budaya, dan lain-lain dengan PKB. Dalam sebuah pengajian PKB di Gringsing (Batang), beberapa bulan yang lalu penulis diberitahu KH. Muhaiminan Gunardlo (Parakan, Temanggung) bahwa Ketua Umum PBNU itu menyebabkan kegalauan warga NU di kawasan Pantura (Pantai Utara) Jawa Tengah dengan ungkapan itu.
 

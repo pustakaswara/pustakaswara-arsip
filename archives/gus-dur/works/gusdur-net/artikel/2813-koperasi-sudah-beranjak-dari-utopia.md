@@ -29,8 +29,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Majalah Tempo No.8 Th.XIII, 23 April 1983.
 tts_source_note_added_at: '2026-12-05T17:36:08.569Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.366Z'
 ---
 Tulisan tahun 1983 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.8 Th.XIII, 23 April 1983.
+
+# Koperasi Sudah Beranjak dari Utopia?
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 BUNG Hatta seorang idealis tulen. Jauh semasa ia masih inlander, mahasiswa negara jajahan yang belajar di “negeri induk” Nederland itu sudah bermimpi tentang kemerdekaan. Perjuangan kemerdekaan adalah panggilan hidupnya, tanpa memperhitungkan suatu kali akan “tertinggal kereta api” oleh teman-temannya yang hanya memikirkan karir pribadi. Juga menjadi seorang pemimpin demokrasi, ketika masyarakat membiarkan konstitusi diinjak-injak teman sejawatnya sesama proklamator, Bung Karno. Bahkan, lebih jauh, bersedia mengundurkan diri dari jabatan nomor dua di republik ini sebagai wakil presiden ketika ia melihat demokrasi disalahi secara mendasar. Mengidealisasikan kemerdekaan di kala kaum penjajah sedang berada di puncak kekuasaan dan menolak menerima tindakan menginjak-injak demokrasi hanya mungkin diperbuat seorang idealis tulen. Namun, kedua tindakan di atas ternyata masih jauh lebih sehat dan masuk akal ketimbang impian idealistisnya yang satu lagi: membangun ekonomi yang bersendikan koperasi di bumi nusantara Atau, menggunakan ungkapan zaman sekarang, menjadikan koperasi saka guru perekonomian nasional.
 

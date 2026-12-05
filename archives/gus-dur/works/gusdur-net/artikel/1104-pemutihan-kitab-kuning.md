@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kompas, 14 Agustus 1982.
 tts_source_note_added_at: '2026-12-05T17:36:08.497Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.145Z'
 ---
 Tulisan tahun 1982 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 14 Agustus 1982.
+
+# Pemutihan Kitab Kuning
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Minggu lalu Rektor IAIN Jakarta, Prof Dr Harun Nasution, mengungkapkan sesuatu yang menarik untuk diperhatikan lebih jauh. Dalam wawancaranya menjelang Lustrum V perguruan tinggi yang dipimpinnya, Prof Harun Nasution menolak anggapan bahwa mahasiswa IAIN melakukan peran ‘melestarikan kitab kuning’ dalam kajian pengetahuan agama Islam yang mereka tempuh. Penolakan itu dirangkaikannya dengan rumusan yang dibuatnya sendiri tentang tugas mahasiswa IAIN, yaitu ‘berpikir dinamis dan kreatif’.
 

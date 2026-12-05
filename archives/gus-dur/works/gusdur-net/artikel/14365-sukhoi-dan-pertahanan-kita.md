@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Koran Sinar Harapan, 06 Juli 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.530Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.202Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Koran Sinar Harapan, 06 Juli 2003.
+
+# Sukhoi dan Pertahanan Kita
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Ketika peluncuran buku biografi dan situs pribadi versi Inggris penulis di hotel Borobudur baru-baru ini, ada tanggapan yang dikemukakan dari kalangan intern TNI (Tentara Nasional Indonesia) maupun dari luar. Dalam sambutannya atas biografi penulis yang ditulis oleh Greg Barton, Letjen (purn) TNI Agus Widjojo mengemukakan adanya informasi, bahwa penulis sebagai Presiden pada waktu itu akan mengangkat Agus Wirahadikusumah sebagai KASAD, ini menimbulkan reaksi di kalangan TNI-AD. Kemudian penulis dalam sambutannya menyatakan, hal itu sebagai missinformasi. Dalam kenyataan, memang Presiden justru mengangkat bapak Tyasno Sudarto sebagai KSAD. Karena penulis beranggapan, Agus Wirahadikusumah memang berpikiran maju, tetapi “terlalu maju” bagi kawan-kawannya dalam TNI-AD.
 

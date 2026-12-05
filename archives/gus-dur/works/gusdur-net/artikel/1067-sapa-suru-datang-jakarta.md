@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Duta Masyarakat, 15 April 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.493Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.141Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Duta Masyarakat, 15 April 2003.
+
+# Sapa Suru Datang Jakarta
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Judul di atas diambil dari sebuah judul nyanyian yang sangat terkenal, menceritakan seorang perantau daerah yang mengalami nasib sial, dan hidup tidak beruntung di ibu kota negeri ini. Seolah-olah orang itu, “cari penyakit” dengan merantau ke ibu kota, dengan meninggalkan daerah kelahiran. Artinya, tinggal di ibu kota tidak lebih baik daripada tinggal di tanah kelahiran. Dengan kata lain, peruntungan orang merantau belum tentu lebih baik daripada orang yang bertahan di daerah. Orang boleh berbeda persepsi tentang hal ini, namun itulah komentar via lagu tersebut.
 

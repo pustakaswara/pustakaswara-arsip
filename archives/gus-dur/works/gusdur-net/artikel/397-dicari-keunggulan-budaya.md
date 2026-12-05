@@ -29,8 +29,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Duta Masyarakat, 5 Juli 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.584Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.400Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Duta Masyarakat, 5 Juli 2003.
+
+# Dicari: Keunggulan Budaya
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Ada sebuah prinsip yang selalu dikumandangkan oleh mereka yang meneriakkan kebesaran Islam: “Islam itu unggul, dan tidak dapat diungguli“ (Al-Islam Ya’iu wala Yu’la Alahi). Dengan pemahaman mereka sendiri, lalu mereka menolak apa yang dianggap sebagai “kekerdilan” Islam dan kejayaan orang lain. Mereka lalu menolak peradaban-peradaban lain dan menyerukan sikap “mengunggulkan“ Islam secara doktriner. Pendekatan doktriner seperti itu berarti pemujaan Islam terhadap “keunggulan” teknis peradaban-peradaban lain. Dari sinilah lahir semacam klaim kebesaran Islam dan kerendahan peradaban lain, karena memandang Islam secara berlebihan dan memandang peradaban lain lebih rendah.
 

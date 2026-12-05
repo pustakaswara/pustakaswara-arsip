@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kedaulatan Rakyat, 4 Maret 2002.
 tts_source_note_added_at: '2026-12-05T17:36:08.604Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.557Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat, 4 Maret 2002.
+
+# Islam: Ideologis ataukah Kultural? (1)
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Dalam acara NU (Nahdlatul Ulama)/PKB (Partai Kebangkitan Bangsa) dan beberapa pesantren di Kalimantan Se­latan, serta orasi budaya dalam Konferensi Besar Ikatan Pelajar Putri Nahdlatul Ulama (IPPNU) di Samarinda, Penulis melihat sebuah fenomena yang sangat menarik. Di tiap tempat, penulis selalu disuguhi pagelaran qasidah shalawat badar, bahkan di acara lainnya justru orang-­orang non­muslim yang membawakannya. Ini berarti, sajak Arab ciptaan KH. Ali Mansyur dari Tuban, di Banyuwangi tahun 1962 itu, telah menjadi kha­zanah budaya nasional, minimal budaya NU/PKB. Terlepas dari penyerahan Bintang NU kepada keluarga almarhum pencipta sajak tersebut di Muktamar Krapyak, Yogyakarta tahun 1989, fakta lainnya adalah penyebaran sajak yang ditembangkan dalam birama (bahr) tradisional tersebut, tampak jelas telah dianggap sebagai fenomena budaya nasional tanpa disadari.
 

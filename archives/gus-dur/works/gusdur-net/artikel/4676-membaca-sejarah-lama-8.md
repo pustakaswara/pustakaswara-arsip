@@ -31,8 +31,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   (Media belum terlacak).
 tts_source_note_added_at: '2026-12-05T17:36:08.593Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.456Z'
 ---
 Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di (Media belum terlacak).
+
+# Membaca Sejarah Lama (8)
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Perkembangan bahasa Nasional kita, bahasa Indonesia, memperlihatkan sesuatu yang sangat menarik. Jika dikaji dengan teliti bahasa ini dinyatakan sebagai bahasa Nasional kita oleh Kongres Pemuda tahun 1928. Sekarang ia telah menjadi alat pemersatu kita sebagai bangsa dan menjadi alat komunikasi yang efektif di kawasan ini, di saat bahasa Inggris menjadi sebuah alat komunikasi Internasional–yang mau tak mau harus kita kuasai juga.
 

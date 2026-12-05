@@ -31,8 +31,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   (Media belum terlacak).
 tts_source_note_added_at: '2026-12-05T17:36:08.596Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.475Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di (Media belum terlacak).
+
+# Membaca Sejarah Lama (20)
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Oleh M. Yamin kita dibuat terlena akan kebesaran Majapahit, dengan deskripsinya mengenai kebesaran laut kerajaan tersebut– dari Madagaskar di Afrika Timur hingga pulau Tahiti di lautan Pasifik. Penulis sendiri terpana oleh uraian Yamin itu, apalagi ia mengungkapkannya dengan gaya berapi-api dan menggunakan ungkapan-ungkapan bahasa yang faktual. Bahkan, ada sejarawan yang mengungkapkan bahwa sang merah-putih telah berkibar di kedua lautan itu sejak 6000 tahun yang lalu.
 

@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Duta Masyarakat, 2 Desember 1998.
 tts_source_note_added_at: '2026-12-05T17:36:08.587Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.444Z'
 ---
 Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Duta Masyarakat, 2 Desember 1998.
+
+# Hanya Mengambil Hikmah
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Pada subuh pagi hari itu, saya terkejut mendengar telepon berdering. Kira-kira pukul 5.30 WIB, Putri Ketua Pengurus Nahdlatul Ulama (NU) Timor dengan suara penuh penderitaan menyatakan tentang apa yang mereka alami sehari sebelumnya. Ayahnya sedang pergi ke Jakarta, ibu dan adik-adiknya mengungsi ke rumah tetangga. Sedangkan, dia sendiri menelepon dari toko milik tetangga yang sudah hancur berantakan oleh para perusuh. Dengan suara pilu, dia menceritakan semua peristiwa itu dan, pada saat itu juga, dia telah menghubungi aparat keamanan setempat untuk minta perlindungan, namun sia-sia belaka. Pihak aparat ternyata tidak datang. Jangankan menolong, untuk sekadar menengok pun tidak. Mereka hanya menyatakan tidak mampu berbuat apa-apa. Sekali lagi, dengan suara menangis dia memaparkan itu semua. Dan bertanya, pada siapa dia harus melaporkan semua peristiwa itu?
 

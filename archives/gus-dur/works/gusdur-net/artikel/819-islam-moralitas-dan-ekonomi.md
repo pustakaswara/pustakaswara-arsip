@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Suara Pembaruan, 22 Juni 2002.
 tts_source_note_added_at: '2026-12-05T17:36:08.634Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.574Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Suara Pembaruan, 22 Juni 2002.
+
+# Islam, Moralitas, dan Ekonomi
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Sejumlah ahli ekonomi berpendapat bahwa ada kaitan langsung antara Islam dan ekonomi. Dengan demikian, ada yang dinamakan ekonomi Islam, yaitu Islam memuat ajaran-ajaran ekonomi yang harus diterapkan oleh masyarakat kaum muslimin. Pengakuan ini sangatlah menarik, karena kita sudah lama melihat bahwa ekonomi hanyalah bersifat empirik saja, sedangkan agama memiliki nuansa spiritual yang sangat kuat. Jadi, ada sebuah pertanyaan yang sangat menarik, adakah ekonomi Islam?
 

@@ -29,8 +29,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Majalah Tempo No.25 Th.XII, 21 Agustus 1982.
 tts_source_note_added_at: '2026-12-05T17:36:08.485Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.132Z'
 ---
 Tulisan tahun 1982 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.25 Th.XII, 21 Agustus 1982.
+
+# Kasus Terjemahan H.B. Jassin
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Akhirnya, terjemahan Al-Qur’an yang dilakukan H.B. Jassin jadi juga terbit cetakan keduanya. ‘Bacaan Mulia’, Penerbit Yayasan (23 Januari 1942, Jakarta, 1982, xxxviii + 891 halaman).
 

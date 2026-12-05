@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Koran harian Memorandum, 16 Oktober 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.533Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.234Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Koran harian Memorandum, 16 Oktober 2003.
+
+# Membangunkan Indonesia Dari Tidurnya
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Krisis multi dimensi yang sedang kita alami sebagai bangsa sudah berjalan bertahun-tahun. Pengangguran semakin bertambah, sudah puluhan juta orang tidak punya pekerjaan, padahal ukuran pengangguran itu sendiri sudah dibuat demikian rupa oleh Biro Pusat statistik (BPS), sehingga orang yang bekerja menggunakan waktu dengan minimal atau memperoleh hasil sangat sedikit dari pekerjaannya dapat disebut menggangur. Penulis tidak tahu, mengapa ukuran demikian sederhana mengenai orang bekerja atau menganggur, dijadikan ukuran oleh BPS. Padahal saat ini, banyak orang yang bekerja dengan waktu minimal tapi penghasilannya dapat lebih tinggi. Mungkin ini sebagai bagian dari penipuan masyarakat oleh sistem Orde Baru di bidang ekonomi, seperti halnya penggunaan bahasa semu: diamankan untuk ditangkap, disesuaikan untuk kenaikan harga dan sebagainya.
 

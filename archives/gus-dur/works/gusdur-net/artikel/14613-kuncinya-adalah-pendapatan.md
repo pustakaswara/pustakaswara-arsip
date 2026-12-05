@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Memorandum.
 tts_source_note_added_at: '2026-12-05T17:36:08.537Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.257Z'
 ---
 Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Memorandum.
+
+# Kuncinya Adalah Pendapatan
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Dewasa ini, orang ribut membicarakan masalah Korupsi, Kolusi dan Nepotisme disingkat KKN. Korupsi yang dimaksud adalah terjadinya penyalahgunaan uang masyarakat atau uang negara untuk hal-hal yang tidak semestinya, dan biasanya yang melanggar undang-undang. Pengertian kolusi adalah kesepakatan para penguasa dan pengusaha untuk menyalahgunakan wewenang, bagi kepentingan kalangan tadi. Nepotisme adalah penempatan keluarga sendiri atau orang-orang yang dekat dengan kita, tanpa memperhatikan faktor kecakapan dan kebolehan. Karena kuatnya KKN tertanam dalam diri bangsa kita, maka orang tidak percaya bahwa hal itu dapat dihabisi dalam waktu kurang dari satu generasi (30 tahun). Ketidakpercayaan itulah yang membuat KKN tidak dapat diberantas oleh reformasi apapun. Penulis justru berpendapat sebaliknya. KKN memang tidak dapat diberantas dalam waktu satu generasi saja. Namun ia dapat dikikis prinsip-prinsipnya dalam waktu tidak terlalu lama, katakanlah 10 tahun. Ini terlaksana kalau kita tahu permasalahannya dan jika kita menjalankan sistem pengaturan negara yang jelas bertujuan memberantas KKN dengan konsekwen. Tetapi yang terpenting, kita harus tahu pemicunya dan tahu juga cara pemberatasannya. Kedua hal itu sangat penting, karenanya kita harus dalami. Dan dengan pengetahuan mendalam tentang sebab-sebab KKN itu, dapat diambil langkah-langkah untuk melakukan pemberantasan dalam skala/ukuran sangat besar. Hanya dengan cara demikianlah KKN dapat diberantas dan diatasi. Tentu saja ini memerlukan kejujuran pihak-pihak berkuasa dan berkeyakinan seperti itu.
 

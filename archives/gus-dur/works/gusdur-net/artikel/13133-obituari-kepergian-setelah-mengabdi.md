@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kompas. 30 Agustus 2005.
 tts_source_note_added_at: '2026-12-05T17:36:08.518Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.181Z'
 ---
 Tulisan tahun 2005 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas. 30 Agustus 2005.
+
+# Obituari: Kepergian Setelah Mengabdi
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 SEORANG lagi dari deretan tokoh-tokoh kita telah meninggalkan lingkungan, setelah lama menderita sakit: Dr. Nurcholish Madjid.
 

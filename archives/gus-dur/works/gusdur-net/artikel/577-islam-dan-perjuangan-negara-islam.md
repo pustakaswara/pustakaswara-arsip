@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Memorandum, 22 Juni 2002.
 tts_source_note_added_at: '2026-12-05T17:36:08.600Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.494Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Memorandum, 22 Juni 2002.
+
+# Islam dan Perjuangan Negara Islam
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Penulis menerima sebuah permintaan dari teman-teman dalam MILF (Moro Islamic Liberation Front), untuk menghentikan penyerbuan tentara Filipina atas kamp-kamp mereka di Filipina Selatan. Padahal, mereka sudah menandatangani perjanjian Tripoli (Libia) baru-baru ini yang berisikan ketentuan memperjuangkan otonomi daerah itu bagi kaum muslimin, melalui negosiasi dan perundingan. Ini berarti mereka telah meninggalkan perjuangan bersenjata, guna memungkinkan perundingan damai.
 

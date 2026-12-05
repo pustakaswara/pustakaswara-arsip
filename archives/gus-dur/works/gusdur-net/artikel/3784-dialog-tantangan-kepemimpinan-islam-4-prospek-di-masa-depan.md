@@ -30,8 +30,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Jawa Pos, 8 April 1993.
 tts_source_note_added_at: '2026-12-05T17:36:08.581Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.392Z'
 ---
 Tulisan tahun 1993 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Jawa Pos, 8 April 1993.
+
+# Dialog Tantangan Kepemimpinan Islam 4: Prospek di Masa Depan
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Berhasil mengantarkan umat ke era kemajuan emansipasi, namun menghadapi begitu banyak kemelut dalam berbagai aspek kehidupannya. Begitulah gambaran kepemimpinan umat Islam dewasa ini. Itu pernyataan sederhana, yang dalam dirinya mengandung kompleksitas sangat tinggi dari sebuah pola kehidupan. Akan tetapi, yang lebih penting adalah mempertanyakan, dapatkah momentum kemajuan dan emansipasi itu diupayakan tetap berlanjut, bahkan berkembang lagi?
 

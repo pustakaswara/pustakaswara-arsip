@@ -34,8 +34,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kompas, 14 Februari 2004.
 tts_source_note_added_at: '2026-12-05T17:36:08.630Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.569Z'
 ---
 Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 14 Februari 2004.
+
+# Keadilan dan Rekonsiliasi
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Minggu lalu, di bilangan Kramat V, Jakarta, penulis me­resmikan sebuah panti jompo milik sebuah yayasan yang dipimpin orang­-orang eks Tapol (Tahanan Politik) dan Napol (Narapidana Politik), kasarnya orang­-orang PKI (Partai Komunis Indonesia) yang sudah dibubarkan. Mereka mendirikan sebuah panti jompo di gedung bekas kantor Gerwani (Gerakan Wanita Indonesia), yang dianggap sebagai organisasi perempuan PKI. Peresmian yang diminta mereka secara apa adanya pada pagi yang cerah itu, disaksikan antara lain oleh SK Trimurti [1], salah seorang pejuang kemerdekaan kita. Ini penulis lakukan karena solidaritas terhadap nasib mereka, yang sampai sekarang pun masih mengalami tekanan­-tekanan dan kehilang­an segala­-galanya. Puluhan ribu, mungkin ratusan ribu orang dipenjarakan, karena dituduh “terlibat” dan bahkan memimpin PKI. Banyak yang meninggal dunia dalam keadaan sangat me­nyedihkan, sedangkan yang masih hidup banyak yang tidak me­miliki hak­-hak politik sama sekali, termasuk hak memilih dalam pemilu. Rumah­-rumah dan harta benda mereka yang dirampas. Dan stigma (cap) pengkhianat bangsa, tetap melekat pada diri mereka hingga saat ini.
 

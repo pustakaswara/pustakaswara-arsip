@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Proaksi, 26 November 2004.
 tts_source_note_added_at: '2026-12-05T17:36:08.509Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.164Z'
 ---
 Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Proaksi, 26 November 2004.
+
+# Tradisionalisme yang Diinginkan
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 HAMPIR tiap pagi sehabis sholat subuh, penulis harus bersalaman dengan para peziarah dari luar kota. Dua jam sebelum tulisan ini didiktikan, datanglah rombongan para peziarah dari Sukorejo, Pasuruan, berjumlah puluhan orang. Mereka sudah tiga malam berada di jalan, tidur di berbagai tempat. Sebelum bertemu dan bersalaman dengan penulis, mereka tidur dan melaksanakan sholat subuh di Masjid Al Munawarroh, Ciganjur. Ketika penulis bertanya rute mereka, mereka memberikan jawaban yang sudah diketahui sebelumnya oleh penulis, yaitu berziarah ke makam/ kuburan para Wali Sembilan (Wali Sanga) yang terletak di Jawa Timur, Jawa Tengah dan Jawa Barat (Sunan Gunung Jati di Cirebon).
 

@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kedaulatan Rakyat, 21 Desember 2002.
 tts_source_note_added_at: '2026-12-05T17:36:08.606Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.560Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat, 21 Desember 2002.
+
+# Negara dan Kepemimpinan dalam Islam
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Sebenarnya, terdapat hubungan sangat erat antara kepemimpinan dan konsep negara dalam pandangan Islam. Penulis pernah mengemukakan sebuah sumber tertulis (dalil naqli) dalam pandangan Islam. Adagium itu adalah “Tiada Islam tanpa kelompok, tiada kelompok tanpa kepemimpinan, dan tiada kepemimpinan tanpa ketundukan” (La Islama Illa bi Jama’ah wala Jama’ata Illa bi Imarah wala Imarata Illa Bi Tha’ah).
 

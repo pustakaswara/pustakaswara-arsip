@@ -32,8 +32,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Majalah Aula No.3 Th.VII, Maret 1986.
 tts_source_note_added_at: '2026-12-05T17:36:08.573Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.375Z'
 ---
 Tulisan tahun 1986 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Aula No.3 Th.VII, Maret 1986.
+
+# Beda Tugas NU dan Tugas Negara
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 NU sudah menetapkan garis bahwa pelaksanaan kehidupan arang Islam harus diatur oleh akhlak Islamiah muslimah. Bila orang Islam berkiprah di bidang pendidikan, ekonomi dan lain-lainnya itu hanya untuk menunjang perkembangan akhlak itu.
 

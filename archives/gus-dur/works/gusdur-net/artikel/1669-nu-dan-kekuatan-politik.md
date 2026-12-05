@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Duta Masyarakat, 1 februari 2005.
 tts_source_note_added_at: '2026-12-05T17:36:08.549Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.294Z'
 ---
 Tulisan tahun 2005 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Duta Masyarakat, 1 februari 2005.
+
+# NU dan Kekuatan Politik
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Nahdlatul Ulama penyambung penggantian Raja Jawa di Surakarta dari Susuhunan Pakubuwono XII ke Sinuhun Pakubuwono XIII (yang sampai sekarang masih diperebutkan antara Gusti Ngabehi dan Gusti Tejo Wulan), melalui seorang Ketua PBNU yang penulis lupa namanya. Mau tidak mau, NU harus melakukan keseimbangan sikap dengan mengeluarkan pernyataan umum-umum saja. Sehingga siapa pun yang belakangan menjadi Sinuhun Pakubuwono XII, akan dapat mengajukan klaim bahwa dialah orang yang didukung NU. Dari contoh ini saja, sudah terlihat bagaimana penting tindakan yang dilakukan penyeimbangan politik antara orang-orang yang saling berbeda. Ini berarti, baik dalam penetapan siapa yang menjadi penguasa maupun dalam hal-hal lain, NU memerlukan keseimbangan politik berbeda-beda, sesuai dengan bidang masing-masing. Jika hal ini tidak diperhatikan, perjalanan NU akan terseok-seok. Dan mungkin akan ada hal-hal yang merugikan NU sendiri.
 

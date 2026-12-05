@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Duta Masyarakat, 8 Desember 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.598Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.484Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Duta Masyarakat, 8 Desember 2003.
+
+# Benarkah PETA Untuk Kyai
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Dalam tulisannya Letjen TNI (Purn.) Z.A Maulani mengemukakan bahwa pihak militer Jepang mempersiapkan tentara PETA (Pembela Tanah Air), didirikan dengan para Kyai sebagai Komandan Batalyon (dai-dancho)nya, sedangkan mereka yang tidak mempunyai basis massa di pesatren atau kaum Priyayi diangkat sebaga komandan kompi dan peleton (chodan-cho dan shudan-cho). Menurut Maulani jumlah laskar PETA sebanyak 60 batalyon, namun menurut sebuah sumber lain (Mansur Suryanegara) mereka berjumlah 100 batalyon. Namun ketika pembentukan PETA disusul Hizbullah dan Barisan Sabilillah, belakangan menurut Suyanegara, para Kyai itu hanya memimpin Hizbullah dan Sabililah saja dengan jumlah 40 Batalyon. Sedangkan Maulani menggambarkan sedikit demi sedikit kepemimpinan batalyon “diambil alih” oleh para komandan kompi non kyai tersebut ini, karena banyak para Komandan Batalyon dari lingkungan Kyai itu kembali ke pesantren untuk mengajar.
 

@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   koran Harian Sindo, 20 Februari 2008.
 tts_source_note_added_at: '2026-12-05T17:36:08.524Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.191Z'
 ---
 Tulisan tahun 2008 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di koran Harian Sindo, 20 Februari 2008.
+
+# Membandingkan Kepemimpinan
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Raymond White menuliskan sekitar 40 tahun yang lalu, bahwa ada perbedaan antara kepemimpinan (leadership) Richard Nixon dengan John F. Kennedy. White menggambarkan kepemimpinan model Nixon itu sebagai kepemimpinan kepala kelasi (boatswain). Ia memimpin para kelasi di ruangan bawah untuk menimba air yang masuk akibat badai dan membuangnya ke laut. Sepanjang waktu badai berlangsung ia harus siaga memimpin para kelasi untuk menjaga agar kapal mereka tidak sarat dengan air yang dibawa badai itu. Kalau ia lupa sekitar 15 menit saja, kapal yang ditumpanginya akan tengelam. Artinya, ia harus menjaga, dengan kepemimpinannya itu agar keselamatan kapal laut mereka tidak tenggelam dalam perjalanan. Kepemimpinan seperti ini sangat diperlukan dalam berbagai bidang.
 

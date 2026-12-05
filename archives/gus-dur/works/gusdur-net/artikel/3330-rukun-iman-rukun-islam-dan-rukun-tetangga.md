@@ -29,8 +29,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Pelita.
 tts_source_note_added_at: '2026-12-05T17:36:08.577Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.382Z'
 ---
 Tulisan tahun 1988 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Pelita.
+
+# Rukun Iman, Rukun Islam, dan “Rukun Tetangga”
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Rukun iman, semua orang sudah tahu. Iman kepada Allah, kepada para malaikat, para utusan Allah, kitab-kitab suci, kepada adanya hari kiamat nanti, dan kepada kepastian nasib di tangan Allah semata- mata Rukun Islam juga jelas, yang pernah belajar agama Islam tahu, syahadat, shalat, zakat, puasa, dan menunaikan ibadah haji bagi yang mampu.
 

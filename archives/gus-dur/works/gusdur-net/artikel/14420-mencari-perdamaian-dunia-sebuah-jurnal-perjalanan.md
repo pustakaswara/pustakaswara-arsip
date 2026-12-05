@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kedaulatan Rakyat, 9 Oktober 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.533Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.233Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat, 9 Oktober 2003.
+
+# Mencari Perdamaian Dunia: Sebuah Jurnal Perjalanan
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Penulis merasa belum pernah sesibuk minggu pertama bulan Oktober 2003. Mulanya pada tanggal 10 September, penulis didatangi Duta Besar Prancis di Jakarta, yang menyampaikan undangan Kementerian Luar Negeri Prancis, agar menghadiri sebuah simposium di Paris Perancis tanggal 2-4 Oktober. Penulis menerima undangan itu karena Presiden Jacques Chiraq mengusulkan agar penulis menyampaikan makalah dalam acara itu, dan waktu presentasi penulis jatuh pada tanggal 2 Oktober. Ini adalah suatu kehormatan, karena berarti apa yang dikemukakan penulis akan menjadi pertimbangan bagi kebijakan luar negeri bangsa itu di masa depan. Tema simposium itu sendiri, yaitu “Agama-agama, Terorisme dan Toleransi” harus ditinjau oleh penulis dari pandangan agama Islam. Suatu kehormatan pula, bahwa pandangan penulis yang dianggap mewakili pandangan kaum Muslimin di Indonesia, dinilai pantas menjadi masukan simposium itu. Kesempatan ini juga menunjukkan peranan negeri kita yang semakin bertambah besar, karena memiliki kaum Muslimin moderat di seluruh dunia.
 

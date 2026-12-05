@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Koran Harian Memorandum, 25 Desember 2002.
 tts_source_note_added_at: '2026-12-05T17:36:08.527Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.197Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Koran Harian Memorandum, 25 Desember 2002.
+
+# Lain Tingkatan, Berbeda Cara
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Kalau naik pesawat terbang jalur internasional, kita akan melihat perbedaan maskapai penerbangan masing-masing. Jika menumpang pesawat terbang SIA (maskapai penerbangan milik Singapura) kita langsung merasakan adanya efisiensi dalam pengelolaannya. Sedangkan para penumpang, hampir seluruhnya terdiri dari para usahawan dan orang-orang bisnis. Kita tidak mendengar orang tertawa terbahak-bahak, juga tidak mendengar suara anak menangis, baik dalam pesawat terbang maupun saat turun di airport dari pesawat terbang. Walhasil, suasana hening, karena di kalangan para penumpang tidak ada yang membawa anak-anak. Suasana dibuat menjadi demikian hening, sebagai penghormatan terhadap para penumpang yang segera akan menunaikan tugas bisnis di darat, segera setelah pesawat terbang sampai di tempat tujuan. Karena situasi hening dan efisien itu pernah ada orang menjuluki SIA sebagai “safe but unhuman airlines”.
 

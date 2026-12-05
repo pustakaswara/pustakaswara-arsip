@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Koran Harian Duta Masyarakat, 28 November 2002.
 tts_source_note_added_at: '2026-12-05T17:36:08.526Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.196Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Koran Harian Duta Masyarakat, 28 November 2002.
+
+# Tantangan Dalam Pelaksanaan
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Menurut pemikiran yang terjadi saat ini, seperti yang sudah diramalkan orang terlebih dahulu, akibat dari “hancurnya” pelaksanaan masyarakat komunistik, maka terjadi penolakan sangat besar terhadap ideologi tersebut. Jarang orang mau melihatnya lebih jauh seperti yang dilakukan oleh Milovan Djilas dalam bukunya “the new class”. Dalam tulisannya ia meramalkan, komunisme akan hancur karena ia mengabdi kepada kepentingan kelas pelaksana/aparatchik, yang merupakan birokratisasi sebuah partai komunis. Karena pendapatnya itu Djilas dikucilkan dari partai komunis manapun dan diisolasi oleh mendiang Josef Broz Tito, dari Partai Komunis Yugoslavia. Tetapi setiap orang yang jujur, termasuk tokoh Partai Komunis Cekoslovakia, Alexander Dubcek . Karena ia berani menentang birokrasi partai komunis Uni Soviet, akhirnya ia pun dibuang dari jabatan PM Cekoslovakia, dan kembali menjadi pengawas hutan di negeri itu, hingga matinya kira-kira seperempat abad yang lalu.
 

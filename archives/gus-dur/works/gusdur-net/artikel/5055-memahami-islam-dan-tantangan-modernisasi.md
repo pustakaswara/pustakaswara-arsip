@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kedaulatan Rakyat, 1 Oktober 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.598Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.482Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat, 1 Oktober 2003.
+
+# Memahami Islam dan Tantangan Modernisasi
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Banyak cara dapat digunakan dalam memahami agama Islam melalui sejarahnya yang panjang, lebih dari empat belas abad lamanya. Kita harus dapat memahaminya dengan tepat, untuk dapat menghindarkan diri dari kesalahan-kesalahan kesimpulan yang dapat berakibat sangat berat bagi kaum Muslimin pada umumnya. Ambil sebagai contoh, tragedi gedung WTC di New York 11 September 2001. Tindak kekerasan yang ditimpakan atas diri Osama bin Laden, yang belum pernah dibuktikan melalui pengadilan manapun, telah menimbulkan citra di banyak negara bahwa para teroris saat ini “menguasai” dunia Islam. Bahkan lebih jauh, banyak orang di sejumlah negara menggangap Islam adalah agama terorisme, minimal Islam membenarkan penggunaan kekerasan. Ini tentu adalah tuduhan yang tidak benar, tetapi itu dipercayai banyak orang. Dan kalau yang percaya itu adalah seorang presiden, seperti Presiden Bush dari sebuah negara adi kuasa, dalam hal ini Amerika Serikat maka dapat dibayangkan betapa dahsyat akibatnya bagi kaum Muslimin.
 

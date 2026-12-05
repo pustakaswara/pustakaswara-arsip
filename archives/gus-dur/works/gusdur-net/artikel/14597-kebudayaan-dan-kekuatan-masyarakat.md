@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Duta Masyarakat, 5 Januari 2004.
 tts_source_note_added_at: '2026-12-05T17:36:08.537Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.256Z'
 ---
 Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Duta Masyarakat, 5 Januari 2004.
+
+# Kebudayaan dan Kekuatan Masyarakat
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Dalam 3 tahun terakhir ini, kita sebagai bangsa didera habis-habisan oleh berbagai hal yang menyangkut hidupnya. Krisis multidimensi di berbagai bidang, terus menyelimuti perjalanan kita sebagai bangsa yang terhormat. Memang terkadang seolah-olah kita kehilangan identitas diri, namun di lain pihak ternyata keuletan masyarakat kita mampu mengatasinya dalam waktu yang relatif tidak terlalu lama. Ini di buktikan oleh beberapa kejadian yang menimpa kehidupan kita, seperti terorisme dengan pemboman di Bali, Hotel Marriott (Jakarta), konflik di daerah Ternate dan Poso (Sulawesi Tengah), ternyata hal itu tidak menimbulkan huru-hara bagi bangsa kita sebagaimana diharapkan oleh para pelakunya. Dunia luar boleh panik atas kejadian-kejadian di atas, namun kehidupan bangsa kita berjalan terus tanpa banyak gangguan.
 

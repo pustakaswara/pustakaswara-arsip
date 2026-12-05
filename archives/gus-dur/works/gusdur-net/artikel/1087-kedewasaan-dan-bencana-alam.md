@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Proaksi, 28 Januari 2005.
 tts_source_note_added_at: '2026-12-05T17:36:08.496Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.144Z'
 ---
 Tulisan tahun 2005 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Proaksi, 28 Januari 2005.
+
+# Kedewasaan dan Bencana Alam
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Radio swasta Jakarta News FM pada tanggal 25 Januari 2005 malam hari menyiarkan laporan tentang banjir di kawasan Kampung Melayu. Dalam siaran itu, penyiarnya menyebutkan sikap seorang warga kawasan itu, entah penduduk biasa atau seorang pejabat pemerintah di tingkat kelurahan, yang menyatakan pentingnya mempersiapkan agar para pengungsi dapat ditampung sebaik-baiknya, kalau perlu di bangunan Perguruan Katholik Santa Maria.
 

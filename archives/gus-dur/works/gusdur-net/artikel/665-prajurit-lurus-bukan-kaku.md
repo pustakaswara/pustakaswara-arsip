@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Sindo, 6 Agustus 2007.
 tts_source_note_added_at: '2026-12-05T17:36:08.604Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.545Z'
 ---
 Tulisan tahun 2007 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Sindo, 6 Agustus 2007.
+
+# Prajurit Lurus, Bukan Kaku
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Haris Sudarno seorang purnawirawan Mayjen TNI, terakhir menjadi anggota DPR dari Fraksi ABRI. Dulunya, dia pernah menjadi Panglima Kodam V Brawijaya di Jawa Timur. Suatu waktu, dia menerima laporan para komandan korem di bawahnya, Komandan Korem di Madiun Kolonel Luhut B. Panjaitan.
 

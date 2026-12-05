@@ -31,8 +31,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Suara Pembaruan.
 tts_source_note_added_at: '2026-12-05T17:36:08.642Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.584Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Suara Pembaruan.
+
+# Sistem Budaya Daerah Kita dan Modernisasi
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Beberapa belas tahun lalu, Lembaga Ilmu Pengetahuan Indonesia (LIPI) mengadakan penelitian tentang 14 sistem budaya daerah di negeri kita. Sistem budaya daerah Aceh hingga Nusa Tenggara Timur (NTT) diteliti, termasuk sistem budaya Jawa I dan Jawa II. Yang dimaksudkan dengan sistem budaya Jawa I adalah sistem budaya Jawa yang ada di daerah-daerah pusat keraton, seperti Yogyakarta dan Solo. Sebaliknya, sistem budaya Jawa II adalah Jawa pinggiran, terutama di Jawa Timur. Budaya pesantren, dalam hal ini, termasuk sistem budaya Jawa II.
 

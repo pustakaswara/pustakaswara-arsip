@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kompas, 4 Februari 1994.
 tts_source_note_added_at: '2026-12-05T17:36:08.634Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.573Z'
 ---
 Tulisan tahun 1994 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 4 Februari 1994.
+
+# Individu, Negara, dan Ideologi
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Hubungan antara warga negara sebagai individu dan negara sebagai kolektivitas pemerintahan kembali mencuat ke permukaan, sebagai isu perdebatan dan refleksi pemikiran, dalam beberapa tahun terakhir ini. Manifestasi dari munculnya hal itu tampak jelas dalam perdebatan yang berlangsung antara negara-negara berindustri maju sebagai pemberi bantuan atau mitra dagang di satu pihak dan negara-negara berkembang di pihak lain dalam tahun-tahun terakhir.
 

@@ -30,8 +30,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   (Media belum terlacak).
 tts_source_note_added_at: '2026-12-05T17:36:08.591Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.451Z'
 ---
 Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di (Media belum terlacak).
+
+# Dasarnya Ambruk, Memerlukan Penataan Kembali
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Peringatan natal, lebaran, dan tahun baru beberapa waktu lalu, memang unik. Suasana kegembiraan tidak meluap seperti tahun lalu, bahkan kelesuan terasa menghantui pasar-pasar kita. Dari hasil survei di beberapa pasar seluruh Indonesia menunjukkan bahwa hanya pakaian anak-anak yang banyak diminati. Sementara, pasar-pasar swalayan di berbagai kota terlanjur membeli suplai barang secara besar-besaran, namun tidak terjual.
 

@@ -31,8 +31,14 @@ tts_source_note_text: >-
   Buku Kumpulan Kolom dan Artikel KH. Abdurrahman Wahid Selama Era Lengser
   (2002).
 tts_source_note_added_at: '2026-12-05T17:36:08.491Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.139Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Buku Kumpulan Kolom dan Artikel KH. Abdurrahman Wahid Selama Era Lengser (2002).
+
+# Gila NU, NU Gila
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Pada suatu malam, setelah jam 01.00 WIB, dokter Fahmi Dja’far Saifuddin menjemput penulis di rumah Jl. Kutilang, Cilandak. Maksudnya, adalah mengajak penulis ke Tanjung Priok, karena ada telepon agar kami berdua saat itu juga pergi ke sana. Penulis nyatakan pada dokter itu, bahwa kalau kita datang sebelum jam 24.00 WIB maka kita dianggap orang gila NU. Dan, kalau di atas jam 24.00 WIB malam maka yang melakukan hal itu adalah NU gila. Dokter kita itu pun tertawa dengan guyonan penulis, tetapi ia terus-menerus membicarakan bagaimana memperbaiki NU. Kerena ia besan penulis, sejak adik penulis -Ir. Sholahuddin Wahid kawin dengan adiknya, maka penulis tidak sampai hati memotong pembicaraannya. Akhirnya, hingga jam 03.00 dini hari, kami berdua baru selesai berbincang-bincang tentang NU, dan jadilah kami berdua orang NU gila.
 

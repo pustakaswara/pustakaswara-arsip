@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kedaulatan Rakyat, 28 Januari 2004.
 tts_source_note_added_at: '2026-12-05T17:36:08.552Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.302Z'
 ---
 Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat, 28 Januari 2004.
+
+# Islam, Nasionalis, dan Orang Arab
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Peter Mansfield, dalam bukunya History of the Middle East, menyatakan bahwa Islam memang sejak kelahirannya tidak mengemukakan konsep tentang sebuah negara. Namun, seluruh bangunan hukum, tradisi, dan ajaran-ajaran Islam bertumpu pada kekuasaan negara untuk mengatur kehidupan individu menurut garis-garis yang jelas. Mereka harus kawin berdasarkan aturan-aturan tertentu, membagi waris juga menurut aturan-aturan tertentu. Mereka harus taat pada pimpinan, seluruhnya merupakan acuan kenegaraan. Tidak heranlah, jika kaum muslimin banyak yang berpendapat, bahwa Negara Islam itu harus didirikan oleh mereka.
 

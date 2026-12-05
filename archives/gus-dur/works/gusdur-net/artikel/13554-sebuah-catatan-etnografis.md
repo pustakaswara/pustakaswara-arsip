@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   website seputar nu dan gus dur upload tgl 1 Mei 2010.
 tts_source_note_added_at: '2026-12-05T17:36:08.525Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.192Z'
 ---
 Tulisan tahun 2025 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di website seputar nu dan gus dur upload tgl 1 Mei 2010.
+
+# Sebuah Catatan Etnografis
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 BAHARUDDIN Aritonang berasal dari Tanah Batak. Dia berasal dari daerah selatan Batak yang umumnya beragama Islam. Berbeda dari orang-orang Batak yang berasal dari utara dan beragama Kristen, hampir-hampir tidak ada catatan etnografis tentang orang-orang Batak dari daerah Mandailing ke selatan hingga sampai perbatasan Sumatera Barat itu. Karenanya, penggambaran bagaimana orang-orang Batak berpuasa mempunyai arti sangat penting bagi kita. Setidak-tidaknya untuk mengetahui secara lengkap perbedaan-perbedaan antara orang-orang Batak dari daerah Mandailing dan orang-orang Batak dari sebelah utara. Inilah sebabnya mengapa penulis merasa penting untuk sekedar ”memperkenalkan” keseluruhan catatan yang dibuat oleh Aritonang tersebut. Dengan demikian, sedikit banyak kita memperoleh kelengkapan pengertian tentang orang-orang Mandailing itu. Yang cukup menarik dari deskripsi Aritonang itu adalah kenyataan bahwa catatan-catatan itu bersifat lengkap. Dimulai dari penggunaan marpangir sebagai tradisi menyambut Ramadhan.
 

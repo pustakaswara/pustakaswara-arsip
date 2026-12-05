@@ -30,8 +30,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kompas, 15 Mei 2002.
 tts_source_note_added_at: '2026-12-05T17:36:08.604Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.556Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 15 Mei 2002.
+
+# Islam: Apakah Bentuk Perlawanannya?
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Pada pertengahan bulan Mei 2002, penulis menyampaikan penilaiannya atas diri KH. A. Mutamakkin dalam sebuah seminar yang berlangsung di IAIN (UIN, red) Syarif Hi­dayatullah, Ciputat. Pendapat itu dikemukakan dalam seminar untuk menyambut terbitnya sebuah buku [1] tentang diri beliau, yang memang benar-­benar merupakan karya berbobot ilmiah dan melihat peranan beliau dari berbagai sudut pandang. Baik dari aspek epistemologis, kesejarahan maupun aspek sosiologis. Karya tersebut memerlukan sebuah penanganan serius yang harus diteruskan oleh para peneliti lainnya.
 

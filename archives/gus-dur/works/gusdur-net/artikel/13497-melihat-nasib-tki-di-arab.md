@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   koran Harian Sinar Harapan, 08 Juni 2004.
 tts_source_note_added_at: '2026-12-05T17:36:08.523Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.190Z'
 ---
 Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di koran Harian Sinar Harapan, 08 Juni 2004.
+
+# Melihat Nasib TKI di Arab
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Yang dimaksudkan dengan TKI dalam tulisan ini, adalah tenaga kerja Indonesia. Misalnya TKI yang bekerja di Saudi Arabia (SA) dan negeri-negeri Arab lainnya, seperti di Kuwait dan negara-negara lain di kawasan Teluk Arab. Pada umumnya, mereka bekerja sebagai pembantu rumah tangga, sopir atau bekerja kasar lainnya. Kita sudah banyak mendengar tentang mereka, bahkan belum lama ini suasana dibuat geger oleh seorang TKI perempuan yang membunuh majikannya di sebuah negara Teluk.
 

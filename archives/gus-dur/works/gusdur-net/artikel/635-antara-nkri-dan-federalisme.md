@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Sindo, 10 April 2007.
 tts_source_note_added_at: '2026-12-05T17:36:08.603Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.541Z'
 ---
 Tulisan tahun 2007 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Sindo, 10 April 2007.
+
+# Antara NKRI dan Federalisme
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Istilah NKRI dipakai oleh para pendiri negara ini untuk menunjukkan bahwa ia adalah sebuah negara dengan kepemimpinan tunggal dan arah perjalanan hidup yang sama bagi warga bangsa ini.
 

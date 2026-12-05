@@ -29,8 +29,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Majalah Tempo No.48 Th.XI, 30 Januari 1982.
 tts_source_note_added_at: '2026-12-05T17:36:08.567Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.340Z'
 ---
 Tulisan tahun 1982 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.48 Th.XI, 30 Januari 1982.
+
+# Qashidah
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 KETIKA ia memperkenalkan diri melalui telepon, saya belum tahu apa yang dirisaukannya. Ia minta waktu untuk bertemu. Langsung saya katakan sebaiknya dilakukan sore itu juga.
 

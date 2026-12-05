@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Proaksi 21 Desember 2004.
 tts_source_note_added_at: '2026-12-05T17:36:08.513Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.173Z'
 ---
 Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Proaksi 21 Desember 2004.
+
+# Tembok Besar, Lambang Penderitaan?
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 KETIKA penulis dan rombongan mengunjungi Tembok Besar (Great Wall) sekitar 90 menit naik mobil dari Beijing, udara sedang dingin, ada salju turun, dan Tembok Besar itu sendiri licin karena es. Karenanya, penulis dibawa ke ruang tamu sedangkan yang lain tetap naik ke sana. Ditakutkan, karena Tembok Besar sedang licin nantinya penulis akan terjatuh dan luka. Penulis menurut saja, dan di ruang tunggu penulis mendapatkan cerita tentang bagaimana Tembok Besar itu dibangun. Yang bercerita adalah seorang wanita yang kebetulan menjadi Kepala Pengurus Tembok Besar di daerah itu, yaitu daerah yang menjadi silang jalan antara berbagai rute perdagangan. Dengan minum teh hangat yang disediakan tuan rumah, penulis mendengarkan cerita tentang berdirinya Tembok Besar itu. Cerita yang disajikan datar-datar saja, tanpa emosi dan sebagainya, padahal yang diceritakan adalah kisah sangat memilukan.
 

@@ -32,8 +32,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Majalah Tempo No.48 Th.XII, 29 Januari 1983.
 tts_source_note_added_at: '2026-12-05T17:36:08.488Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.135Z'
 ---
 Tulisan tahun 1983 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.48 Th.XII, 29 Januari 1983.
+
+# Kerudung dan Kesadaran Beragama
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Kerudung adalah “pemandangan” biasa di kalangan kaum muslimin yang taat beragama. Tidak semua wanita muslim dikenal dengan sebutan muslimat, menggunakannya. Namun porsi pemakainya cukup besar guna melekatkan predikat “biasa” di atas. Ke pasar, rumah sakit, masjid maupun pesta dan upacara, pendeknya ke semua keperluan di luar rumah, kerudung selalu di pakai, begitu juga di rumah, kalau sedang ada tamu.
 

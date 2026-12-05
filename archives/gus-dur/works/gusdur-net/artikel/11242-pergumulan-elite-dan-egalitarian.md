@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Majalah Panji Masyarakat No.361 Th.XXIII, 1 Juni 1982.
 tts_source_note_added_at: '2026-12-05T17:36:08.497Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.145Z'
 ---
 Tulisan tahun 1982 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Panji Masyarakat No.361 Th.XXIII, 1 Juni 1982.
+
+# Pergumulan Elite dan Egalitarian
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Kasus pengunduran diri Pak Idham, yang cukup “mengguncangkan” warga NU itu, masalahnya kompleks sekali. Tidak bisa dilihat semata-mata dari personalia yang terlibat. Kita tak bisa menarik kesimpulan hanya dari letupan peristiwa sekarang ini. Sebab hal itu menyangkut soal mekanisme dan watak organisasi NU sendiri, dalam konteksnya dengan perjuangan politik. Tapi, itulah politik. Seperti kata pepatah, politik adalah “seni dari segala yang mungkin”. Nah, wajah NU sekarang ini pun, tak terlepas dari hal ini. Sedihnya, NU sekarang ini masih saja getol menggumuli politik.
 

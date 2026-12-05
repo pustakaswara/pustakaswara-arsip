@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Majalah Amanah No.60, 21 Oktober 1988.
 tts_source_note_added_at: '2026-12-05T17:36:08.497Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.146Z'
 ---
 Tulisan tahun 1988 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Amanah No.60, 21 Oktober 1988.
+
+# Satpam Juga Mampu Berbuat Banyak (NU Sebagai Satpam)
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 AMANAH No. 58 (23 Sept. s/d 6 Okt. 1988) mengulas lelucon saya, bahwa NU sekarang berfungsi bagaikan Satpam. Terlihat dalam ucapan itu ketidak setujuan penulisnya (ataukah majalah AMANAH sendiri) atas cetusan pengamatan tersebut. Wajar saja, ada yang tidak setuju. Nabi pun ditentang orang, apalagi hanya seorang ketua ormas saja.
 

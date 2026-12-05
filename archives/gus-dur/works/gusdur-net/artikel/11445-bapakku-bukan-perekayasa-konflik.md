@@ -23,8 +23,14 @@ tts_source_note_text: >-
   Tulisan ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4
   (1999-2001 M), dari arsip GusDur.Net.
 tts_source_note_added_at: '2026-12-05T17:36:08.498Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.146Z'
 ---
 Tulisan ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+
+# Bapakku Bukan Perekayasa Konflik
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Senin malam, 25 Pebruari 2012, saya membaca mention di twitter tentang berita Cak Imin yang akan mendirikan monumen GusDur di Singkawang, Kalimantan. Kota yang banyak dihuni saudara sebangsa berdarah Tionghoa, yang tentu saja sangat menghormati Gus Dur. Walau saya mempertanyakan apakah kiranya sebagai orang yang substantif dan tidak suka seremoni, Bapak suka dibuatkan monumen; bukan soal itu yang mengganggu batin saya. Sudah beberapa waktu terakhir ini, saya ingin menulis tentang Bapak dan konflik PKB cak Imin dari kacamata saya sebagai anak. Tulisan ini adalah kegelisahan saya atas narasi yang semakin sering saya dengar dari mulut dan tulisan orang-orang PKB Cak Imin.
 

@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kedaulatan Rakyat, 18 Agustus 2002.
 tts_source_note_added_at: '2026-12-05T17:36:08.505Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.157Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat, 18 Agustus 2002.
+
+# Islam dan Orientasi Bangsa
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Yang paling banyak dilakukan orang adalah mengacaukan antara orientasi kehidupan dengan konsep sebuah bangsa. Makanya sering ada kerancuan dengan menganggap adanya sebuah konsep negara dalam Islam. Atas dasar ini, orang pandai –semacam Abul A’la Al-Maududi, menganggap ideologi sebagai sebuah kerangka-pandang Islam. Karena itulah, ia lalu menganggap tidak ada nasionalisme dalam Islam, karena Islam bersifat universal bagi seluruh umat manusia. Tentunya, ini berhadapan dengan kenyataan bahwa sangat besar jumlah kaum muslimin yang memeluk nasionalisme, seperti mendiang Bung Karno. Pertanyaannya, dapatkah mereka dianggap kurang Islam dibanding ulama besar tersebut?
 

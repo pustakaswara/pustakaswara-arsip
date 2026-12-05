@@ -31,8 +31,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Duta Masyarakat, 23 Februari 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.606Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.561Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Duta Masyarakat, 23 Februari 2003.
+
+# NU dan Negara Islam (1)
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Sebuah pertanyaan diajukan kepada penulis: apakah reaksi NU (Nahdlatul Ulama) terhadap gagasan Negara Islam (NI), yang dikembangkan oleh beberapa partai politik yang menggunakan nama tersebut? [1] Pertanyaan ini sangat menarik untuk dikaji terlebih dahulu dan dicarikan jawaban yang tepat atasnya. Ini berarti, keingintahuan akan hubungan NU dan keadaan bernegara yang kita jalani sekarang ini dipersoalkan orang. Dengan kata lain, pendapat NU sekarang bukan hanya menjadi masalah intern organisasi yang didirikan tahun 1926 itu saja, melainkan sudah menjadi “bagian” dari kesadaran umum bangsa kita. Dengan berupaya menjawab pertanyaan tersebut, penulis ingin menjadi bagian dari proses berpikir bangsa ini yang sangat luas. Sebuah keinginan yang pantas­-pantas saja dimiliki seseorang yang sudah sejak lama tergoda oleh gagasan NI.
 

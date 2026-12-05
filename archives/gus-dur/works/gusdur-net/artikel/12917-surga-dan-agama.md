@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kompas, 02 Desember 2005.
 tts_source_note_added_at: '2026-12-05T17:36:08.511Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.167Z'
 ---
 Tulisan tahun 2005 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 02 Desember 2005.
+
+# Surga dan Agama
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Beberapa hari setelah tertembaknya Dr. Azahari di Batu, Jawa Timur, Habib Rizieq menyatakan (dalam hal ini membenarkan ungkapan) bahwa pelaku terorisme di Indonesia itu akan masuk surga. Ia menyampaikan rasa simpati dan menilainya sebagai orang yang mati syahid. Pernyataan ini seolah memperkuat pendapat seorang teroris yang direkam dalam kepingan CD, mati dalam pemboman di Bali akan masuk surga. Ini tentu karena si teroris yakin akan hal itu. Dengan demikian jelas bahwa motif tindakannya dianggap melaksanakan ajaran agama Islam. Ungkapan ini sudah tentu dalam membenarkan dan menyetujui tindak kekerasan atas nama Islam. Benarkah demikian?
 

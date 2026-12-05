@@ -31,8 +31,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   (Media belum terlacak).
 tts_source_note_added_at: '2026-12-05T17:36:08.597Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.476Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di (Media belum terlacak).
+
+# Membaca Sejarah Lama (22)
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Kekuasaan birokrasi pemerintahan di negara kita menunjukkan kecenderungan semakin terpusatnya kekuasaan. Ini terjadi di masa lampau, maupun pada saat ini, sebagaimana digambarkan baik oleh sejarah resmi maupun oleh cerita-cerita tutur. Mereka menggunakan nama yang berbeda-beda dari satu ke lain tempat ataupun dari satu ke lain generasi. Sebagaimana gambaran Charles Issawi, seorang ahli sejarah ekonomi dari Libanon, tentang masyarakat Mesir.
 

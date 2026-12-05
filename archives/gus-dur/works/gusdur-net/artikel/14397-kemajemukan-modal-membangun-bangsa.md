@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Memorandum.
 tts_source_note_added_at: '2026-12-05T17:36:08.530Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.204Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Memorandum.
+
+# Kemajemukan Modal Membangun Bangsa
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Bangsa kita sejak dulu sudah mejemuk dari sudut ras, kita mengenal paling tidak dua ras utama, yaitu Melayu dan Austro Melanesia, yang satu berkulit langsat dan yang satunya berkulit hitam, yang satu berambut lurus dan yang satu berambut kriting. Kedua Ras itu hidup berdampingan secara damai, selama berabad-abad. Kemudian datang ras Tionghoa yang sampai di kawasan ini -minimal di pantai utara pulau Jawa- pada abad ke-13 Masehi. Ketika kemudian, dalam abad ke-16 kapal-kapal layar Tionghoa ditarik pulang, terputuslah hubungan antara masyarakat mereka yang beragam Islam dengan daratan Tiongkok. Orang-orang Tionghoa itu segera diserap oleh “masyarakat asli” dikawasan ini. Terjadilah kekosongan migrasi etnis Tionghoa selama 2 abad dan baru kemudian mereka “diimpor” kelompok-kelompok Tionghoa yang beragam Budha dan Konghucu dari Tiongkok Timur dan Selatan..
 

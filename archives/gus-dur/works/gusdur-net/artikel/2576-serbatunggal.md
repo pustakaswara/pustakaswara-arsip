@@ -29,8 +29,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Majalah Tempo No.29 Th.XI, 19 September 1981.
 tts_source_note_added_at: '2026-12-05T17:36:08.558Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.335Z'
 ---
 Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.29 Th.XI, 19 September 1981.
+
+# Serba Tunggal
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 SEORANG Indonesia berkunjung ke Tunisia sekitar dua tahun yang lalu. Di kota kecil Sidi Youssef, ia berbincang dengan tuan rumahnya. Si orang Tunisia bertanya: “Apakah beda demokrasi negeri Anda dan demokrasi di sini?” Jawabnya: di Tunisia yang memerintah adalah hanya sebuah partai, tetapi dengan tiga buah harian yang saling berlawanan. Sedang di Indonesia, ada tiga organisasi politik, tetapi suara koran hanya satu. Komentar si orang Tunisia: “Wah, sama-sama tidak benar, sama-sama seperti yang berkaki empat. Cuma yang satu kakinya ke atas yang satu lagi berkaki ke bawah!”
 

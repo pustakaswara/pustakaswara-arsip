@@ -30,8 +30,14 @@ tts_source_note_text: >-
   Buku Memerdekaan Indonesia Kembali – Perjalanan Bangsa dari Soekarno ke
   Megawati (2004).
 tts_source_note_added_at: '2026-12-05T17:36:08.511Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.168Z'
 ---
 Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Buku Memerdekaan Indonesia Kembali – Perjalanan Bangsa dari Soekarno ke Megawati (2004).
+
+# Revitalisasi Nilai-Nilai Kebangsaan, Kemerdekaan, dan Demokrasi
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Alhamdulillah, kita bisa kembali menyongsong Ulang Tahun Kemerdekaan Republik Indonesia yang akan kita peringati besok tanggal 17 Agustus 2004. Konfensi ketatanegaraan yang kita pelihara selama ini, dengan Presiden menyampaikan pidato di hadapan sidang pleno DPR-RI yang terhormat pada setiap tanggal 16 Agustus, adalah sesuatu yang baik. Kesempatan ini bisa kita gunakan bersama untuk melakukan refleksi atas perjalanan kita sebagai bangsa. Besok, usia kemerdekaan kita akan mencapai (59 tahun), tetapi usia kebangsaan Indonesia jauh lebih tua dari itu.
 

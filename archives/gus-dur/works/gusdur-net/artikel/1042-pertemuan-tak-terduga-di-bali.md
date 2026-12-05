@@ -30,8 +30,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   (Media belum terlacak).
 tts_source_note_added_at: '2026-12-05T17:36:08.490Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.137Z'
 ---
 Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di (Media belum terlacak).
+
+# Pertemuan Tak Terduga di Bali
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Pukul 05.00 WITA, di ruang tamu Ashram Ghandi milik Ibu Gedong Bagus Oka di bilangan Sanglah, Denpasar. Ketika itu, penulis sedang menunggu keberangkatan ke lapangan terbang Ngurah Rai –sambil minum teh, bertemu dengan putra kedua beliau, yaitu Krisna Bagus Oka. Sebelumnya, dalam sebuah pertemuan di Candi Dasa, Krisna telah mengajukan gugatan. Mengapa Gus Dur selaku seorang mantan presiden di negeri kita masih bersedia dijemput oleh sebuah mobil Mercedez Benz, di samping mobil lainnya berupa mobil Toyota Land Cruiser baru? Bukankah itu pertanda masih adanya elitisme yang diikuti oleh seorang mantan presiden dan menjauhkannya dari rakyat?
 

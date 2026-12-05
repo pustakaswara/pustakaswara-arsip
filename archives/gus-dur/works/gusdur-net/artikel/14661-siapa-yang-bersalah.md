@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Memorandum.
 tts_source_note_added_at: '2026-12-05T17:36:08.539Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.263Z'
 ---
 Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Memorandum.
+
+# Siapa yang Bersalah?
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Komite Pemilihan Umum (KPU) dalam pandangan penulis melakukan dengan sengaja dua hal yang sebenarnya bertentangan UUD 1945. Ini tentu adalah pendapat pribadi penulis, dan orang lain dapat saja mengajukan pandangan yang berbeda. Negara kita adalah negara hukum, sehingga setiap pihak dapat saja menyampaikan pendapat, terserah kepada rakyat untuk menilainya dalam jangka panjang. Alat untuk itu adalah melalui pemilihan umum; yaitu adalah penciptaan secara demokratis pihak yang berkuasa. Presiden Bush di Amerika Serikat adalah contoh terbaik yang dapat dikemukakan saat ini. Walaupun dalam pendapat umum ia dikalahkan, tapi karena terpilih 4 tahun untuk berkuasa di Gedung Putih. Karenanya, wewenangnya mengambil keputusan hanya dapat disanggah secara politis melalui hasil pemilu bulan November yang akan datang. Kita tidak tahu, upaya menolak keputusannya secara politis akan dibenarkan atau ditolak oleh rakyat AS sendiri.
 

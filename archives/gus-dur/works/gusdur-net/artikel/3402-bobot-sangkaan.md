@@ -29,8 +29,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Pelita.
 tts_source_note_added_at: '2026-12-05T17:36:08.578Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.386Z'
 ---
 Tulisan tahun 1989 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Pelita.
+
+# Bobot Sangkaan
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Kiyai Abdul Muchith Muzady punya pandangan menyegarkan. Juga dari sudut hukum fiqh, seperti dilakukan kiyai Rodhi Sholeh dan kiyai Abdurrahman Nawi, seperti yang pernah diceritakan di rubrik ini.
 

@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kompas, 01 Februari 1984.
 tts_source_note_added_at: '2026-12-05T17:36:08.502Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.153Z'
 ---
 Tulisan tahun 1984 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 01 Februari 1984.
+
+# Pancasila dan Ajaran Agama, Tidak Saling Bertentangan
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Pancasila bersumber pada nilai-nilai luhur bangsa yang telah berkembang sejak dahulu. Atau dengan ungkapan lain, Pancasila adalah kristalisasi nilai-nilai luhur yang disepakati bangsa kita, untuk dibakukan menjadi pegangan hidup bersama. Pengalaman bangsa kita dalam kehidupan kerohaniannya telah membawa kekayaan luar biasa besarnya, baik dalam volume kegiatan yang ditimbulkan maupun dalam perangkat kelembagaan yang mengarahkan dan mewadahi semua kegiatan itu. Perangkat kelembagaan itu ada yang berbentuk agama sebagaimana masing-masing sampai ke tanah air kita, namun ada juga yang berbentuk spiritualitas/kerohanian yang tidak langsung berkait dengan salah satu agama yang berkembang di kawasan ini.
 

@@ -32,8 +32,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Majalah Tempo No.11 Th.XI, 16 Mei 1981.
 tts_source_note_added_at: '2026-12-05T17:36:08.557Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.332Z'
 ---
 Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.11 Th.XI, 16 Mei 1981.
+
+# Bila Kiai Berdebat
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 BANYAK kiai memiliki sifat aneh, tetapi yang paling sering didapati adalah sikap egosentris mereka. Mungkin ini adalah kompensasi kejiwaan untuk mengimbangi keharusan berpola hidup serba konformistis dengan sesama kiai. Juga untuk mengimbangi “larutnya kepribadian” dalam tugas pelayanan mereka yang begitu total kepada kehidupan masyarakat.
 

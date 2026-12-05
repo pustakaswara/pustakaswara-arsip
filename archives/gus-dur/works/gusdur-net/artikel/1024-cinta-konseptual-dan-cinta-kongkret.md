@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   gusdur.net.
 tts_source_note_added_at: '2026-12-05T17:36:08.487Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.134Z'
 ---
 Tulisan tahun 2005 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di gusdur.net.
+
+# Cinta Konseptual dan Cinta Kongkret
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Minggu lalu, kembali penulis memutar compact disc (CD) di mobilnya dan mendengarkan lagu-lagu hard rock yang diciptakan Dhani Dewa. Penulis memutar lagu-lagu tersebut untuk mencari tahu apa sebabnya pihak-pihak ‘Islam garis keras’ marah kepadanya dan berniat menyeretnya ke pengadilan? Atau minimal untuk ‘menakuti’ anak-anak muda yang hendak membeli kaset atau CD tersebut. Sampai-sampai terpaksa penulis membelanya, demi mempertahankan terhadap kemungkinan pelanggaran Undang-Undang Dasar dengan adanya tindak kekerasan terhadap grup band ini. Karena alasan yang digunakan, sama sekali tidak masuk akal manusia yang berpikir sehat.
 

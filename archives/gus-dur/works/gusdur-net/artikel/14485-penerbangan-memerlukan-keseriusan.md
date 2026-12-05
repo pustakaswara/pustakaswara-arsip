@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Koran harian Memorandum, 06 November 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.534Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.237Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Koran harian Memorandum, 06 November 2003.
+
+# Penerbangan Memerlukan Keseriusan
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Minggu lalu penulis naik pesawat terbang Pelita Air Service dari Gorontalo, tiba di bandara Hassanudin jam 15.00 WITA dan setelah terlambat sekitar 1 jam lamanya baru diberangkatkan kembali dengan pesawat lain milik Pelita Air juga dari Airport Hassanudin di Makasar menuju Jakarta, alasannya, karena pesawatnya datang terlambat dari Sorong, sekian lama juga. Mengapakah pesawat terlambat berangkat dari Sorong, hal itu tidak diterangkan sama sekali oleh pegawai maskapai penerbangan itu di lapangan terbang Hassanudin. Karuan saja jawaban yang dikemukakan asal menjawab itu membuat orang geram, dan “pikiran nakal” penulis mengatakan mengapa perusahaan penerbangan itu tidak dibubarkan saja?
 

@@ -29,8 +29,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   website GusDur.Net 2000.
 tts_source_note_added_at: '2026-12-05T17:36:08.513Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.172Z'
 ---
 Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di website GusDur.Net 2000.
+
+# Akan Pecahkah NU?
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Muktamar ke 31 di Asarama Haji Donohudan (Boyolali) ternyata membawa hasil yang dapat dikatakan mendua. Di satu sisi, ada harapan (dan tentu saja ada ketakutan) NU tidak terpecah belah. Di pihak lain, ada keinginan agar NU membenahi diri karena Muktamar ke-31 itu ternyata ‘dikuasai’ oleh para pengurus ‘jorok’. Tentu saja kejorokan itu sudah dimulai, sejak beberapa tahun yang lalu yaitu ketika Hasyim Muzadi “menyeret” NU struktural ke kancah politik praktis. Maksud yaitu bukannya pencalonan Hasyim Muzadi sebagai Wakil Presiden RI mendampingi Megawati Soekarnoputri yang menjadi Calon Presiden waktu itu. Tetapi dalam cara bagaimana Hasyim Muzadi ‘memaksakan’ agar seluruh jajaran NU mendukung kemenangan pasangan calon itu dengan menggunakan ‘kekuasaan organisatoris’ sebagai Ketua Umum Pengurus Besar NU (Ketum PBNU). Ia melanggar semua aturan permainan yang sudah ditetapkan oleh berbagai forum NU sejak dahulu yaitu sebagai organisasi, NU tidak berpolitik.
 

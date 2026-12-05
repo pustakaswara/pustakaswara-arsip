@@ -31,8 +31,14 @@ tts_source_note_text: >-
   Harian Kompas, 16 Juli 1980 Tulisan Ini awalnya berjudul “Yang Diperlukan
   dinamisasi pesantren, Modernisasi Kurang tepat”.
 tts_source_note_added_at: '2026-12-05T17:36:08.501Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.150Z'
 ---
 Tulisan tahun 1980 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 16 Juli 1980 Tulisan Ini awalnya berjudul “Yang Diperlukan dinamisasi pesantren, Modernisasi Kurang tepat”.
+
+# Dinamisasi atau Modernisasi Pesantren
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Dua tahun yang lalu (1977, ed.), Menteri Agama (waktu itu, ed.) Prof. A Mukti Ali mencetuskan gagasan modernisasi pesantren. Karena pengaruhnya yang besar di pedesaan, pesantren harus dapat mengikuti derap langkah modernisasi kehidupan bangsa kita secara keseluruhan. Modernisasi pesantren hendak dicapai dengan melalui sebuah program pendidikan ketrampilan. Program yang oleh kolumnis H. Mahbub Djunaidi dinamai “modnisasi via binatang”, ini pada dasarnya adalah sebuah program pendidikan yang menempatkan ketrampilan dalam susunan sebuah sistim pendidikan yang komprehensif.
 

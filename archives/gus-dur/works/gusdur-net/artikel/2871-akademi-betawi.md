@@ -30,8 +30,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Majalah Tempo No.39 Th.XIII, 26 November 1983.
 tts_source_note_added_at: '2026-12-05T17:36:08.571Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.370Z'
 ---
 Tulisan tahun 1983 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.39 Th.XIII, 26 November 1983.
+
+# Akademi Betawi
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 R. Soeprapto mulai dikenal sebagai gubernur yang memiliki visi unik diantara deretan gubernur dan walikota daerah ibukota kita ini. Visinya sangat sederhana: berpegang pada fungsi pemerintahan sebagai pemerintah daerah. Tidak seperti Ali Sadikin yang sering tidak ambil pusing dengan reaksi atau status pemerintah pusat.
 

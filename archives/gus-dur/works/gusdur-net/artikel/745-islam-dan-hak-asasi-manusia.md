@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kedaulatan Rakyat, 23 Mei 2002.
 tts_source_note_added_at: '2026-12-05T17:36:08.628Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.564Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat, 23 Mei 2002.
+
+# Islam dan Hak Asasi Manusia
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Tulisan-­tulisan yang menyatakan Islam melindungi Hak Asasi Manusia (HAM), seringkali menyebut Islam sebagai agama yang paling demokratis. Pernyataan itu, seringkali tidak sesuai dengan kenyataan yang terjadi. Justru di negeri­-negeri muslimlah terjadi banyak pelanggaran yang berat atas HAM, termasuk di Indonesia. Kalau kita tidak mau mengakui hal ini, berarti kita melihat Islam sebagai acuan ideal namun sama sekali tidak tersangkut dengan HAM. Dalam keadaan demikian, klaim Islam sebagai agama pelindung HAM hanya akan terasa kosong saja, tidak memiliki pelaksanaan dalam praktek kehidupan.
 

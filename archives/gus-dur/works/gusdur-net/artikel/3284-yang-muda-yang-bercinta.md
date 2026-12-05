@@ -30,8 +30,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Pelita.
 tts_source_note_added_at: '2026-12-05T17:36:08.575Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.379Z'
 ---
 Tulisan tahun 1988 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Pelita.
+
+# Yang Muda Yang Bercinta
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Saya sangat terpengaruh oleh novel Andre Gide, itu pemenang hadiah Nobel untuk sastra dari Perancis. Judulnya adalah La Porte Etroite, Gerbang Yang Sempit. Diambilkan dari potongan salah satu ayat dalam Bijbel. Begitu terpengaruh saya oleh novel tersebut, sampai-sampai anak saya yang pertama saya beri nama pelaku utama novel tersebut, Alissa.
 

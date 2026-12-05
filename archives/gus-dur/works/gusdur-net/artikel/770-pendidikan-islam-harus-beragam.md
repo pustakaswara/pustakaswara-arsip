@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kedaulatan Rakyat, 21 Desember 2002.
 tts_source_note_added_at: '2026-12-05T17:36:08.630Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.567Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat, 21 Desember 2002.
+
+# Pendidikan Islam Harus Beragam
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Dalam sebuah dialog tentang pendidikan Islam, yang berlangsung di Beirut (Lebanon) tanggal 13-14 Desember 2002 dan diselenggarakan oleh KAS (Konrad Adenauer Stiftung), ternyata disepakati adanya berbagai corak pendidikan agama. Hal ini juga berlaku untuk pendidikan Islam. Ternyata ada beberapa orang yang terus terang mengakui, maupun yang menganggap, pendidikan Islam yang benar haruslah mengajar­kan “formalisasi” Islam. Termasuk dalam barisan ini adalah dekan-dekan Fakultas Syari’ah dan perundang-undangan dari Universitas Al­-Azhar di Kairo. Diskusi tentang mewujudkan “pendidikan Islam yang benar” memang terjadi, tapi tidak ada seorang peserta pun yang menafikan dan mengingkari peranan berbagai corak pendidikan Islam yang telah ada. Penulis sendiri membawakan makalah tentang pondok pesantren sebagai ba­gian dari pendidikan Islam.
 

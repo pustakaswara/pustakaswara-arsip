@@ -29,8 +29,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Majalah Aula No.8 Th.XVIII, Agustus 1996.
 tts_source_note_added_at: '2026-12-05T17:36:08.584Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.400Z'
 ---
 Tulisan tahun 1996 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Aula No.8 Th.XVIII, Agustus 1996.
+
+# Pasif-Aktif Peran NU dalam Politik
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Warga Nahdlatul Ulama saat ini dalam suasana persaudaraan, kekeluargaan, dan dalam suasana tenteram. Ini terasa di seluruh jajaran NU segenap penjuru tanah air. Anggota-anggota PBNU yang kita kirim ke mana-mana menyampaikan laporan hal ini, termasuk saya sendiri baru-baru ini ke Kalimantan Barat, ternyata semua berjalan lancar, tidak ada hambatan yang berarti.
 

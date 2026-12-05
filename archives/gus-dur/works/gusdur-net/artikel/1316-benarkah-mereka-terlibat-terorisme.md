@@ -31,8 +31,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kedaulatan Rakyat, 27 Oktober 2002.
 tts_source_note_added_at: '2026-12-05T17:36:08.519Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.182Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat, 27 Oktober 2002.
+
+# Benarkah Mereka Terlibat Terorisme?
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Beberapa waktu yang lalu, penulis diwawancarai oleh wartawan dari Televisi SBS (Special Broadcasting System) dari Melbourne, Australia di lapangan terbang Cengkareng, sekitar jam 5.30 WIB. Ada tiga buah pertanyaan mendasar yang diajukan pada penulis. Pertanyaan pertama berkisar pada masalah mengapa penulis menganggap Abu Bakar Ba’asyir sebagai teroris? Penulis menjawab, bahwa laporan intelijen dari lima negara menyebutkan hal tersebut. Termasuk di dalamnya intelijen Malaysia dan Amerika Serikat, yang sejak dahulu tidak pernah ada kecocokan antara keduanya. Karena itu penulis mengacu hadis Nabi Saw menyatakan: “Kalau suatu masalah tidak diserahkan pada ahlinya, tunggulah datangnya kiamat” (idzâ wushida al ‘amru ilâ ghairi ahlihî fa intadziri al-sâ’ah). Jadi, sikap penulis itu sudah benar menurut ketentuan agama, dan kalau terbukti ada masalah lain akan diperiksa di kemudian hari.
 

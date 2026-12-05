@@ -29,8 +29,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Majalah Tempo No.1 Th.XI, 7 Maret 1981.
 tts_source_note_added_at: '2026-12-05T17:36:08.556Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.331Z'
 ---
 Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.1 Th.XI, 7 Maret 1981.
+
+# Dunia Nyata Kiai Zainal
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Wajahnya mencerminkan kekerasan hati, kesan yang timbul dari tekukan rahangnya yang tampak sangat nyata. Mirip wajah Jack Palance yang sedang menggertakkan gigi menghadapi Alan Ladd dalam film Shane dari masa dua puluhan tahun yang lalu. Bahkan ada sedikit kesan kebengisan pada wajahnya itu, tetapi yang bercampur dengan ketampanan yang masih tersisa dari masa mudanya.
 

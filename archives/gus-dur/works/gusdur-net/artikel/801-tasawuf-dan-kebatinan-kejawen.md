@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kompas, 19 Maret 2001.
 tts_source_note_added_at: '2026-12-05T17:36:08.632Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.572Z'
 ---
 Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 19 Maret 2001.
+
+# Tasawuf dan Kebatinan/Kejawen
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Dalam perjalanan udara dari Kairo ke Abuja, ibu kota Nigeria, Menteri Luar Negeri Alwi Shihab meminta penulis mendiktekan pengantar bagi bukunya. Karya itu adalah terjemahan dari disertasinya yang ditulis untuk gelar doktor dari Universitas ‘Ain Shamms di Kairo beberapa tahun lalu. Sebelum penulis mendiktekan pengantar tersebut, ia minta dibacakan beberapa bab dari buku tersebut. Ternyata apa yang didiktekan itu merupakan sebuah bahan pemikiran yang patut diulang dalam tulisan ini.
 

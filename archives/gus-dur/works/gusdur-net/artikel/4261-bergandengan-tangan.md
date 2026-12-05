@@ -31,8 +31,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Media Indonesia, 9 Desember 1998.
 tts_source_note_added_at: '2026-12-05T17:36:08.588Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.446Z'
 ---
 Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Media Indonesia, 9 Desember 1998.
+
+# Bergandengan Tangan
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Dalam suatu kesempatan open house yang pernah diadakan di rumah saya, ada yang bertanya: mengapa menjelang pemilu 1997 saya “menggandeng tangan” Mbak Tutut ke kubu NU? Bukankah itu tanda sikap saya yang tidak konsisten setelah mendirikan Forum Demokrasi (Fordem) beberapa tahun sebelumnya? Bukankah ini berarti NU membuang posisi khiththah nya yang terkenal itu, yang intinya adalah sikap tidak memihak pada salah satu kontestan pemilu?
 

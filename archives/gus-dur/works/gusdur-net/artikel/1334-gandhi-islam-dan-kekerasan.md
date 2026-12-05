@@ -31,8 +31,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kedaulatan Rakyat, 1 November 2002.
 tts_source_note_added_at: '2026-12-05T17:36:08.520Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.184Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat, 1 November 2002.
+
+# Gandhi, Islam, dan Kekerasan
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Ulang tahun ke-101 Mahatma Gandhi, bulan Oktober yang lalu dirayakan secara sederhana. Tokoh pejuang berkebangsaan India ini terkenal dengan ajaran yang menentang kekerasan (ahimsa dan satyagraha), yang digunakannya dalam perjuangan menuntut kemerdekaan secara damai bagi India dari tangan Inggris. Untuk itu, ia meninggalkan praktik hukum yang sangat menguntungkan di Afrika Selatan, dan kembali ke India untuk memimpin perjuangan kemerdekaan. Karena hal itu dilakukannya tanpa kekerasan, maka kita yang melakukan peperangan melawan Belanda dalam menuntut kemerdekaan, cenderung untuk meremehkan arti perjuangan damai yang mereka lakukan. Ini adalah wajar saja, yang tidak wajar adalah kecenderungan memandang rendah perjuangan kemerdekaan di India itu. Sikap inilah yang perlu kita ubah, agar tidak mewarnai hubungan kita dengan negeri-negeri lain.
 

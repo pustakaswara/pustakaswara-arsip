@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Duta Masyarakat, 12 November 2002.
 tts_source_note_added_at: '2026-12-05T17:36:08.520Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.184Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Duta Masyarakat, 12 November 2002.
+
+# Kepala Sama Berbulu Pendapat Lain-Lain
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Imam Besar Front Pembela Islam (FPI), Habib Rizieq menyapa ribuan anggota FPI diiringi salawat seusai menjalani pemeriksaan di Mapolda Jabar, Jalan Soekarno Hatta, Kota Bandung, Kamis (12/1/2017). Kehadiran Habib Rizieq di Mapolda Jabar dalam rangka memenuhi panggilan tim penyidik Polda Jabar terkait dugaan kasus penghinaan Pancasila. TRIBUN JABAR/GANI KURNIAWAN
 

@@ -30,8 +30,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Majalah Tempo No.9 Th.XI, 2 Mei 1981.
 tts_source_note_added_at: '2026-12-05T17:36:08.557Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.332Z'
 ---
 Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.9 Th.XI, 2 Mei 1981.
+
+# Imamah: Kemelut Kepemimpinan Umat
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 ISTILAH “imam” memiliki arti berlain-lainan dalam perkembangan sejarah Islam. Bermula dari arti sederhana saja: anutan yang berada di muka. Dalam wujud konkret, yang paling sering kita lihat, ia pemimpin ibadah salat. Sering disenyawakan dengan jabatan pengelolaan tempat ibadah: imam masjid, imam langgar, dan sebagainya.
 

@@ -29,8 +29,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Majalah Tempo No.9 Th.XIV, 28 April 1984.
 tts_source_note_added_at: '2026-12-05T17:36:08.572Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.371Z'
 ---
 Tulisan tahun 1984 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.9 Th.XIV, 28 April 1984.
+
+# Dokter Idealis, Kiai Formalis
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Prototipe dokter masa lampau adalah seorang idealis. Pekerja social yang mengabdi kepada kemanusiaan. Tiang susila masyarakat. Tidak hanya menyembuhkan orang sakit, tetapi juga memimpin masyarakatnya. Tidak hanya menyehatkan manusia di segi fisik, tetapi juga mengobati situasi kejiwaan masyarakatnya. Tidak heran kalau dari kelompok itu lahir pejuang-pejuang yang tangguh, seperti dokter Soetomo. Pantas pula kalau profesi dokter idam-idaman tertinggi para remaja kita hingga belasan tahun yang lalu.
 

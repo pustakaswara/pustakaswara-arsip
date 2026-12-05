@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kedaulatan Rakyat, 23 Agustus 2002.
 tts_source_note_added_at: '2026-12-05T17:36:08.506Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.159Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat, 23 Agustus 2002.
+
+# Islam dan Masalah Kecukupan
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Kitab suci al-Qurân berkali-kali menandaskan, bahwa masalah kecukupan adalah masalah yang kerap kali mengganggu hidup manusia. Dikatakan; “Telah membuat kalian lalai, upaya memperbanyak harta, hingga kalian masuk liang kubur” (al-hâkum al-takâtsur hattâ zurtum al-maqâbir) (QS al-Takatsur(102):1-2), jelas dari ayat ini bahwa, upaya mengejar harta sebanyak mungkin dapat melupakannya dari Tuhan, apalagi bila si penderita adalah sesama manusia. Dengan demikian, melalui ayat di atas, Islam jelas sekali menentukan bahwa manusia harus bersama-sama dalam kehidupan, termasuk dalam mencari apa yang dinamakan “kecukupan”, baik yang bersifat perorangan maupun keseluruhan masyarakat (affluent society).
 

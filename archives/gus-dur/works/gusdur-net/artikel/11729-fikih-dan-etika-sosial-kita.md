@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kompas, 14 September 1997.
 tts_source_note_added_at: '2026-12-05T17:36:08.501Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.150Z'
 ---
 Tulisan tahun 1985 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 14 September 1997.
+
+# Fikih Dan Etika Sosial Kita
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Seorang cendikiawan muslim kita menyatakan di harian ini sebuah pendapat yang menarik beberapa waktu yang lalu. Pasalnya bermula dari ajakan staf peneliti Badan Litbang Agama, Moeslim Abdurrahman, agar ormas-ormas Islam lebih menumbuhkan kesadaran akan etika sosial. Kesadaran yang ada sekarang terlalu dititk beratkan pada etika susila, menurut pendapatnya. Kalau keadaan dibiarkan, ormas-ormas Islam akan terjebak dalam rutinisasi kegiatannya.
 

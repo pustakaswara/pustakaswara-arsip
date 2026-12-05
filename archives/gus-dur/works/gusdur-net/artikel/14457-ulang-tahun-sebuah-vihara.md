@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Koran Harian Suara Pembaruan, 15 Oktober 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.533Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.235Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Koran Harian Suara Pembaruan, 15 Oktober 2003.
+
+# Ulang Tahun Sebuah Vihara
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Minggu kedua Oktober 2003, penulis menghadiri ulang tahun ke 314 sebuah Wihara di kawasan Jatinegara. Wihara tersebut dihuni para Biksuni dan dikelola oleh sebuah kepengurusan baik dari kaum pria maupun kaum wanita. Karena tuanya yaitu ketika masa-masa permulaan Dinasti Mataram berkuasa, maka ia memiliki para pengikut orang-orang awam yang berjumlah banyak sekali. Mereka yang umumya adalah keturunan Tionghoa, menghidupi Wihara tersebut, dan dengan sendirinya membiayai peringatan ulang tahun tersebut. Walaupun hanya seperempat jam penulis berada di Wihara tersebut, ia disambut dengan peragaan Barongsai dan memperoleh hadiah luar biasa: sebuah patung harimau yang penulis tidak tahu dibuat dari bahan apa? Dan menjadi lambang apa pula? (lambang keulamaan, kekuatan ataukah kekuasaan), -Kedua jawaban itu tentu saja berkaitan dengan asal-usul budaya masyarakat tempat Wihara itu terwujud.
 

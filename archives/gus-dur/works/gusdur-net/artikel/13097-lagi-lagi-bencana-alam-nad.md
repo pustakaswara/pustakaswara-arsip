@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Proaksi. 24 Januari 2005.
 tts_source_note_added_at: '2026-12-05T17:36:08.516Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.178Z'
 ---
 Tulisan tahun 2005 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Proaksi. 24 Januari 2005.
+
+# Lagi-lagi Bencana Alam NAD
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 KITA semua tentu tahu, bahwa bencana alam di Provinsi Nanggroe Aceh Darussalam (NAD) dapat ditafsirkan sesuai dengan kecenderungan orang yang melakukannya. Karena itu orang sebenarnya merdeka saja untuk melakukan penafsiran yang dikehendaki. Apakah masyarakat dapat menerimanya adalah urusan lain. Karenanya, penulis hanya akan ‘membatasi diri’ pada beberapa hal saja dan sedapat mungkin artikel ini berbicara tentang fakta-fakta belaka. Kalau ada pendapat satu atau dua dari penulis, tentu hal itu memang memerlukan penafsiran karena kalau tidak kita akan menjauhi hal-hal yang sebenarnya penting untuk kita. Contohnya, adanya gagasan untuk mendirikan pangkalan militer asing di Sabang. Ada seseorang yang memiliki gagasan itu, karenanya harus ada responsi/tanggapan serius mengenai hal itu. Ia bermula dari anggapan, bahwa tentara asing yang datang ke sini bermaksud untuk menduduki secara permanen provinsi tersebut, yang jelas merupakan kejadian luar biasa dalam struktur kenegaraan kita.
 

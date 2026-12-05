@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Proaksi 30 Desember 2004.
 tts_source_note_added_at: '2026-12-05T17:36:08.515Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.175Z'
 ---
 Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Proaksi 30 Desember 2004.
+
+# Belajar Dari Pengalaman Orang
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 KETIKA Chiang Che Min menjadi Presiden RRT, ia dihadapkan kepada sebuah masalah besar. Sebagaimana halnya para pemimpin Tiongkok lainnya, ia terobsesi oleh kesatuan Tiongkok. Karena itu ketika para mahasiswa menuntut negara federal, tuntutan itu sangat mempengaruhi obsesinya dan menganggap sebagai pertanda akan terpecah-belahnya Tiongkok ke dalam beberapa negara. Oleh sebab itu, ia dan kawan-kawannya menolak gagasan tersebut. Ketika kemudian para mahasiswa berkeras mengajukan tuntutan tersebut, Chiang Che Min dan kawan-kawan memutuskan menghadapi para mahasiswa dengan tegas, termasuk menggunakan alat-alat militer untuk menumpas mereka. Terjadilah peristiwa itu terkenal di seluruh dunia dengan gambar seorang mahasiswa Tiongkok yang merentangkan kedua belah tangan, menghadang di depan sebuah tank militer. Foto peristiwa tersebut tersebar ke seluruh dunia, dan dinyatakanlah oleh seluruh media bahwa tidak ada demokrasi di Tiongkok. Padahal ia dan kawan-kawan sebagai pengikut Deng Xiaoping baru memulai reformasi di berbagai bidang.
 

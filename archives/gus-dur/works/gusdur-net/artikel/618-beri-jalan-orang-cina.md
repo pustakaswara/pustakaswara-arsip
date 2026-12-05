@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Majalah Editor No.33 Th.III, 21 April 1990.
 tts_source_note_added_at: '2026-12-05T17:36:08.602Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.533Z'
 ---
 Tulisan tahun 1990 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Editor No.33 Th.III, 21 April 1990.
+
+# Beri Jalan Orang Cina
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Jadi orang Cina di negeri ini, di masa ini pula, memang serba salah. Walaupun sudah ganti nama, masih juga ditanyakan ‘nama asli’-nya kalau mendaftarkan anak ke sekolah atau jika membuat paspor. Mungkin, karena memang nama yang digunakan terasa tidak pas bagi orang lain, seperti nama Nagaria. Biasanya naga menggambarkan kemarahan dan keganasan. Apakah si naga yang riang gembira ini tertawa-tawa? Hartadinata, terasa lucu, karena tidak klop antara kekayaan dan keanggunan jabatan, antara harta dan nata.
 

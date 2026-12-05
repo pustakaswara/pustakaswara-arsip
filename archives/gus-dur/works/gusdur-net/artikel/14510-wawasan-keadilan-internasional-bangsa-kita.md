@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Koran harian Sinar Harapan, 17 November 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.535Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.251Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Koran harian Sinar Harapan, 17 November 2003.
+
+# Wawasan Keadilan Internasional Bangsa Kita
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Pegangan utama kita dalam hubungan internasional adalah sikap bertindak multilateral. Karena itu, kita menentang tindakan-tindakan unilateral seperti yang diambil oleh A.S atas Iraq dengan melakukan penyerbuan. Memang benar pemerintahan Saddam Husein dapat dikalahkan dan sekarang bersembunyi entah dimana, namun belum berarti kemenangan terakhir telah dicapai oleh negara adikuasa dan sekutunya tersebut. Dalam bulan Februari 2003, penulis menyatakan dalam sebuah konfrensi internasional, bahwa jika dalam waktu 3 bulan Saddam Husein tidak tertangkap maka rakyat A.S akan begitu rupa marahnya, sehingga Presiden Bush mau tidak mau harus menarik sebagian besar tentara yang tadinya ia perintahkan untuk menduduki Iraq. Dan Pemerintah Irak pasca Saddam Hussein akan dipandang sebagai pemerintahan Boneka A.S dan tidak ditunduki oleh semua warga negara di kawasan tersebut.
 

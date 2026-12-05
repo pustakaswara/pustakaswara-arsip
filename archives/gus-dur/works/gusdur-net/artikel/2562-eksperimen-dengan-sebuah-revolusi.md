@@ -29,8 +29,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Majalah Tempo No.24 Th.XI, 15 Agustus 1981.
 tts_source_note_added_at: '2026-12-05T17:36:08.558Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.334Z'
 ---
 Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.24 Th.XI, 15 Agustus 1981.
+
+# Eksperimen dengan Sebuah Revolusi
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 TIGA belas tahun pemerintahan Partai Sosialis Arab Ba’ath (Kebangunan) ternyata membawa perubahan sangat besar dalam kehidupan bangsa Irak. Tumbuhnya disiplin nasional dapat dilihat dalam beberapa hal kecil, seperti bertambah baiknya tertib lalu lintas dan tampaknya kebersihan jalan. Pengaturannya semakin keras: yang melanggar terkena hukuman denda sekitar tujuh ribu rupiah kita. Tetapi, sudah tentu hal-hal seperti itu tidak dapat dijadikan ukuran bagi transformasi mendasar yang dijalani kehidupan bangsa Irak.
 

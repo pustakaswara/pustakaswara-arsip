@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Koran harian Sinar Harapan, 05 November 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.534Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.236Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Koran harian Sinar Harapan, 05 November 2003.
+
+# Orang Betawi dan Indonesia
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Beberapa orang Betawi dan temannya mendatangi penulis di rumah pada akhir bulan Oktober 2003. Ada yang dari Klender dan dari daerah lain di kawasan ibukota negara ini. Keluhannya sama: “penulis tidak open terhadap orang Betawi”. Penulis akui bahwa selama ini memang kurang bersilahturahmi kepada para ulama Betawi. Bukan apa-apa, melainkan karena penulis takut datang ke rumah mereka akan mengganggu rutinitas beliau-beliau itu, yang memberikan pengajian/ceramah di masjid dan surau-surau di seluruh daerah Betawi. Di samping itu, penulis sendiri sejak 1999 memang harus banyak berkeliling Indonesia, karena memang tidak lagi bersandar kepada pers nasional, yang memuat/memberitakan apa yang penulis ucapkan hanya 30% saja.
 

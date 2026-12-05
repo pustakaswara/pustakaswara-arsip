@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kedaulatan Rakyat, 5 Januari 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.507Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.161Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat, 5 Januari 2003.
+
+# Benarkah Harus Ada Konsepnya?
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Pertanyaan di atas haruslah diajukan kepada pemerintahan sekarang ini, yang tampaknya tidak memiliki konsep apa pun dalam menangani krisis multidimensi yang menghinggapi bangsa kita saat ini. Sebab kenyataannya, pemerintah tidak memiliki keberanian untuk mengambil satu sikap saja dalam setiap persoalan. Karena konsistensi pandangan yang diambil tidak diperhatikan, maka orientasi permasalahan tidak pernah memiliki kejelasan. Bukti yang paling jelas adalah, inkonsistensi dalam orientasi ekonomi kita. Di satu pihak, kita merasakan adanya kecenderungan untuk membiarkan optimalisasi keuntungan, yaitu perusahaan mendiktekan “keharusan-keharusan” yang kemudian diikuti pemerintah. Di antaranya adalah dihilangkannya bentuk-bentuk subsidi bagi kebutuhan masyarakat, untuk menghilangkan “kerugian-kerugian” setiap usaha.
 

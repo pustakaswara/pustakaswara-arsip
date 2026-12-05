@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Suara Pembaruan, Agustus 2006.
 tts_source_note_added_at: '2026-12-05T17:36:08.639Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.582Z'
 ---
 Tulisan tahun 2006 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Suara Pembaruan, Agustus 2006.
+
+# Akan Jadi Apakah Para Raja?
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Kata “Raja” di Maluku, terutama Ambon, berarti kepala kampung/desa. Ada yang perempuan, ada pula yang laki-laki; berfungsi sebagai pemimpin masyarakat dan sangat berpengaruh secara adat di lingkungan masyarakat mereka. Pergaulan mereka dengan rakyat yang dipimpin sangatlah erat, dan boleh dikata merekalah yang menjadi penentu (decision maker). Kalau para Raja dan berbagai dusun/desa setuju tentang sesuatu, biasanya itulah yang menjadi konsensus bersama yang diikuti rakyat. Salah satu cara yang ditempuh untuk mencari penyelesaian bagi kasus konflik antaragama dan antaretnis pada saat-saat seperti sekarang ini adalah dengan cara Baku Bae. Dalam konsep adat mereka berfungsi seperti ini, hingga pemerintah daerah/pusat sangat terbantu oleh para pemuka adat tersebut, seperti Raja dan sebagainya.
 

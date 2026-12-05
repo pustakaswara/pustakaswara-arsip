@@ -31,8 +31,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Duta Masyarakat, 22 Oktober 2002.
 tts_source_note_added_at: '2026-12-05T17:36:08.519Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.183Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Duta Masyarakat, 22 Oktober 2002.
+
+# Sikap yang Benar dalam Kasus Bali
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Pada saat tulisan ini dibuat, terjadi perbedaan pendapat tajam mengenai kasus peledakan bom di Bali. Adakah itu ulah Abu Bakar Ba’asyir atau tidak. Yang terlibat perbedaan ini adalah para pejabat pemerintah melawan “orang luar” seperti Emha Ainun Nadjib dan Dr. Adnan Buyung Nasution, SH. Pemerintah beralasan penangkapan Abu Bakar Ba’asyir, adalah usaha mencari bukti hukum adakah orang itu terlibat dengan peledakan bom tersebut atau tidak. Karena itulah, Abu Bakar Ba’asyir diambil dari Rumah Sakit PKU di Solo, dan dipindahkan ke Rumah Sakit Polri di Kramat Jati, Jakarta. Diharapkan dengan demikian, penyelidikan dapat segera dimulai oleh aparat kepolisian, dengan harapan persoalannya akan segera diketahui dan orang itu akan dibawa ke pengadilan kalau ada bukti ia bersalah.
 

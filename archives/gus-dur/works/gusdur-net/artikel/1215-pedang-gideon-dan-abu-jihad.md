@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kompas, 22 Juni 1988.
 tts_source_note_added_at: '2026-12-05T17:36:08.504Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.156Z'
 ---
 Tulisan tahun 1988 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 22 Juni 1988.
+
+# Pedang Gideon dan Abu Jihad
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Penulis pernah menonton tayangan video berjudul sword of gideon, cerita tentang sebuah regu pemandu yang disiapkan dinas rahasia Israel, Mossad. Regu pemandu itu melakukan pengejaran dan pembasmian sejumlah orang Palestina, yang dinyatakan sebagai otak pembunuhan terhadap para atlet Israel di Olimpiade Munich. Semangatnya adalah pembalasan dendam terhadap kekejian para teroris Palestina itu, tetapi dengan cara yang sama kejinya. Tujuannya adalah menciptakan rasa takut sedemikian rupa sehingga para teroris lain tidak akan berani melakukan pembantaian terhadap orang-orang Yahudi di mana pun.
 

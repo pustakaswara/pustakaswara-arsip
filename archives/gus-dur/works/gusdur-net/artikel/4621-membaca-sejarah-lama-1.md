@@ -31,8 +31,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   (Media belum terlacak).
 tts_source_note_added_at: '2026-12-05T17:36:08.591Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.453Z'
 ---
 Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di (Media belum terlacak).
+
+# Membaca Sejarah Lama (1)
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Sejarah lama kita sebagai bangsa memang sangat menarik. Rasa tertarik itu timbul dari kenyataan bahwa yang tertulis sering tidak sama dengan yang terjadi. Dengan kata lain, sejarah masa lampau sering dijadikan sebagai alat legitimasi kekuasaan. Ini, umpamanya, terlihat pada kisah asal usul Dinasti Mataram.
 

@@ -30,8 +30,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   (Media belum terlacak).
 tts_source_note_added_at: '2026-12-05T17:36:08.594Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.459Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di (Media belum terlacak).
+
+# 2002: Tahun Harapan
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Umumnya, orang melihat tahun 2002 dengan nada yang suram, karena segenap indikator menunjukkan kita belum dapat mengatasi krisis yang dihadapi sekarang ini. Bahkan ada pengamat yang melihat masa depan yang penuh kegelapan, seperti Emha Ainun Nadjib. Baginya, tahun 2002 adalah tahun tanpa harapan dan tanpa perbaikan sama sekali.
 

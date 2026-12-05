@@ -31,8 +31,14 @@ tts_source_note_text: >-
   Buku Kumpulan Kolom dan Artikel KH. Abdurrahman Wahid Selama Era Lengser
   (2002).
 tts_source_note_added_at: '2026-12-05T17:36:08.596Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.471Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Buku Kumpulan Kolom dan Artikel KH. Abdurrahman Wahid Selama Era Lengser (2002).
+
+# NU: Modernisasi Tumbuh dari Tradisionalisme
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 NU sering dianggap sebagai organisasi kolot, yang timbul dari pemgamatan lahiriyah atas gerakan itu. Dalam ungkapan Hadi Subeno, NU dapat disebut sebagai “kaum sarungan” karena memang itulah ciri para pemimpin NU di masa lampau. Kini, mereka yang meninggalkan sarung dan mengenakan celana panjang sudah begitu banyak–termasuk penulis sendiri, hingga sebutan itu sudah tidak dapat dipakai lagi. Kekolotan NU sekarang lebih tercermin dalam cara kerjanya, daripada penampilan lahiriyahnya.
 

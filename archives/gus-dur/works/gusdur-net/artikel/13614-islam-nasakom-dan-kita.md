@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Koran Harian Memorandum, 23 Juni 2002.
 tts_source_note_added_at: '2026-12-05T17:36:08.526Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.194Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Koran Harian Memorandum, 23 Juni 2002.
+
+# Islam, Nasakom Dan Kita
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Beberapa tahun sebelum kewafatannya, mendiang Presiden Soekarno melontarkan gagasan tentang Nasionalisme-Agama-Komunisme (Nasakom). Gagasan itu, dalam waktu singkat cepat menjalar, karena didukung oleh kekuasaan beliau, namun tidak sedikit yang menentangnya. Landasan dari pemikiran beliau adalah kekhawatiran akan upaya mengadu domba antara golongan Nasionalis, Agama dan Komunisme. Golongan agama, di mata beliau hanya diwakili oleh dua kelompok, yakni Muhammadiyah dan Nahdlatul Ulama (NU). Sedangkan kaum Komunis diwakili oleh Partai Komunis Indonesia (PKI), dan terkadang Partai Murba juga digunakan beliau untuk menjadi penyeimbang dalam menghadapi golongan komunis tersebut. Karena kesulitan dalam menyatukan sikap dan langkah internal golongan Nasionalis, karena keterpecahan sangat mendalam di tubuh Partai Nasionalis Indonesia (PNI), maka mendiang Presiden Soekarno dalam tahun-tahun terakhir hidupnya memberikan tempat sangat besar pada PARTINDO (Partai Indonesia), yang sering dicemooh orang di belakang punggung beliau sebagai PARSOE (Partai Soekarno).
 

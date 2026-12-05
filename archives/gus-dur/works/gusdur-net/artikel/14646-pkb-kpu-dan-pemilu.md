@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Duta Masyarakat.
 tts_source_note_added_at: '2026-12-05T17:36:08.538Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.260Z'
 ---
 Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Duta Masyarakat.
+
+# PKB, KPU dan Pemilu
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Semangat reformasi yang dulu menggerakkan para mahasiswa pada tahun 1998 untuk bergerak menumbangkan pemerintahan Orde Baru, lima tahun kemudian tampak seperti sebuah perjuangan yang kehilangan momentum. Para mahasiswa dan intelektual yang tergabung dalam gerakan reformasi kini tinggal termanggu menyaksikan bertapa reformasi yang berarti demokratisasi, sedikit demi sedikit dicuri oleh parpol yang menguasai DPR dan MPR di Senayan. Reformasi telah berubah arah tidak lagi berarti demokratisasi, sebuah proses yang semakin lama semakin kabur pengertianya. Reformasi akhirnya menjadi serangkaian perubahan dalam sistem politik kita untuk kepentingan parpol-parpol yang berkuasa dan cenderung digunakan untuk membela mereka yang berkuasa.
 

@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kompas, 7 Januari 1999.
 tts_source_note_added_at: '2026-12-05T17:36:08.589Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.448Z'
 ---
 Tulisan tahun 1999 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 7 Januari 1999.
+
+# “Dialog Nasional” dan Persoalannya
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Sejak bebera pa waktu lalu, penulis telah mengusulkan sebuah Dialog Nasional. Usul itu bermula dari pikiran bahwa pihak-pihak yang berkepentingan harus diajak mempersiapkan dan menata keadaan. Dari persiapan dan penataan keadaan itu baru bisa dilakukan upaya berarti untuk menyelenggarakan dialog yang sebenarnya di antara semua komponen bangsa. Karenanya, pertemuan pendahuluan itu harus diadakan dengan sesedikit mungkin peserta. Ketika penulis mempertimbangkan hal itu, pertemuan pendahuluan itu sebaiknya hanya meliputi mantan Presiden Soeharto, Presiden Habibie dan Menhankam/Pangab Wiranto. Penulis mengikuti pertemuan pendahuluan itu tidak lain hanya mempersiapkan peluang agar ketiga pihak itu dapat berunding dengan bebas. Penulis menyadari pertemuan pendahuluan itu tidak mudah diselenggarakan.
 

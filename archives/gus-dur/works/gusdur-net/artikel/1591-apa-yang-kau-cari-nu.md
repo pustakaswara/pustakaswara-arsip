@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Duta Masyarakat, 7 Agustus 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.544Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.275Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Duta Masyarakat, 7 Agustus 2003.
+
+# Apa yang Kau Cari, NU?
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Judul di atas penulis ambil dari sebuah karya Asrul Sani –judul aslinya Apa yang Kau Cari Adinda?– yang notabene adalah pendiri LESBUMI (Lembaga Seni Budaya Muslimin Indonesia) bersama Almarhum Usmar Ismail, yang merupakan salah satu organisasi dalam lingkungan NU (Nahdlatul Ulama) menjelang munculnya Orde Baru. Mengapakah judul tersebut digunakan penulis untuk menuliskan artikel ini? Mengapakah penulis sampai pada kesimpulan tersebut? Pertanyaan-pertanyaan di atas memang harus dikemukakan saat ini, karena perkembangan politik kita sampai pada hal-hal tadi. Karena demokrasi kita sampai hari ini baru menghasilkan tegaknya beberapa institusi/lembaga, namun tradisi berdemokrasi belum tumbuh. Padahal kedua hal itu -institusi dan tradisi-, sama-sama diperlukan dalam keseimbangan untuk mengatur berbagai aspek pemerintahan dan aspek kehidupan masyarakat.
 

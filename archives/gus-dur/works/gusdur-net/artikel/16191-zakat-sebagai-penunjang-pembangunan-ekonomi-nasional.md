@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Majalah Panji Masyarakat No.321, Thn 1981.
 tts_source_note_added_at: '2026-12-05T17:36:08.545Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.287Z'
 ---
 Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Panji Masyarakat No.321, Thn 1981.
+
+# Zakat Sebagai Penunjang Pembangunan Ekonomi Nasional
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 JUDUL di atas mengandaikan satu hal penting yang harus dibuktikan dahulu, sebelum diskusi yang bertanggung jawab dapat berlangsung dengan baik: bahwa zakat memang benar-benar memiliki peranan dalam kehidupan perekonomian. Untuk mengetahuinya, kita harus melihat permasalahannya dari dua sudut pandangan yang sama sekali berlainan. Dari sudut motivatif, zakat mendorong kepada pengambilan sikap hidup tertentu, yang cukup besar nampaknya bagi kehidupan ekonomi sesuatu bangsa atau masyarakat. Zakat tidak hanya memotivasi kaum Muslimin untuk mengeluarkan jumlah tertentu dari hartanya untuk dibagikan kepada mereka yang berhak memperoleh zakat (ashabul asna) melainkan juga mendorong etik ekonomi yang lebih mementingkan karitas bagi mereka yang kurang beruntung nasibnya dan lebih memberikan tekanan untuk memenuhi kebutuhan finansial usaha-usaha keagamaan (pembeayaan pendidikan agama secara swadaya dan seterusnya).
 

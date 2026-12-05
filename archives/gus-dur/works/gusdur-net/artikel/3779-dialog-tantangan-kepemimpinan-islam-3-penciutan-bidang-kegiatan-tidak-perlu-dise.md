@@ -33,8 +33,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Jawa Pos, 7 April 1993.
 tts_source_note_added_at: '2026-12-05T17:36:08.581Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.392Z'
 ---
 Tulisan tahun 1993 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Jawa Pos, 7 April 1993.
+
+# Dialog Tantangan Kepemimpinan Islam 3: Penciutan Bidang Kegiatan Tidak Perlu Disesali
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Setelah melihat kemelut kepemimpinan umat dari berbagai sudut pandangan, perspektif kesejarahan akan melengkapi gambaran kita tentang keadaan kepemimpinan itu sendiri dalam alam Indonesia pada masa modern ini. Yang dimaksudkan dengan masa modern ini adalah masa setelah terjadinya pengorganisasian umat dalam berbagai perkumpulan dan gerakan pada abad ini. Kurun waktu yang diliput adalah sejak masa kelahiran Sarikat Dagang Islam (SDI) di tangan H. Samanhudi dan kawan-kawan hingga sekarang, masa kematangan Orde Baru (late New Order era).
 

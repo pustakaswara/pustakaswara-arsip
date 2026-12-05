@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Majalah Tempo No.37 Th.XI, 14 November 1981.
 tts_source_note_added_at: '2026-12-05T17:36:08.566Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.338Z'
 ---
 Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.37 Th.XI, 14 November 1981.
+
+# “Islam Kiri” Warisan Nasser
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Front Nasional Progresif di Mesir, sebenarnya tulang punggung perlawanan kaum kiri terhadap pemerintahan yang tiap hari tampak semakin teknokratis. Walau dipermukaan kelihatannya Partai Kerja Sosialis di bawah Ibrahim Shukri memiliki pengikut lebih banyak, ia tidak memiliki kohesi mantap seperti front tersebut. Gerakan di bawah pimpinan Khalid Muhyiddin itu jelas unsur-unsurnya – semuanya berasal dari kelompok-kelompok yang ‘jaya’ di masa pemerintahan mendiang Nasser.
 

@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Majalah Editor No.8 Th.IV, 3 November 1990.
 tts_source_note_added_at: '2026-12-05T17:36:08.579Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.388Z'
 ---
 Tulisan tahun 1990 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Editor No.8 Th.IV, 3 November 1990.
+
+# Kasus Gila dan Gila Kasus
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Masalahnya sederhana saja: kesembronoan dan kepekaan boleh berlebih. Itulah yang menjadi esensi keributan dan hiruk pikuk di sekitar kasus tabloid mingguan Monitor. Walaupun sederhana seperti itu, buntut perkaranya ternyata cukup panjang. Dan akibatnya juga cukup serius. Bukan hanya karena rusaknya kantor tabloid itu. Juga bukan karena penahanan resmi atas Arswendo Atmowiloto oleh Polda Metro Jaya. Tetapi juga karena mengubah kualitas hubungan antaragama di negeri kita secara mendasar. Juga karena ditutupnya tabloid tersebut, melalui pencabutan SIUPP oleh pihak Deppen.
 

@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Proaksi, Oktober 2004.
 tts_source_note_added_at: '2026-12-05T17:36:08.606Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.563Z'
 ---
 Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Proaksi, Oktober 2004.
+
+# Mau Mencari Apa, Kabinet?
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 DI NEGERI ini dahulu ada film yang terkenal berjudul Apa yang Kau Cari Palupi? karya sineas Asrul Sani, sementara di Amerika Serikat tahun-tahun 50-an terbit novel sangat laris karya Budd Schulberg What Makes Sammy Run?, yang kemudian dijadikan film. Maka pembentukan kabinet Susilo Bambang Yudhoyono, dengan nama Kabinet Indonesia Bersatu juga menimbulkan pertanyaan seperti pada judul tulisan ini. Mengapakah ada pertanyaan seperti itu? Karena begitu hebat pertentangan yang terjadi dalam pembentukannya, yang dalam beberapa hari saja sudah diketahui oleh kalangan pers dan sebagainya. Bahkan, orang-orang seperti penulis pun akhirnya juga tahu dalam beberapa hari saja. Tahu, bahwa ada pertentangan hebat dalam pembentukannya yang tidak berjalan mulus. Kita lalu tahu, bahwa SBY ternyata ‘kalah gertak’ dari Muhammad Jusuf Kalla (MJK).
 

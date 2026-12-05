@@ -30,8 +30,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   (Media belum terlacak).
 tts_source_note_added_at: '2026-12-05T17:36:08.594Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.459Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di (Media belum terlacak).
+
+# Tegas, Tapi Tidak Keras
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Penulis menunjukkan sikap yang dianggapnya rasional kepada para ketua-ketua umum partai politik (parpol) yang menentangnya. Secara terbuka, penulis menyatakan tidak akan menemui para ketua-ketua umum parpol tersebut. Baik itu Matori Abdul Djalil dari Partai Kebangkitan Bangsa (PKB), Yusril Ihza Mahendra dari Partai Bulan Bintang (PBB), Akbar Tandjung dari Partai Golkar, Megawati Soekarnoputri dari Partai Demokrasi Indonesia Perjuangan (PDI-P), Hamzah Haz dari Partai Persatuan Pembangunan (PPP), maupun Amien Rais dari Partai Amanat Nasional (PAN) — tidak akan ada seorang pun dari mereka yang ditemui secara langsung. Hal itu dimaksudkan, untuk melakukan koreksi atas keputusan mereka bersama guna melaksanakan Sidang Istimewa (SI) MPR-RI, beberapa bulan yang lalu. Hal itu nyata-nyata melanggar Undang-Undang Dasar 1945 (UUD’45), karena tidak ada bukti-bukti kuat untuk menyelenggarakan SI tersebut.
 

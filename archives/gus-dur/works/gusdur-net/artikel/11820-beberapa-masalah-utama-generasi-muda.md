@@ -31,8 +31,14 @@ tts_source_note_text: >-
   Harian Kompas, 22 Maret 1984. Mulanya artikel ini berjudul: Beberapa Masalah
   Utama Generasi Muda; Gagasan Untuk Pembinaan dalam Pelita IV.
 tts_source_note_added_at: '2026-12-05T17:36:08.503Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.154Z'
 ---
 Tulisan tahun 1984 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 22 Maret 1984. Mulanya artikel ini berjudul: Beberapa Masalah Utama Generasi Muda; Gagasan Untuk Pembinaan dalam Pelita IV.
+
+# Beberapa Masalah Utama Generasi Muda
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Pada saat ini tentunya telah hampir dirampungkan sebuah konsep dasar tentang pembinaan generasi muda dalam Pelita IV, nanti Untuk menajamkan perspektif konsep dasar tersebut, masyarakat luas dapat mengajukan berbagai gagasan atas prakarsa sendiri. Sudah tentu sudah sangat lambat untuk mengusulkan sejumlah langkah kongkret, apalagi yang bersifat operasional, untuk dimasukkan ke dalam konsep dasar tersebut.
 

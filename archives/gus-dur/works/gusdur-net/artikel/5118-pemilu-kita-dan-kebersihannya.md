@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kedaulatan Rakyat, 12 Desember 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.599Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.484Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat, 12 Desember 2003.
+
+# Pemilu Kita dan Kebersihannya
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 KPU (Komite Pemilihan Umum) telah menyelesaikan pekerjaannya untuk bagian pertama dan mengumumkan daftar parpol peserta Pemilu 2004. Bagi parpol yang ditetapkan akan menjadi peserta pemilu itu, tentu saja tidak ada persoalan terhadap ketentuan KPU itu. Namun banyak keberatan justru datang dari parpol-parpol yang tidak ditetapkan menjadi peserta pemilu. Seorang pengurus parpol menelpon penulis jam 22.00 malam tanggal 7 Desember 2003, meminta pertolongan agar supaya partainya dinyatakan sah oleh KPU Daerah pemilihan tertentu yang terletak di Sumatera Barat. Parpol tersebut terancam tidak boleh ikut pemilu, karena KPU Daerah pemilihan tersebut tidak mau memberikan pengesahan kepada partainya yang sudah memenuhi syarat di daerah pemilihan itu, karena “belum diperintahkan” oleh KPU Pusat.
 

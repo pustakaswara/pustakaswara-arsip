@@ -30,8 +30,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   (Media belum terlacak).
 tts_source_note_added_at: '2026-12-05T17:36:08.595Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.468Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di (Media belum terlacak).
+
+# NU: Pergulatan Kultur Melawan Institusi
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Harian Suara Pembaruan, tanggal 13/2/2002, memuat sebuah artikel tentang Nahdhatul Ulama (NU) dan penulis, yang dikemukakan oleh Ir. Salahuddin Wahid. Adik penulis ini, mengemukakan hal-hal yang sangat menarik dalam artikel tersebut, yang menurut penulis adalah pengalihan perhatian secara sengaja atau tidak dari masalah sebenarnya. Tujuan tulisan ini adalah, untuk melakukan pelurusan atas apa yang dikemukakan adik penulis dalam artikel tersebut. Kalau dengan ini terjadi perdebatan yang hangat antara penulis dan adik penulis sendiri, di depan umum, hal itu terjadi dalam upaya pencarian kebenaran, bukan untuk beradu pandangan untuk mencapai kemenangan.
 

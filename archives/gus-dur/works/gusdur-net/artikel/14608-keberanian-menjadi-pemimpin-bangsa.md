@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Duta Masyarakat, 5 Februari 2004.
 tts_source_note_added_at: '2026-12-05T17:36:08.537Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.257Z'
 ---
 Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Duta Masyarakat, 5 Februari 2004.
+
+# Keberanian Menjadi Pemimpin Bangsa
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Dewasa ini bangsa kita tengah bersiap-siap menyambut pemilu 2004, dengan segala duka dan suka, kelebihan dan kekurangannya. Ada yang menyangsikan, dapatkah bangsa ini melakukan pemilu yang demokratis? Banyak juga yang mempertanyakan dapatkah dilaksanakan Pemilu yang jujur dan mungkin dapat dipertanggungjawabkan kepada generasi-generasi mendatang? Ada pula yang melihat bahwa kita masih jauh dari demokrasi, tanpa menjelaskan apa yang dimaksudkan dengan istilah tersebut. Tetapi rakyat kebanyakan justru percaya kepada kemampuan bangsa kita untuk melaksanakan pemilihan umum yang demokratis. Tentu saja masih akan terdapat kecurangan-kecurangan dan kesalahan-kesalahan dalam pemilihan umummendatang, tetapi itu adalah hal yang sudah diramalkan akan terjadi. Ketika penulis, sebagai salah seorang pimpinan PKB ditanya oleh seorang wartawan Australia bukankah demokratisasi memerlukan waktu sangat panjang, sekitar 80-90 tahun dan mengapakah penulis berani membentuk PKB untuk sasaran tersebut? Penulis menjawab menurut pepatah Tiongkok kuno, perjalanan 10.000 lie (sekitar 5000 km) dimulai dengan sebuah ayunan langkah pertama.
 

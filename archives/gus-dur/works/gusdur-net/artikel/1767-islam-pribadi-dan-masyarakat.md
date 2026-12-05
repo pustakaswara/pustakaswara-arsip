@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Duta Masyarakat, 14 Februari 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.551Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.299Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Duta Masyarakat, 14 Februari 2003.
+
+# Islam: Pribadi dan Masyarakat
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Sejarah perkembangan Islam di mana pun juga, senantiasa memperlihatkan jalinan antara dua hal, yaitu sistem individu (perorangan) dan sisi kemasyarakatan (sosial). Kedua hal itu harus dimengerti benar, kalau kita menginginkan pengetahuan mendalam akan agama tersebut. Kalau hal ini telah dilaksanakan, maka akan kita lihat beberapa kemungkinan untuk pengembangan lebih jauh. Tentu saja ada yang menyanggah pendirian tersebut, dengan dalih Islam telah sempurna, dan tidak memerlukan pengembangan. Pendapat tersebut perlu diuji kebenarannya, agar kita memperoleh gambaran lengkap tentang apa yang seyogyanya dilakukan atau tidak dilakukan. Dengan kata lain, sebenarnya kita saat ini memerlukan skala prioritas yang lebih jelas, dalam menatap masa depan.
 

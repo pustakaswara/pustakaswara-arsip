@@ -32,8 +32,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Media Indonesia, 8 Oktober 1998.
 tts_source_note_added_at: '2026-12-05T17:36:08.550Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.298Z'
 ---
 Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Media Indonesia, 8 Oktober 1998.
+
+# A. Wahid Hasyim, NU, dan Islam
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Soewarno adalah seorang pemuda berusia sekitar 20 tahun dan bertugas di Corp Polisi Militer (CPM) Yogyakarta di bawah pimpinan Sakri Soekiman di masa revolusi. Ia adalah prajurit biasa yang sering dipindahtugaskan dari satu tempat ke tempat lain di berbagai kesatuan dari masa itu. Dari polisi itulah dia mengenal beberapa tokoh masyarakat kita, antara lain KH. A. Wahid Hasyim.
 

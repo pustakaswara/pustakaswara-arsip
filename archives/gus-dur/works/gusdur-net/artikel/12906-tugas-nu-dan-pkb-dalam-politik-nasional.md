@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Proaksi, 06 Desember 2004.
 tts_source_note_added_at: '2026-12-05T17:36:08.510Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.166Z'
 ---
 Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Proaksi, 06 Desember 2004.
+
+# Tugas NU dan PKB Dalam Politik Nasional
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 TANGGAL 25 Oktober 2004 malam DPP PKB (Dewan Pengurus Pusat Partai Kebangkitan Bangsa) mengadakan rapat pleno yang dihadiri oleh 2/3 anggota. Tanpa dinyana-nyana, masuknya Prof DR Alwi Shihab dan Drs Syaifullah Yusuf ke dalam kabinet Susilo Bambang Yudhoyono (SBY) mendapat reaksi sangat besar dari para peserta rapat. Dirumuskan oleh media massa, bahwa profesor kita itu mewakili PKB dalam kabinet itu sebagai Menko Kesra. Padahal, hal ini tidak pernah dibicarakan oleh forum formal manapun di lingkungan DPP PKB. Walaupun penulis tidak mengeluarkan reaksi apa-pun dalam rapat itu kecuali pada pembukaan menguraikan kedatangannya ke tempat penulis untuk menyampaikan bahwa ia ditelepon oleh M Jusuf Kalla dan diminta menjadi menteri. Sedangkan Syaifullah Yusuf belum pernah datang sekalipun untuk membicarakan penunjukannya itu.
 

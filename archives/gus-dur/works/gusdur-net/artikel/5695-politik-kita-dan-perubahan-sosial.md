@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kompas, 10 Mei 2004.
 tts_source_note_added_at: '2026-12-05T17:36:08.600Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.486Z'
 ---
 Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 10 Mei 2004.
+
+# Politik Kita dan Perubahan Sosial
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 TULISAN “Yang Diagungkan, yang Dilecehkan” (Kompas, 7/5/04), melaporkan perubahan besar yang terjadi dalam pagelaran wayang, merupakan contoh dari kuatnya arus perubahan sosial yang kini sedang terjadi dalam kehidupan bangsa kita. Perubahan sosial ini terjadi dalam hampir semua bidang kehidupan, termasuk dalam “ketidaksopanan” berlalu lintas. Perubahan-perubahan sosial itu disebabkan berbagai faktor, baik yang ada dalam kehidupan internal bangsa maupun karena sebab-sebab eksternal.
 

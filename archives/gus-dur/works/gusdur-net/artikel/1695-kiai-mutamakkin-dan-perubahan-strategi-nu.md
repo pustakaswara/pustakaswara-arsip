@@ -29,8 +29,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   website GusDur.Net 2000.
 tts_source_note_added_at: '2026-12-05T17:36:08.550Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.297Z'
 ---
 Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di website GusDur.Net 2000.
+
+# Kiai Mutamakkin dan Perubahan Strategi NU
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Tahun lalu, penulis diminta menyampaikan makalah dalam sebuah seminar yang diselenggarakan oleh Universitas Islam Negeri (UIN) Syarif Hidayatullah di Ciputat Jakarta. Seminar itu diselenggarakan untuk memperkenalkan buku karangan Zainul Milal Bizawie tentang Kiai Ahmad Mutamakkin. Dalam kesempatan itu, penulis hanya berbicara tentang hal-hal yang mendasar, tanpa mempersiapkan sebuah makalah tertulis. Karena harus berbicara mengenai Kiai Ahmad Mutamakkin dari Kajen, Pati (Jawa Tengah), maka yang dipentingkannya adalah perbedaan dasar beliau dengan para ulama lain dari massa itu. Sebagaimana diketahui, kiai yang hidup dan berkiprah dalam paruh kedua abad ke-18 Masehi, mengalami dua buah macam penguasa. Mereka adalah Amangkurat IV dari Kartasura dan Pakubuwono II di Surakarta Hadiningrat.
 

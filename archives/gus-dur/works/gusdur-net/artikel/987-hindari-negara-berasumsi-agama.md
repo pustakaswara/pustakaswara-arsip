@@ -31,8 +31,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Media Indonesia, 13 November 1998.
 tts_source_note_added_at: '2026-12-05T17:36:08.643Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.585Z'
 ---
 Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Media Indonesia, 13 November 1998.
+
+# Hindari Negara Berasumsi Agama
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Dalam harian Media Indonesia, Salahuddin Wahid, adik kandung penulis memaparkan pandangannya tentang hubungan antara agama dan negara. Dalam pandangan itu, Salahuddin Wahid menunjuk kepada sebuah posisi yang menurut pandangannya berada “di tengah” antara pandangan sekuler dan pandangan fundamentalistik. [1] Apa yang dipaparkan itu, sepintas lalu memang baik bahkan menggiurkan, karena Salahuddin Wahid berbicara tentang konsep bernegara bagi kepentingan nasional. Tetapi lain kenyataan, dan lain pula praktiknya. Sesuatu yang secara teoritik berada di tengah-tengah persoalan khoirul umar ausathuha (sebaik-baik perkara adalah yang tepat berada di tengah), belum tentu demikian dalam praktiknya. Hal inilah, yang benar-benar harus dipertimbangkan oleh sebuah organisasi dalam mengambil keputusan bukan untuk kepentingan tertentu atau pendapat-pendapat yang sudah dimiliki.
 

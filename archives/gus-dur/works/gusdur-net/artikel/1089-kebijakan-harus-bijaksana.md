@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Suara Pembaruan, 6 November 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.496Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.145Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Suara Pembaruan, 6 November 2003.
+
+# Kebijakan Harus Bijaksana
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Membaca judul di atas, orang pun lalu bertanya dalam hati: apa ada kebijakan yang tidak bijaksana selama ini? Apakah penulis tidak mengada-ada saja dengan judul di atas? Jawabnya adalah betul, karena berbagai kenyataan pahit dalam hidup sebagai bangsa di alam mencekam ini.
 

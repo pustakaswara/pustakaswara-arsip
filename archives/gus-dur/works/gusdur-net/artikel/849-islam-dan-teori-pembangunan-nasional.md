@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Memorandum, 30 Juni 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.635Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.575Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Memorandum, 30 Juni 2003.
+
+# Islam dan Teori Pembangunan Nasional
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Nabi Muhammad Saw bersabda: “Setiap kalian adalah penggembala, dan seorang penggembala akan ditanya tentang gembalaannya” (kullukum râ’in wa kullu râ’in mas’ûlun ‘an ra’îyyatihi). Hal ini merupakan landasan moral bagi setiap warga negara untuk mempertanyakan orientasi dan teori pembangunan nasional yang dipakai di negaranya. Sejauh ini, yang diajukan selalu hanya orientasi pembangunan yang elitis dan teori pembangunan nasional yang sekuler. Sangat sedikit perhatian diberikan pada orientasi dan teori pembangunan nasional yang diambil dari ajaran agama. Padahal, banyak sekali aspek-aspek spiritual yang dapat dijadikan landasan bagi teori pembangunan nasional yang lebih menyeluruh dan orientasi pembangunan yang memiliki sisi keagamaan sangat kuat.
 

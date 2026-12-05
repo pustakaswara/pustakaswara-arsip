@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Koran Harian Sinar Harapan, 15 Oktober 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.533Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.234Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Koran Harian Sinar Harapan, 15 Oktober 2003.
+
+# Tissue, Benarkah Barang Penting?
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Richard Wright adalah Novelis A..S berkulit hitam, dan tinggal di New York dengan novelnya yang terkenal “Native Son”, yang terbit tahun empat puluhan. Tetapi bukan novel itu yang menarik perhatian penulis, melainkan kesan-kesan yang didapatnya dari kunjungannya ke tanah air kita dalam dasawarsa 50-an itu, yang tertuang dalam sebuah artikel. Yang menarik perhatian penulis adalah kesimpulannya bahwa orang-orang Indonesia maju dalam hal, namun tidak mau menggunakan tissue untuk membersihkan dubur mereka sehabis buang air. Novelis itu dalam pandangan penulis menunjuk kepada fenomena: maju dalam banyak hal dan prinsipil dalam beberapa soal.
 

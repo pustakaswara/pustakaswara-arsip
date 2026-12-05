@@ -32,8 +32,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Media Indonesia, 5 November 1998.
 tts_source_note_added_at: '2026-12-05T17:36:08.586Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.441Z'
 ---
 Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Media Indonesia, 5 November 1998.
+
+# Pertempuran Tiga Kecenderungan di Mesir
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Mesir memiliki sejarah yang panjang, mungkin terpanjang dalam sejarah umat manusia. Sejak para fir’aun (faraoh) mengaku menjadi wakil Tuhan di muka bumi, negeri kuno ini hampir 6.000 tahun mengalami pertentangan hubungan antara agama dan negara. Seperti kata sejarah ekonomi, Charles Issawi, agama pun dipakai sebagai pembenar kekuasaan birokrasi. Mula-mula Fir’aun menjadi wakil Tuhan dengan kekuasaan.
 

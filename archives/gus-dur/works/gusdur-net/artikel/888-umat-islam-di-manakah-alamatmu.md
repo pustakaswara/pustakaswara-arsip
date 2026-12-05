@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Memorandum, 12 Agustus 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.637Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.580Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Memorandum, 12 Agustus 2003.
+
+# Umat Islam, di Manakah Alamatmu?
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Beberapa tahun yang lalu, Sydney Jones menulis sebuah artikel dalam jurnal ilmiah Indonesia, terbitan Univeritas Cornell, di New York. Dalam tulisan itu ia menyebutkan beberapa kali istilah “umat Islam”, yang sebenarnya telah diartikan berbeda-beda oleh para ahli yang berlainan lebih dari 100 tahun lamanya. Penulis juga senantiasa menyatakan, paling tidak kata itu memiliki dua buah arti penting. Di satu pihak maksud dari kata itu adalah semua orang yang beragama Islam, jadi istilah umat Islam sama dengan istilah kaum Muslimin. Setiap orang yang memberikan kesaksian dan berkeyakinan bahwa “Tiada Tuhan Selain Allah dan Nabi Muhammad adalah pesuruh-Nya” ini sudah termasuk kaum Muslimin. Dalam pengertian umum itu umat Islam berarti setiap orang Muslim dalam sebuah negara. Arti kedua, adalah orang yang mendukung sebuah gerakan keagamaan Islam, seperti umat Muhammadiyah, NU, dan Persis.
 

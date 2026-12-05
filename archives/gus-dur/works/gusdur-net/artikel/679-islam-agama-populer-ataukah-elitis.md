@@ -29,8 +29,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kedaulatan Rakyat, 30 April 2002.
 tts_source_note_added_at: '2026-12-05T17:36:08.604Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.552Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat, 30 April 2002.
+
+# Islam: Agama Populer ataukah Elitis?
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Pada tahun­ 50­an dan 60­an, di Mesir terjadi perdebatan sengit tentang bahasa dan sastra Arab, antara para eksponen modernisasi dan eksponen tradisionalisasi. Dr. Thaha Husein [1], salah seorang tuna netra yang pernah menjabat menteri pendidikan dan pengajaran serta pelopor modernisasi, menganggap bahasa dan sastra Arab harus mengalami moderni­sasi, jika diinginkan ia dapat menjadi wahana bagi perubahan­-perubahan sosial di jaman modern ini. Ia menganggap bahasa dan sastra Arab yang digunakan secara klise oleh sajak-­sajak puja (al-madh) seperti bahasa yang digunakan dalam dzibâ’iyyah dan al-barzanji [2] sebagai dekadensi bahasa yang justru akan memperkuat tradisionalisme dan menentang pembaharuan. Dari pendapat ini dan dari tangan Dr. Thaha Husein, lahirlah pa­ra pembaharu sastra dan bahasa Arab yang kita kenal sekarang ini.
 

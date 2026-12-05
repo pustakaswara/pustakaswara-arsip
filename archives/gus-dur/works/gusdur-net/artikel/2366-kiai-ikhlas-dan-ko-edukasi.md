@@ -29,8 +29,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Majalah Tempo No.21 Th.X, 19 Juli 1980.
 tts_source_note_added_at: '2026-12-05T17:36:08.555Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.307Z'
 ---
 Tulisan tahun 1980 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.21 Th.X, 19 Juli 1980.
+
+# Kiai Ikhlas dan Ko-Edukasi
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Kyai Sobari sudah berusia lebih dari tujuh puluh tahun. Tidak lagi kuat berpergian jauh-jauh dari rumah. Terkena angin sedikit bisa kumat asmanya yang sudah menahun.
 

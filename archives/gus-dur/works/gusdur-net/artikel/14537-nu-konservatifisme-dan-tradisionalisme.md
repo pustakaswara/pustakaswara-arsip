@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Koran Harian Duta Masyarakat, 19 Desember 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.536Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.255Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Koran Harian Duta Masyarakat, 19 Desember 2003.
+
+# NU: Konservatifisme dan Tradisionalisme
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Dalam literatur yang banyak ditulis orang, NU disebutkan sebagai organisasi Islam kolot/konservatif. Sebutan ini melekat dengan mudah pada organisasi tersebut, antara lain karena hal-hal berikut: para pengikutnya kebanyakan memang terdiri dari “orang awam” yang masih mengikuti para ulama, tanpa mempertanyakan keabsahan apa yang mereka buat. Ini benar-benar mencerminkan sikap konservatif dalam hidup. Di samping itu, NU sendiri menyatakan diri terikat kepada salah satu empat madzhab (Hanafi, Maliki, Syafi’i dan Hambali). Tiap macam gerakan dalam lingkungannya, baik itu tarekat maupun lain-lainnya, harus ada pengakuan (imprimatur) dari kalangan Ulama, baru kemudia ia diakui (muktabarah). Pengambilan keputusan dalam setiap musyawarah, selalu menggunakan rujukan karya-karya Ulama masa dahulu. Karya ulama mutakhir, seperti tafsir-tafsir al-Maraghy, tidak dapat diterima oleh para peserta musyawarah tersebut. Demikian pula, pakaian yang dikenakan mereka, kesenangan mereka membaca shalawat dan maddah (sajak-sajak puja bagi Nabi), disertai kenduri dalam bermacam-macam ritus tradisional (seperti manakiban), menunjuk kepada apa yang sering ditulis orang sebagai ciri-ciri konservatifisme. Para Ulama seperti penduduk Tiongkok, yang bagi kepentingan tanah air menerima begitu saja pengorbanan ratusan ribu jiwa, lagi-lagi mereferensi NU sebagai konservatif. Jadi seperti demikiankah NU, yang dinilai sebagai gerakan Islam kolot? Bagi kaum Ulama yang dianggap demikian, hal itu tidak menjadi persoalan.
 

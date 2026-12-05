@@ -29,8 +29,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Proaksi 04 Januari 2004.
 tts_source_note_added_at: '2026-12-05T17:36:08.515Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.175Z'
 ---
 Tulisan tahun 2005 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Proaksi 04 Januari 2004.
+
+# Lain Dahulu Lain Sekarang
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 DALAM kunjungan ke Republik Rakyat Tiongkok (RRT), penulis datang dengan rombongan. Kedatangan penulis, adalah sebagai ketua Delegasi Indonesia yang terdiri dari para tokoh berbagai agama. Di Tiongkok, dijamu oleh berbagai para tokoh berbagai agama juga yang di seluruhnya menjadi anggota Majelis Permusyawaratan Politik Rakyat Tingkat Nasional (MPPRM) yang merupakan badan politik tertinggi di negeri itu. Tapi, yang sebenarnya menjadi tuan rumah adalah biro nasional agama-agama di Tiongkok, sebagai birokrasi pelaksana yang mempersiapkan bahan-bahan yang nantinya akan diputuskan oleh MPPRM, dan memiliki kekuatan mengikat. Ia juga merupakan biro pelaksana kerja harian berbagai organisasi agama, dan dengan demikian mengatur anggaran belanja mereka. Jadi, kegiatan agama selalu dalam kendali nasional, dan tidak menyimpang dari kehidupan bangsa dan negara secara utuh. Hal inilah yang harus diingat terus-menerus oleh siapapun yang menjadi para pemerhati masalah-masalah Tiongkok. Tanpa berpegang pada hasil pengamatan ini, maka para pemerhati itu akan tersesat dalam memahami perkembangan.
 

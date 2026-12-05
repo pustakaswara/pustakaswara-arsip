@@ -29,8 +29,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Pelita, 4 November 1990.
 tts_source_note_added_at: '2026-12-05T17:36:08.579Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.388Z'
 ---
 Tulisan tahun 1990 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Pelita, 4 November 1990.
+
+# Masalah Segregasi Agama
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Kesinambungan hidup suatu bangsa dapat disoroti melalui berbagai pendekatan. Dapat diambil pendekatan global, berupa inventarisasi kekayaan budaya (culture properties) yang dimilikinya, dan proyeksi kekayaan tersebut ke situasi yang akan dihadapi di masa datang. Pendekatan paripurna ini, yang sering disebut pendekatan sejarah sosial, memerlukan pengetahuan komprehensif tentang bangsa rersebut.
 

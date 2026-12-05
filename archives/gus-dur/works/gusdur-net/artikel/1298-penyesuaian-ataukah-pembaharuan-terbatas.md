@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Suara Pembaruan, 16 Desember 2002.
 tts_source_note_added_at: '2026-12-05T17:36:08.511Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.169Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Suara Pembaruan, 16 Desember 2002.
+
+# Penyesuaian ataukah Pembaharuan Terbatas?
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Prof. Dr. Azyumardi Azra, Rektor UIN Syarif Hidayatullah di Ciputat menjelaskan dalam dialog dengan para mahasiswa di layar TVRI tanggal 26 Nopember 2002, tentang penyebaran Islam di Nusantara. Ia mengemukakan bahwa Islam disebarkan sejak berabad-abad yang lalu, di seluruh Nusantara dengan berbagai karya para ulama kita dalam pengajian-pengajian. Di antara nama-nama yang disebutkan, terdapat nama Syekh Arsyad Banjari dari Martapura, ia dikirim oleh salah seorang sultan yang berkuasa di kawasan tersebut untuk belajar belasan tahun lamanya di Mekkah. Namun, ia kembali ke Tanah Air dalam abad ke-18 M, dan dikuburkan di Kelampayan, Martapura. Walaupun TVRI hanya menampilkan gambar istana sultan di Martapura, namun sebenarnya saat ini ada pesantren di Kelampayan yang memiliki santri (pelajar) berjumlah belasan ribu orang.
 

@@ -31,8 +31,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Proaksi, November 2004.
 tts_source_note_added_at: '2026-12-05T17:36:08.629Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.566Z'
 ---
 Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Proaksi, November 2004.
+
+# Berbeda Cara, Berlainan Biaya
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 A HAFIDZ — pemilik usaha ONH plus Haramain — pada Ramadhan 2004 memberangkatkan penulis dan kawan-kawan untuk umroh ke Tanah Suci. Dikatakannya, perhitungan hotel untuk jamaah haji dan umrah dari Indonesia lebih mahal sedikit biaya penginapannya di Saudi Arabia karena sebuah faktor. Sebabnya, adalah karena jamaah Indonesia lebih banyak menggunakan air daripada jamaah negeri-negeri lain. Hal itu karena penziarah Indonesia senang mandi, berwudlu dan mencuci lebih banyak. Ini sekaligus menunjukkan kebenaran pepatah lama lain ‘padang lain belalang’. Hal ini jelas menunjukkan pluralitas dalam cara hidup bangsa muslim. Jadi, kalau kita konsekuen dengan demokrasi, yang berintikan perbedaan cara hidup kita pun harus sanggup memikul biaya perbedaan yang ada sesuatu yang wajar. Inilah yang tidak disadari oleh mereka yang terbiasa dengan cara hidup yang dibawakan oleh pemerintahan Orde Baru, yaitu pola hidup seragam (uniform). Ini justru yang kita hindari.
 

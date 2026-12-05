@@ -29,8 +29,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Majalah Tempo No.11 Th.XII, 15 Mei 1982.
 tts_source_note_added_at: '2026-12-05T17:36:08.568Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.342Z'
 ---
 Tulisan tahun 1982 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.11 Th.XII, 15 Mei 1982.
+
+# Cak Nur: Tetap Tetapi Berubah
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Nurcholish Madjid sudah empat tahun di Chicago. Belajar jadi jagoan “ngelmu”, dalam artian “pengetahuan yang dalam”, yaitu tentang hakikat Tuhan dan seterusnya karena filsafat memang bidang yang sedang didalaminya. Dua kali pindah tempat tinggal, tetap saja keadaannya: rumahnya masih begitu-begitu, maklum perumahan mahasiswa yang sudah berkeluarga. Susunan rumah juga tetap saja, tiga kali penulis datang menjenguknya: ruang utama masih seperti toko buku loakan.
 

@@ -32,8 +32,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Majalah Tempo No.51 Th.XI, 20 Februari 1982.
 tts_source_note_added_at: '2026-12-05T17:36:08.596Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.472Z'
 ---
 Tulisan tahun 1982 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.51 Th.XI, 20 Februari 1982.
+
+# “Islam Kaset” dengan Kebisingannya
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Suara bising yang keluar dari kaset biasanya dihubungkan dengan musik kaum remaja. Rock ataupun soul, iringan musiknya dianggap tidak bonafide kalau tidak ramai.
 

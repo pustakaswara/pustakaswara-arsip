@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Proaksi, 18 November 2004.
 tts_source_note_added_at: '2026-12-05T17:36:08.507Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.161Z'
 ---
 Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Proaksi, 18 November 2004.
+
+# Kebijakan Ekonomi: Antara Teori dan Praktik
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 SEWAKTU menjabat sebagai menteri perekonomian Jerman di tahun-tahun 30-an Hjalmar Schacht membangun jalan-jalan raya (autobahn) yang menghubungkan seluruh daerah Jerman Raya, sepanjang puluhan ribu kilometer. Maksudnya, di samping memudahkan hubungan antar daerah adalah menggunakan anggaran belanja negara untuk menciptakan lapangan kerja. Hal itu juga memudahkan pemasaran pembuatan barang jadi (manufacturing industry) negara itu. Dalam teori, barang-barang jadi buatan Jerman itu dapat dijual di pasaran dunia, dan ini berarti keharusan merebut pasaran bagi negara tersebut. Tetapi, dalam praktik, Adolf Hitler yang menjadi penguasa Jerman, menggunakan ‘kebangkitan ekonomi’ Jerman itu untuk menjarah negara-negara tetangga, melalui apa yang disebutnya sebagai ‘ruang hidup’ (lebensraum). Hal ini mengakibatkan pecahnya Perang Dunia II yang menelan korban lebih dari 35 juta orang.
 

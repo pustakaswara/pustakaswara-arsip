@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Majalah Tempo No.28 Th.XI, 12 September 1981.
 tts_source_note_added_at: '2026-12-05T17:36:08.558Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.334Z'
 ---
 Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.28 Th.XI, 12 September 1981.
+
+# Benbella, Islam dan Partai Tunggal
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 SETELAH 20 tahun berada dalam tahanan, bekas Presiden Aljazair Ahmad Benbella mendapat status sebagai orang bebas. Dua puluh tahun bukanlah waktu yang pendek bagi seseorang, apalagi bagi seorang tokoh yang menjadi aktivis gerakan kemerdekaan semenjak usia muda.
 

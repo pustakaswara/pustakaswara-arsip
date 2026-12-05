@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kedaulatan Rakyat.
 tts_source_note_added_at: '2026-12-05T17:36:08.539Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.262Z'
 ---
 Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat.
+
+# Mengapa Mereka Menolak?
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Hampir 20 partai politik, yang diwakili oleh tokoh-tokoh berbobotnya kumpul minggu lalu di sebuah hotel di bilangan Jakarta. Melalui pemungutan suara yang ditandai oleh aklamasi, semua yang menjadi wakil-wakil parpol itu, memutuskan untuk menolak hasil-hasil pemilu legilatif tanggal 5 April 2004 itu. Apakah gerangan yang mendorong mereka mengambil keputusan itu? Tulisan ini bermaksud memaparkan hal itu, tadinya dipikirkan untuk memuat tulisan ini di sebuah koran tertentu. Namun diperkirakan koran itu akan dibungkam oleh pihak pemerintah ataupun pihak-pihak lain yang berkepentingan tentang hal itu. Seperti kenyataan ini, bahwa seorang tokoh seperti Din Syamsuddin ( MUI), yang seharusnya tidak patut berbicara tentang hal-hal politik telah telah menyampaikan pendapat bahwa parpol-parpol yang mengeluarkan penolakan telah mengkhinati rakyat. Padahal dari ia melakukan hal itu, menunjukkan bahwa sebagai bangsa kita berbeda tajam mengenai hal ini.
 

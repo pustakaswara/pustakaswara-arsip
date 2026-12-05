@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kompas, 7 Juli 1987.
 tts_source_note_added_at: '2026-12-05T17:36:08.575Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.378Z'
 ---
 Tulisan tahun 1987 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 7 Juli 1987.
+
+# Sumber Daya Kultural dan Pembangunan Kita
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Perencanaan makro pembangunan nasional kita telah memasukkan dalam perhitungannya keperluan mengembangkan sumber-sumber daya kultural, di samping sumber-sumber daya sosial-ekonomis. Begitu banyak perangkat lunak (software) disediakan, dari bahan-bahan bacaan Paket Kejar A hingga Pusat Informasi Pesantren, tujuannya tidak lain adalah memungkinkan sumber-sumber daya kultural tersebut.
 

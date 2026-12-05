@@ -30,8 +30,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Jawa Pos, 6 April 1993.
 tts_source_note_added_at: '2026-12-05T17:36:08.581Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.391Z'
 ---
 Tulisan tahun 1993 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Jawa Pos, 6 April 1993.
+
+# Dialog Tantangan Kepemimpinan Islam 2: Mencari Legitimasi Sendiri-sendiri
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Dalam beberapa tahun terakhir ini sempat terjadi perbedaan antara pemimpin Islam dan NU mengenai penetapan waktu ‘Idul Fitri, atau yang lebih dikenal dengan istilah logat Betawi sebagai Lebaran. Orang langsung mempertanyakan, mengapa NU sampai bersikap demikian? Bukankah dahulu tidak pernah demikian? Atau, itu disebabkan keinginan agar berbeda dengan pemerintah? Ataukah karena Pengurus Besar Syuriah NU sekarang serba galak?
 

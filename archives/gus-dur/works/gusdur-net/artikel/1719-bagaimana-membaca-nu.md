@@ -29,8 +29,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kompas, 3 November 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.551Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.298Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 3 November 2003.
+
+# Bagaimana Membaca NU?
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Sejak kemerdekaan, perdebatan masalah kemasyarakatan senantiasa didominasi pertukaran pikiran antara kaum elitis dan kaum populis. Memang ada suara-suara tentang Islam, seperti dikembangkan Bung Karno, tetapi itu semua hanya meramaikan situasi yang tidak menjadi isu utama. Masalah pokok yang dihadapi adalah bagaimana selanjutnya Indonesia harus dibangun, yang dalam “bahasa agung” disebut “mengisi kemerdekaan”.
 

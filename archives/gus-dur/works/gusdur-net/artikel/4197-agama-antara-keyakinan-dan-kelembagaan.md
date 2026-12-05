@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Jawa Pos, 22 November 1998.
 tts_source_note_added_at: '2026-12-05T17:36:08.587Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.443Z'
 ---
 Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Jawa Pos, 22 November 1998.
+
+# Agama: Antara Keyakinan dan Kelembagaan
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Beberapa tahun yang lalu, saya ditanya oleh seorang wartawan Palestina. Inti pertanyaan itu, mengapa saya mendirikan Forum Demokrasi (Fordem) bersama agamawan-agamawan lain. Saya mengerti bahwa pertanyaan itu timbul karena gerakan demokrasi di kalangan mereka juga tumbuh dalam gerakan agama, Hammas.
 

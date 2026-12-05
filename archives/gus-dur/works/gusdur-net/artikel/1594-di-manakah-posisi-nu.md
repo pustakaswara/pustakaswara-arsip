@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Duta Masyarakat, 22 Agustus 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.544Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.275Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Duta Masyarakat, 22 Agustus 2003.
+
+# Di Manakah Posisi NU?
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Dalam pertemuan warga NU–PKB di Hotel Sahid Jaya beberapa bulan yang lalu, diajukan sebuah pertanyaan kepada penulis: bagaimanakah pandangan penulis tentang peranan politik NU saat ini? Penulis menjawab, persoalannya sangat berkaitan dengan pandangan mereka tentang proses demokratisasi. Jika mereka mengerti benar persoalannya, tentunya bisa memahami adanya pembagian tugas antara NU sebagai lembaga keagamaan dan PKB sebagai lembaga politik yang mewadahi tujuan dan sasaran NU dalam kehidupan bernegara dapat diwujudkan. Ini berarti, PKB harus “merebut” jabatan-jabatan kenegaraan, di samping memengaruhi pendapat umum. Inilah terutama kegunaan partai politik, dan mereka harus menyusun strategi untuk mencapainya.
 

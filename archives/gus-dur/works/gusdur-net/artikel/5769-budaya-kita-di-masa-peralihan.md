@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kompas, 28 Juni 2004.
 tts_source_note_added_at: '2026-12-05T17:36:08.600Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.494Z'
 ---
 Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 28 Juni 2004.
+
+# Budaya Kita di Masa Peralihan
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 BEBERAPA tahun lalu, Lembaga Ilmu Pengetahuan Indonesia menyelenggarakan lokakarya, membicarakan hasil-hasil penelitiannya mengenai 14 macam budaya daerah yang ada di Indonesia, terutama yang memainkan peran penting dalam masa peralihan bangsa dari tradisional memasuki modern. Salah satu di antaranya adalah budaya daerah di Ngada, Flores Timur.
 

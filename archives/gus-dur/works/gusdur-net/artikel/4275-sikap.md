@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Media Indonesia, 26 Desember 1998.
 tts_source_note_added_at: '2026-12-05T17:36:08.589Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.447Z'
 ---
 Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Media Indonesia, 26 Desember 1998.
+
+# Sikap
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Ketika M. Fajrul Falaakh, MA maupun K.H. Musthafa Bisri, kedua-duanya dari Pengurus Besar Nahdlatul Ulama (PBNU), tidak bisa datang ke Pati untuk berceramah di hadapan massa Partai Kebangkitan Bangsa (PKB) dan Partai Demokrasi Idonesia (PDI) beberapa waktu lalu, maka penggantinya adalah “juru dakwah Tiban” K.H. Nu’man Thahir (ketua Jam’iyatul Qurra’ Wal Khuffadh) yang mengisi kegiatan tersebut. PDI sendiri diwakili oleh Drs. Kwik Kian Gie, ketua Badan Litbang PDI, yang tentu saja diterima dengan antusias oleh warga PDI di kabupaten itu.
 

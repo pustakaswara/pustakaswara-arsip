@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Proaksi, 30 Januari 2005.
 tts_source_note_added_at: '2026-12-05T17:36:08.517Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.179Z'
 ---
 Tulisan tahun 2005 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Proaksi, 30 Januari 2005.
+
+# Supaya Sekadar Tahu Saja
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 DALAM sebuah pengajian di rumah Agus Miftah, yang oleh sementara kalangan dianggap sebagai petualang politik, penulis mengemukakan sebuah hal yang kiranya patut dibahas dalam tulisan ini. Sebenarnya hal ini telah penulis kemukakan baik dalam berbagai forum maupun dalam perembukan/pembahasan dengan berbagai pihak. Bahkan, tidak hanya di dalam negeri, tetapi juga di negeri-negeri lain seperti dalam sebuah konferensi regional Timur Tengah di Beirut tahun lalu, yang diikuti oleh para utusan dari dua puluh negara. Dalam forum yang diselenggarakan oleh Konrad Adenauer Stiftung itu, penulis menyampaikan makalah mengenai asal-usul terorisme dalam Islam, terutama masa kini.
 

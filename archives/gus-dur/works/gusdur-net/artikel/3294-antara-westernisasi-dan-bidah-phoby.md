@@ -30,8 +30,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Pelita.
 tts_source_note_added_at: '2026-12-05T17:36:08.575Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.379Z'
 ---
 Tulisan tahun 1988 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Pelita.
+
+# Antara Westernisasi dan Bid’ah Phoby
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Ketika K.H. Ahmad Siddiq melemparkan gagasan tajdid bagi NU (Nahdlatul Ulama) dalam Munas Alim NU di Cilacap November 1987, banyak orang lalu bertanya-tanya. Pembaruan macam apakah tajdid yang beliau maui itu? Apakah akibatnya bagi NU sendiri, haruskah ia mengubah hukum-hukum agama yang sudah dipakai selama berabad- abad oleh kalangan ahli mazhab? Akan munculkah usul fiqh baru, disamping yang sudah ada? Kalau tidak bukankah hasilnya sama saja, karena metodologi berfikirnya tetap sama?
 

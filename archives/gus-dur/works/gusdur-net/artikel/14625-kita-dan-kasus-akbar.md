@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Memorandum.
 tts_source_note_added_at: '2026-12-05T17:36:08.538Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.258Z'
 ---
 Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Memorandum.
+
+# Kita dan Kasus Akbar
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Mahkamah Agung (MA) yang menurut sistem hukum nasional kita sebagai pengambil keputusan terakhir, dalam kasus korupsi uang Bulog sebesar 40 milyar rupiah telah mengeluarkan keputusan Akbar Tanjung bebas dari hukuman, dengan perbandingan suara 4 :1. Walaupun sebelumnya, keputusan Pengadilan Negeri dan Pengadilan Tinggi telah menyatakan ia bersalah atas tuduhan itu. Keputusan MA itu banyak menimbulkan reaksi di masyarakat. Pendukung Golkar, dengan sendirinya bergembira atas keputusan yang berbau politik, sedangkan mereka yang meminta keadilan, menganggap keputusan itu tidak tepat. Beberapa orang pengamat mengatakan, bahwa reaksi menentang keputusan MA itu hanya akan berusia beberapa minggu saja. Setelah itu keadaan akan menjadi adem-ayem, dan kasus itu tidak lagi dibicarakan secara meluas.
 

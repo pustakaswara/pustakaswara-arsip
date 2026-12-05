@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   GusDur.Net.
 tts_source_note_added_at: '2026-12-05T17:36:08.643Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.585Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di GusDur.Net.
+
+# Yang Penting Mereka Berdialog
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Dalam perjalanan ke New York baru-baru ini, penulis dibacakan sebuah berita yang sangat menarik. Akhirnya, Perdana Menteri (PM) Ariel Sharon dari Israel mengirim Menteri Luar Negeri (Menlu) Silvan Shalom untuk bertemu Presiden Mubarak di Roma. Pada saat yang sama, pihak Palestina -melalui Menteri Keuangannya-, mengemukakan sebuah paket berisikan antara lain bantuan dua miliar dollar AS lebih untuk pembangunan ekonominya. Sekembali penulis dari New York (NY), dalam perjalanan ia mengikuti berita bahwa ada sejumlah konsesi Israel kepada pihak Palestina, termasuk penyerahan tiga buah kawasan pemukiman (settlements) kepada pihak Palestina. Adakah orang-orang Yahudi yang menjadi penduduknya “ditarik” ke kawasan-kawasan pemukiman yang lain di Israel, tidak begitu jelas. Namun, pada saat yang sama diumumkan bantuan militer dan ekonomi AS kepada Israel sebesar lebih dari sembilan milyar dollar AS.
 

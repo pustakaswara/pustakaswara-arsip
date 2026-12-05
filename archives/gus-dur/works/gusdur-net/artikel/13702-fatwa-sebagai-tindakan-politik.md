@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Duta Masyarakat, 22 Februari 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.528Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.199Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Duta Masyarakat, 22 Februari 2003.
+
+# Fatwa Sebagai Tindakan Politik?
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Sekitar tahun 50 hingga 60-an NU (Nahdlatul Ulama) dituduh oleh sekelompok kalangan telah mengeluarkan Fatwa (pendapat agama) yang mendukung mantan Presiden Soekarno. Mungkin yang dimaksudkan adalah salah sebuah keputusan Munas (Musyawarah Nasional) Ulama tahun 1957 di Medan, yang menyatakan bahwa Presiden Republik Indonesia adalah “Pejabat Tertinggi Negara Untuk Sementara, Dengan Kekuasaan Efektif” (Waliul Amri Bissaukah), demikian penulisannya oleh Munas tersebut. Sebenarnya “gelar” ini memang dimotori oleh NU, alasanya harus ada kejelasan tentang kedudukan dan status Presiden Republik Indonesia dari sudut pandang hukum agama (fiqh). Tanpa kejelasan tersebut maka akan timbul kebalauan, siapakah yang memberikan wewenang kepada Menteri Agama untuk mengangkat Penghulu guna menetapkan jatuhnya hari-hari besar Islam dalam kehidupan kita tiap tahun.
 

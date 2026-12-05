@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kedaulatan Rakyat, 5 November 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.486Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.133Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat, 5 November 2003.
+
+# Dapatkah Keberagaman Dipertahankan?
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Melihat kepada kenyataan, orang sangat khawatir akan terjadinya penyeragaman di mana-mana, paling tidak dalam hal selera. Berbagai macam waralaba makanan cepat saji (fast food) internasional yang banyak terdapat di negeri ini merupakan contoh paling gampang. Kalau fast food adalah lambang penyeragaman selera di bidang pangan, maka jeans merupakan penyeragaman selera di bidang pakaian. Belum lagi kalau melihat proses penyeragaman dengan memunculkan “tokoh-tokoh” seperti Rambo dan Terminator dalam film-film yang disajikan kepada kita. Ini lebih menakutkan karena menunjukkan adanya penyeragaman selera di bidang hiburan, yaitu kekerasan dipuja sebagai “penyelesaian masalah.” Dikombinasikan dengan “penjajaan” buku komik dan sebagainya dari luar negeri, maka terjadi proses pendangkalan yang sangat dahsyat: orang tidak tahu lagi akan masa lampau dirinya, dan hanya melihat pada masa kini dan masa yang akan datang.
 

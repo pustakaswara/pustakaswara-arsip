@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Memorandum, 15 Februari 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.630Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.568Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Memorandum, 15 Februari 2003.
+
+# Ras dan Diskriminasi di Negara Ini
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Dalam perjalanan ke gedung TVRI saat subuh awal Feb­ruari 2003, penulis mendengar siaran sebuah radio swasta Jakarta yang menyiarkan dialog tentang masalah ras dan diskriminasi. Karena format siarannya dialog interaktif, maka dapat dimengerti jika para pendengar melalui telepon me­ngemukakan pendapat dan pernyataan berbeda­-beda mengenai kedua hal itu. Ada yang menunjuk kepada keterangan etnografis, yang menyatakan orang­-orang di Asia Tenggara, Jepang, Korea, Tiongkok, Amerika Utara, Amerika Tengah, Amerika Selatan mempunyai penduduk asli dari ras Mongol (Mongoloid). Karena itu narasumber pada dialog itu, menolak perbedaan antara kaum asli dan kaum turunan di Indonesia. Menurutnya kita semua ber­asal dari satu turunan dan tidak ada bedanya satu dari yang lain. Maka pembagian kelompok asli dan keturunan di negeri kita ti­dak dapat diterima dari sudut pemikirannya.
 

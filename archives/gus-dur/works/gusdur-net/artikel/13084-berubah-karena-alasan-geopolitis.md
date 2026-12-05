@@ -29,8 +29,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Proaksi, 17 Januari 2005.
 tts_source_note_added_at: '2026-12-05T17:36:08.516Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.177Z'
 ---
 Tulisan tahun 2005 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Proaksi, 17 Januari 2005.
+
+# Berubah Karena Alasan Geopolitis
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 SEHARI sebelum artikel ini dikirimkan kepada redaksi, penulis didatangi oleh sang adik termuda yang sudah beberapa bulan menghilang dari peredaran. Dalam percakapan waktu itu, penulis mengemukakan bahwa media massa kita ramai membahas masalah kehadiran pasukan-pasukan asing di Aceh. Ia menyatakan kepada penulis bahwa banyak media (dan dengan sendirinya banyak Lembaga Swadaya Masyarakat/LSM) menganggap pasukan-pasukan Amerika Serikat yang hadir di Nanggroe Aceh Darussalam (NAD) adalah untuk menduduki provinsi tersebut. Berarti kita akan kehilangan sebuah provinsi.
 

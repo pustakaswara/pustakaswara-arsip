@@ -29,8 +29,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Pelita.
 tts_source_note_added_at: '2026-12-05T17:36:08.575Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.378Z'
 ---
 Tulisan tahun 1988 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Pelita.
+
+# Konsep
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Seorang “santri kota” melakukan sesuatu yang aneh tapi menggelikan. Di Gedung Widya Graha, Mabesnya LIPI di Jakarta, ia mengambil air wudhu di kamar kecil, karena tidak ada kamar mandi atau tempat berwudhu. Maklum gedung modern. Selesai membasuh muka, kedua tangan dan kaki, serta mengusap rambut dan telinga, kebingungan mencari handuk untuk mengeringkan semua anggota di atas.
 

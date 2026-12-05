@@ -29,8 +29,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Pelita.
 tts_source_note_added_at: '2026-12-05T17:36:08.577Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.383Z'
 ---
 Tulisan tahun 1988 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Pelita.
+
+# Kiai: Makelar Atau Pemula?
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Pemula harus mengaku akan berbuat nakal kali ini. Namun kenakalan yang baik. Pasalnya, penulis sepertinya akan mereklamekan buku yang diberinya kata pendahuluan. Tetapi sebenarnya tidak demikian. Kebetulan bukunya baru penulis terima dari penerbit. Dibaca ulang, lalu timbul keinginan untuk mengupas inti buku itu dalam rubrik ini. Karena menarik untuk diamati, bukan untuk melariskan bukunya.
 

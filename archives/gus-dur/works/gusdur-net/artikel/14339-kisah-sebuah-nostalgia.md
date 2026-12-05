@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kedaulatan Rakyat, 1 Mei 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.529Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.200Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat, 1 Mei 2003.
+
+# Kisah Sebuah Nostalgia
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Ketika masih berusia 15 tahun, untuk pertama kalinya penulis meyaksikan sebuah kampaye Pemilihan Umum (Pemilu). Ketika itu, partai NU (Nahdlatul Ulama) mengelar kampanye di alun-alun utara kota Jogyakarta. Di atas panggung, sederetan juru kampanye mengajak para pemilih yang berjumlah puluhan ribu orang, di samping Kyai Asnawi dari Kudus, yang membawakan sebuah salawat Nabi Muhammad SAW dan diikuti para hadirin. Dan hanya bermodalkan hal itu, partai NU menjadi pemenang ke-3 dalam pemilu, paling tidak secara nasional. Tema utama dari kampanye tersebut adalah sesuatu yang sangat simplistik: menangkanlah partai NU, jika ingin Islam menang.
 

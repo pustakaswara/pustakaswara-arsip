@@ -29,8 +29,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Majalah Tempo No.4 Th.XI, 28 Maret 1981.
 tts_source_note_added_at: '2026-12-05T17:36:08.556Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.331Z'
 ---
 Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.4 Th.XI, 28 Maret 1981.
+
+# Pada Usia Sepuluh Tahun
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Beberapa waktu yang lalu, sewaktu sekian halaman majalah ini ’dihitamkan’, segera orang menjadi ribut. Sehingga akhirnya muncul sebuah ‘kuis imajiner’ sebagai berikut:
 

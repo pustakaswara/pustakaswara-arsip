@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Koran Harian Duta Masyarakat, 24 Desember 2002.
 tts_source_note_added_at: '2026-12-05T17:36:08.527Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.197Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Koran Harian Duta Masyarakat, 24 Desember 2002.
+
+# Barang Lama, Kemasan Baru
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Kemenangan Partai Keadilan dan Pembangunan (Justice and Development Party) dalam pemilu di Turki baru-baru ini menandakan datangnya era baru dalam perpolitikan Islam. Partai itu merebut lebih dari dua pertiga kursi di parlemen, ini merupakan fenomena baru yang sama sekali tidak diduga sebelumnya. Bahkan, kemenangan partai itu dalam pemilu tersebut adalah sebuah perkembangan yang sama sekali tidak pernah diimpikan banyak orang.
 

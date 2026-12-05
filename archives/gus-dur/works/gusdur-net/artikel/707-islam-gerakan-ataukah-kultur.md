@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Media Indonesia, 28 Mei 2002.
 tts_source_note_added_at: '2026-12-05T17:36:08.605Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.559Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Media Indonesia, 28 Mei 2002.
+
+# Islam: Gerakan ataukah Kultur?
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Ketika menghadapi Hari Waisak 2546 pada 26 Mei 2002 penulis mendapat undangan dari KASI (Konferensi Agung Sangha Indonesia) untuk hadir dalam acara tersebut di Balai Sidang Senayan Jakarta. Penulis menjawab akan hadir. Dan, rombongan KASI berlalu dengan hati lega. Setelah berjalan beberapa waktu, penulis mendengar bahwa Megawati Soekarnoputri sebagai personifikasi kepala negara dan pemerintah akan datang pada peringatan yang sama di Candi Borobudur oleh Walubi (Perwakilan Umat Buddha Indonesia), pada waktu yang besamaan pula. Di saat itulah ada orang yang bertanya pada penulis, akan datangkah ke acara KASI?
 

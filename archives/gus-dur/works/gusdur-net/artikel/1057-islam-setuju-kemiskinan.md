@@ -29,8 +29,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Majalah Tempo No.3 Th.X, 15 Maret 1980.
 tts_source_note_added_at: '2026-12-05T17:36:08.492Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.139Z'
 ---
 Tulisan tahun 1980 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.3 Th.X, 15 Maret 1980.
+
+# Islam Setuju Kemiskinan?
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Peristiwanya terjadi di sebuah latihan pengembangan masyarakat di pesantren Guluk-Guluk, Sumenep, Madura. Seorang peneliti kelas kakap sedang mengajarkan dasar-dasar penelitian yang harus melandasi pengembangan masyarakat. Sang peneliti merumuskan tujuan akhir dari kerja pengembangan, yakni pemberantasan kemiskinan. Dengan serta merta ia masuk ke dalam perdebatan sengit, dan dia pun diperlakukan sengit oleh para peserta latihan yang berasal dari berbagai pesantren di Jawa Timur itu.
 

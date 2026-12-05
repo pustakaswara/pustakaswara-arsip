@@ -29,8 +29,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Media Indonesia, 3 Desember 1998.
 tts_source_note_added_at: '2026-12-05T17:36:08.587Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.444Z'
 ---
 Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Media Indonesia, 3 Desember 1998.
+
+# Strategi Perjuangan Umat Islam
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Pada saat ini, disadari, strategi perjuangan umat Islam di Indonesia tampak kabur. Ditekankannya kata “umat” Islam, karena kata “umat” cakupannya lebih luas daripada kata “gerakan”. Di antara pembuktiannya, seperti kita ketahui, dalam gerakan Islam tampak lebih menetapkan pilihannya terhadap dukungan pada Sidang Istimewa (SI) MPR. Padahal, kita semua tahu, jika mengikuti pengertian kata “umat” di atas berarti juga sudah mencakup mereka yang menentang forum tersebut seperti kelompok Barisan Nasional (Barnas). Bukankah semua yang mengaku beragama Islam, semuanya termasuk umat Islam? Tetapi, tidak semua mereka yang beragama Islam adalah serta merta anggota gerakan Islam.
 

@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kompas, 18 Juli 1994.
 tts_source_note_added_at: '2026-12-05T17:36:08.547Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.292Z'
 ---
 Tulisan tahun 1994 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 18 Juli 1994.
+
+# Piala Dunia, Eskapisme Bersama Raksasa
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Usai sudah pesta akbar Piala Dunia 1994 di Italia Kemeriahannya diterima oleh banyak orang sebagai eskapisme atau pelipur lara berskala raksasa. la dilihat oleh majalah Time sebagai pelarian manis dari sekian banyak masalah besar umat manusia yang belum kunjung terselesaikan. Namun dalam pandangan penulis, pesta akbar itu menampilkan solidaritas umat manusia yang hakiki. betapapun bedanya manusia, mereka harus dinilai dari capaian objektif yang sama tolok ukurnya.
 

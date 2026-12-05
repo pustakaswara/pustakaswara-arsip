@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Duta Masyarakat, 12 Februari 2004.
 tts_source_note_added_at: '2026-12-05T17:36:08.494Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.141Z'
 ---
 Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Duta Masyarakat, 12 Februari 2004.
+
+# Gandhi dan Prinsip-prinsipnya
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Pada akhir Januari 2004 lalu penulis diundang oleh Gandhi Smriti untuk menghadiri ulang tahun ke-56 wafatnya tokoh tersebut. Walaupun New Delhi pada waktu ini sedang mencapai puncak cuaca dingin, kira-kira -2o C, penulis menerima undangan itu. Ini adalah karena kekaguman penulis atas ajaran-ajaran Mahatma Gandhi. Gandhi berani meninggalkan sebuah karier gemilang di bidang hukum –menjadi pengacara sukses, di Afrika Selatan dalam usia belum sampai 30 tahun, dengan penghasilan tinggi dan kedudukan terhormat di masyarakat India yang ada di Afrika Selatan. Ia tinggalkan itu semua, untuk mengabdi kepada kejayaan dan kemerdekaan India dari penjajahan Inggris. Untuk itu ia harus berjalan kaki berkeliling di seluruh India, dengan segala kesederhanaan hidup, termasuk memintal kapas untuk membuat sendiri kain yang dipakainya.
 

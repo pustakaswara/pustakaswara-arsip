@@ -33,8 +33,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Jawa Pos, 5 April 1993.
 tts_source_note_added_at: '2026-12-05T17:36:08.581Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.391Z'
 ---
 Tulisan tahun 1993 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Jawa Pos, 5 April 1993.
+
+# Dialog Tantangan Kepemimpinan Islam 1: Mampukah Menjawab Religiusitas yang Keropos?
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Dialog tentang kepemimpinan umat Islam ini menyembulkan beberapa hasil pengamatan menarik. Hal-hal menarik itu tidak hanya menyangkut jenis kepemimpinan yang berkembang secara historis selama ini, tetapi juga sisi-sisi lain yang memerlukan bahasan lebih jauh. Sisi-sisi lain itu meliputi kultur kepemimpinan umat Islam di negeri kita, posisi strukturalnya, dan cara-cara pengorganisasian kepemimpinan itu.
 

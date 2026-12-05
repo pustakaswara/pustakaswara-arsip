@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kompas, 6 Juni 1987.
 tts_source_note_added_at: '2026-12-05T17:36:08.540Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.266Z'
 ---
 Tulisan tahun 1987 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 6 Juni 1987.
+
+# Renungan Atas Jalannya Pembangunan
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Apakah yang dapat kita renungkan dari pertandingan Bayern Munchen vs Porto itu? Bagi penulis tidak kalah menariknya adalah bagaimana merefleksikan kemampuan mengubah strategi itu atas jalannya pembangunan nasional kita. Refleksinya bermula dari kenyataan bahwa keadaan kita saat ini tidak demikian menggembirakan.
 

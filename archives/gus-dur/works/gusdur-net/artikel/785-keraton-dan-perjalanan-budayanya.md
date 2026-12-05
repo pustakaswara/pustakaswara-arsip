@@ -29,8 +29,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kedaulatan Rakyat, 28 Januari 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.630Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.570Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat, 28 Januari 2003.
+
+# Kraton dan Perjalanan Budayanya
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Minggu keempat bulan Desember 2002, penulis atas undangan Susuhunan Pakubuwono XII [1] dari Solo, melancong ke Kuala Lumpur untuk dua malam. Penulis memperoleh undangan itu, karena Sri Susuhunan juga diundang oleh sejumlah petinggi Malaysia guna merayakan ulang tahun­nya yang ke­-80. Ini menunjukkan, bahwa pengaruh Keraton Solo Hadiningrat masih kuat hingga ke Negeri Jiran, seperti Malaysia. Sudah tentu pengaruh tersebut bersifat budaya/kultural saja, karena pengaruh politisnya sudah diambil alih pemerintah negeri kita. Inilah yang harus disadari, karena kalau yang di­inginkan adalah pengaruh politik tentu akan kecewa.
 

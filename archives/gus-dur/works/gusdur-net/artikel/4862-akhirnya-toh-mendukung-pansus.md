@@ -30,8 +30,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   (Media belum terlacak).
 tts_source_note_added_at: '2026-12-05T17:36:08.598Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.480Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di (Media belum terlacak).
+
+# Akhirnya Toh Mendukung Pansus
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Ketua Umum Partai Amanat Nasional (PAN), Dr Amien Rais, tiba dengan selamat di Pondok Pesantren (PP) Buntet Astanajapura (Cirebon), disertai Fuad Bawazier, dan Al Hilal Hamdi. Di sana, ia menanyakan kepada para Ulama yang berkumpul, dapat atau tidaknya penulis dicalonkan untuk menjadi Presiden RI. Pertanyaan itu diajukannya beberapa waktu sebelum penulis terpilih dalam sidang umum Majelis Permusyawaratan Rakyat (MPR) tahun 1999. Pertanyaan itu, lalu dijawab oleh KH Abdullah Abbas, pengasuh Pondok Pesantren tersebut yang mewakili para Ulama lain dari berbagai tempat di seluruh pulau Jawa, bahwa mereka tidak pernah meminta penulis untuk dicalonkan. Sikap itu datang dari kekhawatiran–jangan-jangan, nantinya dalam waktu dua bulan akan dilengserkan, atas permintaan Dr Amien Rais.
 

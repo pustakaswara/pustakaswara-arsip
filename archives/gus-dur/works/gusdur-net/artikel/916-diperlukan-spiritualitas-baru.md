@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Memorandum, 4 April 2002.
 tts_source_note_added_at: '2026-12-05T17:36:08.638Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.582Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Memorandum, 4 April 2002.
+
+# Diperlukan Spiritualitas Baru
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Pada minggu terakhir bulan September 2002, penulis diminta hadir pada sebuah pertemuan untuk membentuk sebuah Dewan Agama, yang akan menjadi organisasi penasehat bagi Perserikatan Bangsa-Bangsa (PBB) di New York. Penulis yang seharusnya tidak berangkat, karena situasi di tanah air yang sangat sensitif, menganggap pertemuan tersebut sangat penting, hingga penulis datang ke New York untuk hadir, walaupun tidak untuk seluruh pertemuan tersebut. Dalam pertemuan itu, penulis mendapat peluang waktu untuk berbicara selama tujuh menit saja, di hadapan begitu banyak negarawan, orang pandai dan para pemimpin berbagai negara serta bermacam-macam corak organisasi.
 

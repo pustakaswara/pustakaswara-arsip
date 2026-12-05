@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   website GusDur.Net 2000.
 tts_source_note_added_at: '2026-12-05T17:36:08.508Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.162Z'
 ---
 Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di website GusDur.Net 2000.
+
+# KH. Hasyim dan NU
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 YANG dimaksud judul di atas adalah KH M. Hasyim Asy’ari dari Pondok Pesantren Salafiyah Tebu Ireng, Jombang. Masih diperdebatkan benarkah dia pendiri Nahdlatul Ulama (NU) atau bukan? Ada yang menyatakan KH A. Wahab Hasbullah dari Pondok Pesantren Bahrul Ulum Tambakberas, Jombang, adalah pendiri sebenarnya NU, organisasi Islam terbesar di dunia saat ini.
 

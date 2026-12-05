@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kompas, 26 Mei 1982.
 tts_source_note_added_at: '2026-12-05T17:36:08.499Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.148Z'
 ---
 Tulisan tahun 1982 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 26 Mei 1982.
+
+# NU Antara Elitisme Dan Egalitarianisme
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Semenjak beberapa bulan terakhir ini, Nahdhatul Ulama menjadi berita ramai di media massa dan bahan perbincangan di mana-mana. Mula-mula karena pertikaian tajam antara sejumlah pimpinan NU dan perangkat Muslimin Indonesia (MI) dalam Partai Persatuan Pembangunan (PPP) mengenai pencalonan keanggotaan DPR dalam Pemilihan Umum tahun 1982. Masalahnya menjadi reda, ketika masa kampanye pemilu tiba, yaitu ketika semua warga NU turut berkiprah di pihak PPP. Seolah-olah mereka ingin menunjukkan bahwa kekuatan mereka masih tetap besar, walaupun kekuatan itu justeru diremehkan orang lain.
 

@@ -31,8 +31,14 @@ tts_source_note_text: >-
   Buku Kumpulan Kolom dan Artikel KH. Abdurrahman Wahid Selama Era Lengser
   (2002).
 tts_source_note_added_at: '2026-12-05T17:36:08.597Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.479Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Buku Kumpulan Kolom dan Artikel KH. Abdurrahman Wahid Selama Era Lengser (2002).
+
+# Dominasi Kiai dalam NU
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Ketika mengetahui dengan pasti, bahwa M. Natsir selaku Ketua Umum Partai Masyumi memutuskan, bahwa kekuasaan tertinggi dalam partai ada di tangan Dewan Partai, Ra’is ‘Am PBNU mengambil keputusannya sendiri. Ra’is ‘Am KH A. Wahab Chasbullah memerintahkan kepada ketua umum PBNU, KH A. Wahid Hasyim agar mengatur keluarnya NU dari partai tersebut. Hal itu terjadi dalam muktamar NU di Palembang tahun 1952, yang sekaligus menunjukkan dominasi ulama di lingkungan NU.
 

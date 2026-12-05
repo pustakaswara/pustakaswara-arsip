@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Duta Masyarakat.
 tts_source_note_added_at: '2026-12-05T17:36:08.539Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.262Z'
 ---
 Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Duta Masyarakat.
+
+# Peranan Politik NU-PKB
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Pada tahun 1985, Atase Pertahanan Kedubes Australia di Jakarta menyatakan bahwa Nahdlatul Ulama (NU) adalah organisasi yang memiliki dimensi spritual dan kerohanian sangat besar (psychic organization). Bagaimana tidak, katanya dalam statuta/akte pendirian NU didirikan untuk 29 tahun. Kalau itu 25 tahun dengan segala kelipatannya, atau 30 tahun juga dengan segala kelipatannya masih bisa dipahami. Tetapi mana ada sebuah statuta menyatakan organisasi yang bersangkutan didirikan untuk 29 tahun? Tetapi, ketika saya lakukan tabulasi, saya dapati hal yang aneh, yang hanya dimiliki sebuah organisasi dengan spritualitas sangat kuat. Saya tambahkan 29 tahun pada tahun berdirinya NU yaitu 29 ditambah dengan 1929, hasilnya adalah 1955 yaitu tahun ketika NU menjadi pemenang ke tiga secara nasional di dalam pemilu, di atas PKI. 29 tahun kemudian, yaitu tahun 1984, NU berganti asas dari dalam menjadi Pancasila.
 

@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kedaulatan Rakyat, 7 Maret 2002.
 tts_source_note_added_at: '2026-12-05T17:36:08.604Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.558Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat, 7 Maret 2002.
+
+# Islam: Ideologis ataukah Kultural? (3)
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Beberapa partai politik masih mencantumkan Islam sebagai asas/dasar organisasinya, begitu juga beberapa perkumpulan lain yang non­politis. Ketika hal itu ditanyakan pada penulis, maka jawabannya adalah biar saja, karena itu adalah ke hendak mereka. Si penanya mengemukakan: aneh sekali, Anda dari dahulu selalu menentang negara Islam, mengapakah partai politik yang berasaskan Islam tidak Anda tolak? Bukankah ini berarti Anda menerima pandangan mereka?
 

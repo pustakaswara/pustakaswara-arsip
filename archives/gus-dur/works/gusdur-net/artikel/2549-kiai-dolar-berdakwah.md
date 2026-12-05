@@ -29,8 +29,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Majalah Tempo No.17 Th.XI, 27 Juni 1981.
 tts_source_note_added_at: '2026-12-05T17:36:08.558Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.333Z'
 ---
 Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.17 Th.XI, 27 Juni 1981.
+
+# Kiai Dolar Berdakwah
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 GERAK-GERIKNYA memang mirip wanita. Serba luwes, termasuk caranya berbicara dan tertawa yang tampak seakan-akan manja. Belum lagi kegemarannya memukulkan tangan pada lengan orang lain yang diajaknya berbicara untuk menekankan suatu ungkapan yang juga sangat luwes, “Ah, masa begitu, Mas!”
 

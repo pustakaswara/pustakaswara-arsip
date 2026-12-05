@@ -30,8 +30,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   (Media belum terlacak).
 tts_source_note_added_at: '2026-12-05T17:36:08.491Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.138Z'
 ---
 Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di (Media belum terlacak).
+
+# Elitisme, Populisme, dan Profesionalisme Kerakyatan
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Yang dimaksudkan dengan elitisme adalah pandangan, bahwa hanya “cabang atas” masyarakat saja yang tepat pandangannya. Rakyat terlalu bodoh, karena mereka tidak terdidik. Dengan demikian, pengetahuan mereka tidak tersusun dengan baik dan dengan sendirinya pandangan yang dihasilkannya juga tidak baik. Walhasil, rakyat yang bodoh itu hanya sedikit pengetahuannya, tidak seperti para elit yang memerintah.
 

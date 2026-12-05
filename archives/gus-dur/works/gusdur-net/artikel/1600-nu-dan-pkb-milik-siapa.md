@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Duta Masyarakat, 12 September 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.544Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.277Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Duta Masyarakat, 12 September 2003.
+
+# NU dan PKB Milik Siapa?
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Saat bulan April 1952 NU menyatakan diri resmi menjadi partai politik, maka tahun 1955, partai politik NU menjadi partai pemenang ketiga dalam pemilu, di atas PKI yang menjadi pemenang keempat. Ini menunjukkan kekuatan NU yang jumlah pengikutnya selalu dipertentangkan dan disengketakan hingga saat ini. Ada yang berpendapat, pengikut NU ada sekitar 35 juta orang, sedangkan Muhammadiyah berpengikut 28 juta orang. Namun, beberapa tahun yang lalu sebuah lembaga intelijen di salah satu negara sahabat melaporkan bahwa pengikut NU ada sekitar 60 juta orang, sedangkan Muhammadiyah 15 juta orang. Sebuah penelitian lain, menyebutkan jumlah 90 juta orang pengikut NU, sedangkan Muhammadiyah disebut-sebut berpengikut 5 juta orang. Angka mana pun yang dipakai, jelas itu menunjukkan bahwa pengikut NU memang berjumlah sangat banyak.
 

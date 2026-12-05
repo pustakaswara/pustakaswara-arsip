@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kompas, 5 Desember 1998.
 tts_source_note_added_at: '2026-12-05T17:36:08.588Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.445Z'
 ---
 Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 5 Desember 1998.
+
+# Situasi Memang Tidak Memungkinkan
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Rubrik Asal Asul dalam harian ini, Minggu 29 November 1998, mengetengahkan sesuatu yang menarik. Tulisan berjudul “Orang Biasa Tidak Perlu Bingung” menunjukkan pada sebuah keadaan yang mewarnai kehidupan politik kita dewasa ini. Salah satu di antaranya adalah keadaan yang ditimbulkan oleh pernyataan dari beberapa orang yang berkumpul di Ciganjur beberapa waktu lalu.
 

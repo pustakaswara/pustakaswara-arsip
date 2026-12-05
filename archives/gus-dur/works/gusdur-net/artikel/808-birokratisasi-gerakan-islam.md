@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kompas, 30 Agustus 2006.
 tts_source_note_added_at: '2026-12-05T17:36:08.632Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.572Z'
 ---
 Tulisan tahun 2006 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 30 Agustus 2006.
+
+# Birokratisasi Gerakan Islam
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Yang dimaksudkan dengan birokratisasi adalah keadaan yang berciri utama kepentingan para birokrat menjadi ukuran. Sama saja halnya dengan militerisme jika kepentingan pihak militer merupakan ukuran utama bagi perkembangan sebuah negeri. Jadi bukannya apabila kaum birokrat turut serta dalam kepemimpinan, seperti halnya jika para pemimpin militer ada dalam pemerintahan. Kata kunci dalam kedua hal ini adalah di tangan siapa kekuasaan itu.
 

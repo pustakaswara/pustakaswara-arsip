@@ -30,8 +30,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   (Media belum terlacak).
 tts_source_note_added_at: '2026-12-05T17:36:08.592Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.453Z'
 ---
 Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di (Media belum terlacak).
+
+# Anatomi Sebuah Ajakan
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Penulis berbeda pendapat dengan saudara Agus Miftah dari Partai Rakyat Indonesia (PARI) mengenai beban luar negeri kita saat ini. Menurut penulis, beban luar negeri kita sudah mencapai 700 milyar dollar Amerika, sedangkan menurut Agus Miftah jumlahnya ada sekitar 900 milyar dollar Amerika. Perbedaan sebesar 200 milyar dollar itu datang dari perbedaan dalam menghitung beban kita sebagai bangsa. Tetapi, bagaimanapun juga tanggungan kita mencapai dua lipat lebih atau empat lipat kurang sedikit–bila dibandingkan dengan produksi kotor kita-Produksi Bruto dalam negeri (Gross Domestic Products).
 

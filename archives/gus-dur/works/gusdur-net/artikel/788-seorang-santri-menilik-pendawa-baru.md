@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Berita Yudha, 24 Maret 1988.
 tts_source_note_added_at: '2026-12-05T17:36:08.631Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.570Z'
 ---
 Tulisan tahun 1988 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Berita Yudha, 24 Maret 1988.
+
+# Seorang Santri Menilik Pendawa Baru
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Salah satu kesan umum yang harus ditolak adalah bahwa para santri tidak senang dengan wayang. Sejak kecil saya dibesarkan dalam tradisi cerita-cerita wayang, dan sejak usia sepuluhan tahun sudah menjadi penonton wayang kulit dan sesekali wayang orang. Ini diperkuat oleh kenyataan, bahwa para mubalig di daerah berbahasa Jawa selalu mempergunakan cerita atau tokoh-tokoh perwayangan sebagai rujukan, bahkan teknik berdalang juga digunakan dalam bertabligh/pengajian umum. Sosok kiai yang terkenal adalah Kiai Yasin Yusuf dari Blitar, yang sudah tiga puluhan tahun lamanya meragakan kemampuan menirukan dalang dalam beberapa episode dari lakon wayang yang berbeda-beda. Tentunya memang tidak mungkin mengharapkan para mubalig untuk mengikuti pakem secara setia, tetapi setidak-tidaknya pantulan budaya wayang telah merupakan salah satu unsur kehidupan kaum santri di Jawa.
 

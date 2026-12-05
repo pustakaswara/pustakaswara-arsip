@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Majalah Aula No.5 Th.XVIII, Mei 1996.
 tts_source_note_added_at: '2026-12-05T17:36:08.495Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.143Z'
 ---
 Tulisan tahun 1996 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Aula No.5 Th.XVIII, Mei 1996.
+
+# Pemilu Perlu Panggung Yang Kokoh
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Pemilu 1997 yang dilanjutkan dengan Sidang Umum MPR merupakan proses politik yang kokoh bagi ketiga kontestan yang akan “bertanding”. “Jika tidak, maka hasil SU MPR yang menjadi penentu bagi kelangsungan program pembangunan akan terseok-seok,” kata Ketua PBNU H. Abdurrahman Wahid di Desa Wadeng, Kecamatan Sidayu, Gresik 12 Maret lalu.
 

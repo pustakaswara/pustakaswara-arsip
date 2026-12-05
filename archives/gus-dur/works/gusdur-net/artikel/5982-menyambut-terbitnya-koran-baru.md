@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Proaksi, Oktober 2004.
 tts_source_note_added_at: '2026-12-05T17:36:08.601Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.531Z'
 ---
 Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Proaksi, Oktober 2004.
+
+# Menyambut Terbitnya Koran Baru
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 TULISAN ini didiktekan guna menyambut kelahiran sebuah harian baru di Jakarta. Dahulu koran tersebut bernama AKSI sekarang bernama PROAKSI. Sebelumnya ia lahir dalam format tabloid, kemudian berubah menjadi harian umum, dan sekarang berkembang menjadi harian yang berada di tangan pembaca. Namun, perubahannya bukan hanya menyangkut nama belaka, melainkan juga semangat dan isinya. Kalau dahulunya AKSI tidak memiliki arah yang jelas, yang membedakannya dari harian-harian lain, sekarang PROAKSI justru diarahkan kepada keanekaragaman (pluralitas) budaya. Artinya, ia tidak hanya ‘bebas nilai’ dalam pemberitaan sehari-hari, melainkan juga memberikan ‘warna tetap’ bagi kehidupan masyarakat kita yang senantiasa berkembang. Tantangan-tantangan masa depan tentu berubah, tergantung dari perkembangan keadaan yang kita jalani sebagai bangsa, apalagi dengan keragaman budaya yang kita miliki dalam berbagai bentuk dewasa ini.
 

@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Memorandum, 6 Januari 2004.
 tts_source_note_added_at: '2026-12-05T17:36:08.546Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.288Z'
 ---
 Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Memorandum, 6 Januari 2004.
+
+# NU dan Kekayaan Budayanya
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Pada suatu hari, penulis diundang ke sebuah tempat yang didirikan dengan maksud untuk menjadi tempat bagi kegiatan khalawah (mengasingkan diri, atau nyepi dari dunia ramai). Ritus khalwah itu berlangsung selama 40 hari dan dilakukan setahun sekali saja, selebihnya tempat itu digunakan untuk pengajian yang melayani seminggu sekali. Penulis lalu jadi ingat, ia dahulu melakukan hal yang sama di pemakaman seorang syekh di Desa Candi Mulyo. Ada semacam kepercayaan, bahwa syekh tersebut dapat memberikan barokah (berkat) bagi seseorang yang menuntut ilmu-ilmu keagamaan. Di tempat itu, penulis dan beberapa orang teman menyelesaikan bacaan kitab suci Al-Qur’an dari waktu Maghrib malam Jum’at hingga Ashar hari Jum’atnya, ritus yang dinamai khataman.
 

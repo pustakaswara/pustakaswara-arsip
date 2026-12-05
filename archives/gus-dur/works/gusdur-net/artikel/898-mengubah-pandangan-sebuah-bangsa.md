@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Duta Masyarakat, 24 November 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.638Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.580Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Duta Masyarakat, 24 November 2003.
+
+# Merubah Pandangan Sebuah Bangsa
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Pada Ramadhan lalu penulis berkunjung selama beberapa hari ke Republik Rakyat Tiongkok (RRT). Semula ia mendarat di Guangzhou (dahulu Kanton), dan menginap semalam di kota tersebut, kemudian melanjutkan perjalanan ke Kota Beijing untuk dua malam. Walaupun menurut pihak protokol, penulis hanya dijadwalkan menjadi tamu pada institut masalah-masalah luar negeri (Institute of Foreign Affairs) yang berafiliasi kepada Kementrian Luar Negeri RRT. Namun di Beijing penulis mendapat kehormatan bertemu Jia Qinglin, Politbiro CC-PKT (Central Commitee Partai Komunis Tiongkok), orang keempat yang paling berkuasa di negara tersebut yang juga seorang pejabat tertinggi partai yang tidak menjadi pejabat negara.
 

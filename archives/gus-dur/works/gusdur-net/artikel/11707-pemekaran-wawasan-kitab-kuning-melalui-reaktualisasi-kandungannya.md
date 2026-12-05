@@ -29,8 +29,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Majalah Aula, 1998.
 tts_source_note_added_at: '2026-12-05T17:36:08.500Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.149Z'
 ---
 Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Aula, 1998.
+
+# Pemekaran Wawasan Kitab Kuning Melalui Reaktualisasi Kandungannya
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Tidak dapat dibantah lagi, dewasa ini kitab kuning (al-kutub al-qadimah al-mu’tabarah) tengah menghadapi tantangan sangat hebat dalam kehidupannya, termasuk di lingkungan pondok pesantren yang merupakan ‘konsumen’ utamanya. Di satu pihak, kemampuan dan keinginan untuk menguasai kitab kuning telah menurun dengan sangat drastis, termasuk kesungguhan para santri dan guru/pengajar yang menggelutinya. Penguasaan atas alat-alat bantu yang memungkinkan penguasaan berkualitas tinggi atas kitab kuning, sudah sangat menyusut bila dibandingkan dengan keadaan sekitar tiga puluhan tahun yang lalu. Dengan munculnya buku-buku terjemahan dalam jumlah semakin banyak, semakin besar pula dorongan untuk mempelajari isi kitab kuning melalui terjemahan, bukannya dengan upaya menguasai keseluruhan ini.
 

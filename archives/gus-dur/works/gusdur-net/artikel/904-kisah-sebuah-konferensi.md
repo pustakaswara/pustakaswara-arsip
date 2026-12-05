@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kedaulatan Rakyat, 20 Desember 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.638Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.581Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat, 20 Desember 2003.
+
+# Kisah Sebuah Konferensi
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Ketika undangan itu tiba dari sebuah lembaga swadaya masyarakat Internasional di New York, penulis tidak begitu terarik untuk hadir. Undangannya, adalah untuk hadir dalam sebuah konferensi mengenai penyelesaian sengketa yang sudah terlalu berkepanjangan, antara Israel dan Palestina. Sengketa itu sudah ada sebelum Israel lahir sebagai negara, dari zaman mendiang Menachem Begin, dahulunya memimpin Hagana, sebuah organisasi teroris yang memperjuangkan kemerdekaan Israel dari tangan Inggris. Dengan perjuangan gigih dan berdarah terhadap Inggris, orang-orang Israel akhirnya berhasil memperoleh kemerdekaan pada tahun 1948. Segera terjadi pertempuran bersenjata dengan pihak Arab, yang dipimpin oleh Legiun Arab dari Kerajaan Yordania, yang dikendalikan oleh Raja Abdullah, kakek Raja Hussein, cicit dari Raja Abdullah yang sekarang. Ketika ia meninggal dunia, ia digantikan putranya, Thalal bin Abdullah.
 

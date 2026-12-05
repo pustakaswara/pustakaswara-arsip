@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kompas, 30 Oktober 1992.
 tts_source_note_added_at: '2026-12-05T17:36:08.525Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.192Z'
 ---
 Tulisan tahun 1992 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 30 Oktober 1992.
+
+# Clinton Dan Kita
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 DIPERKIRAKAN, gubernur negara bagian Arkansas, Bill Clinton, akan memenangkan pemilihan Presiden AS pada 3 November mendatang. Hanya keajaiban dapat menyelamatkan Presiden bush, yang sudah begitu melorot popularitasnya. Calon Partai Republik itu sudah kehilangan inisiatif sama sekali, sangat terdesak oleh program ekonomi yang ditawarkan oleh Clinton sebagai calon Partai Demokrat maupun Ross Perot sebagai calon independen.
 

@@ -33,8 +33,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Duta Masyarakat, 21 Oktober 1998.
 tts_source_note_added_at: '2026-12-05T17:36:08.586Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.442Z'
 ---
 Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Duta Masyarakat, 21 Oktober 1998.
+
+# Agama dan Demokratisasi
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Banyak yang bertanya kepada saya, mengapa begitu banyak orang yang menjadi Katolik Dengan demikian, bukankah dalam beberapa tahun saja, seluruh Indonesia akan beragama Katolik? Atau paling tidak, mayoritas umat yang beragama Islam di Indonesia akan hilang berganti dengan Katolik dan Protestan. Tingkat kemajuan yang luar biasa dari Kristenisasi ini, sangatlah mengerikan bagi yang meyakininya, dan sepertinya telah menjadi kenyataan (sejarah) yang harus diyakini. Tapi, yang tidak ikut-ikutan yakin seperti saya ini, malah dianggap sebagai pengkhianat Islam.
 

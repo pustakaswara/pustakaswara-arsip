@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Koran Harian Sinar Harapan, 09 Januari 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.528Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.198Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Koran Harian Sinar Harapan, 09 Januari 2003.
+
+# Intinya Adalah Kejujuran
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Pada minggu pertama Januari 2003, penulis menyampaikan pidato pada acara yang diselenggarakan oleh Pusat Kajian Australia Universitas Indonesia (UI). Pidato itu keesokan harinya dikutip oleh sejumlah harian ibu kota, di samping beberapa media elektronik. Menurut keterangan, pidato itu diterjemahkan ke dalam bahasa mandarin dan dimuat dalam sebuah media di Beijing. Mengapa? Penulis menyampaikan sesuatu yang selama ini tertutup, dan luput dari perhatian, tentang hubungan antara Indonesia dan Tiongkok. Mungkin juga apa yang dikemukakan penulis itu, dianggap sebagai sesuatu yang “baru” dalam pandangan orang tentang hubungan antara kedua negeri yang sama-sama berpenduduk banyak tersebut. Paling tidak, ia tidak pernah ditulis dalam buku-buku sejarah yang digunakan di kawasan manapun selama ini.
 

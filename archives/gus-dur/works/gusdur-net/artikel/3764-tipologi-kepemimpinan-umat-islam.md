@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Jawa Pos, 24 Agustus 1992.
 tts_source_note_added_at: '2026-12-05T17:36:08.581Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.390Z'
 ---
 Tulisan tahun 1992 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Jawa Pos, 24 Agustus 1992.
+
+# Tipologi Kepemimpinan Umat Islam
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Dalam membahas kepemimpinan umat Islam, kita harus mempertimbangkan dua sisi. Pertama, kepemimpinan itu berkembang dari dahulu sampai sekarang menuju ke masa datang. Kedua, kepemimpinan itu secara umum harus dikenali dari sudut pola-pola kepemimpinannya.
 

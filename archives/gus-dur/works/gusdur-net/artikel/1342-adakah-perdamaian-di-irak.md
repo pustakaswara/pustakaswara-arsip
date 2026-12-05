@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Memorandum, 20 April 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.521Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.186Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Memorandum, 20 April 2003.
+
+# Adakah Perdamaian di Irak?
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Amerika Serikat (AS) telah menyerbu Irak dengan sekutu-sekutunya, melalui peralatan militer yang sangat canggih dan personel tentara yang tangguh dibantu oleh sistem komunikasi mutakhir. Dalam waktu tiga minggu, ibu kota Baghdad jatuh ke tangan pasukan AS, dan patung Saddam Hussein setinggi belasan meter itu dirobohkan. Anehnya, Saddam sendiri bersama keluarga dan menteri-menterinya tidak juga tertangkap. Hal ini sangat mengherankan, dan menimbulkan tanda tanya besar, apakah gerangan yang terjadi. Kalau tadinya diproyeksikan Saddam akan tertangkap dan ia digantikan oleh seorang pemimpin lewat pemilu demokratis, maka sampai tulisan ini dibuat hal itu belum terjadi.
 

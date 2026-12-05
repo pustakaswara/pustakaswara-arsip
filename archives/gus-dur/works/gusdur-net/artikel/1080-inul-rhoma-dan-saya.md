@@ -29,8 +29,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Duta Masyarakat, 15 Mei 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.494Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.142Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Duta Masyarakat, 15 Mei 2003.
+
+# Inul, Rhoma, dan Saya
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Pada awalnya kasus Inul lepas dari perhatian penulis, namun kemudian Rhoma Irama, -yang oleh penulis biasa dipanggil “Bang Haji”- menurut berita meminta kepada beberapa stasiun televisi dan beberapa jenis media lain untuk tidak menyiarkan/menayangkan Inul melakukan “pemboran”. Penulis tidak tahu efektivitas tindakan Bang Haji itu. Kemudian Sastro Ngatawi pada suatu hari meminta penulis bertemu Inul, dalam sebuah acara makan siang di hotel Grand Melia di kawasan Kuningan, Jakarta.
 

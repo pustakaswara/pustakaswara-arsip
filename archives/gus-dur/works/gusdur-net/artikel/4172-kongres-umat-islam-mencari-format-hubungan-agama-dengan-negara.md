@@ -29,8 +29,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kompas, 5 November 1998.
 tts_source_note_added_at: '2026-12-05T17:36:08.586Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.440Z'
 ---
 Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 5 November 1998.
+
+# Kongres Umat Islam: Mencari Format Hubungan Agama dengan Negara
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Tulisan ini dibuat beberapa hari menjelang dimulainya peristiwa penting, yakni Kongres Umat Islam. Dikatakan penting, karena adanya kegagalan Kongres Umat Islam yang lalu, karena terpecahbelahnya umat Islam di negeri kita.
 

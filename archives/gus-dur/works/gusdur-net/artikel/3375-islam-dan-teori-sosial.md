@@ -29,8 +29,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Pelita.
 tts_source_note_added_at: '2026-12-05T17:36:08.578Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.384Z'
 ---
 Tulisan tahun 1989 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Pelita.
+
+# Islam dan Teori Sosial
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Beberapa bulan yang laiu penulis dimarahi banyak orang karena “Menyatakan” bahwa Islam tidak mempunyai teori sosial. Setelah itu banyak yang terus-menerus bertanya duduk perkaranya, apa yang dimaksudkan dengan pernyataan tersebut, karena masalahnya lalu dapat dijelaskan secara gamblang, walaupun secara singkat dan seperlunya saja dalam rubrik ini.
 

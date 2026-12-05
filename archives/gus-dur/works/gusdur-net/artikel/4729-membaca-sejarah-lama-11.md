@@ -31,8 +31,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   (Media belum terlacak).
 tts_source_note_added_at: '2026-12-05T17:36:08.594Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.460Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di (Media belum terlacak).
+
+# Membaca Sejarah Lama (11)
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Cerita wayang yang berkisar pada pertempuran fisik antara pihak Pandawa melawan Kurawa, berlangsung di padang Kurusetra. Satria Pandawa, anak Pandu dari Kunthi, merupakan pergulatan antara unsur baik berhadapan dengan unsur buruk/jahat yang ada dalam alam bawah sadar orang Jawa. Jadi, bukannya konsep baik dan buruk ala India, yang menjadi dasar atau sumber asal dari cerita kedua keluarga tersebut. Dengan kata lain, cerita dasar dari India digunakan, tetapi konsep budaya yang dipakai memang benar-benar asli Jawa.
 

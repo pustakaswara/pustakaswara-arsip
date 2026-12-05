@@ -33,8 +33,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Majalah Amanah, 28 Januari 1989.
 tts_source_note_added_at: '2026-12-05T17:36:08.579Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.387Z'
 ---
 Tulisan tahun 1989 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Amanah, 28 Januari 1989.
+
+# Kiai Bisri Syansuri Pecinta Fiqh Sepanjang Hayat
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Bayi yang dilahirkan Mariah, istri Syansuri, 28 Dzulhijjah 1304 H (sekira 18 September 1886) di desa Tayu diberi nama Bisri. Anak pertama mereka bernama Mas’ud, seorang anak lelaki sesuai dengan harapan keluarga di daerah itu pada umumnya. Yang kedua adalah seorang anak perempuan, bernama Sumiyati. Bisri adalah anak ketiga, dan setelah itu masih ada lagi dua anak lain dilahirkan dalam keluarga ini, yaitu Muhdi dan Syafa’atun.
 

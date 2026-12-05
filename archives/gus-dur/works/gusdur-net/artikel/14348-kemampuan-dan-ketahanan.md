@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Duta Masyarakat, 29 Mei 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.529Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.201Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Duta Masyarakat, 29 Mei 2003.
+
+# Kemampuan dan Ketahanan
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Beberapa waktu yang lalu, penulis menginap di sebuah hotel di Jakarta ketika bersarapan, kemudian dilayani oleh seorang staf hotel dari room service. Penulis memberikan perhatian sangat besar dengan pelayanan yang diberikan sang staf. Ketika ditanya penulis, ia menyatakan berasal dari Jakarta di kampung belakang Hotel Indonesia. Ayahnya adalah seorang Mu’alim (Kyai) yang bertugas mengajarkan agama (dikenal dengan sebutan mengaji) dari Masjid ke Masjid. Ayah sang staf tadi, meninggal dunia belasan tahun yang lalu pada usia yang cukup tua, sedangkan ia sendiri mencari nafkah dengan menjadi pegawai hotel tempat penulis menginap, sejak berdirinya hotel itu. Sang staf mengatakan demi hidupnya sekeluarga ia harus bertahan melayani orang makan dan minum, terkadang makan atau minum yang dilarang agama. Ia merasakan hati luka oleh kenyataan itu dan ingin segera berhenti bekerja karenanya, namun ia tidak tahu harus mengerjakan apa.
 

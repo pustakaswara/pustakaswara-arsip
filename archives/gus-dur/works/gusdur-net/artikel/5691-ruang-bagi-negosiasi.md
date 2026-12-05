@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kompas, 15 April 2004.
 tts_source_note_added_at: '2026-12-05T17:36:08.600Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.486Z'
 ---
 Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 15 April 2004.
+
+# Ruang Bagi Negosiasi
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 SIKAP hampir seluruh parpol peserta pemilu legislatif tahun 2004 sangatlah mengejutkan. Dengan pemungutan suara, mereka menolak hasil-hasil pemilu yang berlangsung pada tanggal 5 April 2004 itu. Segera dilakukan upaya demi upaya untuk menggoyangkan parpol-parpol tersebut dari sikap itu.
 

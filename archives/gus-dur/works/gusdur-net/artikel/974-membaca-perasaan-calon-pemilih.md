@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Sinar Harapan.
 tts_source_note_added_at: '2026-12-05T17:36:08.642Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.584Z'
 ---
 Tulisan tahun 2025 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Sinar Harapan.
+
+# Membaca Perasaan Calon Pemilih
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Pada saat penulis berpergian ke Amuntai di Kalimantan Selatan, di hampir seluruh perjalanan darat lebih dari 200 km itu (Bandara Syamsudin Noor ke Amuntai), para penduduk berbondong-bondong mendatangi tempat-tempat yang akan penulis lalui. Ini tentu sesuai dengan “kekuatan” NU di propinsi tersebut, yang selama ini merupakan pangkalan utama organisasi sosial keagamaan tersebut di luar Jawa. Hal yang sama juga penulis dapat dari seorang kawan yang pada hari itu juga “mengisi” acara PKB di empat tempat sepanjang sungai Barito, termasuk kabupaten Barito Utara. Kalau melihat dari berbondong-bodongnya para calon pemilih ke tempat-tempat yang akan dilalui anggota DPP PKB itu, jelas bahwa tidak perlu dikhawatirkan perolehan suara parpol itu dalam pemilu di daerah tersebut. Namun merasakan pola sikap para calon pemilih itu, ada sesuatu “kelainan” yang perlu diperhatikan DPP PKB secara keseluruhan, untuk memperkirakan pola pemberian suara dalam pemilu yang akan datang.
 

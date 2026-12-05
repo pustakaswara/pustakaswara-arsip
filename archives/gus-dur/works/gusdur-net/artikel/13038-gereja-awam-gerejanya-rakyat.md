@@ -31,8 +31,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Proaksi 23 Desember 2004.
 tts_source_note_added_at: '2026-12-05T17:36:08.514Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.173Z'
 ---
 Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Proaksi 23 Desember 2004.
+
+# Gereja Awam, Gerejanya Rakyat
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 PENULIS dan rombongan mengunjungi Gereja Katolik di sebelah Timur Beijing. Di sana penulis disambut oleh ketua pengurusnya, seorang wanita. Walaupun seorang uskup ‘di perkenankan’ memberikan sambutan-sambutan, tetapi terlihat bahwa sang wanita itulah penguasa tertinggi di gereja itu. Ada puluhan orang membawakan koor lagu-lagu gereja (dan karena ini musim Natal), lagu-lagunya adalah versi Mandarin dari nyanyian seperti ‘Malam Sunyi’. Pidato demi pidato berlalu, kerapian dan pengorganisasian yang baik, semuanya memperlihatkan ciri utama Gereja Katolik di mana-mana. Belakangan di hotel tempat kami menginap seorang kawan pastor menyatakan bahwa Gereja Katolik di Tiongkok lebih merupakan lembaga orang awam ketimbang dikuasai oleh hirarki/struktur organisatoris Vatikan. Tetapi tidak dijelaskan apakah gereja awam’ itu dikuasai oleh paroki (orang awam terorganisir).
 

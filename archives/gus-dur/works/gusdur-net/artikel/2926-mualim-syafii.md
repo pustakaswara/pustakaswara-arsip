@@ -29,8 +29,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Majalah Tempo No.32 Th.XV, 5 Oktober 1985.
 tts_source_note_added_at: '2026-12-05T17:36:08.573Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.372Z'
 ---
 Tulisan tahun 1985 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.32 Th.XV, 5 Oktober 1985.
+
+# Mualim Syafi’i
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 KAUM Muslimin Betawi memang lebih dekat dengan budaya Arab dibanding dengan kawasan-kawasan lain. Bukan hanya habib dan sayidnya, semuanya keturunan Nabi Muhammad yang harus dimuliakan dan disegani, yang menjadi sebab. Juga bukan karena di Jakarta sudah ada. Kampung Pekojan yang penuh orang Arab. Ada yang lebih dalam dari itu.
 

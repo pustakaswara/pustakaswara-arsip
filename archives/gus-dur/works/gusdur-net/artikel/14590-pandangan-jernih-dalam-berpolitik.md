@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Koran Harian Kedaulatan Rakyat, 19 Januari 2004.
 tts_source_note_added_at: '2026-12-05T17:36:08.536Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.256Z'
 ---
 Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Koran Harian Kedaulatan Rakyat, 19 Januari 2004.
+
+# Pandangan Jernih dalam Berpolitik
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Semasa masih menjadi Presiden negeri ini, penulis mendengar kedatangan Paul Krugman seorang ekonom terkemuka yang mengajar di sebuah universitas papan atas A.S, datang ke Jakarta untuk sebuah seminar. Segera penulis, melalui orang-orang tertentu, mengundang ia datang ke Istana. Karena penulis pernah bertanya kepada Datuk Seri Dr. Mahathir Mohamad, Perdana Menteri Malaysia waktu itu, mengapa ia berani menarik Malaysia keluar dari IMF (Dana Moneter Internasional) ? Jawabnya, ia mengikuti nasehat Paul Krugman . Penulis sangat tertarik pada orang ini, yang kemudian menjadi kolumnis pada The International Herald Tribune yang terbit di New York. Ia menyatakan kepada penulis, Malaysia dapat keluar dari IMF, karena memiliki birokrasi yang kecil dan bersih (lean and clean bureaucratie). Sebaliknya Indonesia, katanya, birokrasinya sangat besar dan bobrok. Karena itu janganlah keluar dari IMF, sambungnya.
 

@@ -29,8 +29,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kompas, 18 Desember 2000.
 tts_source_note_added_at: '2026-12-05T17:36:08.591Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.451Z'
 ---
 Tulisan tahun 2000 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 18 Desember 2000.
+
+# “Catenaccio” Hanyalah Alat Belaka
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Sindhunata telah menguaraikan pendapatnya mengenai jalannya pemerintahan dalam dalam harian Kompas, beberapa hari yang lalu. Inti pendapatnya, sistem bertahan (catenaccio) saja di dalam persepakbolaan Italia sulit untuk dikembangkan di Indonesia dalam perkembangan terakhir ini. Ia mengemukakan, pemerintah dengan sadar haruslah menegakkan demokrasi secara menyeluruh, dan untuk itu sistem bertahan saja tidaklah cukup. Haruslah digunakan sistem menyerang dalam persepakbolaan walaupun tidak jelas strategi mana yang digunakan. Total football-kah atau yang lain?
 

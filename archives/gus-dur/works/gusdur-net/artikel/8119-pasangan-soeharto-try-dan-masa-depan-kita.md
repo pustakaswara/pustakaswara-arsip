@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kompas, 13 Maret 1993.
 tts_source_note_added_at: '2026-12-05T17:36:08.633Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.573Z'
 ---
 Tulisan tahun 1993 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 13 Maret 1993.
+
+# Pasangan Soeharto-Try dan Masa Depan Kita
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Sidang Umum MPR (SU MPR) 1993 telah berakhir. SU MPR itu, telah melaksanakan tugas utamanya, yaitu memilih Presiden/Mandataris dan wakilnya, dan menetapkan GBHN. Presiden Soeharto terpilih kembali dan Jenderal (Purn.) Try Sutrisno ditetapkan menjadi Wakil Presiden.
 

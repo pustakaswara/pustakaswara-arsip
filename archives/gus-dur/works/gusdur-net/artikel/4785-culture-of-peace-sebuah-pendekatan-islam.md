@@ -30,8 +30,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   New York Times.
 tts_source_note_added_at: '2026-12-05T17:36:08.596Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.471Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di New York Times.
+
+# Culture of Peace, Sebuah Pendekatan Islam
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Dalam Islam, diketahui terdapat trilogi yang sangat terkenal, yaitu Hukum Islam (fiqh), teori Hukum Islam (ushûl al-fiqh), dan Kaidah-Kaidah Hukum Islam (qawa’id al-fiqh). Trilogi itu memberikan legitimasi bagi segala sesuatu yang diliput oleh syari’ah (jalan hidup), yang memberikan legitimasi bagi lain-lainnya. Umpamanya saja, tasawwuf (mistik Islam) memerlukan legitimasinya — terkenal dengan sebutan tarekat yang disahkan (at-turq al-mu’tabarah) yang, di dalam lingkungan Nahdhatul Ulama (NU), gerakan Islam terbesar di dunia dengan pengikut mendekati 90 juta jiwa, berjumlah 45 buah. Jumlah tarekat (tunggal berbunyi tariqah, plural disebut at-turq) itu sangatlah besar karena beranak pinak dari dua tarekat besar; Naqsyabandiyah dan Qadiriyah.
 

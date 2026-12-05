@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Duta Masyarakat, 18 Juli 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.641Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.583Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Duta Masyarakat, 18 Juli 2003.
+
+# Tuntasnya Tugas: Usahakan Demokratisasi
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Beberapa waktu yang lalu KH. A. Mustofa Bisri (selanjutnya penulis singkat menjadi “Ambis”), mengirimkan surat terbuka yang dimuat oleh harian ini. Isinya adalah pernyataan, bahwa penulis telah berubah, tidak lagi seperti dahulu. Karena itu saudaraku Ambis merindukan “Mas Dur” yang dulu, yang sering datang ke rumahnya di Rembang dan menginap di sana. Implikasi tulisan itu adalah bahwa kekuasaan telah menjadikan penulis seperti sekarang, menjauh dari kawan-kawan dan saudara-saudaranya. Benarkah kesimpulan ini? Marilah kita uji dengan kenyataan-kenyataan yang ada di dalam kehidupan, bukannya dengan klaim dan sebagainya. Dengan cara demikian akan diperoleh gambaran yang obyektif, yang dapat dijadikan pegangan selanjutnya.
 

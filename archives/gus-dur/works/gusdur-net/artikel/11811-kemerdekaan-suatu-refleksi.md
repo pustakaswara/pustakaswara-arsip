@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Aula No.9 Th.XIII, September 1991.
 tts_source_note_added_at: '2026-12-05T17:36:08.503Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.153Z'
 ---
 Tulisan tahun 1991 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Aula No.9 Th.XIII, September 1991.
+
+# KEMERDEKAAN: Suatu Refleksi
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Kemerdekaan adalah suatu pengertian yang perumusannya tidak pernah disangsikan. Apalagi ditempatkan dalam situasi nyata dalam kehidupan masyarakat yang tengah sibuk memenuhi kebutuhan kesejahteraannya, dalam waktu sesingkat mungkin. Dalam masyarakat itu, untuk mencapai kemajuan dibutuhkan pengaturan, pemantapan, pengerahan, organisasi, sistem yang menempa, mendorong, dan menggerakkan, kekuasaan dan pimpinan yang kuat, serta mengutamakan efisiensi produksi masyarakat.
 

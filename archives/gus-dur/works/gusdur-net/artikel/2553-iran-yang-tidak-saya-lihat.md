@@ -29,8 +29,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Majalah Tempo No.19 Th.XI, 11 Juli 1981.
 tts_source_note_added_at: '2026-12-05T17:36:08.558Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.333Z'
 ---
 Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.19 Th.XI, 11 Juli 1981.
+
+# Iran yang Tidak Saya Lihat
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 ORANG punya perkiraan masing-masing tentang perkembangan di Iran. Untuk mewakili aspirasi aneka pendapat dari mereka yang tidak melihat sendiri perkembangan di sana, penulis ingin menyajikan persepsinya sendiri — yang untuk lebih “sip”-nya akan dibuat dengan cara tanya jawab.
 

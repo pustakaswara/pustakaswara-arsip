@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Koran harian Duta Masyarakat, 20 Desember 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.535Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.253Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Koran harian Duta Masyarakat, 20 Desember 2003.
+
+# Arti Sebuah Kunjungan
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Pada tanggal 20 Desember 2003, penulis menyertai sebuah rombongan besar ke jalur Gaza, Palestina. Setelah melalui perbatasan Israel-Palestina, dalam perjalanan yang sangat lama akhirnya penulis sampai di kota Gaza tempat kedudukan Yasser Arafat, yang sekarang menjadi pusat pemerintahan pihak “garis keras” bangsa Palestina. Hal itu karena pusat pemerintahan yang “moderat” dan diakui dunia internasional adalah kota Ramallah, yang terletak di Tepian Barat Sungai Yordania, tempat Perdana Menteri (PM) Ahmad Qurei memimpin pemerintahan. Terbetik berita baru-baru ini, bahwa Menteri Keuangannya mengajukan sebuah usulan dalam bentuk paket bantuan internasional sebesar dua setengah milyar dollar AS untuk membantu Palestina membangun dirinya. Sementara Menlu Shalom dari Israel mengajukan bantuan kepada AS atas “keikutsertaan” Israel dalam serbuan militer ke Irak baru-baru ini, yang tampaknya akan diterima dengan mudah oleh pihak AS.
 

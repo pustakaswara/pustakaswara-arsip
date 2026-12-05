@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Proaksi, 08 Desember 2004.
 tts_source_note_added_at: '2026-12-05T17:36:08.510Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.167Z'
 ---
 Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Proaksi, 08 Desember 2004.
+
+# Krisis Multidimensi Segera Berakhir
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 KRISIS multidimensi yang kita alami, menurut beberapa orang ahli sudah menunjukkan tanda-tanda akan segera berakhir. Dalam hal ini, penulis bepegang kepada firman Allah: “Allah tidak akan menerapkan atas sebuah kaum apa yang mereka tidak kuat lakukan (Laa yukallifullahi nafsan illa wus’aha)“. Kalau bangsa dan negara lain dalam menghadapi krisis-multidimensi yang sedemikian itu, sudah tentu akan tercabik-cabik menjadi beberapa buah negara. Inilah yang menjadi kehendak berbagai pihak di dalam dan luar negeri atas bangsa kita. Tetapi ternyata hal ini tidak terjadi, sampai hari ini kita tetap menjadi bangsa dan negara yang satu, utuh. Kita dapat kembalikan kenyataan ini kepada berbagai hal, namun kesemuanya itu dikalahkan oleh kenyataan Allah tidak menghendaki kita terbagi-bagi menjadi beberapa negara. Namun, ada juga yang menganggapnya memang keadaan ini berproses demikian tanpa campur tangan Tuhan.
 

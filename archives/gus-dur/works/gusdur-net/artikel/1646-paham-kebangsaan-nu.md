@@ -29,8 +29,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Memorandum, 22 Juni 2004.
 tts_source_note_added_at: '2026-12-05T17:36:08.547Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.291Z'
 ---
 Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Memorandum, 22 Juni 2004.
+
+# Faham Kebangsaan NU
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Pada pertengahan minggu yang lalu, Ikatan Pelajar Putri Nahdlatul Ulama (IPPNU) menyelenggarakan pertemuan pra-Rakernas, yang berlangsung di Gedung Kantor PBNU. Penulis diminta berceramah tentang paham kebangsaan di kalangan warga NU. Dalam sambutan sebelumnya, Prof. Cecep Syarifudin, salah seorang Ketua PBNU periode ini, menceritakan bagaimana KH. M Hasyim As’yari dalam tahun 1943, menyampaikan kepada Laksamana Maeda dari pemerintahan kependudukan Jepang bahwa, mendiang Soekarno adalah pilihan NU untuk melakukan negosiasi tentang kemerdekaan Indonesia dari tangan Jepang. Ini sebenarnya adalah bagian dari perjanjian lisan secara diam-diam antara pemerintah pendudukan Jepang di satu pihak, dengan para pemimpin Indonesia, di pihak lain. Mereka berjanji, jika tentara Sekutu mendarat ke Kepulauan Jepang, tanah-tanah jajahannya akan memperoleh kemerdekaan.
 

@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Memorandum.
 tts_source_note_added_at: '2026-12-05T17:36:08.524Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.191Z'
 ---
 Tulisan tahun 2025 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Memorandum.
+
+# Pintu Masuk
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Dalam kehidupan rumah tangga, pintu masuk merupakan tempat kita masuk atau keluar dari ruang tamu. Bisa berupa pintu masuk biasa, ataupun pintu masuk yang punya lambang tertentu dalam kehidupan kita. Seperti pintu masuk yang memisahkan ruang luar/balai pertemuan dan ruang dalam, seperti dalam Istana/pemisah antara berbagai ruang kraton. Di sini tiap pintu mempunyai arti sendiri-sendiri. Dalam berbagai rumah feodal, kita memasuki sebuah lorong yang pada pinggir permukaannya ada dua buah payung yang tujuannya “mengelu-elukan” orang yang lewat di lorong itu. Terkadang lorong itu tertutup, terkadang ia hanya memiliki tembok setengah badan. Karenanya, kalau hujan maka lorong itupun akan menjadi basah. Seorang teman memiliki lorong seperti itu, mungkin ia masih berpikir bahwa masuk ke rumahnya berarti masuk ke dalam Kraton. Sindrom menjadi raja.
 

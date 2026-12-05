@@ -29,8 +29,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Pelita.
 tts_source_note_added_at: '2026-12-05T17:36:08.578Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.385Z'
 ---
 Tulisan tahun 1989 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Pelita.
+
+# Syukur Tidak Bisa Memanjat Sendiri
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Ada banyolan dalam bentuk tanya-jawab. Pertanyaannya: Mengapakah kita selalu memanjatkan syukur kepada Allah? Jawabannya: Karena syukur tidak bisa memanjat sendiri. Banyolan gila, tetapi setidak-tidaknya menyentuh salah satu sisi kehidupan beragama kita.
 

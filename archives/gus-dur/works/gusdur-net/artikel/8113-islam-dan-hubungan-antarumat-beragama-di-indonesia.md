@@ -32,8 +32,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kompas, 14 Desember 1992.
 tts_source_note_added_at: '2026-12-05T17:36:08.633Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.573Z'
 ---
 Tulisan tahun 1992 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 14 Desember 1992.
+
+# Islam dan Hubungan Antar Umat Beragama di Indonesia
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Hubungan antarumat beragama di Indonesia tampaknya kembali mengalami cobaan dan ujian berat dua tahun terakhir ini. Kalau diikuti dengan cermat tampak bahwa hal ini masih akan berlangsung cukup lama.
 

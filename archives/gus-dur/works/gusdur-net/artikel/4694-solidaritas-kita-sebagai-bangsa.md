@@ -30,8 +30,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   (Media belum terlacak).
 tts_source_note_added_at: '2026-12-05T17:36:08.593Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.458Z'
 ---
 Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di (Media belum terlacak).
+
+# Solidaritas Kita Sebagai Bangsa
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Adalah sebuah kenyataan yang tak terbantahkan, bahwa kita mendiami sebuah kawasan yang sangat kaya raya dengan sumber-sumber alam yang melimpah. Hutan yang dulunya menjadi paru-paru dunia, kini hancur porak-poranda akibat salah urus dan ketamakan yang luar biasa. Laut dengan segenap kekayaan yang dikandungnya, yang diperkirakan mampu menghasilkan 30 milyar dollar AS per tahun melalui hasil perikanan yang dijual begitu saja, ternyata menjadi ajang penyelundupan serta penjarahan yang telah merugikan negara. Bahan-bahan pertambangan yang diobral besar-besaran bagi kepentingan segelintir orang, telah menjadi lahan subur bagi kegiatan KKN dalam dan luar negeri.
 

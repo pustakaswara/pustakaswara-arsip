@@ -30,8 +30,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kompas, 23 Januari 1982.
 tts_source_note_added_at: '2026-12-05T17:36:08.566Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.339Z'
 ---
 Tulisan tahun 1982 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 23 Januari 1982.
+
+# NU dan Politik
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Dalam sejarahnya, NU lahir bukan dari wawasan politik, melainkan dari wawasan keagamaan. Ia lahir karena sebuah keadaan intern di lingkungan kaum muslimin sendiri, yaitu ketika pemerintah Arab Saudi yang baru berdiri, diperkirakan akan melarang cara beribadah haji, yang diikuti para pengikut mazhab fiqh yang empat. Setelah kemenangan “gerakan Wahabi” di semenanjung Arabia, dengan sendirinya itulah kesimpulan yang muncul. Setidak-tidaknya bagi sejumlah pemuda yang tergabung dalam klub Taswirul Afkar di Kebondalem, Surabaya, di tahun 1924.
 

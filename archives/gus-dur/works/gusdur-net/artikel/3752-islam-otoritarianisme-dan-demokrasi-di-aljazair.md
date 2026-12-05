@@ -32,8 +32,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Majalah Editor No.20 Th.V, 1 Februari 1992.
 tts_source_note_added_at: '2026-12-05T17:36:08.580Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.390Z'
 ---
 Tulisan tahun 1992 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Editor No.20 Th.V, 1 Februari 1992.
+
+# Islam, Otoritarianisme, dan Demokrasi di Aljazair
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Dua puluh lima tahun pertama Orde Baru menunjukkan gambaran menarik tentang perkembangan hubungan Islam dan sistem kekuasaan. Selama kurun waktu itu, telah terjadi perkembangan gerakan Islam yang berlawanan arah akibat ambivalensi kebijakan-kebijakan pemerintah. Di satu pihak, dapat disaksikan bahwa sebagai kekuatan politik formal, yang Islam telah berhasil digusur dari panggung politik oleh kebijakan “dealiranisasi” atau dekonfesionalisasi yang dilakukan pemerintah. Sedangkan di pihak lain, kekuatan politik informal Islam berkembang dengan baik.
 

@@ -32,8 +32,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Media Indonesia, 31 Desember 1998.
 tts_source_note_added_at: '2026-12-05T17:36:08.589Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.447Z'
 ---
 Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Media Indonesia, 31 Desember 1998.
+
+# Mengapa Saya Bertemu Pak Harto
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Pada waktu saya melontarkan gagasan untuk pertemuan sangat terbatas antara Soeharto, Habibie, dan Wiranto, sangat banyak ejekan dan pendapat yang menolaknya. Walaupun saya mengetahui bahwa ini adalah pendapat minoritas bangsa, dalam kenyataannya tidak ada pihak yang membelanya. Sebuah kenyataan yang tragis, tapi itu adalah bukti penguasa pihak minoritas atas dunia pers kita.
 

@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kompas, 3 Januari 2008.
 tts_source_note_added_at: '2026-12-05T17:36:08.602Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.532Z'
 ---
 Tulisan tahun 2008 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 3 Januari 2008.
+
+# In Memoriam Benazir Bhutto
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Berita ini sangat mengejutkan: Mantan Perdana Menteri Pakistan dan Ketua Partai Kekuatan Rakyat (People Power Party/PPP) telah meninggal dunia. Ia terkena tembakan di dada dan ia meninggal dunia pada saat dilarikan ke rumah sakit. Ia meninggal dunia dalam usia yang relatif masih muda: di bawah 60 tahun.
 

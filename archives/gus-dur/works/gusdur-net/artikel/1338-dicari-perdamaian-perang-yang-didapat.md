@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Suara Pembaruan, Agustus 2006.
 tts_source_note_added_at: '2026-12-05T17:36:08.521Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.185Z'
 ---
 Tulisan tahun 2006 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Suara Pembaruan, Agustus 2006.
+
+# Dicari Perdamaian Perang yang Didapat
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Peperangan di Irak telah terjadi, dengan pelemparan ratusan buah peluru kendali dari sejumlah alat perang Amerika Serikat (AS) dan sekutunya. Bagi sementara orang, perang itu disebut sebagai penyerbuan (invasi), karena kekuatan militer yang sangat tidak berimbang antara kedua belah pihak. Pada waktu penulis berada di Ann Arbor, di kalangan kampus Universitas Michigan, seorang hadirin bertanya; —mengenai terjadinya penyerbuan AS ke Irak, seorang peserta lain segera melakukan koreksi; —bukan penyerbuan AS, melainkan penyerbuan George W. Bush Junior. Ini menunjukkan bahwa penentangan terhadap perang itu berjumlah sangat besar, termasuk oleh pemerintah kita. Bahkan tiga negara anggota tetap Dewan Keamanan (DK) Perserikatan Bangsa-Bangsa (PBB) –yakni, Prancis, Rusia, dan RRT menentangnya. Dan karenanya Bush melakukan penyerbuan dengan tidak ada izin dari DK-PBB, yang membawa krisisnya sendiri -minimal krisis kredibilitas bagi PBB.
 

@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Majalah Aula No.6 Th.XIV, Juli 1992.
 tts_source_note_added_at: '2026-12-05T17:36:08.643Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.585Z'
 ---
 Tulisan tahun 1992 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Aula No.6 Th.XIV, Juli 1992.
+
+# Langkah Strategis yang Menjadi Pertimbangan NU
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Lewat Pemilu 1992 bisa dibaca warga NU sudah dewasa dalam berpolitik. Khittah berjalan lebih baik. Sekarang, bagimana NU meningkatkan hubungan strategis. Bukan hubungan taktis.
 

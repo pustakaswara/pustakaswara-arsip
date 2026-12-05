@@ -31,8 +31,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   (Media belum terlacak).
 tts_source_note_added_at: '2026-12-05T17:36:08.597Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.479Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di (Media belum terlacak).
+
+# Membaca Sejarah Lama (24)
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Peter Carey, dalam salah satu bukunya, yang diterjemahkan dalam bahasa Indonesia berbicara tentang ekologi budaya orang Jawa. Ia menguraikan berbagai pandangan tentang Pangeran Diponegoro yang memimpin peperangan melawan Belanda. Perang itu dalam sejarah Belanda di sebut sebagai pemberontakan Diponegoro, sedangkan dalam literatur asing lainnya disebut sebagai perang Jawa (1825-1830). Perang tersebut, walaupun hanya berlangsung selama lima tahun besar sekali pengaruhnya terhadap jalan pikiran orang Jawa.
 

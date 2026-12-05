@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kompas, 29 Agustus 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.602Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.533Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 29 Agustus 2003.
+
+# TNI dan Demokratisasi
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Selama lebih dari 30 tahun TNI pernah berkuasa di negeri ini. Wajarlah kalau sekarang kecurigaan selalu diarahkan kepadanya. Segala macam hal yang menunjukkan pada melemahnya pemerintahan dan tereduksinya kebebasan bagi masyarakat sipil (civil society), selalu dianggap sebagai “upaya TNI” untuk berkuasa kembali. Dalam hal ini, penulis berpendapat hendaknya kita berhati-hati dengan tidak melakukan generalisasi atas TNI sebagai lembaga. Memang ada oknum yang mengejar ambisi pribadi, seperti memandang peranan TNI dalam politik sangat diperlukan untuk kelangsungan hidup bangsa ini. Namun kenyataannya, peranan seperti itu tidak akan pernah bisa. Karena struktur serta hirarki TNI sendiri, yang bertopang atas ketundukan mutlak kepada atasan, tidak memungkinkan TNI untuk berperan demokratis tanpa kehadiran pihak sipil dalam pengendalian keadaan. Oleh karena itulah demokratisasi itu sendiri haruslah dilakukan bangsa ini bersama, termasuk ditopang oleh kemauan TNI sebagai institusi.
 

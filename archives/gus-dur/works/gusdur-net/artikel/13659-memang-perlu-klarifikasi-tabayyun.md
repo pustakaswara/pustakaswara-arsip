@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Koran Harian Duta Masyarakat, 05 Desember 2002.
 tts_source_note_added_at: '2026-12-05T17:36:08.527Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.196Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Koran Harian Duta Masyarakat, 05 Desember 2002.
+
+# Memang Perlu Klarifikasi/Tabayyun
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Beberapa hari menjelang Lebaran Idul Fitri tahun ini, penulis ditanya oleh watawan bila datangnya waktu berlebaran? Penulis menjawab, jika dilihat almanak ada yang mengatakan bulan sabit/ hilal sudah mencapai ketinggian enam derajat pada akhir bulan Ramadhan/ puasa. Tentu saja, ada almanak yang justru menyebutkan ketinggian bulan sabit/ hilal itu sebagai 1 persen. Kalau yang pertama memang benar, tentu saja pada waktu itu rukyah/ bulan tampak akan terjadi. Dan dengan demikian, lebaran Idul Fitri akan terjadi keesokan harinya, yaitu Kamis tanggal 5 Desember 2002. Sebaliknya, disimpulkan kalau bulan sabit/ hilal tidak tampak, dengan sendirinya lebaran Idul Fitri akan jatuh pada hari berikutnya, Jumat 6 Desember 2002. Penyimpulan seperti ini adalah apa yang dinamakan Mafhum Mukhalafah (kesimpulan berkebalikan) menurut study/ kajian Islam.
 

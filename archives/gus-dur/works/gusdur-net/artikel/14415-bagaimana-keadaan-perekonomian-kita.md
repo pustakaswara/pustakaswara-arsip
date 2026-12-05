@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Koran harian Memorandum, 09 September 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.532Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.232Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Koran harian Memorandum, 09 September 2003.
+
+# Bagaimana Keadaan Perekonomian Kita?
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Sebelum perang dunia kedua seorang ahli ekonomi Belanda, JH Boeke, menyatakan bahwa Indonesia -waktu itu menggunakan istilah Hindia Belanda-, mempunyai perekonomian ganda atau “dualisme ekonomi” yaitu ekonomi sektor formal dan sektor informal. Dalam ekonomi sektor formal terdapat sisi ekonomi barat yang “modern” dan tercatat. Asetnya, omsetnya, ongkos-ongkos usaha, laba usaha dan pajak yang harus dibayar, semuanya tercatat secara rapi. Dengan melihat kepada catatan-catatan itu segera diketahui keadaan perekonomian secara nasional. Tetapi, itu baru sesisi, karena ada sisi lain yang tak mengenal catatan-catatan itu. Sektor informal atau tradisional (subsisten), sama sekali tidak tercatat oleh pemerintah pusat. Kita tidak tahu berapa omsetnya, bagaimana ia diatur dan berapa pajak yang dibayarkan. Pemerintah mendapat keuntungan/penerimaan melalui pungutan-pungutan berupa retribusi dan sebagainya, yang diambil dari para penjual di pasar-pasar. Karena jumlahnya yang sangat besar, usaha-usaha yang menggunakaan cara-cara ini dinamai sektor informal. Keadaan ekonomi serba ganda seperti ini tetap dilanjutkan pada masa kemerdekaan hingga saat ini.
 

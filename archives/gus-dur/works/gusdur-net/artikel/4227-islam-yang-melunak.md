@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kompas, 2 Desember 1998.
 tts_source_note_added_at: '2026-12-05T17:36:08.587Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.444Z'
 ---
 Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 2 Desember 1998.
+
+# Islam yang Melunak
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Hasil pemilihan umum di Iran ditandai dengan terlemparnya Hasyemi Rafsanjani dari kursi kepresidenan, dan digantikan oleh Khatami. Hasil pemilihan semacam itu, jelas menunjukkan adanya pelunakan dalam sikap Islam terhadap keadaan. Seorang yang berpendirian keras dan lugas-seperti Rafsanjani, digantikan oleh seseorang yang jauh lebih lunak, yakni Khatami. Meskipun Ali Khomeini masih jadi pemimpin agama yang terpilih, hal itu menunjukkan rakyat Iran tidak menginginkan ke-Ulama-an berada di bawah standar, bukannya sikap setuju atau menolak terhadap kekakuan hukum Islam. Penerimaan atau penolakan itu, justru tercermin dalam pemilihan presiden dan anggota Perwakilan Rakyat, ketimbang pemilihan Dewan Agama (Khubrigan).
 

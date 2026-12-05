@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Duta Masyarakat, 19 Agustus 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.549Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.296Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Duta Masyarakat, 19 Agustus 2003.
+
+# Islam, Budaya, dan Teknologi
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 PADA suatu pagi, penulis duduk di kursi depan kendaraan yang dinaikinya. Suara dari kaset terdengar memenuhi kabin kendaraan, mengalunkan bermacam shalawat yang didendangkan anak-anak dengan dipimpin seorang dewasa. Berbagai shalawat didendangkan, termasuk shalawat/pujian semasa menunggu datangyan imam di masjid/musala. Dibawakan versi lengkap dari pujian “Illahi Lastu” yang biasanya hanya diperdengarkan dua baris/bait bahasa Arab saja. Kira-kira dua jam berkendara dari tempat tinggal penulis di jalan Paso ke Hotel Marriott guna melakukan doa bersama dengan sejumlah kiai dan para agamawan lain. Dalam mendengarkan kaset shalawat dan pujian, penulis lagi-lagi dihadapkan kepada sebuah gambaran tentang masyarakat kita dewasa ini, yaitu antara dendang tradisional tapi menggunakan alat-alat sound system yang sangat canggih.
 

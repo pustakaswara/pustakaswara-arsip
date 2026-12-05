@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Proaksi 15 Januari 2005.
 tts_source_note_added_at: '2026-12-05T17:36:08.516Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.177Z'
 ---
 Tulisan tahun 2005 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Proaksi 15 Januari 2005.
+
+# Demokrasi adalah Sebuah Pilihan
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 PENULIS selalu menyatakan jalan bagi kita sebagai bangsa adalah demokrasi untuk masa depan. Apakah sebabnya? Sedangkan penulis adalah bagian dari dunia kiai, namun menurut keyakinan penulis ingin menghidupkan demokrasi secara penuh. Demokrasi memang merupakan sebuah proses yang sangat panjang, memakan waktu yang menurut seorang pengamat akan berlangsung 80-90 tahun. Tetapi, masa panjang itu harus dimulai dengan pelaksanaan hal-hal minimal yang berfungsi sebagai permulaan proses tersebut. Karena berbagai lapisan masyarakat tidak berani mempertahankan demokrasi seperti yang terjadi dalam diri penulis yang dihalangi oleh KPU pusat untuk menjadi Calon Presiden (Capres) dalam pemilihan umum 2004 maka tinggal satu kelompok yang menurut penulis memiliki keberanian untuk itu, yaitu para kiai yang tergabung dalam lingkaran Nahdlatul Ulama (NU) dan Partai Kebangkitan Bangsa (PKB). Menurut penulis, yang harus dibuktikan dalam pemilu yang akan datang, rakyat hanya akan memilih mereka yang memperjuangkan demokrasi
 

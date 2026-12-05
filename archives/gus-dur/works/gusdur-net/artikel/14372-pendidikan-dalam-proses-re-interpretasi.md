@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Koran harian Kedaulatan Rakyat, 06 Agustus 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.530Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.202Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Koran harian Kedaulatan Rakyat, 06 Agustus 2003.
+
+# Pendidikan dalam Proses Re-Interpretasi
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Proses memantapkan demokrasi dalam kehidupan sebuah bangsa banyak sekali tergantung pada jenis pendidikan yang dimiliki. Pendidikan yang terlalu bersandar pada norma-norma ajaran / dogma, baik itu agama ataupun lainnya, akan mengakibatkan matinya motivasi untuk merubah keadaan. Hal ini mungkin disebabkan oleh kenyataan bahwa sebuah bangsa memahami ajaran-ajaran/ dogma yang ada sebagai sesuatu yang pasti dan tidak akan berubah. Padahal, keseluruhan sejarah Islam menunjukkan bagaimana ajaran-ajaran agama tersebut selalu mengalami re-interpretasi (penafsiran ulang) pada tiap-tiap generasi. Memang ada beberapa ajaran pokok yang tidak akan berubah, seperti Tauhid, tetapi selain itu, selalu ada re-interpretasi dalam ajaran Islam. Bahkan hal-hal yang termaktub dalam kitab suci Al-Qur’an dan Al-Hadits juga mengalami re-interpretasi. Contohnya adalah masalah perbudakan, yang dimuat oleh puluhan ayat, sekarang sudah dianggap tidak ada lagi.
 

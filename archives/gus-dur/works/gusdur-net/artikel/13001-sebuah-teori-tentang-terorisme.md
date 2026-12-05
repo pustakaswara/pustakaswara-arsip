@@ -31,8 +31,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Proaksi, 10 Desember 2004.
 tts_source_note_added_at: '2026-12-05T17:36:08.512Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.170Z'
 ---
 Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Proaksi, 10 Desember 2004.
+
+# Sebuah Teori Tentang Terorisme
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 MINGGU itu, 8-14 Desember 2004, penulis berada di Australia. Bahkan ketika tulisan ini dikirim ke Jakarta, penulis baru saja kembali dari Universitas Monash, seusai meluncurkan sebuah keprofesoran (chair) dalam bidang kajian antarbudaya dan antaragama. Kajian itu didirikan atas inisiatif Unesco daerah Australia. Dalam hampir semua acara penulis, selalu ditanyakan tentang asal-usul terorisme dan bagaimana cara-cara untuk mengatasinya.
 

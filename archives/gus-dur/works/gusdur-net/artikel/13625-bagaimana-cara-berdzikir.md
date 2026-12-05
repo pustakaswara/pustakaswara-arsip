@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Koran Duta Masyarakat, 16 September 2002.
 tts_source_note_added_at: '2026-12-05T17:36:08.526Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.194Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Koran Duta Masyarakat, 16 September 2002.
+
+# Bagaimana Cara Berdzikir?
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Berdzikir kepada Allah SWT, yang diambil dari kata bahasa Arab dzikir, memang mempunyai cara bermacam-macam. Cara yang dipakai tergantung dari makna yang kita ambil dari kata tersebut. Dan dzikir dalam pengertian yang dilakukan secara berulang kali, bahkan ribuan kali, dengan menyebut nama Allah baik setelah sembahyang/ sholat maupun diluar ibadah tersebut. Dzikir yang demikian ini, disebut juga dzikir “lafdz” (dzikir dengan kata-kata), yaitu dengan menyebut nama Allah SWT secara berulang-ulang. Dzikir inilah yang paling banyak dilakukan orang, sehingga seolah-olah yang tidak melakukannya dianggap tidak berdzikir.
 

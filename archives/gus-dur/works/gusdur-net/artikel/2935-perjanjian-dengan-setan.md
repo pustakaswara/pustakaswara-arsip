@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Majalah Tempo No.43 Th.XV, 21 Desember 1985.
 tts_source_note_added_at: '2026-12-05T17:36:08.573Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.374Z'
 ---
 Tulisan tahun 1985 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.43 Th.XV, 21 Desember 1985.
+
+# Perjanjian dengan Setan
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Di tahun-tahun lima puluhan, beredar terjemahan noveler Damon Runyon, Hantu dan Daniel Webster. Isinya tetang seorang Amerika abad lalu yang menggadaikan jiwanya kepada setan agar berhasil gemilang dalam profesi. Diakhir masa gadai, sang setan datang untuk menagih : orang itu harus hidup dalam bentuk lain. Menjadi kupu yang ditaruh dalam sebuah tabung, mengutuki nasibnya yang jelek, menjadi hamba setan.
 

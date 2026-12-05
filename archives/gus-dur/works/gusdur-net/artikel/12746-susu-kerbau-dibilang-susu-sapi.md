@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Proaksi, 7 November 2004.
 tts_source_note_added_at: '2026-12-05T17:36:08.506Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.158Z'
 ---
 Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Proaksi, 7 November 2004.
+
+# Susu Kerbau Dibilang Susu Sapi
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 PADA tanggal 1 Oktober 2004 malam, penulis berangkat ke Korea Selatan. Keberangkatan itu untuk mengikuti konfokasi para pemimpin dunia yang diselenggarakan di Seoul. Setelah semalam di perjalanan, penulis sampai di ibu kota Korea Selatan itu, dan besok paginya (3 Oktober 2004) menyampaikan pidato di hadapan forum tersebut. Penulis menyatakan, gagasan menghimpun kekuatan beragam untuk mencapai perdamaian dunia, haruslah diimbangi oleh kemampuan memahami alur-alur kekuatan besar yang ada secara global saat ini. Penulis melihat dua buah alur utama ‘menguasai’ keterlibatan semua pihak, dan karenanya tidak dapat diabaikan.
 

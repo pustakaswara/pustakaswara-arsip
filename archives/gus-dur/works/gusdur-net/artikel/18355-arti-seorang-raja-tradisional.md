@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kedaulatan Rakyat, 20 Juli 2004.
 tts_source_note_added_at: '2026-12-05T17:36:08.554Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.305Z'
 ---
 Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat, 20 Juli 2004.
+
+# Arti Seorang Raja Tradisional
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Sri Susuhunan Pakubuwono XII telah meninggalkan kita dalam usia lanjut (80 tahun menurut hitungan almanak Jawa mendekati 81 tahun) sebabnya adalah ketuaan. Kekosongan itu tidak dapat kita rumuskan dengan baik karena beliau adalah seorang Raja (dalam bahasa Jawa juga disebut: Ratu) yang oleh sebagian orang beliau dianggap sebagai penguasa yang sesungguhnya. Karena kita tidak mampu merumuskan dengan baik, maka kita cukupkan dengan istilah ‘Raja Tradisional’. Gelar itu tidak hanya menunjukkan arti kultural/simbolik belaka, melainkan juga menunjuk kepada beberapa aspek “kekuasaan formal” di tingkat daerah, propinsi maupun pusat. Di sinilah terdapat kontradiksi antara wewenang penuh seorang Raja Tradisonal dan penguasa pemerintahan yang efektif.
 

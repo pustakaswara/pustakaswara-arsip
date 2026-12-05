@@ -31,8 +31,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kompas, 26 September 1985.
 tts_source_note_added_at: '2026-12-05T17:36:08.573Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.373Z'
 ---
 Tulisan tahun 1985 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 26 September 1985.
+
+# Pancasila dan Kondisi Objektif Kehidupan Beragama
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Dalam meniliki kehidupan beragama di negeri kita dewasa ini, sebuah “benang merah” tak terelakkan lagi selalu muncul ke permukaan. Ia merupakan penggambaran dari kondisi objektif kehidupan beragama kita sebagai bangsa. Wujudnya adalah masih besarnya rasa saling mencurigai antara sesama kita, baik dalam artian masyarakat beragama maupun pemerintah.
 

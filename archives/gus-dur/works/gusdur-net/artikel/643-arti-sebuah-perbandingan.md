@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Sindo, 15 desember 2007.
 tts_source_note_added_at: '2026-12-05T17:36:08.603Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.542Z'
 ---
 Tulisan tahun 2007 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Sindo, 15 desember 2007.
+
+# Arti Sebuah Perbandingan
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Hari-hari terakhir ini kita dikejutkan oleh demo kaum minoritas India di Malaysia. Kita saksikan dari tayangan televisi internasional seperti CNN dan BBC World Service, mereka menggunakan cara-cara damai seperti mendiang Mahatma Gandhi yang sejak permulaan abad ke-20 melawan berbagai tindak kelaliman di India.
 

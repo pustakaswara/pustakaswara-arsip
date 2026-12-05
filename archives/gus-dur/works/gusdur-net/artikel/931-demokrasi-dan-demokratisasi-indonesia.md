@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kedaulatan Rakyat, 12 November 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.641Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.583Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat, 12 November 2003.
+
+# Demokrasi dan Demokratisasi Indonesia
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Demokrasi adalah keadaan tertentu yang memiliki beberapa ciri, antara lain harus bertumpu pada kedaulatan hukum dan memberikan perlakuan yang sama pada semua warga negara di hadapan undang-undang. Ini harus ditunjang oleh kemerdekaan berbicara, kebebasan berpikir, dan sikap menghormati pluralitas pandangan. Lebih jauh lagi, ia berarti keharusan memelihara dan melindungi hak-hak pihak minoritas dalam kehidupan berbangsa dan bernegara. Jadi semua hal itu mengacu kepada kepentingan umum yaitu kepentingan bersama sebagai bangsa dan negara. Dalam keadaan demokrasi itu berjalan sepenuhnya, orang tidak memiliki ketakutan akan berpendapat atau berkelakuan yang aneh-aneh. Kepentingan bangsa ditentukan oleh mayoritas pemberi suara dalam pemilihan umum yang diandaikan menjadi wahana “kedaulatan rakyat”.
 

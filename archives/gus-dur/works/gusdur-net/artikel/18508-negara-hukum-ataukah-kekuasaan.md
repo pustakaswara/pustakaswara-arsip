@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Koran Harian Proaksi, 20 Juli 2005.
 tts_source_note_added_at: '2026-12-05T17:36:08.554Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.305Z'
 ---
 Tulisan tahun 2005 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Koran Harian Proaksi, 20 Juli 2005.
+
+# Negara Hukum ataukah Kekuasaan
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Minggu ini diramaikan dengan tindakan sepihak oleh Front Pembela Islam (FPI), atas kompleks milik sebuah organisasi Islam Ahmadiyah di Bogor. Mau tidak mau, kita lalu menjadi tercengang karena “serangan” itu akibat dari fatwa yang dikeluarkan Majelis Ulama Indonesia (MUI), bahwa gerakan Ahmadiyah dalam segala bentuknya dilarang oleh Islam. Pendapat ini jelas-jelas bertentangan dengan Undang-undang Dasar. Sedang badan yang berwenang dalam hal ini, yaitu Pakem (Pengawas Aliran Kepercayaan Masyarakat) di lingkungan Kejaksaan Agung mengatakan gerakan Ahmadiyah Qadiyan saja yang dilarang oleh ajaran Islam, sedangkan aliran lainnya tidak demikian. Karena itu, patutlah kita saat ini mengajukan pertanyaan: manakah yang akan dipakai keputusan berdasarkan Undang-Undang Dasar, ataukah pendapat sebuah lembaga betapa terhormatnya sekalipun, seperti MUI.
 

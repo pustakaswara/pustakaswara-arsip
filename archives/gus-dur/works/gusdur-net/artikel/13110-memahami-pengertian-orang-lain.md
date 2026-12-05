@@ -31,8 +31,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Proaksi, 05 Februari 2005.
 tts_source_note_added_at: '2026-12-05T17:36:08.517Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.180Z'
 ---
 Tulisan tahun 2005 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Proaksi, 05 Februari 2005.
+
+# Memahami Pengertian Orang Lain
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 DALAM satu kesempatan penulis menyampaikan makalah dalam sebuah seminar internasional yang diselenggarakan di Universitas Negeri Syarif Hidayatulah, Ciputat. Tema seminar itu adalah pendidikan perdamaian dan harmoni antarumat manusia. Penulis sengaja memilih topik asal-usul terorisme dalam Islam. Penulis memilih topik itu, karena sebelum merumuskan sesuatu yang diperlukan untuk menyiapkan pendidikan perdamaian, kita harus berusaha untuk mendudukkan permasalannya secara tepat.
 

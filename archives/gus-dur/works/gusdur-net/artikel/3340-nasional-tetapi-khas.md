@@ -29,8 +29,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Pelita.
 tts_source_note_added_at: '2026-12-05T17:36:08.577Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.382Z'
 ---
 Tulisan tahun 1988 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Pelita.
+
+# Nasional, Tetapi Khas
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Rumah makan Delima adalah warung sederhana, terletak di ujung jalan Kenari, bilangan Salemba di Jakarta. Walaupun bentuk fisiknya sangat sederhana, tetapi ia punya reputasi tersendiri. Menurut ‘orang sono-nya’ yang berkelas kakap, Surya Paloh, warung itu menyajikan masakan aceh paling top di Jakarta. Masakan tulen aceh, seperti gulai kepala ikannya, memang terasa yahud.
 

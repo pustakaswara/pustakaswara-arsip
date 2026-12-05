@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Koran harian Duta Masyarakat, 03 Desember 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.535Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.252Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Koran harian Duta Masyarakat, 03 Desember 2003.
+
+# Dua Perspektif, Satu Persoalan
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Setelah lebaran Idul Fitri tahun ini, para warga NU (Nahdlatul ‘Ulama) dibuat geger oleh pembunuhan atas diri KH. Asmuni Ishak. Beliau adalah seorang Kyai pendiam, dulunya pimpinan MWC (Majelis Wakil Cabang) NU Jatiroto di Lumajang. Kemudian beliau menjadi Ketua Dewan Syura PKB pada DPAC (Dewan Pimpinan Anak Cabang) PKB Jatiroto. Almarhum dibunuh di depan anak-anak dan istrinya, oleh orang-orang berpakaian ninja serta menggunakan topeng. Karuan saja hal ini menimbulkan kegemparan di seluruh kabupaten Lumajang, karena beliau terkenal orangnya baik, suka menolong orang dan tidak punya musuh. Dan kejadian ini pun segera dilaporkan, baik kepada pimpinan NU Jawa Timur serta pimpinan PKB Jawa Timur dan Pusat.
 

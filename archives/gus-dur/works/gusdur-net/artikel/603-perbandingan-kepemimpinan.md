@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian SIndo, 20 Februari 2008.
 tts_source_note_added_at: '2026-12-05T17:36:08.601Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.531Z'
 ---
 Tulisan tahun 2008 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian SIndo, 20 Februari 2008.
+
+# Perbandingan Kepemimpinan
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Sekitar 40 tahun lalu Raymond White menuliskan perbedaan kepemimpinan (leadership) Richard Nixon dengan John F. Kennedy. White menggambarkan kepemimpinan model Nixon sebagai kepemimpinan kepala kelasi (boatswain).
 

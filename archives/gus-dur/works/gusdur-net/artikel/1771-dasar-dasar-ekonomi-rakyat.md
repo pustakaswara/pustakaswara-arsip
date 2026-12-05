@@ -30,8 +30,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   (Media belum terlacak).
 tts_source_note_added_at: '2026-12-05T17:36:08.551Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.300Z'
 ---
 Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di (Media belum terlacak).
+
+# Dasar-Dasar Ekonomi Rakyat
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Ajakan untuk mengembangkan ekonomi rakyat diajukan oleh penulis dalam berbagai kesempatan di muka para warga Partai Kebangkitan Bangsa (PKB). Ajakan itu ternyata mendapat sambutan yang luar biasa karena ia datang tepat pada pada waktunya –kalau tidak malah sudah terlambat. Antusiasme menerima ajakan ini dapat diketahui dari reaksi mereka maupun dari ungkapan kata-kata mereka.
 

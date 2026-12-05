@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kedaulatan Rakyat, 22 Juni 2002.
 tts_source_note_added_at: '2026-12-05T17:36:08.636Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.578Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat, 22 Juni 2002.
+
+# Ekonomi Rakyat ataukah Ekonomi Islam?
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Dalam tiga dasawarsa terakhir ini, beberapa pemikir mengemukakan apa yang mereka namakan sebagai teori ekonomi Islam. Semula, gagasan tersebut berangkat dari dalam tiga dasawarsa terakhir ini, beberapa pemikir ajaran formal Islam mengenai riba dan asuransi, yang berintikan penolakan terhadap bunga bank sebagai riba, dan praktik asuransi yang bersandar pada sifat “untung-untungan”. Ditambahkan dalam kedua hal itu, penolakan pada persaingan bebas (laisses faire) sebagai sistem ekonomi yang banyak digunakan. Intinya dalam hal ini adalah sikap melindungi yang lemah dan membatasi yang kuat seperti dalam pandangan Islam.
 

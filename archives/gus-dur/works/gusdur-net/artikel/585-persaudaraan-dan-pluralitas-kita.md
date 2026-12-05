@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Sindo, 18 Januari 2008.
 tts_source_note_added_at: '2026-12-05T17:36:08.600Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.502Z'
 ---
 Tulisan tahun 2008 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Sindo, 18 Januari 2008.
+
+# Persaudaraan dan Pluralitas Kita
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Habib Saggaf, pemimpin Pondok Pesantren Al-Ashriyyah Nurul Iman di Parung, Bogor, yang bercerita bahwa ia pertama kali mengetahui tentang perlunya menghargai pluralitas dari penulis artikel ini. Kemudian itu terbukti pada waktu dia harus mendirikan usaha roti untuk makan ribuan santrinya yang kebanyakan yatim piatu.
 

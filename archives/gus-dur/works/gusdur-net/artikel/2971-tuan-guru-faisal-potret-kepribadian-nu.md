@@ -30,8 +30,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kompas, 23 Februari 1996.
 tts_source_note_added_at: '2026-12-05T17:36:08.573Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.375Z'
 ---
 Tulisan tahun 1996 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 23 Februari 1996.
+
+# Tuan Guru Faisal Potret Kepribadian NU
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 DI Nusa Tenggara Barat (NTB) terdapat dua figur ulama besar yang sangat menonjol dan berpengaruh. Yaitu Tuan Guru Zainuddin (Pimpinan Nahdlatul Wathan) dan Tuan Guru Faisal (Rois Syuriah Pengurus Wilayah Nahdlatul Ulama).
 

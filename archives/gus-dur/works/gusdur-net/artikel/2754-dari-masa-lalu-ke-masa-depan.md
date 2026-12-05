@@ -29,8 +29,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Majalah Tempo No.36 Th.XII, 6 November 1982.
 tts_source_note_added_at: '2026-12-05T17:36:08.569Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.346Z'
 ---
 Tulisan tahun 1982 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.36 Th.XII, 6 November 1982.
+
+# Dari Masa Lalu ke Masa Depan
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 PONDOK pesantren, dua patah kata yang mengungkapkan sejarah masa lampau yang kompleks. Pondok menggambarkan bentuk tarekat. Kata itu berasal dari kata Arab funduq, artinya tempat warga tarekat menyepi dari pola hidup sehari-hari. Pesantren, dalam pada itu, menunjuk pada asal-usulnya yang pra-Islam — ketika para ahli agama Hindu dan Buddha mulai mendalami agama baru mereka, Islam, di bawah bimbingan sejumlah ulama. Guru, yang umumnya berkebangsaan bukan Indonesia asli, menjadi orang yang dituakan, ialah “orang tua”, yang dalam bahasa Arab berbunyi syaikh dan dalam bahasa Jawa disebut kiai.
 

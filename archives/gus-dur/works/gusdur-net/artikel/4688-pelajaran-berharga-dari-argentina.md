@@ -30,8 +30,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   (Media belum terlacak).
 tts_source_note_added_at: '2026-12-05T17:36:08.593Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.457Z'
 ---
 Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di (Media belum terlacak).
+
+# Pelajaran Berharga dari Argentina
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Presiden Fernando de la Rua meletakkan jabatan dan ia diganti–untuk sementara waktu, oleh gubernur negara bagian yang ditunjuk oleh Congress hingga bulan Maret 2002. Pada waktu itu, akan diadakan pemilihan umum untuk menetapkan Presiden. Tidak jelas apakah Presiden sementara itu akan turut serta dalam pemilu tersebut, namun jelas bahwa Argentina akan mempunyai pemimpin baru secara definitif sebagai hasil kegiatan tersebut.
 

@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kedaulatan Rakyat, 7 Februari 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.628Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.565Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat, 7 Februari 2003.
+
+# Penafsiran Kembali Kebenaran Relatif
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Dalam dialog dengan para mahasiswa di Samarinda akhir Januari lalu, lagi­-lagi keluar sebuah pertanyaan yang di mana-­mana penulis hadapi, terutama dari kalangan anak muda. Seorang mahasiswa bertanya; mengapa penulis tak mau menerima sesuatu yang dianggap sebagai pendirian Islam, umpamanya saja mengenai kehadiran “negara Islam”? Nah, jawaban atas pertanyaan itu, penulis kemukakan dalam tulisan ini untuk dipikirkan bersama. Kalau ada argumentasi berbeda, di­harapkan disampaikan pada penulis. Bisa jadi itu akan mengubah pendirian penulis, atau malah sebaliknya. Ini penting dilakukan, untuk semakin menajamkan argumentasi orang yang pro (menyetujui) atau kontra (menentang) terhadap sebuah gagasan atau pendapat. Ini hal biasa dalam sebuah pertukaran pendapat yang bebas dan terbuka, untuk mencapai kebenaran bagi sebuah persoalan.
 

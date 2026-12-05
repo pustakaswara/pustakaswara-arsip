@@ -31,8 +31,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Majalah Editor, 25 Mei 1991.
 tts_source_note_added_at: '2026-12-05T17:36:08.580Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.389Z'
 ---
 Tulisan tahun 1991 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Editor, 25 Mei 1991.
+
+# Sekali Lagi Tentang Forum Demokrasi
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Forum Demokrasi bukanlah suatu organisasi dalam pengertian yang lazim. Dari semula, ia dimaksudkan sebagai perwujudan keprihatinan, dengan menyediakan “ajang” yang terbuka (forum) untuk mencari jalan keluar dari persoalan yang jadi sumber rasa prihatin tersebut. Karena itu, forum ini pada hakikatnya tak mengenal keanggotaan, apalagi keanggotaan tetap dan terikat. Namun, sebagai wahana terbuka, tentunya ia mengenal peserta ataupun pendukung. Dalam hal ini, Forum Demokrasi bersifat inklusif, bersikap merangkul dan mengajak, bukan eksklusif dan menampik. Para penanda tangan pertama pendirian forum ini juga tak lain adalah peserta dan pendukung dalam pengertian yang sama. Hanyalah merupakan kebetulan belaka bahwa ada yang serta mulainya dan yang datang kemudian. Selanjutnya, tak ada lagi yang perlu dibedakan.
 

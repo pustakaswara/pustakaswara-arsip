@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Duta Masyarakat, 20 April 2004.
 tts_source_note_added_at: '2026-12-05T17:36:08.545Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.277Z'
 ---
 Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Duta Masyarakat, 20 April 2004.
+
+# NU, PKB, dan Pemilu 2004
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Dalam haul (peringatan kematian) KH. M. Bisri Syansuri di Pesantren Mamba’ul Ma’arif, Denanyar, Jombang, penulis menunggu ucapan Ketua Umum Pengurus Besar Nahdlatul Ulama (PBNU) KH. Hasyim Muzadi, bahwa Partai Kebangkitan Bangsa (PKB) didirikan atas perintah PBNU. Ucapan itu tak kunjung keluar, yang diucapkan hanyalah bahwa Nahdlatul Ulama (NU) tidak ada hubungan sama sekali dengan partai politik mana pun. Ini tentu termasuk PKB, yang didirikan PBNU dalam tahun 1998. Ternyata, setelah penulis menyatakan hal itu dalam beberapa kesempatan di muka umum, Ketua Umum PBNU itu menjawab baru-baru ini di hadapan pertemuan para ulama Partai Persatuan Pembangunan (PPP) Jawa Tengah, bahwa walaupun NU yang melahirkan PKB, hubungan tetap tidak ada. Di sinilah terletak perbedaan antara penulis dengan Ketua Umum PBNU itu. Penulis menganggap hubungan organisatoris antarkeduanya memang tidak ada, tetapi hubungan lain tetap ada. Dan, itu adalah sesuatu yang wajar.
 

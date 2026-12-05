@@ -29,8 +29,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Majalah Tempo No.30 Th.XIII, 24 September 1983.
 tts_source_note_added_at: '2026-12-05T17:36:08.637Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.579Z'
 ---
 Tulisan tahun 1983 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.30 Th.XIII, 24 September 1983.
+
+# Agama dan Kebangsaan
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Tiga orang intelektual muslim kita mengalami persamaan nasib di negeri orang. Intelektual pertama adalah penganut pandangan pluralistis dalam soal-soal keagamaan: mengakui pentingnya perbedaan pandangan antarkelompok yang begitu banyak ragamnya. Yang kedua penganut ortodoksi agama dalam artian yang tulen: tidak keberatan orang menyatakan pendapat berbeda, tapi ia sendiri tidak pernah mempertanyakan ajaran-ajaran formal agamanya. Katakanlah “intelektual kelas orang baik-baik”. Yang ketiga adalah orang yang dulunya penganjur pembaharuan dan kini berubah identitas karena kebutuhan politis. Lebih tepat dinamai pluralistis-kultural dan monolitik-politis.
 

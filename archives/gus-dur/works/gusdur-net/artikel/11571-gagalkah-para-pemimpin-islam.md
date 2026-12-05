@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Panji Masyarakat No.393 Th.XXIV, 21 April 1983.
 tts_source_note_added_at: '2026-12-05T17:36:08.498Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.147Z'
 ---
 Tulisan tahun 1983 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Panji Masyarakat No.393 Th.XXIV, 21 April 1983.
+
+# Gagalkah Para Pemimpin Islam?
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 SEORANG tokoh yang dikenal sebagai ‘pemimpin Islam’, apa pun yang dimaksud dengan istilah tersebut, memberikan sebuah wawancara tentang prestasi yang dicapai para pemimpin Islam selama ini. Secara mudahnya dapat dikemukakan di sini, bahwa ia menilai para pemimpin itu telah gagal in toto (secara keseluruhan), walaupun satu dua ada yang berhasil.
 

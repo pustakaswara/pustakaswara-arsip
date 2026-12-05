@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Sindo, 27 Agustus 2007.
 tts_source_note_added_at: '2026-12-05T17:36:08.603Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.543Z'
 ---
 Tulisan tahun 2007 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Sindo, 27 Agustus 2007.
+
+# Das Kapital
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Buku Das Kapital ini adalah karya ilmiah yang besar dari Karl Heinrich Marx. Dalam khazanah pemikiran kaum komunis, buku ini sejajar dengan karya Friedrich Engels yang juga ditulis bersama Marx, Manifesto Komunis.
 

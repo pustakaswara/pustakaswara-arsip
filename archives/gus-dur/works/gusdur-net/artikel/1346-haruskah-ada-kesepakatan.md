@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Memorandum, Agustus 2006.
 tts_source_note_added_at: '2026-12-05T17:36:08.522Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.187Z'
 ---
 Tulisan tahun 2006 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Memorandum, Agustus 2006.
+
+# Haruskah Ada Kesepakatan?
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Sewaktu penulis berkunjung ke Boston, kota pelajar di Amerika Serikat (AS), bulan September 2002, penulis diminta memberikan ceramah bagi sejumlah mahasiswa asing di Kennedy School of Government Universitas Harvard. Penulis diminta para mahasiswa tersebut melalui anak penulis Zannuba Arifah Chafsoh yang belajar di situ untuk program setahun lamanya. Saat itu minggu sore hari, penulis diminta berbicara mengenai situasi global saat ini, bagaimana responsi gerakan-gerakan dan negara-negara muslim di dunia atas perkembangan tersebut, dan apa akibatnya bagi Indonesia.
 

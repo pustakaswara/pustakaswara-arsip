@@ -30,8 +30,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Koran Harian Duta Masyarakat, 31 Oktober 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.534Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.236Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Koran Harian Duta Masyarakat, 31 Oktober 2003.
+
+# Silaturrahmi Yang Merenggangkan Hubungan
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Allah berfirman: Dan tiadalah-ku utus engkau (ya Muhammad) kecuali sebagai pembawa rahmat bagi seluruh isi alam (wama arshalnaka illa rahmatan li al ‘alamin). Sebagian ahli tafsir mengartikan kata “rahmatan” sebagai “pengekal” tali persaudaraan. Sebagian lagi mengartikannya, sebagai pembawa persaudaraan antar manusia karena sama-sama berasal dari kandungan (rahim) yang sama, yaitu kandungan Siti Hawa. Demikian juga kata “al-alamin” oleh mereka ada yang diartikan dengan seluruh cipataan Allah atau diartikan antar umat manusia saja, mengingat bahwa tali persaudaraan hanya ada antara sesama manusia belaka. Penafsiran seperti ini, menunjukkan bahwa memelihara silahturahmi adalah kewajiban agama yang tidak boleh ditinggalkan oleh muslim manapun. Ini adalah sebuah kewajiban agama yang menunjukkan kualitas muslimin.
 

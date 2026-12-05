@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Koran harian Kedaulatan Rakyat, 28 Agustus 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.531Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.205Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Koran harian Kedaulatan Rakyat, 28 Agustus 2003.
+
+# Pertahanan Memang Mahal
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Ketika tulisan ini dibuat pesawat tempur Sukhoi yang dibeli dari Rusia Eropa Timur mendarat di Lanuma Iswahyudi Madiun. Pembelian pesawat itu memang menjadi bahan pembicaraan dan pertentangan. Kesimpulan saya, pembelian pesawat Sukhoi itu dilakukan berdasarkan pertimbangan-pertimbangan politis, bukannya alasan-alasan teknis. Terlepas dari sikap setuju atau tidak atas pembelian pesawat terbang tempur jenis itu, hal itu sangat mengherankan. Pembelian peralatan tempur dimana saja di dunia ini, pertama-tama tentulah di dasarkan atas pertimbangan-pertimbangan teknis, bukan karena alasan-alasan politis. Sewaktu masih menjabat sebagai Presiden, penulis memerintahkan untuk meneliti mengapa mantan Presiden Soeharto dan Habibie tidak jadi membeli jenis pesawat tersebut. Menhan (Menteri Pertahanan) Prof. Mahfud MD menyatakan hasil diskusi dilingkungan Departemen tersebut. Ia menyimpulkan atas dasar pertimbangan-pertimbangan teknis, pesawat Sukhoi tidak layak dibeli karena jangkauannya dari Lanud Iswahyudi di Maospati (Madiun) tidak mencapai bentangan teritorial Republik Indonesia dari Timur maupun Barat.
 

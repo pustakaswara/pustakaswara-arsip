@@ -29,8 +29,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Pikiran Rakyat, 05 Februari 1985.
 tts_source_note_added_at: '2026-12-05T17:36:08.572Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.371Z'
 ---
 Tulisan tahun 1985 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Pikiran Rakyat, 05 Februari 1985.
+
+# Pengembangan Kebudayaan Islam Indonesia
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Kecenderungan untuk memanifestasikan kebudayaan Islam dalam kehidupan bangsa saat ini terbagi antara dua buah kecenderungan. Pertama, kecenderungan untuk formalisasi ajaran Islam dalam seluruh manifestasi kebudayaan bangsa. Kedua, adalah kecenderungan untuk menjauhi sedapat mungkin formalisasi ajaran Islam dalam manifestasi kebudayaan bangsa. Masih belum dapat diramalkan mana yang akhirnya menjadi kecenderungan umum di kalangan kaum muslimin, karena pergulatan budaya selalu memakan jangka waktu panjang dan sulit diukur. Namun ada baiknya untuk menelusuri beberapa aspek terpenting dari pergumulan tersebut, karena hasilnya akan sangat menentukan bagi kehadiran Islam sebagai agama di bumi nusantara. Dengan demikian, juga berarti besar bagi kehidupan berbangsa kita di kemudian hari.
 

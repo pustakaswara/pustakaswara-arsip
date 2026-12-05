@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Duta Masyarakat, 27 November 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.546Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.288Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Duta Masyarakat, 27 November 2003.
+
+# Prinsip NU, Tiongkok Melaksanakan
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Sebelumnya penulis sampaikan Selamat Iedul Fitri 1424 H, maaf lahir dan batin kepada seluruh pembaca harian ini. Dalam kunjungannya ke Tiongkok baru-baru ini, penulis bertemu banyak orang dari berbagai lapisan. Dari pejabat pemerintah, aktivis PKT (Partai Komunis Tiongkok), pengusaha, dan kaum profesional seperti guru dan sebagainya, hingga pegawai usaha angkutan penerbangan di Guangzhou (dahulu disebut Nanking) yang terletak di delta Sungai Mutiara. Mereka semua menunjukkan prinsip yang sama: “penghargaan pada yang lama dan keberanian mengambil yang baru” (al muhatzatu a’la al qadimi al shalih wa al akhdzu bi al zadid al ashlah).
 

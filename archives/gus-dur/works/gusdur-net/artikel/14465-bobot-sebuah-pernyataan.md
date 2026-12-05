@@ -24,8 +24,14 @@ tts_source_note_text: >-
   Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 tts_source_note_added_at: '2026-12-05T17:36:08.533Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.235Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+
+# Bobot Sebuah Pernyataan
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Semua orang tahu, berkembang anggapan bobot sebuah pernyataan ditentukan siapa pembuatnya dan bukan oleh isinya. Sebaik-baiknya sebuah pernyataan, tidak akan dianggap orang dan tidak memiliki bobot yang tidak jelas. Jelas pula, pernyataan yang dibuat pemerintah memiliki bobot yang lebih besar, jika disampaikan oleh kepala pemerintahan yang dianggap mengerti benar masalah yang dibicarakan. Tentu saja penilaian sebaliknya akan terjadi, jika pernyataan itu dibuat kepala pemerintahan oleh yang tidak begitu mengerti duduk persoalan. Karena itulah, mereka yang pandai selalu mengingatkan bahwa jangan membuat pernyataan kalau tidak perlu sekali, agar jangan sampai pernyataan itu ditertawakan dan dilecehkan orang.
 

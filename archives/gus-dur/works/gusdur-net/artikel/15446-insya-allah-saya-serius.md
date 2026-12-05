@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Majalah Wahyu, Data Pemuatan Hilang dari Catatan.
 tts_source_note_added_at: '2026-12-05T17:36:08.541Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.267Z'
 ---
 Tulisan tahun 2025 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Wahyu, Data Pemuatan Hilang dari Catatan.
+
+# Insya Allah, Saya Serius
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Bermacam-macam cara orang menjanjikan sesuatu kepada orang lain. Ada yang sungguh-sungguh ingin melakukan hal yang dijanjikannya itu. Ada yang sebenarnya hanya mengelak. Selain itu, ada pula yang belum tahu lagi apakah akan melakukannya atau tidak, terserah kepada perkembangan keadaan nanti sajalah. Karena perbedaan cukup besar dalam menafsirkan janji yang diberikan, lambat laun muncullah ungkapan-ungkapan yang lebih menunjukkan kesungguhan hati orang yang mengucapkan untuk mengerjakan apa yang dijanjikannya itu. Ada ungkapan berbentuk sumpah, ada pula yang sekadar berandai-andai, ada pula rayuan yang sering disifati sebagai janji yang lain di mulut lain pula di hati. Pokoknya harus terkena apa yang dituju. Tetapi semua ungkapan itu lambat-laun mengalami inflasi arti pula, terbawa oleh perilaku orang yang mengucapkannya, yang kemudian menyalahi ucapan itu. Dibutuhkanlah ungkapan-ungkapan baru untuk menunjukkan kesungguhan lebih besar di pihak pemberi janji, yang pada waktunya nanti akan mengalami devaluasi nilai karena inflasi arti pula. Muncullah kebutuhan akan ungkapan-ungkapan yang lebih baru lagi, dan demikian seterusnya. Akhirnya, tanpa malu-malu lagi nama Tuhan dan para nabiNya diseret-seret kedalam urusan orang banyak yang tidak berpatutan suasananya dengan kebesaran nama itu sendiri. Lahirlah “demi Allah, aku bersumpah begini begini, demi Nabi Fulan, saya bersumpah begitu begitu” dan sumpah-sumpah lain yang sebangsanya.
 

@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Duta Masyarakat, 24 Februari 2005.
 tts_source_note_added_at: '2026-12-05T17:36:08.549Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.294Z'
 ---
 Tulisan tahun 2005 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Duta Masyarakat, 24 Februari 2005.
+
+# NU Milik Siapa?
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Ketika penulis terbaring di rumah, karena sakit di kaki dan tidak bisa berjalan, Sabam Sirait datang menjenguk. Kami pun berbicara panjang lebar tentang berbagai hal, termasuk keadaan PDI-Perjuangan dan Nahdlatul Ulama (NU) dewasa ini. Pada waktu berbicara tentang NU, ada ucapannya yang sangat menarik bagi penulis. Ia bercerita, pada suatu waktu ia menyatakan kepada sejumlah orang yang dikenalnya, bahwa NU itu adalah milik nasional, bukan hanya milik Gus Dur dan kawan-kawan. Ia adalah aset kita juga sebagai orang-orang nasionalis. Ucapan itu sangat menarik, bukan karena hanya menggambarkan sikap dan pandangan yang luas tentang rasa kebangsaan beliau, tetapi juga karena ternyata nama berbahasa Arab yang digunakan NU, untuk menyebutkan identitas spesifik yang dimiliki NU (sebagai organisasi keagamaan Islam). Ternyata dapat juga “menembus” perbedaan antargolongan yang ada di negeri kita. Walaupun namanya berbahasa Arab, ternyata semangatnya sebagai sebuah organisasi yang berpegang pada asas kebangsaan ternyata dirasakan demikian juga oleh orang lain.
 

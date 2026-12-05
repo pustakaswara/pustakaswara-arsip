@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Memorandum, 28 Desember 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.506Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.160Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Memorandum, 28 Desember 2003.
+
+# Syari’atisasi dan Bank Syari’ah
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Judul di atas keluar dari pengamatan penulis yang melihat proses “penyantrian” kaum muslimin di seluruh dunia Islam saat ini. Tentu saja, pendapat ini berdasarkan pengamatan sebelumnya, bahwa ratusan juta muslimin dapat dianggap sebagai orang-orang “Islam statistik” belaka alias kaum muslimin yang tidak mau atau tidak dapat menjalankan ajaran-ajaran agama mereka. Orang-orang seperti itu, di kalangan “kaum santri” di negeri kita, dikenal dengan nama “orang-orang abangan” (nominal muslim). Mereka berjumlah sangat besar, jauh lebih besar daripada kaum santri. Jika di masa lampau ada anggapan, bahwa kaum santri yang melaksanakan secara tuntas ajaran-ajaran agama mereka berjumlah sekitar 30% dari penduduk Indonesia, maka selebihnya, mayoritas bangsa ini tidak melaksanakan “kewajiban-kewajiban” agama dengan tuntas.
 

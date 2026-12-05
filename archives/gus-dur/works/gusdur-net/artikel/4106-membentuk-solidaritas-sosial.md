@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Media Indonesia, 1 April 1997.
 tts_source_note_added_at: '2026-12-05T17:36:08.585Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.430Z'
 ---
 Tulisan tahun 1997 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Media Indonesia, 1 April 1997.
+
+# Membentuk Solidaritas Sosial
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Solidaritas sosial atau solidaritas antar-sesama manusia pada akhimya akan membentuk masyarakat-masyarakat dan pada gilirannya akan membentuk bangunan-bangunan sosial yang tangguh yang dapat mengayomi manusia. Solidaritas ini kadang kala datang dari pemberian apresiasi seni dan budaya secara benar. Demikian juga dengan ilmu pengetahuan dan teknologi, akan membentuk pula apresiasi seni dan budaya. Sekarang ini kita kesulitan untuk mengikuti “tembang lama” yang terlalu lamban, karena—antara lain—irama hidup kita sudah didera teknologi televisi. Teknologi ini merupakan percepatan dari apresiasi kita terhadap kehidupan. Melalui teknologi kita dikotak-kotakkan dalam waktu yang sudah pas. Akan tetapi teknologi televisi ini juga membentuk sesuatu yang lain, yakni melakukan percepatan pada bagaimana kita memahami kehidupan.
 

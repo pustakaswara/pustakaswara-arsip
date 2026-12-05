@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Media Indonesia, 9 Januari 1998.
 tts_source_note_added_at: '2026-12-05T17:36:08.585Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.438Z'
 ---
 Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Media Indonesia, 9 Januari 1998.
+
+# Kekejian
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Hadis Nabi Muhammad Saw. mengatakan: “fitnah itu lebih kejam dari pembunuhan (al-fitnatu as syaddu minal qathli)”. Hadis ini dimaksudkan untuk menghindarkan masyarakat dari kebiasaan buruk memfitnah. Karena akibat dari kebiasaan memfitnah akan merenggangkan hubungan dalam waktu berkepanjangan? Apalagi akibatnya tidak hanya terbatas pada pelakunya saja, melainkan juga pada keturunan dan handai taulannya bahkan kelompok atau golongan? Contoh yang klasik adalah gagasan saya yang menyatakan, apakah benar saya menjadi budak Israel dan pecinta orang Kristen?
 

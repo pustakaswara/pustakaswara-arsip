@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Koran Harian Duta Masyarakat, 10 Januari 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.528Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.198Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Koran Harian Duta Masyarakat, 10 Januari 2003.
+
+# Kesabaran dan Kemurahan Hati
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Kitab suci Al-Qur’an mengandung puluhan ayat yang mengajak dan memerintahkan kaum muslimin untuk bersikap sabar. Ayat terkenal sangat banyak jumlahnya, antara lain seperti “Demi masa. Manusia senantiasa dalam kerugian kecuali mereka yang beriman, beramal shaleh, mengajak kepada kebenaran dan menyerukan kesabaran“ (wal as’hri inna al-insana la-fii khusrin illa al-ladzina ammanu wa’a’millu al-Sholihati wa tawa shu bil al-haqqi wa tawashu bi al shabri) jelas dari bunyi ayat, betapa besar tekanan diberikan atas kesabaran bagi kaum muslimin. Karena itu, mereka tidak boleh menggunakan kekerasan dalam memecahkan masalah apapun. Semuanya harus dilakukan dengan negosiasi, seperti firman Allah: (Wa Amruhun syura Bainahum). Kebenaran ini tetap tegak berdiri, walaupun kaum muslimin sering melupakannya.
 

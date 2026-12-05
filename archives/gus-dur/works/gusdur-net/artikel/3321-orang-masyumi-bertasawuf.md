@@ -29,8 +29,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Pelita.
 tts_source_note_added_at: '2026-12-05T17:36:08.576Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.381Z'
 ---
 Tulisan tahun 1988 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Pelita.
+
+# Orang Masyumi Bertasawuf
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Penelitian LIPI (Lembaga Ilmu Pengetahuan Indonesia) tentang sikap dan Pandangan Hidup Ulama menyajikan beberapa hal menarik tentang kehidupan ummat Islam saat ini. Dari sekian banyak temuan lapangan, yang menarik adalah kenyataan, bahwa gerakan tasawuf itu juga menyentuh kehidupan sebuah kelompok unik pula di batang tubuh ummat Islam di negeri ini, yaitu kalangan Masyumi.
 

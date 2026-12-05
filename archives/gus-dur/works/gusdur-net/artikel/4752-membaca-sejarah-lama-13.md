@@ -31,8 +31,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   (Media belum terlacak).
 tts_source_note_added_at: '2026-12-05T17:36:08.595Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.468Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di (Media belum terlacak).
+
+# Membaca Sejarah Lama (13)
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Berbagai karya tulis tentang sejarah masa lalu kita, patut untuk diperhatikan. Sebagai contoh, dapat diambil kasus kedudukan orang kaya di berbagai daerah di negeri kita pada masa silam. Di Aceh, pemerintahan selama masa yang panjang dipegang oleh orang-orang kaya. Dengan melemahnya kedudukan mereka, yang terjadi karena perubahan struktur ekonomi dan perimbangan kekuatan militer, akhirnya mengakibatkan lemahnya pemerintahan kesultanan di daerah tersebut, dan orang-orang Belanda tinggal menyudahi kekuasaan mereka. Itu pun harus dilakukan dengan susah payah, terkenal dengan nama Perang Marsose yang berlangsung selama 40 tahun. Di saat itu, para ulama (Tengku Dayah) dan para panglima (Teuku) memimpin perlawanan terhadap pihak Belanda.
 

@@ -29,8 +29,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Majalah Tempo No.30 Th.XII, 25 September 1982.
 tts_source_note_added_at: '2026-12-05T17:36:08.568Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.345Z'
 ---
 Tulisan tahun 1982 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.30 Th.XII, 25 September 1982.
+
+# Ghotbzadeh: Kemalangan Iran
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 MINGGU ketiga September 1982 kembali menyaksikan peristiwa usang dalam setiap proses revolusioner: seorang arsitek revolusi dimakan ciptaannya sendiri. Sadek Ghotbzadeh mati di ujung peluru regu tembak, menjalani hukuman mati di Penjara Evin. Kematian tragis yang tidak ditangisi oleh siapa pun, bahkan juga tidak oleh sejarah, karena ternyata sejarah tidak berusaha menghentikan percobaan pelaksanaan revolusi di bagian-bagian. lain dunia ini.
 

@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kedaulatan Rakyat, 5 Maret 2002.
 tts_source_note_added_at: '2026-12-05T17:36:08.604Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.557Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat, 5 Maret 2002.
+
+# Islam: Ideologis ataukah Kultural? (2)
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Pada waktu penulis berkunjung ke Pusat Persatuan Muslim Tiongkok, penulis menyatakan persamaan antara kaum muslimin Tiongkok dan Indonesia. Kedua negeri ini diatur oleh Undang-­Undang Dasar (UUD) yang tidak mencantumkan Islam sebagai dasar negara. Dalam struktur seperti itu, Islam tidak berfungsi sebagai hukum negara, melainkan sebagai jalan hidup masyarakat. Demikian halnya dengan Indonesia, tentu masyarakat sendiri yang memilih berkeyakinan Islam, dan masyarakat yang menentukan untuk tidak menampakkan afiliasi agamanya sebagai ideologi negara seperti di Tiongkok. Persamaan men­dasar ini, harus dipakai selaku tali pengikat antara kedua negara itu dalam hubungan formal dan non-­formal dengan mereka.
 

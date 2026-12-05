@@ -24,8 +24,14 @@ tts_source_note_text: >-
   Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur),
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
 tts_source_note_added_at: '2026-12-05T17:36:08.550Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.296Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net.
+
+# Cak Nur Setelah Meninggalkan Golkar
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Doktor Nurcholish Madjid, akrab disebut Cak-Nur, telah membuat pernyataan untuk menarik diri dari bursa pencalonan Presiden RI mewakili Partai Golkar (PG). Pengumuman itu tentu mengejutkan bagi mereka yang tadinya menginginkan Cak-Nur menjadi Presiden RI tetapi bagi penulis, pengumuman itu tidak mengejutkan sama sekali, karena ia mengenal dengan baik kedua bidang kehidupan politik dan kepemimpinan umat Islam. Penulis lahir ditengah-tengah kancah perjuangan politik, terutama yang menimpa Nahdlatul ‘Ulama (NU). Jadi ia memahami benar, bahwa umat yang beragama Islam atau Non Islam, sebenarnya menginginkan Cak-Nur menjadi pemimpin mereka termasuk penulis sendiri. Tetapi, pada tahun-tahun belakangan ini terdapat kecenderungan untuk menyamakan kepemimpinan dan jabatan.
 

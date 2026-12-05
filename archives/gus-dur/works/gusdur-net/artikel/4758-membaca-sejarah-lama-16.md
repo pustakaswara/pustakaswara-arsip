@@ -31,8 +31,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   (Media belum terlacak).
 tts_source_note_added_at: '2026-12-05T17:36:08.595Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.468Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di (Media belum terlacak).
+
+# Membaca Sejarah Lama (16)
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Dewasa ini, berbagai Lembaga Swadaya Masyarakat (LSM), yang menurut bahasa Inggris Non-Governmental Organisation/NGO, tumbuh dengan subur di negeri kita. Semasa masih ada tekanan-tekanan dari Orde Baru (Orba), LSM telah tumbuh ratusan buah banyaknya dan bermacam-macam pula orientasinya. Ada yang anti-pemerintah, ada yang mendukung pemerintah, dan ada yang mencoba menjadi penengah. Di tengah-tengah hiruk-pikuk itu, muncul pula jenis baru berupa organisasi non-Pemerintah (Ornop), yang sering juga disebut organisasi sosial-kemasyarakatan.
 

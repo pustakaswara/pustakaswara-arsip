@@ -29,8 +29,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Pelita.
 tts_source_note_added_at: '2026-12-05T17:36:08.577Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.382Z'
 ---
 Tulisan tahun 1988 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Pelita.
+
+# Islam dan Dua Risalahnya
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Mahmud Taha mati dihukum gantung oleh ‘pemerintah Islam’ Sudan, di kala mantan Presiden Jafar Nimeiry masih memerintah, sekitar sepuluh yang lalu. Pasalnya adalah bukunya. Arrisalatuth Thamiyah Minal Islam (Misi kedua dari Islam). Sulit dibayangkan masih ada orang dihukum mati karena sebuah buku dalam abad ke-dua puluh ini. Hukuman dijatuhkan atas nama Islam pula!
 

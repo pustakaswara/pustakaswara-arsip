@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Majalah Aula, Desember 1984.
 tts_source_note_added_at: '2026-12-05T17:36:08.571Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.370Z'
 ---
 Tulisan tahun 1984 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Aula, Desember 1984.
+
+# Pemimpin yang Kita Cari
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Terasa sekali pada saat ini bahwa tidak ada kepemimpinan nasional maupun kepemimpinan umat Islam yang menonjol yang sanggup memberikan inspirasi dan sanggup membakar semangat generasi muda. Tidak ada seorang pun pemimpin bangsa yang dapat menjadi gambaran-cita (ideal type) generasi muda menjadi penyuluh di kala kegelapan dan menjadi petunjuk di tengah badai kehidupan. Seolah-olah kehidupan bangsa dewasa ini tengah dipimpin oleh sejumlah pemimpin tak bermuka dan tak bernama, dengan kemampuan rata-rata, tanpa ada yang mengarahkan.
 

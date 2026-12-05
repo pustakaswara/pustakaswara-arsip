@@ -32,8 +32,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Majalah Tempo No.36 Th.X, 1 November 1980.
 tts_source_note_added_at: '2026-12-05T17:36:08.556Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.330Z'
 ---
 Tulisan tahun 1980 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.36 Th.X, 1 November 1980.
+
+# Baik Belum Tentu Bermanfaat
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Tertawa senantiasa dilakukannya sepenuh hati. Raut mukanya seperti menyimpan tawa dalam kadar sangat besar, Sedikit alasan saja sudah cukup membuatnya tergelak-gelak. Sering kali orang sekitarnya terbawa pada suasana penuh tawa seperti itu. Hanya kesopanan bersikap di depan seorang kiai sajalah yang menahan mereka dari turut tertawa tergelak-gelak.
 

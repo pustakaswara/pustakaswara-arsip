@@ -32,8 +32,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Majalah Aula No.4 Th.IX, April 1987.
 tts_source_note_added_at: '2026-12-05T17:36:08.574Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.376Z'
 ---
 Tulisan tahun 1987 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Aula No.4 Th.IX, April 1987.
+
+# Kehidupan Beragama, Rekayasa Sosial, dan Kemantapan Kehidupan Beragama
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Gus Dur menulis: Kehidupan beragama dapat berperan besar dalam rekayasa sosial. Yaitu dalam penciptaan alternatif moral, tanpa merobohkan strukturnya terlebih dulu.
 

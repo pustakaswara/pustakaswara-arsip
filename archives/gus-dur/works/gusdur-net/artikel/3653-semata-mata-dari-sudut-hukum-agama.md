@@ -31,8 +31,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kompas, 21 Januari 1991.
 tts_source_note_added_at: '2026-12-05T17:36:08.580Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.388Z'
 ---
 Tulisan tahun 1991 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 21 Januari 1991.
+
+# Semata-Mata dari Sudut Hukum Agama
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Konflik Teluk, yang sekarang pecah menjadi Perang Teluk, dilihat dari sudut mana pun adalah sebuah tragedi berskala besar, karena berkesudahan pada perusakan besar-besaran, kalau tidak berupa jiwa dalam jumlah sangat besar. Belum lagi trauma psikologis yang diakibatkannya. Dan juga dislokasi sumber-sumber ekonomi dunia yang ditimbulkannya, terutama atas kerugian yang secara komparatif lebih besar lagi bagi negara-negara berkembang daripada bagi negara-negara industri maju.
 

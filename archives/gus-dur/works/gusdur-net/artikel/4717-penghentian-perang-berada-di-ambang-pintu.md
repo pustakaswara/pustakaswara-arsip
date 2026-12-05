@@ -30,8 +30,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   (Media belum terlacak).
 tts_source_note_added_at: '2026-12-05T17:36:08.594Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.459Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di (Media belum terlacak).
+
+# Penghentian Perang Berada di Ambang Pintu
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Seorang tokoh senior Jepang menghubungi penulis. Ternyata, Perdana Menteri Koizume mengajukan pertanyaan yang sama sekali tidak terduga. Bila Jepang menerima tugas mengirimkan pasukan-pasukan perdamaian di bawah Perserikatan Bangsa-Bangsa (PBB) ke Afghanistan, dapatkah hal itu diterima oleh kaum muslimin di seluruh dunia? Penulis menjawab, yang diminta oleh kaum muslimin yang rasional adalah kerangka multilateral, seperti PBB, dalam pencarian kaum teroris yang dituduhkan atas diri Osamah Bin Laden. Kalau ini benar, tentu kehadiran Jepang dalam pasukan pemelihara perdamaian akan berjalan wajar, selama tidak bertentangan dengan Undang-Undang Jepang sendiri.
 

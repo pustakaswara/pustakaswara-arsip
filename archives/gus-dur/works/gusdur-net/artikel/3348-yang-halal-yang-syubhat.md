@@ -29,8 +29,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Pelita.
 tts_source_note_added_at: '2026-12-05T17:36:08.577Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.383Z'
 ---
 Tulisan tahun 1988 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Pelita.
+
+# Yang Halal, Yang Syubhat
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 ‘Kasus lemak babi’ yang ditimbulkan Dr. Ir. H. Tri Susanto M App. Sc, ternyata menampilkan sesuatu yang menarik untuk diamati. Bukan soal benar tidaknya ‘dugaan’ (atau lebih tepat tuduhan) ahli teknologi pangan itu. Yang menarik ternyata ada perbedaan reaksi para ulama dalam kasus tersebut.
 

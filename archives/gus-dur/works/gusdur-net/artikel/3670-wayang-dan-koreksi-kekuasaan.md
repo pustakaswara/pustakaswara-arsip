@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Buletin Demos, Oktober 1994.
 tts_source_note_added_at: '2026-12-05T17:36:08.580Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.389Z'
 ---
 Tulisan tahun 1994 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Buletin Demos, Oktober 1994.
+
+# Wayang dan Koreksi Kekuasaan
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Wayang seringkali dilihat sebagai hiburan belaka, untuk mengisi kebutuhan psikologis masyarakat dan alat komunikasi yang merekatkan sesama warga masyarakat. Dengan demikian, wayang berfungsi sebagai pemelihara kohesi masyarakat. Sudah tentu ia bukanlah satu-satunya alat perekat kohesi masyarakat itu, karena ia pun tidak berkembang menjadi lembaga/institusi yang kompleks sehingga tidak memiliki compelling institution (kekuatan pemaksa institusional). Hubungan dalang-penanggap dengan penonton tetap saja merupakan hubungan cair yang berlangsung secara insidental.
 

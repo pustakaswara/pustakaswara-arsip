@@ -30,8 +30,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Media Indonesia, 19 Oktober 1998.
 tts_source_note_added_at: '2026-12-05T17:36:08.586Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.439Z'
 ---
 Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Media Indonesia, 19 Oktober 1998.
+
+# Islam di Asia Tenggara
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Seorang wartawan Filipina beragama Katolik bertanya kepada saya tentang sesuatu yang mengejutkan. Pertanyaannya mengejutkan karena tidak biasa ditanyakan oleh wartawan seperti dia. “Menurut Anda, mungkinkah Islam Indonesia menjadi titik perhatian dunia Islam di kawasan ini di kemudian hari?” Mungkin yang dimaksudkan “Islam Indonesia” adalah Islam yang tidak menjadi bagian dari kehidupan negara, karena Islam di Indonesia bukanlah agama negara seperti di tempat lain. Sementara itu perjuangan Islam di tempat lain, tampaknya, justru untuk menegakkan syari’ah Islam sebagai sumber kehidupan hukum di dalamnya.
 

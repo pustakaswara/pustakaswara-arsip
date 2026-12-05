@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Media Indonesia, 24 April 1997.
 tts_source_note_added_at: '2026-12-05T17:36:08.585Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.430Z'
 ---
 Tulisan tahun 1997 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Media Indonesia, 24 April 1997.
+
+# Dimensi Kehalusan Budi dan Rasa
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Di tengah kecenderungan memanasnya suhu politik, terutama menjelang dilaksanakannya Pemilu 1997 dan Sidang Umum MPR 1998 ada baiknya kita menengok salah satu dimensi kehidupan yang sangat penting namun sering kali diabaikan, yakni unsur kehalusan budi dan rasa. Kalau kita hanya terlalu banyak memberikan perhatian kepada dimensi keyakinan dan kebenaran, maka kehidupan kita akan terasa kering. Kehidupan akan menjadi sangat ideologis, sangat formal, dan sangat sarat dilingkupi oleh aturan-aturan. Padahal tidak tertutup kemungkinan aturan-aturan itu justru akan menjerat manusia dalam pola kehidupan menghadapkan satu dengan yang lain. Apabila manusia terlalu banyak memberikan tempat kepada rasio, kepada ilmu pengetahuan dan teknologi, atau kepada sikap memperhitungkan segala sesuatu an sich, maka dengan sendirinya manusia juga akan mengalami kekeringan batin. Manusia akan mengalami kegalauan perasaan. Karena ilmu pengetahuan dan teknologi pada analisis para pakar terakhir temyata tidak mampu memecahkan segala masalah yang ada. Bahkan kemungkinan ia menjadi tambahan masalah yang baru.
 

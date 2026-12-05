@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Duta Masyarakat, 10 November 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.545Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.278Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Duta Masyarakat, 10 November 2003.
+
+# NU, Kemerdekaan, dan Demokrasi
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Dalam berbagai kesempatan, penulis mengemukakan beberapa aspek dari pengembangan demokrasi di negeri kita. Segera timbul reaksi yang tajam dari berbagai orang teman, yang melihat terlalu jauh menuntut komitmen NU untuk membela demokrasi yang dinyatakan penulis. Mereka beranggapan, penulis terlalu jauh mengaitkan demokrasi kepada kemerdekaan. Seolah-olah, dalam pandangan mereka, penulis menyatakan tiada kemerdekaan tanpa demokrasi dan tiada demokrasi tanpa kemerdekaan. Padahal, kedua-duanya tidaklah sama dalam pandangan mereka. Malaysia dan Singapura, dalam kenyataan telah merdeka walaupun tidak menegakkan demokrasi sepenuhnya. Dengan kata lain, sebuah negara yang merdeka sudah dapat berdiri dengan efektif tanpa demokrasi, dan tidak berarti kemerdekaan dan demokrasi itu merupakan dua sisi yang sama dari sebuah mata uang yang satu.
 

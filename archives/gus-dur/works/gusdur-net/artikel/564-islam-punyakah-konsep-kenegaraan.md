@@ -30,8 +30,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Majalah Tempo No.4 Th.XIII, 26 Maret 1983.
 tts_source_note_added_at: '2026-12-05T17:36:08.599Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.485Z'
 ---
 Tulisan tahun 1983 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.4 Th.XIII, 26 Maret 1983.
+
+# Islam: Punyakah Konsep Kenegaraan?
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Salah satu yang menarik dari pengangkatan para menteri Kabinet Pembangunan IV adalah nama Munawir Djadzali untuk jabatan menteri agama. Karena ia menggabungkan dalam dirinya beberapa latar belakang: pendidikan agama semasa muda, perhatian ilmiah tentang Islam (melalui kajian di luar negeri) dan karir diplomatik. Seolah-olah, dengan itu terkumpul beberapa unsur yang akan saling membantu. Pendidikan agama untuk ’’menyambungkan diri” dengan umat beragama yang diwakilinya, perhatian ilmiah tentang Islam yang akan membawakan semacam ’’kecendekiawanan” ke dalam fungsi jabatan yang dipegangnya nanti, dan karir diplomatik yang memberi kelengkapan mencapai sasaran secara lancar dan halus, tanpa gejolak apa-apa di kalangan umat.
 

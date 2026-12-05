@@ -31,8 +31,14 @@ tts_source_note_text: >-
   Buku Kumpulan Kolom dan Artikel KH. Abdurrahman Wahid Selama Era Lengser
   (2002).
 tts_source_note_added_at: '2026-12-05T17:36:08.596Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.473Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Buku Kumpulan Kolom dan Artikel KH. Abdurrahman Wahid Selama Era Lengser (2002).
+
+# NU: Jam’iyah dan Jama’ah
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Tidak dapat dipungkiri lagi, bahwa kini tantangan melakukan modernisasi dalam NU mengambil bentuk modernisasi sistem pengelolaannya. Warga NU telah banyak yang menggunakan computer untuk urusan sehari-hari, hingga Pengurus Besar Nahdlatul Ulama (PBNU) juga harus melaksanakannya. Di kantor PBNU yang baru, bertingkat Sembilan, terdapat sebuah lift sampai ke basement/lantai dasar. Seiring dengan itu, anak-anak dari pimpinan NU, dari tingkat pusat sampai tingkat dusun banyak yang menguasai berbagai bidang profesi, mengikuti berbagai jenjang pendidikan formal. Pada waktu penulis berbicara di muka pertemuan Ikatan sarjana NU (ISNU)–yang para pesertanya berjumlah sekitar 200 orang lulusan S2 dan peserta S3 di berbagai Universitas. Lebih banyak lagi yang tidak mengikuti pertemuan tersebut, karena kesibukan pekerjaan maupun letak kediaman mereka yang jauh dari Jakarta.
 

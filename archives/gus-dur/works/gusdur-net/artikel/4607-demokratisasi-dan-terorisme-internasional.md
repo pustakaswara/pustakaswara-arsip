@@ -34,8 +34,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   (Media belum terlacak).
 tts_source_note_added_at: '2026-12-05T17:36:08.591Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.452Z'
 ---
 Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di (Media belum terlacak).
+
+# Demokratisasi dan Terorisme Internasional
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Upaya menabrakkan pesawat ke gedung World Trade Center (WTC) di New York dan Pentagon di dekat ibu kota Amerika Serikat, telah melumpuhkan–untuk sementara waktu, urat saraf penting di negeri Paman Sam itu. WTC sebagai pusat saraf ekonomi dan Pentagon sebagai pusat saraf militer Amerika telah melumpuhkan keangkeran negara tersebut dalam tata pergaulan internasional. Di sini jelas, bahwa tidak hanya satu pihak saja yang melakukan perbuatan terkutuk itu, tapi tampaknya beberapa pihak ikut terlibat dalam aksi terorisme internasional.
 

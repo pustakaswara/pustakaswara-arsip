@@ -31,8 +31,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Proaksi, 2 Agustus 2005.
 tts_source_note_added_at: '2026-12-05T17:36:08.631Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.570Z'
 ---
 Tulisan tahun 2005 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Proaksi, 2 Agustus 2005.
+
+# Lain Jaman, Lain Pendekatan (Kata Pengantar)
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Persoalan fatwa Majelis Ulama Indonesia (MUI) masih terus dibicarakan orang. Walaupun KH. M. Sahal Mahfudz telah berusaha sekuat-kuatnya menjelaskan, namun tidak berhasil menenangkan masyarakat, bahkan MUI pun menjadi sasaran guyonan masyarakat banyak. Bahkan ada yang menyatakan, MUI adalah singkatan Majelis Uang Indonesia. Contoh plesetan yang tidak menggelikan ini, sebenarnya menggambarkan perasaan masyarakat yang berang terhadap kesalahan MUI. Bahkan sikap salah seorang ketuanya yaitu KH. Ma’ruf Amin yang menyatakan ia optimis Susilo Bambang Yudhoyono (SBY) akan mendukung MUI dalam hubungan dengan melarang gerakan Ahmadiyah Indonesia, dirasakan sebagai sikap arogan dan tidak bertanggung jawab.
 

@@ -29,8 +29,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Majalah Tempo No.7 Th.XI, 18 April 1981.
 tts_source_note_added_at: '2026-12-05T17:36:08.556Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.331Z'
 ---
 Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.7 Th.XI, 18 April 1981.
+
+# Ustadz yang Hidup di Dua Dunia
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 HIDUP di dua dunia umumnya memiliki konotasi tidak baik, ada yang disembunyikan dari dunia yang satu terhadap dunia yang lain. Bagaikan beristri lebih dari satu: kepada istri tua tidak mau mengaku datang dari rumah istri kedua, begitu juga sebaliknya. Tetapi, ternyata, konotasi tidak baik bukan pada tempatnya dilekatkan pada kehidupan dua dunianya Ustad Abdur Razak Khaidir dari Tegalparang.
 

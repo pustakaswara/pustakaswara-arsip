@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kedaulatan Rakyat, 14 Juni 2004.
 tts_source_note_added_at: '2026-12-05T17:36:08.523Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.189Z'
 ---
 Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat, 14 Juni 2004.
+
+# Apa Sebabnya Engkau Gila?
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Judul di atas adalah pertanda dari sesuatu yang ditanyakan ribuan orang kepada penulis. Itu adalah terjemahan seenaknya dari judul sebuah novel tulisan Budd Schulberg dengan judul “What Makes Sammy Run?”, yang terbit tahun 1941. Dalam novel itu, sang novelis menceritakan apa yang mendorong Sammy melakukan sebuah tindakan yang menjadi identitasnya. Nah, pertanyaan serupa ditanyakan kepada penulis yang memutuskan untuk tidak memberikan suara dalam pemilu Presiden tanggal 5 Juli 2004. Kalau tidak ada yang mencapai kemenangan dengan suara mutlak (lebih dari lima puluh persen), maka dua orang calon yang tertinggi akan mengikuti putaran kedua untuk menjadi Presiden. Dengan tidak memberikan suara, alias golput, penulis mengajukan protes atas tindakan sewenang-wenang dan melanggar undang-undang oleh Komisi Pemilihan Umum (KPU) yang melarang penulis menjadi calon Presiden.
 

@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kedaulatan Rakyat, 2 April 2002.
 tts_source_note_added_at: '2026-12-05T17:36:08.635Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.576Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat, 2 April 2002.
+
+# Agama di TV dan dalam Kehidupan
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Pada suatu hari yang cerah, penulis memasuki ruang tunggu lapangan terbang Cengkareng, jam 05.30 WIB pagi. Sambil menunggu saat penerbangan pertama ke Yogyakarta, penulis mendengarkan siaran TV di ruang tunggu itu. Seorang penceramah agama sedang menjawab pertanyaan-pertanyaan yang diajukan para pemirsa melalui telepon, ketika dihadapkan pada masalah-masalah hukum Islam (fiqh), di saat menjalankan ibadah haji. Salah seorang pemirsa menanyakan; apakah sebuah tindakan yang dilakukan jama’ah haji dapat dimasukkan dalam kategori perbuatan yang merusak ihram atau tidak.
 

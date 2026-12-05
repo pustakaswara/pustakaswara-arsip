@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Majalah Jakarta Jakarta No.44, Januari 1987.
 tts_source_note_added_at: '2026-12-05T17:36:08.632Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.571Z'
 ---
 Tulisan tahun 1987 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Jakarta Jakarta No.44, Januari 1987.
+
+# Komedi Sebagai Aturan
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Kalau kita tonton film-film komedi kita, terasa kesan adanya sikap umum tidak memperhatikan aturan pembuatan film yang baik. Kecuali beberapa komedi yang matang (Tiga Dara, Tamu Agung dan Kejarlah Daku Kau Kutangkap), film-film komedi kita umumnya dibuat untuk memenuhi apa yang dianggap sebagai kesenangan penonton. Sebagaimana semua penonton di dunia, para penonton kita juga senang dengan slapstick, seperti saling berlemparan kue dan barang-barang lain yang membuat muka menjadi cemot. Dengan kata lain, kekonyolan adalah kesukaan universal manusia yang normal. Normal dalam arti masih bisa merasakan humor.
 

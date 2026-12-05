@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Sinar Harapan, Agustus 2006.
 tts_source_note_added_at: '2026-12-05T17:36:08.515Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.176Z'
 ---
 Tulisan tahun 2006 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Sinar Harapan, Agustus 2006.
+
+# Doktrin dan Tembang
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Dalam budaya Jawa, dikenal tembang anak-anak “Lirilir”. Demikian terkenalnya tembang anak-anak itu, sehingga ia sering terdengar dibawakan bocah angon di atas punggung kerbau pada sebuah sawah yang sedang kering kerontang di musim kemarau. Apa yang istimewa dari tembang tersebut, hingga perlu diketengahkan melalui tulisan ini? Apakah penulis kehabisan bahan untuk dibahas, hingga barang sekecil itu diketengahkan kembali dalam forum mulia ini? Bukankah itu sebuah tanda, bahwa penulis hanya mengada-ada, dan membahas sesuatu yang tidak ada artinya?
 

@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Memorandum, 2 Agustus 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.531Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.204Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Memorandum, 2 Agustus 2003.
+
+# Demokratisasi Model Kampung
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Penulis adalah warga NU (Nahdlatul ‘Ulama) lahir di lingkungan pesantren dan berfikir dengan paradigma pesantren. Klaim ini tidaklah spektakuler atau main-main, karena hal itu adalah gambaran dari kenyataan yang semakin lama semakin menampakkan diri dalam kehidupan kita sebagai bangsa. Apalagi bagi masa depan seorang pengamat sekaligus “pemain” seperti penulis, ini adalah perkembangan yang sudah tampak dengan jelas. Bukankah dengan demikian prospek PKB (Partai Kebangkitan Bangsa) yang merupakan partai yang dibidani oleh NU menjadi tampak semakin mengembirakan? Hal tersebut ditambah lagi dengan data-data yang tadinya dianggap sebagai hal yang gampang ditutupi, sekarang mulai tampak kenyataan.
 

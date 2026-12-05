@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kedaulatan Rakyat, 20 Desember 2002.
 tts_source_note_added_at: '2026-12-05T17:36:08.636Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.577Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat, 20 Desember 2002.
+
+# Menyelesaikan Krisis Mengubah Keadaan
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Pada pertengahan Desember tahun 2002 ini, penulis bertemu sutradara Garin Nugroho di Bandara Adisucipto, Yogyakarta. Sambil menunggu pesawat terbang yang akan membawa kami ke Jakarta, Garin Nugroho dan penulis terlibat dalam pembicaraan mengenai cara mengatasi krisis multidimensi yang kita hadapi saat ini. Sebagai seorang yang melakukan referensi terus menerus atas kitab suci al-Qur’ân, penulis mengemukakan analogi dari para kiai. Mereka berpendapat krisis multidimensi yang kita hadapi saat ini adalah seperti krisis Mesir di zaman Nabi Yusuf dahulu. Krisis itu memakan waktu tujuh tahun, menurut kitab suci tersebut. Kalau ini kita analogikan kepada keadaan sekarang, maka era tujuh tahun itu akan berakhir pada tahun 2003 (1997 hingga 2003). Memang, sekarang kalangan atas mulai dapat mengatasi krisis ekonomi, terbukti dari penuhnya jalan dengan kendaraan dan lapangan terbang, tetapi kalangan bawah masih saja mengeluh dan kesusahan karena memang mereka masih dilanda krisis.
 

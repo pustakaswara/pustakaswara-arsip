@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Proaksi, November 2004.
 tts_source_note_added_at: '2026-12-05T17:36:08.629Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.566Z'
 ---
 Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Proaksi, November 2004.
+
+# Sahaya Biologis, Budak Sosiologis
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 SEWAKTU menjalankan ibadah umroh di bulan Ramadhan, penulis duduk-duduk di warung kopi Starbuck di Hotel Oberoi (Madinah), menunggu pesanan berupa kopi cappuccino tanpa gula. Tiba-tiba datang kepada penulis seorang wanita berasal dari Madura, diiringi beberapa orang lain dan anaknya yang berhidung mancung dan mengajak bersalaman. Ini adalah kejadian sehari-hari yang harus penulis jalani, baik di Cengkareng, Airport Changi (Singapura) maupun Saudi Arabia. Menarik mendengar penyataan wanita tersebut, bahwa yang dibawanya itu adalah anak kandungnya sendiri. Pernyataan yang sangat sederhana itu, namun menampakkan sebuah proses sangat besar yang terjadi pada sebagaian besar tenaga kerja wanita (TKW) kita di Saudi Arabia dewasa ini. Para pria Saudi Arabia, memperlakukan TKW kita itu dengan dua sikap yang dapat saja terjadi secara beriring, tetapi mungkin juga secara terpisah antara keduanya. Yaitu sikap menganggap para TKW kita sebagai budak atau sahaya secara sosiologis, dan kedua, sikap menjadikan para TKW itu istri sah mereka.
 

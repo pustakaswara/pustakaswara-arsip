@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Memorandum, 26 September 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.549Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.296Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Memorandum, 26 September 2003.
+
+# K.H. Bisri Syansuri dan Kepahlawanan
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 KH. Bisri Syansuri termasuk seorang pendiri NU (Nahdlatul Ulama) di tahun 1926, dan kakek penulis dari jalur ibu. Orang alim kelahiran Tayu Wetan (Pati) dan dikuburkan di Denanyar (Jombang). Itu, terkenal sebagai Rais Aam PBNU (1972-1980), setelah menjadi wakil Rais Aam PBNU di bawah KH. A. Wahab Hasbullah dari Tambakberas (Jombang), yang terletak 4 kilometer jauhnya. Beliau terkenal sebagai pengamal sumber-sumber tertulis (Adillah Naqliyah) dan senantiasa memilih “pendapat yang keras” dalam fikih/hukum Islam, berbeda dari sang kakak ipar KH. A. Wahab Hasbullah, yang sangat terkenal dengan pendapat-pendapatnya yang “longgar”, sehingga dari kontras pendapat dua tokoh itu NU memperoleh faedah sangat besar.
 

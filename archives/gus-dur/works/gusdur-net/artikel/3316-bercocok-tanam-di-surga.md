@@ -30,8 +30,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Pelita.
 tts_source_note_added_at: '2026-12-05T17:36:08.576Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.381Z'
 ---
 Tulisan tahun 1988 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Pelita.
+
+# Bercocok Tanam di Surga
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Al Qur’an menyatakan, “Barangsiapa menginginkan panenan (baik) di akherat, akan Ku tambah panenannya itu (berlipat ganda) (man kana yuridu hartal akhirah nazid lahu fi harthih)”. Timbul pertanyaan, apakah gerangan yang dimaksudkan Allah di sini? Apakah kita masih harus bekerja keras lagi, bercocok-tanam di sawah pada hari akherat nanti?
 

@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Majalah Aula No.I Th.XVIII, Januari 1996.
 tts_source_note_added_at: '2026-12-05T17:36:08.584Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.399Z'
 ---
 Tulisan tahun 1996 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Aula No.I Th.XVIII, Januari 1996.
+
+# Beragama Secara Inklusif: Mencoba Memahami Syiah
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Sampai saat ini di antara kita tampaknya masih ada kesalahpahaman dalam memandang paham Syi’ah. Di satu sisi, kita menuntut adanya dalil untuk menerima Syi’ah tapi kita menolak memberikan dalil kenapa kita menerima Sunni. Kalau kita merujuk pada masa Ibnu Babawaih yang satu kurun dengan Imam Abu Hamid al-Ghazali, akidah Syi’ah adalah akidah Sunni plus imamah. Ibnu Babawaih juga mengakui adanya sifat dua puluh dan sebagainya. Jadi, persis sama dengan al-Ghazali, karena imam Ghazali juga mengakui Imamah.
 

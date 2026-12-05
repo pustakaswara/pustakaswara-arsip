@@ -29,8 +29,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kedaulatan Rakyat, 6 Juni 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.634Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.574Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat, 6 Juni 2003.
+
+# Tombo Ati Berbentuk Jazz?
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Sebagaimana diketahui “Tombo Ati” adalah nama sebuah sajak berbahasa Arab ciptaan Sayyidina Ali, yang oleh KH. Bisri Mustofa dari Rembang (ayah KH. A. Mustofa Bisri) diterjemahkan ke dalam bahasa Jawa dengan menggunakan judul tersebut. Dalam sajak itu, disebutkan 5 buah hal yang seharusnya dilakukan oleh seorang muslim yang ingin mendekatkan diri kepada Allah Swt. Kelima hal itu dianggap sebagai obat (tombo) bagi seorang muslim yang tingkahnya menunjukkan bukan muslim “yang baik”. Dengan melaksanakan secara teratur kelima hal yang disebutkan dalam sajak tersebut, dijanjikan orang itu akan menjadi muslim “yang baik”, dianggap demikian karena ia melaksanakan amalan agama secara tuntas. Sajak ini sangat populer di kalangan para santri di Pulau Jawa, terutama di lingkungan pesantren.
 

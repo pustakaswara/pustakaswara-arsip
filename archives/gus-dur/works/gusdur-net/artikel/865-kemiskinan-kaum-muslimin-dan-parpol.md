@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Media Indonesia, 16 Juli 2002.
 tts_source_note_added_at: '2026-12-05T17:36:08.636Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.577Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Media Indonesia, 16 Juli 2002.
+
+# Kemiskinan, Kaum Muslimin, dan Parpol
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Penulis didatangi rombongan ini di kantornya pada suatu siang. Singkatan nama mereka adalah R, S, H dan F. R menjadi kontraktor dan supplier sebuah perusahaan negara yang besar, si S semula bekerja di sebuah perusahaan swasta dan sekarang menjadi supplier bagi pemerintah daerah di sebuah propinsi. H dan F juga pengusaha yang aktif, tapi penulis tidak bertanya tentang jenis kegiatan mereka. Dua hal penting yang penulis lihat dalam kiprah mereka adalah: mereka pimpinan daerah sebuah parpol, dan dengan demikian menjadi “anak buah” penulis; dan mereka mempunyai SPK (Surat Perintah Kerja) dari Pemerintah Daerah tempat mereka tinggal, untuk menjadi supplier agrobisnis bagi rakyat di tempat mereka tinggal atau pelaksana bisnis.
 

@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Majalah Aula No.9 Th.XVIII, September 1996.
 tts_source_note_added_at: '2026-12-05T17:36:08.496Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.143Z'
 ---
 Tulisan tahun 1996 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Aula No.9 Th.XVIII, September 1996.
+
+# PRD, Proyek Adudomba
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Ini bukan pembedahan peristiwa 27 Juli. Sebab versi saya berbeda dengan yang lain. Termasuk mengenai soal PRD (Partai Rakyat Demokratik). Saya tahu PRD digerakkan oleh sekelompok orang yang berada di sebuah organisasi Islam. Sehingga sebenarnya saya menganggap Pem-PKI-an PRD itu hanya alasan pemerintah untuk bisa dilakukan tindakan terhadap mereka yang terlibat. Termasuk para pemrakarsanya, yang dari organisasi Islam.
 

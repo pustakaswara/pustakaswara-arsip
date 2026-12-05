@@ -29,8 +29,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Majalah Tempo No.9 Th.XIII, 30 April 1983.
 tts_source_note_added_at: '2026-12-05T17:36:08.570Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.367Z'
 ---
 Tulisan tahun 1983 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.9 Th.XIII, 30 April 1983.
+
+# Yang Umum dan Yang Khusus
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 SEBAGAIMANA umumnya dosen angkatan lama, Pak Hasan lemah lembut dalam segala hal. Ketika berbicara suaranya tidak begitu keras, nadanya datar. Kalau mengemukakan sesuatu, tidak menggebu-gebu, melainkan teratur dan sistematis. Istilah yang digunakan sudah baku dan dipahami sama oleh para pendengarnya, karena jelas yang dimaksud. Tidak banyak memerlukan ilustrasi deskriptif, apalagi yang bersifat gambaran fisik. Prinsip-prinsip dan kategori-kategori lebih penting dari deskripsinya sendiri.
 

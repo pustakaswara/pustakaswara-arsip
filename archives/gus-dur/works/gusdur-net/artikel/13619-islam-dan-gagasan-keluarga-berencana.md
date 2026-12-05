@@ -29,8 +29,14 @@ tts_source_note_text: >-
   website GusDur.Net 2000; website seputar nu dan gus dur upload tgl 5 Februari
   2010.
 tts_source_note_added_at: '2026-12-05T17:36:08.526Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.194Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di website GusDur.Net 2000; website seputar nu dan gus dur upload tgl 5 Februari 2010.
+
+# Islam dan Gagasan Keluarga Berencana
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Dalam tahun 1975, tujuh orang ahli hukum agama/fiqh diundang oleh Departemen Agama (Depag) untuk membahas gagasan masalah Keluarga Berencana (KB). Di antara tujuh orang itu terdapat KH M Bisri Syansuri, Rais ‘Am Pengurus Besar Nahdlatul Ulama (PBNU) yang tinggal di Jombang. Beliau terkenal sebagai pembela hukum agama/fiqh, di samping melakukan penerapan literal atas sumber-sumber tekstual (al-adillah al-naqliyyah) dalam kehidupan. Pertemuan ke tujuh orang itu berakhir dengan pernyataan bahwa mereka akan menerima gagasan KB tersebut. Tentu saja, dapat dilontarkan tuduhan bahwa mereka pasti mengalah terhadap tekanan politik dari pemerintah waktu itu, namun integritas pribadi ke-tujuh orang itu tidak memungkinkan adanya hal tersebut.
 

@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Media Indonesia, 11 April 1997.
 tts_source_note_added_at: '2026-12-05T17:36:08.585Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.437Z'
 ---
 Tulisan tahun 1997 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Media Indonesia, 11 April 1997.
+
+# Upaya Membentuk Solidaritas Sosial
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Dari perbincangan di kolom ini, pekan lalu, dapat disimpulkan bahwa solidaritas sosial atau solidaritas antar-sesama manusia pada akhirnya akan membentuk masyarakat-masyarakat dan pada gilirannya akan membentuk bangunan-bangunan sosial yang tangguh yang dapat mengayomi manusia. Solidaritas ini kadangkala datang dari pemberian apresiasi seni dan budaya secara benar.
 

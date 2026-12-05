@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kedaulatan Rakyat, 15 April 2002.
 tts_source_note_added_at: '2026-12-05T17:36:08.601Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.502Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat, 15 April 2002.
+
+# Islam: Keras dan Lembut, Dulu dan Kini
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Ketika berada di Washington DC, penulis menghadiri Konvensi American Jewish Committee (AJC). Mengapakah hal itu penulis lakukan, padahal AJC adalah sebuah organisasi yang mungkin tidak disenangi jumlah sangat besar kaum muslimin? Jawabannya sederhana saja: bahwa kalau tidak kita terangkan pada mereka, mereka tetap tidak akan tahu selamannya tentang sisi-sisi lembut dari Islam. Mereka hanya tahu kelompok-kelompok teroris dan kelompok-kelompok keras lain dalam Islam. Karena itulah penulis menerima undangan mereka untuk berbicara dalam Konvensi/Konggres organisasi tersebut pada tanggal 8 dan 9 Mei tahun ini (2002-red).
 

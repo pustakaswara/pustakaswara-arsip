@@ -33,8 +33,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   (Media belum terlacak).
 tts_source_note_added_at: '2026-12-05T17:36:08.595Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.469Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di (Media belum terlacak).
+
+# Demokratisasi dalam Pengertian Kita
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Kata “demokrasi” memiliki arti yang berbeda-beda bagi bangsa-bangsa yang berlainan pada masa yang tidak sama. Bagi para pemikir di negara-negara yang maju (advanced countries) dalam teknologi, kata itu dianggap bermakna demokrasi liberal. Ada yang bersifat negara kesatuan, dengan kekuasaan pemerintahan pusat yang besar, seperti di Perancis maupun yang bersifat federatif, seperti di Amerika Serikat dan Australia. Tetapi, ada pula yang menggunakan kata itu dalam arti berbeda, yaitu dengan adanya kekuatan-kekuatan politik yang tidak bertentangan, melainkan berbeda pandangan saja, seperti di Israel.
 

@@ -29,8 +29,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Majalah Tempo No.50 Th.XI, 13 Februari 1982.
 tts_source_note_added_at: '2026-12-05T17:36:08.488Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.135Z'
 ---
 Tulisan tahun 1982 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.50 Th.XI, 13 Februari 1982.
+
+# Perubahan Struktural Tanpa Karl Marx
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Selama ini apa yang dinamakan “perubahan struktural” seolah-olah sudah menjadi monopoli kaum Marxis. Maka menjadi ramailah suasana sebuah seminar, yang notabene diselenggarakan oleh sebuah lembaga pemerintah di tingkat nasional, ketika ada paper yang menuntut keharusan perubahan struktural dalam kehidupan bangsa kita. Apa kuping tidak salah dengar dan mata tidak salah baca?
 

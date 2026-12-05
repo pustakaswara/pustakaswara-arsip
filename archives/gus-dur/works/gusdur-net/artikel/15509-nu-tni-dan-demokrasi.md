@@ -29,8 +29,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Duta Masyarakat, 4 November 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.541Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.268Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Duta Masyarakat, 4 November 2003.
+
+# NU, TNI dan Demokrasi
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Dalam sebuah tulisan, penulis pernah menyatakan bahwa NU (Nahdlatul Ulama) memiliki dasar-dasar demokrasi dalam sejarahnya. Pertama, karena NU mendasarkan diri pada hukum Islam (fiqh), otomatis ia memperlakukan semua orang secara sama di hadapan hukum itu sendiri. Kedua, sejak 1952 dalam Muktamar Palembang para jajaran PBNU dipilih secara tebuka oleh para anggotanya. Bahkan, dalam Muktamar 1968 di Bandung, NU memilih KH. M. Bisri Syansuri sebagai Ra’is Aam PBNU, yang beliau tolak karena penghormatan sangat besar kepada kakak ipar beliau KH. A Wahab Hasbullah. Beliau berkeras bahwa selama sang kakak ipar masih hidup, biarlah jabatan orang pertama di lingkungan NU itu dipegang sang kakak ipar dan beliau menjadi wakil Ra’is A‘am.
 

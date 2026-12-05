@@ -29,8 +29,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Majalah Tempo No.35 Th.XI, 31 Oktober 1981.
 tts_source_note_added_at: '2026-12-05T17:36:08.559Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.336Z'
 ---
 Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.35 Th.XI, 31 Oktober 1981.
+
+# Yang Membuat dan Yang Dicatat
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 DUNIA politik Amerika Serikat mempunyai kisah unik yang sering diulang-ulang. Seorang muda berbakat dan memiliki kepemimpinan potensial berhasil meraih kedudukan sebagai anggota Kongres. Atau menjadi senator negara bagian. Kemudian, menanjak menjadi senator nasional Setelah cukup lama, menjadi eksekutif dalam jabatan gubemur negara bagiannya. Pola lokal, nasional, kemudian kembali ke daerah mematangkan kepribadiannya. Hingga, akhirnya, ia dipandang potensial menjadi presiden.
 

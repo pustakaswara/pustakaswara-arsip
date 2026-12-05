@@ -31,8 +31,14 @@ tts_source_note_text: >-
   Buku Kumpulan Kolom dan Artikel KH. Abdurrahman Wahid Selama Era Lengser
   (2002).
 tts_source_note_added_at: '2026-12-05T17:36:08.592Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.453Z'
 ---
 Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Buku Kumpulan Kolom dan Artikel KH. Abdurrahman Wahid Selama Era Lengser (2002).
+
+# Membaca Sejarah Lama (2)
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Kita hampir selalu melihat perkembangan LSM/NGO (Lembaga Swadaya Masyarakat/Non Govermental Organisation) sebagai fenomena yang baru. Padahal kalau kita simak dengan teliti, sejarah masa lampau kita akan memperlihatkan asal usul LSM pada sejarah masa lampau kita sendiri. Dalam hal ini, kita dapat memulainya dengan kisah pertarungan antara Sultan Hadiwidjaya (Raden Mas Karebet atau Jaka Tingkir) di Pajang melawan menantunya, Sutawidjaya.
 

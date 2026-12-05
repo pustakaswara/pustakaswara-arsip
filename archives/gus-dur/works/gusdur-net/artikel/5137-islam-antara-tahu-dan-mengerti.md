@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kedaulatan Rakyat, 17 Desember 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.599Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.485Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat, 17 Desember 2003.
+
+# Islam, antara Tahu dan Mengerti
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Dalam sebuah pertemuan di Beirut ibu kota Lebanon penulis menjelaskan tentang perkembangan Islam di Indonesia. Ada yang bersamaan dengan perkembangan Islam dan ada pula yang berbeda. Sehingga mau tidak mau kita harus menggunakan study kawasan Islam (Islamic Area Studies), yang secara umum dibagi enam kawasan oleh penulis, yaitu kajian Islam di kawasan Afrika Hitam, Afrika Utara, masyarakat Arab, kajian Islam di masyarakat-masyarakat Asia Selatan (Bangladesh-Nepal-Pakistan-India-Srilanka), kajian Islam di kawasan Asia Tenggara (termasuk Indonesia) dan kajian Islam di kawasan negara-negara berindustri maju (Jepang-Korea Selatan-Amerika Serikat-Canada dan negara-negara Eropa Barat). Kajian kawasan itu tentu saja empirik atau berdasarkan kenyataan yang ada.
 

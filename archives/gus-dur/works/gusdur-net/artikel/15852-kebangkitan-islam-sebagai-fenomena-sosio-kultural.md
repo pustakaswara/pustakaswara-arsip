@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Majalah Kiblat No.23 Th.XXVIII, 1981.
 tts_source_note_added_at: '2026-12-05T17:36:08.543Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.274Z'
 ---
 Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Kiblat No.23 Th.XXVIII, 1981.
+
+# Kebangkitan Islam sebagai Fenomena Sosio-kultural
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 KEBANGKITAN Islam sebagai wilayah kajian menjadi semakin menarik untuk diamati, dengan perkembangan masa. Apa yang dahulunya hanya menjadi semacam slogan yang dikeluarkan satu dua orang saja, dengan cepat berkembang menjadi semacam kesadaran tersendiri dalam pemikiran kaum muslimin. Lebih dari itu, tersebarnya kesadaran akan sebuah kebangkitan tidak hanya mengalami pemekaran kuantitatif belaka, melainkan juga semakin banyak memiliki kedalaman yang tidak diperkirakan sebelumnya yang menghubungkan kebangkitan Islam dengan perubahan mendasar dalam tata kehidupan internasional secara konsepsional, pendalaman metodologis untuk mengembangkan etos sosial baru di kalangan kaum muslimin guna memecahkan masalah kemiskinan, penjajakan sebuah kerangka teori ilmu pengetahuan yang baru (yang ditundukkan kepada kebutuhan untuk menempatkan kembali pengetahuan ke bawah kedaulatan manusia, dan bukan sebaliknya), dan seterusnya.
 

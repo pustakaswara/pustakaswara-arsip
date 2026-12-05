@@ -29,8 +29,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Majalah Tempo No.5 Th.XII, 3 April 1982.
 tts_source_note_added_at: '2026-12-05T17:36:08.567Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.341Z'
 ---
 Tulisan tahun 1982 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.5 Th.XII, 3 April 1982.
+
+# Dakwah Harus Diteliti?
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Sebenarnya sudah lama ada penelitian dakwah. Ada yang dilakukan pihak intel. Apa menghina pejabat tinggi? Apa menganjurkan pemberontakan? Mungkin menyuarakan gagasan berbau SARA? Apalagi contohnya sudah banyak – seperti kasus Imron. Bagai racun, dakwah yang diberikannya secara eksklusif kepada bekas anak buah sudah membuahkan perbuatan-perbuatan kriminal.
 

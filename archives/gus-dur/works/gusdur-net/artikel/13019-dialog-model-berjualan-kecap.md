@@ -31,8 +31,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Proaksi 18 Desember 2004.
 tts_source_note_added_at: '2026-12-05T17:36:08.513Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.171Z'
 ---
 Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Proaksi 18 Desember 2004.
+
+# Dialog Model Berjualan Kecap
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 SAAT mengirim tulisan ini, penulis sedang berada di Beijing, Ibukota Republik Rakyat Tiongkok karena diundang oleh lembaga keagamaan yang tidak bersifat struktural, yang ada di negara itu. Dari Indonesia, datang tokoh-tokoh NU, Majelis Ulama Indonesia (MUI), Persekutuan Gereja-Gereja Indonesia (PGI), Konferensi Wali Gereja Indonesia (KWI), Konferensi Agung Sangha Indonesia (KASI) Majelis Tao Indonesia (MTI), pengurus Multicultural Society Indonesia, Asosiasi Pendeta Seluruh Indonesia serta berbagai badan di lingkungan Departemen Agama, juga tidak lupa seorang tokoh, yaitu Master Chin Kung dari Brisbane di kawasan utara Australia. Rombongan ini bertemu dengan banyak lembaga-lembaga keagamaan Tiongkok. Kesemua lembaga keagamaan itu ada di bawah lembaga KPAT (Komisi Politik Agama Tiongkok). Badan itu adalah pelaksana dari sebuah lembaga yang berkaitan dengan musyawarah politik antar agama di negeri itu.
 

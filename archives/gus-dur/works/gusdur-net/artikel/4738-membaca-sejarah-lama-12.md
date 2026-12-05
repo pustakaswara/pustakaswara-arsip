@@ -31,8 +31,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   (Media belum terlacak).
 tts_source_note_added_at: '2026-12-05T17:36:08.594Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.466Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di (Media belum terlacak).
+
+# Membaca Sejarah Lama (12)
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Fahien yang beragama Budha menuliskan pengalaman dan penglihatannya dalam perjalanan dari daratan China — melalui laut, ke India. Ia singgah di pulau Sumatra dan bercerita tentang kerajaan Sriwijaya. Dari tulisan Fahien itu, didapati bahwa kerajaan Sriwijaya mengikuti agama Budha Tanpa menyebutkan hakikat kerajaan tersebut, kita lalu tahu, bahwa Sriwijaya adalah kerajaan maritim pada waktu itu. Yang tidak jelas, tidak diceritakan Fahien, adalah asal usul kerajaan tersebut: Tulang Bawang di daerah Lampungkah atau Jambi.
 

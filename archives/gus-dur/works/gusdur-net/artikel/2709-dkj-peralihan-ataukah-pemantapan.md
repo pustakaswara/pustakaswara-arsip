@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Sinar Harapan, 7 Agustus 1982.
 tts_source_note_added_at: '2026-12-05T17:36:08.568Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.343Z'
 ---
 Tulisan tahun 1982 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Sinar Harapan, 7 Agustus 1982.
+
+# DKJ: Peralihan Atau Pemantapan
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Beberapa waktu yang lalu dimuat sebuah tulisan dalam Harian Sinar Harapan tentang Dewan Kesenian Jakarta (DKJ) periode tahun 1981- 1983, berjudul DKJ akan Kemana? Sebuah sorotan kritis terhadap susunan DKJ saat ini, yang dikhawatirkan akan mengalami penurunan kualitas, kalau dilihat dari bobot orang-orang yang menjadi anggota di dalamnya. Pimpinan hariannya juga dikritik, walaupun berbobot dan seniman-seniman tulen, tetapi hanya berfungsi part timer saja bekerja di DKJ. Semuanya adalah orang yang sibuk dengan pekerjaan masing-masing di luar DKJ, sehingga dicemaskan tidak dapat memberikan perhatian penuh kepada kehidupan kesenian di Jakarta beserta masalah-masalahnya. Dengan demikian, akan berkuranglah wibawa DKJ nanti dalam kehidupan seni kita pada khususnya, dan kehidupan budaya pada umumnya.
 

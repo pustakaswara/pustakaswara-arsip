@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Memorandum, 13 Juni 2002.
 tts_source_note_added_at: '2026-12-05T17:36:08.515Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.174Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Memorandum, 13 Juni 2002.
+
+# Islam dan Marshall McLuhan di Surabaya
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Penulis diundang oleh harian Memorandum untuk memberikan ceramah Maulid Nabi Muhammad Saw, beberapa waktu yang lalu, yang dihadiri ribuan massa, di antaranya para habaib yang datang dari berbagai penjuru Jawa Timur. Penulis sendiri disertai Prof. Dr. Mona Abaza dari Mesir, Maria Pakpahan dan dr. Sugiat (DPP PKB Jakarta). Sementara H. Moh. Aqiel Ali, selaku pemimpin umum harian ini, menyatakan peredaran oplaag harian tersebut kini sudah mencapai 120 ribu eksemplar per hari, yang menjadikannya koran besar dengan pembaca yang rata di Jawa Timur.
 

@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kedaulatan Rakyat, 30 Juli 2002.
 tts_source_note_added_at: '2026-12-05T17:36:08.605Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.560Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat, 30 Juli 2002.
+
+# Islam, Negara, dan Rasa Keadilan
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Dalam dua sumber tekstual kitab suci al-Qurân mengenai keadilan, tampak terlihat dengan jelas bagaimana keadilan dapat ditegakkan, baik dari masalah prinsip hingga prosedurnya. Dari sudut prinsip, kitab suci al-Qurân menyatakan; “Wahai orang-­orang yang beriman, tegakkan keadilan dan jadilah saksi-­saksi bagi Allah, walaupun mengenai diri kalian sendiri (yâ ayyuha alladzîna âmanû kûnû qawwâmîna bi al-qisthi syuhadâ’a li Allâhi walau ‘alâ anfusikum)” (QS al-­Nisa [4]:135). Dari ayat ini tampak jelas bahwa, rasa keadilan menjadi titik sentral dalam Islam.
 

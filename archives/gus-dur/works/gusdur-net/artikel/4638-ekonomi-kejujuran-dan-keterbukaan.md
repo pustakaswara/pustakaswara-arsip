@@ -30,8 +30,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   (Media belum terlacak).
 tts_source_note_added_at: '2026-12-05T17:36:08.592Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.454Z'
 ---
 Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di (Media belum terlacak).
+
+# Ekonomi, Kejujuran, dan Keterbukaan
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Selama ini, ekonomi kita masih didasarkan pada sikap mengutamakan usaha-usaha besar dan menganaktirikan Usaha Kecil dan Menengah (UKM). Sikap ini, dimulai dari kebijaksanaan Benteng (perusahaan pribumi) di zaman Soekarno. Akibatnya segala macam kredit diberikan pada usaha besar, dan sedikit sekali perhatian diberikan pada UKM.
 

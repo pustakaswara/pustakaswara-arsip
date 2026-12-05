@@ -29,8 +29,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Pelita.
 tts_source_note_added_at: '2026-12-05T17:36:08.578Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.385Z'
 ---
 Tulisan tahun 1989 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Pelita.
+
+# Ketidakrelaan Orang Yahudi dan Kristen
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Dalam Al-Qur’an ada ayat tentang sikap orang Kristen dan Yahudi terhadap Nabi Muhammad SAW. Ayat itu, antara lain berbunyi ‘Dan orang-orang Yahudi serta Nasrani tidak akan rela kepadamu, sampai kau ikuti agama mereka (wa lan tardha’ankal yahud wa lan nashara hatta tattabi’a millatahum).
 

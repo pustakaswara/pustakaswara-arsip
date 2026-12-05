@@ -29,8 +29,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Majalah Mimbar Ulama No.115 Th.XI, Maret 1987.
 tts_source_note_added_at: '2026-12-05T17:36:08.574Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.377Z'
 ---
 Tulisan tahun 1987 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Mimbar Ulama No.115 Th.XI, Maret 1987.
+
+# Sumbangan Islam bagi Pengembangan Budaya Indonesia
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Topik yang dibahas kali ini memerlukan terlebih dahulu kejelasan akan arti kata “budaya” dan “budaya Indonesia”. Banyak pengertian yang diambil dari kata “budaya”, dari yang paling luas hingga yang tersempit. Dalam arti luas, budaya adalah keseluruhan pola perilaku sosial dan individual manusia di suatu kawasan. Dalam arti sempit, budaya adalah proses aktif untuk merumuskan kehidupan suatu kelompok manusia. Yang pertama berarti semua hal dapat dimasukkan dalam kategori kebudayaan, yang sebenarnya lebih tepat untuk diserahkan pada peradaban (civilization, tamaddun). Jelas pengertian seperti ini berada dari kata-kata budi-daya. Dalam artian lebih sempit ini, budaya (culture, tsiqafah). Pengertian ini menunjuk hanya kepada pengembangan pemikiran, sikap, kesadaran, dan pandangan suatu masyarakat. Ini jelas tidak meliputi keseluruhan teknologi, perekonomian, pertanian, dan lain-lain bidang kehidupan masyarakat yang bersangkutan.
 

@@ -30,8 +30,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Suara Pembaruan.
 tts_source_note_added_at: '2026-12-05T17:36:08.490Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.137Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Suara Pembaruan.
+
+# Romo, Kiai, dan Serdadu
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Haji Johanes Cornelis Princen (HJC Princen) panggilan akrabnya sehari-hari Poncke, sudah lama menggunakan kursi roda dan mengurangi kegiatannya hingga titik minimal. Namun, kita terbiasa dengan kehadiran Poncke dalam kehidupan kita. Perjuangan Hak Asasi Manusia (HAM) di negeri ini, terasa tidak lengkap tanpa kiprahnya. Bahwa bangsa kita tidak mampu memberikan penghargaan lebih dari yang didapatnya, adalah hal yang sangat memalukan.
 

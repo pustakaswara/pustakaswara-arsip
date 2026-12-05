@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Proaksi, 27 Januari 2005.
 tts_source_note_added_at: '2026-12-05T17:36:08.517Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.178Z'
 ---
 Tulisan tahun 2005 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Proaksi, 27 Januari 2005.
+
+# Bersatu Dalam Penderitaan
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 JUDUL di atas terdengar sangat dramatik, hampir senafas dengan istilah ‘mutiara dalam lumpur’. Seolah-olah bangsa kita sudah demikian rupa bercerai-berai dalam hidup dan tidak mungkin dipersatukan lagi. Bagaikan gelas yang jatuh di lantai, mereka terbagi-bagi dalam sekian banyak lembaga/institusi. Ada yang bernama parpol (partai politik), ada yang berupa ormas (organisasi kemasyarakat) dan LSM (Lembaga Swadaya Masyarakat), dan tidak sedikit pula yang berbentuk organisasi keagamaan. Kemudian yang ‘menangani’ beberapa cabang olah raga, seperti Pelti (Persatuan Tenis Lapangan Indonesia) dan lain-lain perkumpulan. Belum lagi kalau dihitung mereka yang bergerak dan mengaku sebagai penyalur bantuan bencana alam seperti di Nanggroe Aceh Darussalam (NAD). Mudah-mudahan perkumpulan-perkumpulan itu benar-benar menyalurkan, baik bantuan uang maupun barang. Kita berharap semoga segala macam bantuan itu sampai ke tangan mereka yang memerlukan. Penulis menyatakan demikian, karena mendengar masih ada para korban gempa bumi dan gelombang tsunami yang belum dapat bantuan apa-apa.
 

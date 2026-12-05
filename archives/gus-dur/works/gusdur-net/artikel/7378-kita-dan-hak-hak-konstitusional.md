@@ -31,8 +31,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Proaksi, Oktober 2004.
 tts_source_note_added_at: '2026-12-05T17:36:08.606Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.562Z'
 ---
 Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Proaksi, Oktober 2004.
+
+# Kita dan Hak-hak Konstitusional
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Suatu waktu penulis didatangi oleh dua rombongan. Rombongan pertama adalah para pengasuh dan pimpinan Gereja Sang Timur di Ciledug, yang jalan masuknya ditembok oleh oknum-oknum Front Pembela Islam (FPI). Alasan mereka adalah tidak ada izin tertulis, baik dari Walikota Tangerang maupun Lurah Ciledug untuk tempat ibadah. Karenanya, penulis lalu mengeluarkan pernyataan yang meminta agar hal itu diubah, karena bertentangan dengan konstitusi. Demikian juga dengan, tindakan FPI yang mengakibatkan telantarnya anak-anak cacat yang belajar di tempat itu.
 

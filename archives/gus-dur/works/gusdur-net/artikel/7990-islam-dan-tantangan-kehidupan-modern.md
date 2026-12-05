@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Majalah Panji Masyarakat No.402 Th.XXV 21 Juli 1983.
 tts_source_note_added_at: '2026-12-05T17:36:08.631Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.571Z'
 ---
 Tulisan tahun 1983 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Panji Masyarakat No.402 Th.XXV 21 Juli 1983.
+
+# Islam dan Tantangan Kehidupan Modern
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 KEHIDUPAN moderen telah membawakan tantangan kepada semua agama, ideologi dan faham pemikiran. Tantangan itu ada yang bersifat fundamental, dalam arti dapat mengakibatkan perubahan mendasar dalam inti keimanan agama, keabsahan premis pokok ideologi dan ketepatan alur pemikiran dari faham yang dianut. Dengan sendirinya, tantangan yang dapat berakibat pada perubahan mendasar itu lalu menimbulkan responsi di kalangan penganut agama, pendukung ideologi dan eksponen faham pemikiran yang ada. Walaupun pada rumusan abstraknya tantangan mendasar itu dapat digeneralisasi ke dalam sejumlah kategori yang bersifat universal, berlaku di mana dan dalam intensitas yang sama, namun dalam kenyataan kongkrit ia menjelmakan diri dalam bentuk yang beraneka warna, tergantung pada situasi, kondisi dan realitas kehidupan yang dilalui agama, ideologi dan faham pemikiran yang bersangkutan.
 

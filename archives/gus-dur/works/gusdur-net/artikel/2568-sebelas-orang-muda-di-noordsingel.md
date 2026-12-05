@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Majalah Tempo No.25 Th.XI, 22 Agustus 1981.
 tts_source_note_added_at: '2026-12-05T17:36:08.558Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.334Z'
 ---
 Tulisan tahun 1981 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.25 Th.XI, 22 Agustus 1981.
+
+# 11 Orang Muda di Noordsingel
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 KANTOR yang mereka tempati sederhana saja, di pusat kota, tetapi tidak di daerah bising. Noordsingel memang cukup dekat dengan pusat perbelanjaan, tetapi tidak menjadi bagian darinya. Di Noordsingel inilah terletak kantor lembaga bantuan hukum model Rotterdam di Belanda, lembaga yang secara resmi bernama Advocaten Kollektief Rotterdam.
 

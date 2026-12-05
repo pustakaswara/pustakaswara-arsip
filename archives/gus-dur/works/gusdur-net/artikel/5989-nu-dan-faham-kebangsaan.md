@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Proaksi, Oktober 2004.
 tts_source_note_added_at: '2026-12-05T17:36:08.601Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.531Z'
 ---
 Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Proaksi, Oktober 2004.
+
+# NU dan Faham Kebangsaan
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 APA yang ingin dibicarakan dalam tulisan ini sebenarnya telah dibahas dalam beberapa artikel penulis. Karena ditanyai berkali-kali oleh orang, maka penulis membahas sekali lagi hal-hal tersebut dalam sebuah artikel yang ada di tangan pembaca kali ini. Itupun hanya masalah terpenting, yaitu hubungan NU (dan dengan sendirinya PKB) dengan faham kebangsaan. Inilah apa yang oleh kawankawan penulis, terutama Soetardjo Surjoguritno anggota DPR-RI dari PDI-P sebagai ‘gerakan Islam yang nasionalistik’. Penamaan ini memang tepat, sesuai dengan kenyataan, seperti Nahdlatul Ulama (NU) yang dalam Muktamar Asembagus (Situbondo), mengubah asasnya dari Islam menjadi kebangsaan. Keputusan itu tampak seperti oportunisme politik. Namun sebenarnya perubahan itu punya cerita panjang yang tidak diketahui orang. karena itu tulisan ini bermaksud memberikan gambaran yang sebenarnya.
 

@@ -29,8 +29,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kompas, 6 Oktober 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.598Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.482Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 6 Oktober 2003.
+
+# PKB, TNI, dan Pembelajaran Demokrasi
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 DAPAT dikatakan, 26 September 2003 malam adalah hari bersejarah bagi Partai Kebangkitan Bangsa. Malam itu, DPP PKB mengadakan rapat pleno yang dihadiri banyak orang. Mereka adalah Dewan Syura (Dewan Musyawarah) lengkap, Dewan Tanfidz (Dewan Pelaksana) lengkap, para ketua, lembaga-lembaga, dan departemen-departemen di lingkungan DPP PKB, tetapi hanya 36 orang yang mempunyai hak suara.
 

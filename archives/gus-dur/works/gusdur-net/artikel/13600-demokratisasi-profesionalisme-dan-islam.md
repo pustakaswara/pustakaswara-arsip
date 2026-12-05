@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Koran Harian Kedaulatan Rakyat, 12 Mei 2002.
 tts_source_note_added_at: '2026-12-05T17:36:08.525Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.193Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Koran Harian Kedaulatan Rakyat, 12 Mei 2002.
+
+# Demokratisasi, Profesionalisme Dan Islam
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Ada klaim Islam memiliki konsep tentang negara. Benarkah pengajuan klaim seperti itu? yang dengan sendirinya berarti penetapan secara sepihak, bahwa klaim-klaim lain menjadi tidak benar di mata para pendukung pandangan ini. Kalau memang benar, tentu dugaan semacam itu dapat diterima oleh bangsa kita yang mayoritas penduduknya beragama Islam. Lebih jauh lagi dengan pengajuan klaim itu, ada semacam pendapat bahwa seluruh penduduk Indonesia yang beragama Islam memiliki derajat kepekaan yang sama dalam masalah ibadah, pelaksanaan hukum agama dalam kehidupan dan keyakinan akan kebenaran ajaran-ajaran agama Islam. Ini belum lagi kita hubungkan dengan sikap Islam terhadap kelompok-kelompok minoritas etnis dan keyakinan yang ada di negara kita.
 

@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kompas, 25 Mei 1988.
 tts_source_note_added_at: '2026-12-05T17:36:08.501Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.151Z'
 ---
 Tulisan tahun 1988 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 25 Mei 1988.
+
+# Kerancuan Istilah Keislaman Dan Dampaknya
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Hampir-hampir tidak dipercaya, lembaga terhormat seperti Majelis Ulama Indonesia (MUI) terjebak dalam istilah yang sama sekali salah. Didengungkan melalui Munas III MUI tiga tahun lalu (1986, ed.), bahwa perlu dilakukan dakwah bi al-hal. Maksudnya adalah dakwah dengan melakukan hal-hal konkret dalam memperbaiki kehidupan masyarakat. Dengan meningkatkan pendapatan masyarakat berpenghasilan rendah. Dengan memperbaiki gizi keluarga. Dengan melestarikan lingkungan alam. Dengan membentuk jaringan usaha baru bagi golongan ekonomi lemah. Pokoknya sebagai upaya perbaikan nasib orang miskin dan bodoh.
 

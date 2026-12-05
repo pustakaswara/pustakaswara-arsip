@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Proaksi, 21 November 2004.
 tts_source_note_added_at: '2026-12-05T17:36:08.508Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.163Z'
 ---
 Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Proaksi, 21 November 2004.
+
+# Pemeriksaan Tuntas Atas Kasus Munir
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 SAAT itu tiap Sabtu pagi antara jam 07.00-09.00 WIB, penulis diwawancarai dan terlibat dalam dialog interaktif dengan para pendengar, melalui radio Jakarta News FM. Dalam wawancara Sabtu pagi itu, penulis ditanyai oleh sang penyiar bagaimana pendapatnya mengenai kemungkinan dibentuknya tim penyelidikan mengenai kasus pejuang hak asasi manusia (HAM) almarhum Munir. Penulis menyatakan, melihat ‘keharusan’ adanya penelitian dan penyelidikan atas kasus tersebut. Ketika menyatakan hal itu di muka mikrofon milik radio niaga tersebut, terbayang di mata penulis almarhum Munir yang duduk di balik meja tulis kecil milik Kontras, di Gedung Lembaga Bantuan Hukum (LBH) di Jakarta Pusat. Dengan kesederhanaannya almarhum Munir merupakan idola penulis sebagai pejuang gigih yang akhirnya mengorbankan jiwa untuk perjuangan yang diyakininya.
 

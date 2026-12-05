@@ -31,8 +31,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Duta Masyarakat, 24 Maret 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.606Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.562Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Duta Masyarakat, 24 Maret 2003.
+
+# NU dan Negara Islam (2)
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Ketika berada di Makassar pada minggu ketiga bulan Februari 2003, penulis diwawancarai oleh TVRI di studio televisi kawasan tersebut, yang di-relay oleh studio-­studio TVRI seluruh Indonesia Timur. Penulis memulai wawancara itu dengan menyatakan, menyadari sepenuhnya bahwa masih cukup kuat sekelompok orang yang menginginkan negara Islam (NI). Pengaruh almarhum Kahar Mudzakar [1] yang dinyatakan meninggal dalam paruh kedua tahun 60-­an ternyata masih besar. Karenanya, penulis menyatakan dalam wawancara tersebut, pembicaraan sebaiknya ditekankan pada pembahasan tentang pembentukan NI di Sulawesi Selatan itu. Penulis menyatakan, bahwa ia menganggap tidak ada kewajiban mendirikan NI, tapi ia juga tidak memusuhi orang-­orang yang berpikiran seperti itu.
 

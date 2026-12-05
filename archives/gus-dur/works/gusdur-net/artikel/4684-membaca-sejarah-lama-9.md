@@ -31,8 +31,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   (Media belum terlacak).
 tts_source_note_added_at: '2026-12-05T17:36:08.593Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.457Z'
 ---
 Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di (Media belum terlacak).
+
+# Membaca Sejarah Lama (9)
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Kerajaan Banten lama merupakan lahan menarik bagi sebuah kajian mendalam. Di satu sisi, Banten telah memiliki Dubes di Eropa Barat (Inggris) pada abad ke-17. Ia benar-benar menjadi pusat perdagangan Internasional. Ini tentu hanya dapat terjadi jika ia memiliki Angkatan Laut yang kuat–setelah hancurnya Angkatan Laut China, sebagai akibat dibakarnya kapal-kapal angkatan laut mereka di pantai-pantai daratan China dalam abad ke-16 sampai dengan 17 Masehi, segera kekosongan itu diisi oleh pelaut-pelaut Eropa dalam abad ke-10 Masehi. Perkecualiannya adalah Banten, yang melakukan internasionalisasi atas pelabuhan-pelabuhannya. Sahbandar pelabuhan Banten lama adalah seorang China, yang menunjukkan adanya internasionalisasi tersebut.
 

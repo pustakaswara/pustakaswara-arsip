@@ -29,8 +29,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Majalah Tempo, 22 Desember 2002.
 tts_source_note_added_at: '2026-12-05T17:36:08.511Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.168Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo, 22 Desember 2002.
+
+# Tata Krama dan ‘Ummatan Wahidatan
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Dalam terbitan perdana sebuah jurnal ilmiah bulanan Nahdlatul Ulama, yang diterbitkan pada 1928 dan bertahan sampai tahun 60-an, KH. M. Hasyim Asy’ari menuliskan fatwa beliau: bahwa kentongan (alat dari kayu yang dipukul hingga berbunyi nyaring) tidak diperkenankan untuk memanggil shalat dalam hukum Islam. Dasar dari pendapatnya itu adalah kelangkaan hadis Nabi; biasanya disebut sebagai tidak adanya teks tertulis (dalil naqli) dalam hal ini.
 

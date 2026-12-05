@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kedaulatan Rakyat, 5 Februari 2004.
 tts_source_note_added_at: '2026-12-05T17:36:08.489Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.136Z'
 ---
 Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat, 5 Februari 2004.
+
+# Keberagaman Spiritualitas Kita
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Penulis teringat mendiang Soedjatmoko, mantan Dubes kita di PBB, mantan Rektor Universitas PBB di Tokyo dan salah seorang intelektual kita yang dihormati orang. Ia menyatakan melihat tiga jenis kerohanian/sufisme yang ada di tanah air kita. Pertama, sufisme kaum Katolik yang berujung kepada aneka Ordo yang disahkan oleh Gereja. Ada yang menggabungkan spiritualitas dan ilmu, seperti kaum Jesuit; ada pula yang mengemukakan pentingnya “tindak langsung” untuk menolong mereka yang miskin dan menderita, seperti kaum Fransiskan. Bahkan ada pula yang bertapa bisu tidak pernah berbicara kepada orang lain, mereka hanya mendengar saja apa yang dikatakan orang tanpa menjawab. Semua macam sufisme itu oleh Dr. Soedjatmoko dinamakan ‘kebon raya’ (botanical garden), yang pohon-pohonnya dibentuk begitu rupa oleh tukang kebon hingga berbentuk macam-macam. Karena itulah, orang senang dengan kebon raya, karena pohon-pohonnya sangat teratur dan terpelihara rapi.
 

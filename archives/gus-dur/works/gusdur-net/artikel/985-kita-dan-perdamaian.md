@@ -31,8 +31,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kedaulatan Rakyat, 23 Mei 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.642Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.585Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat, 23 Mei 2003.
+
+# Kita dan Perdamaian
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Penulis diundang oleh UNESCO ke Paris, pada Mei 2003, untuk menyampaikan pidato pembukaan (keynote address) dalam sebuah konferensi mengenai pemerintahan yang baik (good governance) dan etika dunia (global ethics), yang diadakan antara kaum Buddhis dan Muslimin. Konferensi itu dimaksudkan untuk mencari jembatan pertama antara agama Islam, yang mewakili agama-agama Ibrahim dan Buddhisme (yang menjadi mitra dialog pertama) mewakili agama-agama di luar tradisi Ibrahim.
 

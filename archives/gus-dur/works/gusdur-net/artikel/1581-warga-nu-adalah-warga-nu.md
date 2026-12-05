@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Duta Masyarakat, 1 Mei 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.543Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.273Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Duta Masyarakat, 1 Mei 2003.
+
+# Warga NU adalah Warga NU
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Akhir-akhir ini sering terdengar pertanyaan, benarkah Si Fulan warga NU (Nahdlatul Ulama)? Karena orang yang bersangkutan tidak pernah menjadi pengurus NU, maka dipandang tidak layak untuk mencalonkannya sebagai warga NU bagi jabatan walikota/bupati/gubernur atau wakilnya oleh PKB (Partai Kebangkitan Bangsa).
 

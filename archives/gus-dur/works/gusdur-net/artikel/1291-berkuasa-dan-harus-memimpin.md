@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Sinar Harapan, 7 November 2002.
 tts_source_note_added_at: '2026-12-05T17:36:08.510Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.167Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Sinar Harapan, 7 November 2002.
+
+# Berkuasa dan Harus Memimpin
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Ketua Umum PIB Syahrir membuat tulisan menarik dalam sebuah media. Dalam kesimpulan penulis, dalam karyanya itu, Syahrir menyebutkan ada orang berkuasa tetapi tidak memimpin. Dengan tepat, Syahrir menunjukkan pada kita sebagai bangsa yang sedang porak-poranda, karena tidak adanya kepemimpinan. Buktinya, krisis multidimensi yang sedang kita hadapi dewasa ini, sama sekali tidak mendapatkan pemecahan –kalau tidak dikatakan justru diperparah oleh ulah para pemimpin kita sendiri-. Ada pejabat yang menganggap TKI (Tenaga Kerja Indonesia) di Malaysia sebagai persoalan pemerintah daerah, padahal seluruh peraturan yang menyangkut diri mereka dibuat oleh pemerintah pusat. Demikian juga pejabat lain yang tidak mau meninggalkan jabatan, walaupun telah diputuskan oleh Pengadilan Negeri di Jakarta sebagai pihak yang bersalah. Alasannya, karena menunggu putusan Pengadilan Tinggi. Bukankah ini berarti sebuah pengakuan, bahwa sistem pengadilan kita bekerja di bawah pengaruh mafia peradilan? Alangkah tragisnya keadaan kita saat ini?
 

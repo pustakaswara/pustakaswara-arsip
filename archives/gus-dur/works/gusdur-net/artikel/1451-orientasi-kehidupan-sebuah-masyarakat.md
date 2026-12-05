@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Memorandum, 14 Agustus 2002.
 tts_source_note_added_at: '2026-12-05T17:36:08.535Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.251Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Memorandum, 14 Agustus 2002.
+
+# Orientasi Kehidupan Sebuah Masyarakat
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Kitab suci Al-Qur’an menggunakan sebuah rumusan yang sangat pendek mengenai orientasi kehidupan sebuah masyarakat. Dalam pandangan Islam, rumusan itu adalah: “berjihadlah dengan harta-benda-mu” (jaahiduu bi amwaalikum) yang selalu didahulukan dari kata: “dan berjihadlah dengan nyawa-mu” (wa jaahiduu bi anfusikum) dan ungkapan-ungkapan lain yang sejenis. Ini menunjukkan, bahwa dalam pandangan sumber-sumber tertulis (adillah naqliyyah) Islam, orientasi kehidupan sebuah masyarakat dianggap sangat penting. Karena akan menentukan arah masyarakat tersebut. Segala jenis kegiatan harus berpandu pada orientasi itu, dan berhasil tidaknya tujuan yang terkandung dalam orientasi kehidupan masyarakat tersebut, akan diukur berhasil tidaknya ia diraih.
 

@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Koran Harian Duta Masyarakat, 05 Januari 2004.
 tts_source_note_added_at: '2026-12-05T17:36:08.536Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.254Z'
 ---
 Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Koran Harian Duta Masyarakat, 05 Januari 2004.
+
+# Memahami Keadaan, Menilai Politisi Busuk
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Banyak orang dalam percakapan dengan penulis selalu menyatakan bahwa selaku mayoritas umat Islam harus berbuat. Mereka mengatakan non-muslim di negeri ini hanya berjumlah 12%. Selebihnya, yaitu 88% penduduk, dapat melakukan hal-hal yang mendasar bagi Islam semata. Mereka melupakan, bahwa kaum muslimin di negeri ini memiliki orientasi yang berbeda-beda. Orientasi ini menjadi berbeda baik karena daerah, struktur masyarakat, mata pencaharian utama maupun hal-hal lain dalam kehidupan mereka. Pada akhirnya, seluruh perbedaan itu memang tidak membuat celah berarti dalam kehidupan masyarakat muslim di negeri kita. Namun cara kehidupan masing-masing yang terjadi, kemudian “menempa” orientasi masing-masing, sehingga menjadi seseuatu yang menetap dan sulit membawa beberapa kelompok kepada cara hidup yang sama. Inilah yang meramu orientasi saling berbeda yang ada.
 

@@ -30,8 +30,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   (Media belum terlacak).
 tts_source_note_added_at: '2026-12-05T17:36:08.592Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.454Z'
 ---
 Tulisan tahun 2001 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di (Media belum terlacak).
+
+# TNI-POLRI, Intelektual, dan Politisi Harus Bersikap
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Di waktu akhir-akhir ini, penulis mengajukan gagasan agar kita kembali pada ekonomi rakyat (people’s economy). Sebab dari timbulnya gagasan ini adalah sebuah kenyataan, yang menunjukkan tanggungan luar negeri kita berjumlah lebih dari 700 milyar dollar AS. Tanggungan sebesar itu, hanya akan terbayar lunas oleh anak cucu kita sendiri,– kalau pun lebih diperbesar lagi cicit kita yang harus bayar. Ini berarti, empat generasi manusia Indonesia harus membayar apa yang kita makan dan pakai serta diami dalam beberapa dasa warsa ini.
 

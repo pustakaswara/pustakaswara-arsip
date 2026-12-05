@@ -32,8 +32,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Majalah Tempo No.31 Th.X, 27 September 1980.
 tts_source_note_added_at: '2026-12-05T17:36:08.555Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.328Z'
 ---
 Tulisan tahun 1980 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.31 Th.X, 27 September 1980.
+
+# Ketat Tetapi Longgar
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 KIAI pantai utara Jawa memang terkenal keras sikapnya, kaku pendiriannya, dan ketat dalam perumusan pendirian keagamaannya. Entah di sebelah barat, seperti di daerah Cirebon, entah pula di timur.
 

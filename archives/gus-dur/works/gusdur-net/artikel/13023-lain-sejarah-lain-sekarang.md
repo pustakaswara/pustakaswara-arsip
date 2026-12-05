@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Proaksi 21 Desember 2004.
 tts_source_note_added_at: '2026-12-05T17:36:08.513Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.172Z'
 ---
 Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Proaksi 21 Desember 2004.
+
+# Lain Sejarah Lain Sekarang
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 KETIKA berada di Tiongkok penulis dan rombongan mengunjungi kuil-kuil Budha yaitu Kuil Guanji dan Kuil Yonghe Lamasery. Kuil pertama menggunakan bahasa Mandarin yaitu bahasa nasional Tiongkok, sementara kuil kedua menggunakan bahasa Tibet. Kedua kuil yang sudah berusia ratusan tahun itu, memang berasal dari dinasti yang berbeda pula. Kuil pertama dibangun dalam masa pemerintahan Dinasti Tang dan diperluas pada masa Dinasti Ming (dalam bahasa Hokian di sebut Dinasti Cheng), sementara kuil kedua mulanya adalah istana tempat tinggal pangeran Yongzheng., setelah ia diangkat menjadi Kaisar Qing III, bangunan itu dijadikan kuil. Karena perbedaan itu pula, ketika menerima delegasi Indonesia di kuil pertama diadakan upacara penerimaan dengan berpidato, sedangkan kuil kedua tidak demikian.
 

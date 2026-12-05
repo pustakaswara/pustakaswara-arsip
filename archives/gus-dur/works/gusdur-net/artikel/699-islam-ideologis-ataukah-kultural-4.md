@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kompas, 4 Maret 2002.
 tts_source_note_added_at: '2026-12-05T17:36:08.605Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.558Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 4 Maret 2002.
+
+# Islam: Ideologis ataukah Kultural? (4)
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Dalam upacara penganugerahan gelar Doktor Honoris Causa untuk bidang humaniora di Universitas Soka Gakkai, Tokyo, baru-­baru ini, penulis mengemukakan dalam sambutannya bahwa sebuah tradisi baru telah dimulai di Asia. Di samping PKB (Partai Kebangkitan Bangsa) yang membawa moralitas keagamaan dalam kehidupan politik suatu bangsa, kita melihat hal yang sama dilakukan Partai Komeito, yang didukung oleh gerakan Buddha terbesar di dunia, Soka Gakkai di Jepang. Hal yang sama juga dilakukan oleh Bharatiya Janata Party, yang dipimpin oleh Perdana Menteri India Atal Behari Vajpayee. Dan, didukung oleh organisasi Hindu kenamaan di negeri itu, Rash­ triya Swayamsevak Sangh (RSS), yang didirikan tahun 1925, setahun sebelum NU lahir (tahun 1926).
 

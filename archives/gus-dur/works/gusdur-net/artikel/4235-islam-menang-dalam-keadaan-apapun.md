@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Duta Masyarakat, 5 Desember 1998.
 tts_source_note_added_at: '2026-12-05T17:36:08.588Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.444Z'
 ---
 Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Duta Masyarakat, 5 Desember 1998.
+
+# Islam Menang dalam Keadaan Apapun
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Sehari setelah peristiwa Ketapang terjadi, saya mendapat telepon. Perusakan tujuh gereja dan satu ruang asrama oleh sekelompok muslim militan ternyata belum memuaskan. Penelepon itu adalah warga NU dari sebuah kawasan di Ibu Kota, yang mengajukan pertanyaan fundamental: “Mengapa anda tidak membereskan gereja Katolik di Jalan Hasyim Asy’ari?” Pertanyaan ini sangat sederhana, tapi jawabannya bisa panjang.
 

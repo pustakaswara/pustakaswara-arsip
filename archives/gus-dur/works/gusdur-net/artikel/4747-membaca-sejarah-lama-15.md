@@ -31,8 +31,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   (Media belum terlacak).
 tts_source_note_added_at: '2026-12-05T17:36:08.595Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.467Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di (Media belum terlacak).
+
+# Membaca Sejarah Lama (15)
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Penyerbuan para wali sembilan (wali songo) atas ibu kota Majapahit, adalah kejadian yang sangat menarik untuk diketahui. Karena banyak pelajaran yang dapat ditarik dari peristiwa tersebut. Ia bermula dari serbuan Kusuma Wardani yang memimpin Kadipaten Kediri, salah seorang putera Prabu Brawijaya V, atas prajurit muslim di Troloyo–sekitar satu kilometer dari Trowulan. Kusuma Wardani, menurut spekulasi penulis, marah atas proses Islamisasi keraton Majapahit. Karena kemarahan tersebut, ia memutuskan untuk menyerbu keraton itu dan berhasil mengusir Prabu Brawijaya V yang, selanjutnya, melarikan diri ke Gunung Lawu–sebelah barat Magetan sekarang, dan di sana dikenal dengan sebutan Sunan Lawu.
 

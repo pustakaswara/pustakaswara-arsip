@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   website GusDur.Net 2000.
 tts_source_note_added_at: '2026-12-05T17:36:08.549Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.295Z'
 ---
 Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di website GusDur.Net 2000.
+
+# Benarkah Ada Perbenturan Budaya?
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Profesor Samuel Huntington mengemukakan gagasannya bahwa sekarang terjadi perbenturan anatara peradaban Islam dengan budaya Barat. Segera pendapatnya berkembang ke seluruh dunia, menjadi perdebatan sangat menarik tentang peradaban modern. Bukankah dibalik bungkus perbenturan antara peradaban itu, sebenarnya dimaksudkan perbenturan antara peradaban Islam dan peradaban Barat modern? Huntington antara lain menyebutkan ciri-ciri khas peradaban Islam, yang membedakannya dari peradaban Barat modern. Perbedaan itu adalah perbedaan klasik antara sebuah peradaban yang bertumpu pada sistem hukum (dalam hal ini hukum Islam/ fiqh) di satu pihak, melawan peradaban barat modern yang bertumpu pada materialisme di pihak lain. Benarkah apa yang dikemukakan Huntington itu? Apakah sikap yang harus kita ambil sebagai seorang muslim dalam hal ini?
 

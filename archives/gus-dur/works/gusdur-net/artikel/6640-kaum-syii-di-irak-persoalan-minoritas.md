@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Majalah Tempo No.22 Th.XII, 31 Juli 1982.
 tts_source_note_added_at: '2026-12-05T17:36:08.603Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.545Z'
 ---
 Tulisan tahun 1982 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.22 Th.XII, 31 Juli 1982.
+
+# Kaum Syi’i di Irak: Persoalan Minoritas?
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Banyak analisa mencoba melihat, salah satu segi persoalan yang dihadapi Irak kini — di tengah peperangan dengan Iran — adalah persoalannya dengan kaum Syi’i, salah satu paham dalam agama Islam yang di Iran dianut oleh Ayatullah Khomeini, Analisa itu belum tentu benar, tapi baik juga dilihat latar belakangnya. Untuk itu TEMPO telah meminta Abdurrahman Wahid menuliskan catatannya. Abdurrahman, yang tulisannya sering kita ikuti di majalah ini, pernah tinggal di Irak antara 1966-1970.
 

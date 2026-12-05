@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kompas, 13 Agustus 1987.
 tts_source_note_added_at: '2026-12-05T17:36:08.502Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.152Z'
 ---
 Tulisan tahun 1987 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 13 Agustus 1987.
+
+# Islam dan Titik Tolak Etika Pembangunan
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Dalam sidang kelompok seminar tentang pesantren di Berlin Barat bulan Juli 1987, diajukan sebuah pertanyaan menarik. Prof. Jeuhy dari Universitas Frankurt rmeriunjuk pada tema penyelamatan (salvation) sebagai titik tolak etika pembagunan Kristiani. Melalui pembebasan manusia dari dosa asal, terjadi proses proses evolusioner atau revolusioner untuk mencapai kehidupan ideal yang diinginkan. Menurut Jeuhy, keyakinan akan datangnya kerajaan Tuhan melalui kedatangan seorang Juru Selamat (Messiah, Masih) adalah titik tolak teologis agama Yahudi tentang hal yang sama.
 

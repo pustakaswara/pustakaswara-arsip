@@ -29,8 +29,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Pelita.
 tts_source_note_added_at: '2026-12-05T17:36:08.579Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.386Z'
 ---
 Tulisan tahun 1989 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Pelita.
+
+# Janji Sorga
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Di beberapa tempat terjadi kesalahfahaman terhadap tarekat Tijaniyah. Tarekat yang berasal-usul dari Afrika Utara ini dianggap telah melanggar salah satu ajaran dasar lussunnah waljama’ah, yaitu tentang mutlaknya kekuasaan Allah. Tidak ada yang dapat melawan kehendakNya, karena itu juga tidak ada yang mampu memaksakan sesuatu kepadaNya. Ia adalah Zat Maha Kuasa, yang dapat saja memaksakan kehendakNya atas siapa pun. Kalau ia ingin menghukum atau menyiksa orang mana pun di akhirat kelak, walau yang paling bertakwa dan saleh sekalipun hidupnya, hal itu akan terjadi tanpa dapat dihalangi siapa pun. Karenanya, Allah bergelar Al–Qadiru, Zat paling Berkuasa, Maha Kuasa.
 

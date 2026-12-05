@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Duta Masyarakat, 28 Oktober 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.544Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.277Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Duta Masyarakat, 28 Oktober 2003.
+
+# Kiai, NU, dan Demokrasi
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Menjelang bulan puasa tahun ini, penulis diminta menutup konferensi NU cabang Kudus yang menghasilkan pergantian pengurus PCNU (Pengurus Cabang Nahdlatul Ulama) kabupaten tersebut, setelah selama 3 (tiga) periode (15 tahun) ketua tanfidziyahnya dijabat seorang teman yang juga adalah direktur SMU Al-Ma’ruf. Teman itu merasa, bahwa tiga periode ini sudah terlalu lama, hingga ia menyusun kekuatan di belakang orang yang kini menggantikannya. Ini adalah tradisi yang umum terjadi di kalangan dewan pelaksana (tanfidziyah) NU. Tapi hal itu tak berlaku bagi pemimpin dewan agama (syuriah), yang jarang diganti dan selalu dipilih kembali sampai mereka meninggal dunia. KH. Hasyim Asy’ari menjadi Ra’is Akbar, sejak didirikan tahun 1926 hingga tahun 1947. KH. A. Wahab Hasbullah menjadi Ra’is ‘Aam dari tahun 1947 hingga 1972, dan KH. Bisri Syansuri dipilih dalam kedudukan yang sama dari tahun 1972 hingga meninggalnya tahun 1980.
 

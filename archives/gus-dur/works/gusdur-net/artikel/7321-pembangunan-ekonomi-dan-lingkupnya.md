@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Proaksi, Oktober 2004.
 tts_source_note_added_at: '2026-12-05T17:36:08.606Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.560Z'
 ---
 Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Proaksi, Oktober 2004.
+
+# Pembangunan Ekonomi dan Lingkupnya
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 BEBERAPA orang, termasuk para Duta Besar negara-negara sahabat yang ada di Jakarta, bertanya kepada penulis: Apakah lingkup dari pembangunan ekonomi yang Anda ingini? Kemudian penulis mengemukakan beberapa hal yang akan menjadi paramater konsep pembangunan ekonomi yang ada dalam benak penulis. Dengan ‘melemparkannya’ kepada khalayak melalui tulisan ini, penulis berharap akan memulai sebuah alur dialog panjang oleh masyarakat luas. Dari dialog tersebut, penulis berharap sebagai bangsa kita akan merasa perlu mencapai kesepakatan tentang liputan pembangunan ekonomi yang diinginkan bangsa ini. Tentu saja, kesimpulan akhir belum dapat kita rumuskan secara final pada saat ini.
 

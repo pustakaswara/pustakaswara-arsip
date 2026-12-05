@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Koran Media Indonesia, 28 November 2002.
 tts_source_note_added_at: '2026-12-05T17:36:08.526Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.195Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Koran Media Indonesia, 28 November 2002.
+
+# Obyektifitas Penyiaran dan Akses Kepadanya
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Megawati Soekarnoputri menyatakan RUU Penyiaran dalam bentuknya yang ada sekarang, akan segera diundangkan. Sebaliknya Ir. Akbar Tandjung menyatakan keberatan atas besarnya kekuasaan sebuah badan yang mengatur penyiaran dalam RUU sekarang. Ketika Dr. Amien Rais didatangi masyarakat penyiaran, dia menyatakan akan membawa keberatan mereka kepada PAN Partainya, yang tentunya keberatan itu akan disampaikan kepada fraksi Reformasi di DPR-RI. Hal ini tentu berkaitan dengan besarnya roh desentralisasi yang “menyemangati” RUU Penyiaran yang ada saat ini. Karenanya masyarakat penyiaran kita meminta pengundangannya diundurkan, sesuatu yang wajar saja bagi penulis. Lebih baik diundangkan setelah RUU tesrsebut diperbaiki. Siapapun yang berpengalaman tentu mengetahui perbaikan sebuah undang-undang baru, kalau malah tidak lebih sulit.
 

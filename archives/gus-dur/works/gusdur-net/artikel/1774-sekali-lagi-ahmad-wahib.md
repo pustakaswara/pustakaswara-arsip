@@ -32,8 +32,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Majalah Tempo No.47 Th.XI, 23 Januari 1982.
 tts_source_note_added_at: '2026-12-05T17:36:08.552Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.301Z'
 ---
 Tulisan tahun 1982 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.47 Th.XI, 23 Januari 1982.
+
+# Sekali Lagi Ahmad Wahib
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Catatan harian Ahmad Wahib (alm) ternyata menimbulkan heboh juga. Mula-mula beberapa tinjauan buku menerima kehadiran buku harian tersebut sebagai positif, menyegarkan kehidupan pemikiran kaum muslimin. Bahkan sejumlah pemikir non-muslim menerimanya sebagai pemikiran keagamaan yang tidak hanya dapat dibatasi kegunaannya bagi kaum muslimin belaka. Mereka menganggapnya sebagai model pencarian kebenaran Islam yang dapat mereka ajak berdialog dengan sehat. Dengan kata lain, Ahmad Wahib yang telah tiada itu lalu menjadi milik bersama, bukannya milik orang Islam saja.
 

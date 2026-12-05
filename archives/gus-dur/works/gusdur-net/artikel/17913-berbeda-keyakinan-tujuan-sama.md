@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Gusdur.net.
 tts_source_note_added_at: '2026-12-05T17:36:08.553Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.303Z'
 ---
 Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Gusdur.net.
+
+# Berbeda Keyakinan, Tujuan Sama
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Beberapa waktu lalu, menjelang pemilu legislatif tahun 2004, beredar VCD (Video Compact Disc) dengan judul “Gus Dur Dibaptis”. Saya tahu nama kedua partai politik yang mengedarkannya termasuk orang yang bertugas, namun tidak perlu dikemukakan dalam artikel ini, siapa mereka itu. Bukankah ini sikap yang diminta oleh Alquran, bersabar dan memaafkan tiap fitnahan? Hal ini kemudian dilanjutkan dengan beredarnya sebuah VCD ceramah agama oleh seorang mantan biarawati yang mendadak serentak mengeluarkan kebenaran mutlak Islam sebagai sebuah agama, dalam sebuah pengajian ibu-ibu yang menyatakan sikap menerima pemberkatan berarti persetujuan kepada tujuan gereja. Untuk klausul ini saya menjawab, bahwa saya sama dengan gereja dalam tujuan melayani kemanusiaan walaupun berbeda keyakinan.
 

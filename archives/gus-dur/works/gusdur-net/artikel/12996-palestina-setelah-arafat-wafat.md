@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kompas, 08 desember 2004.
 tts_source_note_added_at: '2026-12-05T17:36:08.512Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.169Z'
 ---
 Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 08 desember 2004.
+
+# Palestina, Setelah Arafat Wafat
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 BARU-baru ini penulis terlibat percakapan dengan seseorang yang mengenal betul bangsa Palestina. Ia katakan, kematian Arafat akan membawa bangsa Palestina kepada era baru, terutama dengan rencana Marwan Barghouti menjadi calon presiden Palestina dalam pemilihan 9 Januari mendatang.
 

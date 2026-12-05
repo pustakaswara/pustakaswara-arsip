@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Koran harian Kedaulatan Rakyat, 17 Juni 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.530Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.201Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Koran harian Kedaulatan Rakyat, 17 Juni 2003.
+
+# Askar Benar-Benar Berguna
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Bagi mereka Legium Veteran Republik Indonesia (LVRI), veteran benar-benar tidak diperhatikan dan tidak dihargai di negeri kita,. Sekali-sekali mereka yang pernah menjadi tentara aktif ini baik purnawirawan TNI, Tamtama dan Bintara ini dimunculkan dalam beberapa hari peringatan bersejarah, namun tanpa dipikirkan sedikitpun tingkat kesejahteraan dan kehidupan warganya. Pantaslah kalau kemudian di Malaysia untuk menyebut kaum veteran dan purnawirawan menggunakan istilah “Askar tak berguna”. Walau ternyata di kawasan lain, bahasa yang digunakan tidak pernah menggunakan kata tersebut. Itulah bukti bagaimana nasib mereka dalam kehidupan sehari-hari.
 

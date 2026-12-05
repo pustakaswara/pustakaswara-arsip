@@ -29,8 +29,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kedaulatan Rakyat, 29 April 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.605Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.559Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat, 29 April 2003.
+
+# Kaum Muslimin dan Cita-Cita
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Soal cita­-cita kaum muslimin, tentu saja harus dipresentasikan dengan mendalam. Ini sesuai dengan kenyataan, bahwa kaum muslimin terbagi dalam dua kelompok besar. Ada kaum muslimin yang menjadi gerakan Islam, ada pula yang hanya ingin menjadi warga negara tempat mereka hidup, tanpa menjadi warga gerakan apa pun di dalamnya. Dalam hal ini sudah tentu harus dikecualikan gerakan yang menyangkut seluruh warga negara, seperti gerakan Pramuka yang menggantikan gerakan kepanduan di masa lampau dalam kehidupan masyarakat Indonesia. Pengecualian ini dilakukan dengan kesadaran penuh karena ia menyangkut kehidupan seluruh warga bangsa, dan dengan demikian tidak memiliki “warna ideologis apa pun”.
 

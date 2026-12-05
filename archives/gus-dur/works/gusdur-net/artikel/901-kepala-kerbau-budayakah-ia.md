@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Sinar Harapan, 5 Desember 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.638Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.581Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Sinar Harapan, 5 Desember 2003.
+
+# Kepala Kerbau: Budayakah Ia?
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Beberapa tahun yang lalu penulis diundang mbak Mimis Katoppo, istri bung Aristides yang kini menjadi Pemimpin Umum harian Sinar Harapan. Undangan itu untuk menghadiri “pesta turun kapal” yang dilaksanakan awak kapal pencari ikan, setelah musim laut menjadi tenang kembali. Ternyata “pesta tradisional” dengan upacara membuang kepala kerbau yang sudah dipotong kemudian dibuang ke dalam laut itu, dapat menimbulkan tanda tanya bagi seorang santri seperti penulis. Penulis tertegun waktu itu, karena dengan mengikuti upacara itu sepintas lalu dapat diartikan, penulis membenarkan atau setidak-tidaknya menerima “kebenaran“ ritus agama lain yang dilakukan di hadapannya.
 

@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Majalah Kiblat, No.14 Thn.XXX, 1982.
 tts_source_note_added_at: '2026-12-05T17:36:08.542Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.270Z'
 ---
 Tulisan tahun 1982 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Kiblat, No.14 Thn.XXX, 1982.
+
+# Bacaan untuk Remaja Sebagai Penunjang Pendidikan Agama
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Hubungan antara bacaan remaja dan pendidikan agama sebenarnya tidak berwatak suplementer, sebagaimana kesan pertama kalau disinggung tentang peranannya sebagai penunjang. Hubungan antara keduanya sebenarnya berwatak komplementer, yaitu saling mengisi dan memperkuat satu sama lain. Dengan demikian, antara keduanya tidaklah sepenuhnya sama dalam orientasi, materi dan visi atau wawasan. Yang benar-benar dapat dipersamakan mungkin adalah tujuan idealnya, yaitu menanamkan kesadaran penuh akan kebenaran agama, dalam hal kaum muslimin, kebenaran agama Islam. Kesadaran itu dapat tercermin pada pola perilaku pribadi maupun berkelompok dari anak didik (dan setelah selesai dari pendidikan nantinya), dapat dilihat dari pengetahuan agama yang dimilikinya, atau dapat juga dalam cara yang dipakainya untuk memahami kehidupan melalui sudut pandangan Islam.
 

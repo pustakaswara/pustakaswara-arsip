@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Sinar Harapan, 6 September 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.637Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.579Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Sinar Harapan, 6 September 2003.
+
+# Bagaimana Mengelola Garuda?
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Jika paparan dalam buku Peter L. Berger, The Heretical Imperative diadopsi ke dalam konteks Indonesia, dapat diceritakan tentang seorang petani Jawa di tengah sawahnya, berhenti mencangkul karena ia melihat ke atas kepada sebuah benda logam berkilat terkena cahaya matahari, dengan suara mesin menderu-deru di angkasa. Petani itu memandang dengan takjub kepada benda logam itu, yang dari bawah tidak terbaca tulisan di samping badannya: tulisan Garuda Indonesia Airways. Namun petani itu tahu hal tersebut bahwa benda tersebut adalah pesawat terbang nan jauh di sana, karena tiap kali menerbangi kawasan tersebut. Ia juga tahu bahwa ada burung besar bernama Garuda, yang menurut cerita adalah burung yang dikendarai Batara Wisnu, Tuhan kebaikan dalam mitologi pra-Islam yang sampai saat ini masih berkembang di beberapa tempat.
 

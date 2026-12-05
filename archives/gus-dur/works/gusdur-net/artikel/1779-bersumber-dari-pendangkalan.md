@@ -30,8 +30,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Duta Masyarakat, 31 Desember 2002.
 tts_source_note_added_at: '2026-12-05T17:36:08.552Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.301Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Duta Masyarakat, 31 Desember 2002.
+
+# Bersumber dari Pendangkalan
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Pada sebuah diskusi beberapa tahun yang lalu di Masjid Sunda Kelapa, Jakarta, penulis dikritik oleh Dr. Yusril Ihza Mahendra, sekarang Menteri Kehakiman dan HAM. Kata bang Yusril, ia kecewa dengan penulis karena bergaul terlalu erat dengan umat Yahudi dan Nasrani. Bukankah kitab suci Al-Qur’an menyatakan salah satu tanda-tanda seorang muslim yang baik adalah “bersikap keras terhadap orang kafir dan bersikap lembut terhadap sesama muslim (Asyidda a’la al-kuffar ruhama baynahum)? Menanggapi hal itu, penulis menjawab, sebaiknya bang Yusril mempelajari kembali ajaran Islam, dengan mondok di pesantren. Karena ia tidak tahu, bahwa yang dimaksud Al-Qur’an dalam kata “kafir” atau “kuffar” adalah orang-orang musyrik (polytheis) yang ada di Mekkah, waktu itu. Kalau hal ini saja, bang Yusril tidak tahu, bagaimana ia berani menjadi mubaligh?
 

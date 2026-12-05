@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Majalah Tempo No.2 Th.XIV, 10 Maret 1984.
 tts_source_note_added_at: '2026-12-05T17:36:08.571Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.370Z'
 ---
 Tulisan tahun 1984 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.2 Th.XIV, 10 Maret 1984.
+
+# Menunggu Setan Lewat
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 TENGAH malam di Jalan Raya Rangkayo Rasuna Said, Jakarta, yang dikenal dengan “nama tradisional”Jalan Kuningan. Cuaca gerimis. Tak ada orang tampak berjalan kaki, apalagi yang menyeberangi jalan selebar itu. Namun mobil Toyota Corolla DX warna putih itu berhenti, ketika lampu merah untuk penyeberangan menyala. Mobil menunggu dengan sabar, hingga lampu hijau. Mobil-mobil lain, yang juga hanya satu dua, tak mengindahkan lampu merah dan terus berlari.
 

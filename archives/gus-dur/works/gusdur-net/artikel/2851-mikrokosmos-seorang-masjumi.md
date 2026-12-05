@@ -29,8 +29,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Majalah Tempo No.22 Th.XIII, 30 Juli 1983.
 tts_source_note_added_at: '2026-12-05T17:36:08.570Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.368Z'
 ---
 Tulisan tahun 1983 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.22 Th.XIII, 30 Juli 1983.
+
+# Mikrokosmos Seorang Masjumi
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 PERAWAKANNYA sedang dengan raut muka halus, kulit putih bersih, dan rambut yang mulai menipis di bagian depan. Berpakaian safari suit yang sesuai dengan kendaraan yang dipakainya, sebuah Toyota Corolla DX, ia tampak sesuai dengan jabatannya selaku manajer sebuah usaha bisnis patungan dengan penanam modal “kecil” dari salah satu negara Asia (non-Jepang).
 

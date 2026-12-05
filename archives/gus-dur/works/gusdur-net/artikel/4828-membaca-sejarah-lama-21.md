@@ -31,8 +31,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   (Media belum terlacak).
 tts_source_note_added_at: '2026-12-05T17:36:08.597Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.476Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di (Media belum terlacak).
+
+# Membaca Sejarah Lama (21)
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Penulis pergi ke Medan untuk melantik Pimpinan Pengurus Wilayah sebuah partai politik, dengan ditemani oleh beberapa orang. Dari sana, setelah acara pelantikan di siang harinya dan dialog antaretnis-agama-budaya di malam harinya, penulis dan kawan-kawan melanjutkan perjalanan ke kota Padang Sidempuan (Tapanuli Selatan) melalui Rantau Prapat di Kabupaten Labuhan Batu, setelah sarapan pagi di rumah Bupati. Lama perjalanan diperkirakan memakan waktu sekitar 13.5 jam melalui darat, berangkat dari Medan pukul 22.30 WIB malam dan sampai di tujuan pukul 11.30 WIB siang.
 

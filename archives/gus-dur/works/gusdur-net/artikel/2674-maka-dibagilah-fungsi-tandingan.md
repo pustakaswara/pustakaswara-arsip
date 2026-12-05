@@ -29,8 +29,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Majalah Tempo No.4 Th.XII, 27 Maret 1982.
 tts_source_note_added_at: '2026-12-05T17:36:08.567Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.341Z'
 ---
 Tulisan tahun 1982 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.4 Th.XII, 27 Maret 1982.
+
+# Maka Dibagilah Fungsi Tandingan
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 LEBANON saat ini adalah bangsa, bukan hanya negara, yang terpecah belah dalam pengelompokan kecil-kecil, bagai remukan kaca yang tidak beraturan dari sebuah cermin yang dahulunya indah. Terlebih-lebih bagi negara lain yang berwajah bopeng. Ia adalah satu-satunya negara Arab demokratis, dalam artian perwakilan rakyat penuh kekuasaan dan kemerdekaan bicara dijamin penuh. Kehidupan mencerminkan pluralitas dalam artian sebenarnya. Kosmopolitanisme menjadi orientasi.
 

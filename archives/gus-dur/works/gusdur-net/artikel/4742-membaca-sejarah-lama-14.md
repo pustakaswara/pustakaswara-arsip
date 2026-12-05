@@ -31,8 +31,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   (Media belum terlacak).
 tts_source_note_added_at: '2026-12-05T17:36:08.594Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.467Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di (Media belum terlacak).
+
+# Membaca Sejarah Lama (14)
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Tanah pekuburan Troloyo berada tak jauh dari tanah pekuburan Trowulan, dekat Brangkal (Mojokerto). Pekuburan tanah Trowulan menyimpan kuburan Brawijaya V, permaisurinya, Kencana Wungu, dan istri selirnya, putri Cempa. Ternyata, menurut cerita tutur, Prabu Brawijaya V itu adalah seorang muslim karena istri selirnya yang berkebangsaan China dan berasal dari Cambodia itu adalah seorang muslim pula. Dia adalah ibu dari Raden Fattah (Tan Eng Hoat), yang belakangan mendirikan kesultanan Demak bersama dengan Maulana Ishak at-Tabarqi.
 

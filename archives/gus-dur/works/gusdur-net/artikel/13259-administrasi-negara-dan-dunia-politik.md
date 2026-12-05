@@ -29,8 +29,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Majalah Lintasi, 25 Desember 2006.
 tts_source_note_added_at: '2026-12-05T17:36:08.520Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.183Z'
 ---
 Tulisan tahun 2007 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Lintasi, 25 Desember 2006.
+
+# Administrasi Negara dan Dunia Politik (Kata Pengantar)
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Penulis “pengantar” ini ingin menyoroti hubungan antara reformasi administrasi sebuah negara dan dunia politik pada tingkat nasional. Sebelumnya, perlu ditekankan kenyataan bahwa orientasi kehidupan sebuah negara juga sangat ditentukan oleh kebijakan seorang penguasa. Penguasa Mataram, Sultan Agung Hanyokrokusumo, mengubah orientasi kehidupan bangsa sewaktu ia memerintah di abad ke-17. Ketika armada laut yang dia kirim untuk merebut Batavia dihancurkan di Kepulauan Seribu (Teluk Jakarta)–tidak jelas oleh VOC (pihak Belanda) atau badai laut–ia langsung mengubah orientasi kehidupan seluruh kawasan dalam kekuasaannya menjadi berorientasi darat. Padahal, dari masa kerajaan Kutai, Bone, Sriwijaya, Majapahit, dan Aceh, orientasi mereka selalu bersifat kelautan. Hal ini diperkuat oleh adegium terkenal yang diciptakan oleh Empu Tantular dari Majapahit dan diabadikan oleh karya tulis: Negarakertagama, yaitu: “Bhineka Tunggal Ika” atau “Berbeda Namun Tetap Satu”.
 

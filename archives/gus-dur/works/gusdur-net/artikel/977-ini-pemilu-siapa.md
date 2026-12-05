@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   gusdur.net.
 tts_source_note_added_at: '2026-12-05T17:36:08.642Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.584Z'
 ---
 Tulisan tahun 2004 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di gusdur.net.
+
+# Ini Pemilunya Siapa?
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Dalam menghadapi pemilu yang akan datang, penulis menghadapi tantangan intern maupun ekstern dalam berbagai bentuk. Tantangan ini juga dihadapi oleh parpol-parpol lain, tanpa kecuali. Tantangan terbesar, adalah kenyataan bahwa KPU memberlakukan aturan-aturannya sendiri, tanpa mempertimbangkan kesulitan-kesulitan yang dihadapi oleh parpol, sementara antara KPU di tingkat pusat dengan KPU di tingkat daerah terjadi perbedaan paham dan penafsiran atas berbagai undang-undang dan peraturan. Sebagai contoh, penulis diijinkan oleh sebuah KPU tingkat propinsi untuk berbicara, tetapi oleh KPU tingkat kabupaten di daerah yang sama dilarang, karena “alasan teknis”. Nah, kesulitan-kesulitan seperti itu tetap saja terjadi di berbagai tempat, sehingga sering membuat pusing sejumlah jurkam (juru kampanye) di tingkat nasional yang harus berpidato/berkampanye di daerah.
 

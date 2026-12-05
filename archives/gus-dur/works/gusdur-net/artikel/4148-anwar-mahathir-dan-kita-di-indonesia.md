@@ -29,8 +29,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kompas, 13 Oktober 1998.
 tts_source_note_added_at: '2026-12-05T17:36:08.585Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.439Z'
 ---
 Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 13 Oktober 1998.
+
+# Anwar, Mahathir, dan Kita di Indonesia
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Pada tanggal 21 September 1998 penulis mendapat telepon dari Nasir Tamara. Ia meminta penulis bersedia mendukung surat Adnan Buyung Nasution ke Malaysia, yang isinya memprotes penangkapan Anwar Ibrahim oleh Pemerintah Malaysia. Penulis meminta dibacakan pernyataan protes itu, yang berkesudahan dengan hilangnya anak kalimat “Anwar Ibrahim, seorang pejuang hak-hak asasi manusia” dan tertinggal “Anwar Ibrahim, mantan Wakil Perdana Menteri dan mantan Menteri Keuangan”. Dengan mencantumkan anak kalimat terakhir itu, penulis bersedia menandatangani surat Adnan Buyung Nasution itu. Ini sebagai pertanda bahwa penulis tidak berpihak kepada siapa pun dalam persengketaan antara Anwar Ibrahim dengan Perdana Menteri Malaysia Mahathir Mohamad. Dalam kenyataannya, memang sulit bagi orang luar untuk mengetahui apa yang terjadi di Negeri Jiran tersebut.
 

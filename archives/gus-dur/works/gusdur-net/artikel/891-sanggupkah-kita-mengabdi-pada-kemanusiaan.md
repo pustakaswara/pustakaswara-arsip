@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Memorandum, 15 September 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.637Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.580Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Memorandum, 15 September 2003.
+
+# Sanggupkah Kita Mengabdi pada Kemanusiaan?
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Ketika penulis menuju ke Kota Kampen di utara negeri Belanda, Senin (8/9/03) lalu, dengan tujuan ke sebuah restoran di kota kecil itu, guna menghormati pertemuan tahunan yang diselenggarakan oleh Yayasan Kolff. Prof. Dr. Kolff yang namanya dijadikan nama yayasan tersebut dan kini tinggal di Cleveland (AS) itu adalah seorang Belanda yang hidupnya diabdikan kepada kemanusiaan: membuat organ-organ sintetis/buatan untuk menolong manusia. Pada Perang Dunia (PD) II, ia memulai pengembangan jantung buatan (artificial heart) di Negeri Kincir Angin tersebut.
 

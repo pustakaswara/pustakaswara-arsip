@@ -29,8 +29,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Pelita.
 tts_source_note_added_at: '2026-12-05T17:36:08.578Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.385Z'
 ---
 Tulisan tahun 1989 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Pelita.
+
+# Maulid Nabi: Memerangi Orang Kristen?
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Peringatan Maulid Nabi Muhammad SAW, menurut sejarahnya dimulai di masa pemerintahan Salahuddin Al-Ayyubi. Penguasa dari dinasti Mamalik itu harus memobilisanikan kekuatan massa kaum muslimin. Melawan orang Kristen dalam Perang Salib, Salahuddin (dikenal di Barat dengan nama Saladin) menggunakan peristiwa Maulid Nabi sebagai salah satu senjata ampuh untuk menggelorakan semangat kaum muslimin.
 

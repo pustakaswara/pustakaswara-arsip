@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Duta Masyarakat, 1 Juni 2002.
 tts_source_note_added_at: '2026-12-05T17:36:08.600Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.495Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Duta Masyarakat, 1 Juni 2002.
+
+# Islam dan Kesejahteraan Rakyat
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Dalam ushul fiqh (teori hukum Islam), dikemukakan keharusan seorang pemimpin agar mementingkan kesejahteraan rakyat yang dipimpin, sebagai tugas yang tidak dapat tidak harus dilaksanakan: “kebijaksanaan dan tindakan Imam (pemimpin) harus terkait langsung dengan kesejahteraan rakyat yang dipimpin” (tasyarruf al-imam ‘ala al-ra’iyyah manuutun bi al-maslahah), menetapkan hal ini dengan sangat jelas. Tujuan berkuasa bukanlah kekuasaan itu sendiri, melainkan sesuatu yang lain, yang dirumuskan dengan kata kemaslahatan (al-maslahah). Prinsip kemaslahatan itu sendiri seringkali diterjemahkan dengan kata “kesejahteraan rakyat”, yang dalam ungkapan ekonom dosen Harvard dan mantan Duta Besar Amerika Serikat (AS) untuk India, sebagai “the affluent society”.
 

@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Sinar Harapan, 2 Mei 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.505Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.157Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Sinar Harapan, 2 Mei 2003.
+
+# Haruskah Inul Diberangus?
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Semula penulis hanya tertawa saja mendengar nama Inul, wanita muda yang menjadi anggota Fatayat Nahdlatul Ulama di anak cabang (Ancab) Japanan, Pasuruan, memang terdengar lucu. Antara lain karena istilah yang digunakan orang atas dirinya “ngebor”. Karena itulah penulis pernah mengatakan di muka umum bahwa salah satu jalan beraspal di kota Pasuruan berlubang-lubang karena sering di “bor” Inul. Bahkan sebelumnya, di muka ratusan ribu orang saat berceramah di Tuban pada upacara peringatan kewafatan (haul) Sunan Bonang, di tengah-tengah hujan lebat penulis mengucapkan selamat kepada hadirin atas datangnya Lebaran Haji tahun ini, dengan ucapan “Selamat ber Inul Adha”.
 

@@ -31,8 +31,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   (Media belum terlacak).
 tts_source_note_added_at: '2026-12-05T17:36:08.597Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.476Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di (Media belum terlacak).
+
+# Membaca Sejarah Lama (23)
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Sewaktu penulis ke Tapanuli Selatan (Tap-Sel), baru-baru ini, ia diterima oleh seorang raja adat yang memberikan kain ulos dan tutup kepala kepadanya, di samping menjamu makan siang secara adat. Setelah itu, ia ikut serta dalam mobil yang ditumpangi, hingga di sebuah pesantren di atas tanah miliknya, seluas sepuluh hektare dan disediakan bagi sebuah pembangunan pesantren di atas. Ia bercerita pada penulis tentang impiannya mengenai pesantren itu. Yang menarik adalah apa yang diperhatikan penulis; sebagai raja yang memimpin adat, ia justru dengan kata-katanya mencoba menghubungkan hukum adat dan pendidikan Islam. Untuk itu, ia mendirikan sebuah pesantren yang mau tidak mau merupakan sebuah gerakan agama, berbentuk lembaga pendidikan.
 

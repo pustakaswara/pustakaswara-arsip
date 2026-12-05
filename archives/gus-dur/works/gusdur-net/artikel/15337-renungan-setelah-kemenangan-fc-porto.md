@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kompas, 6 Juni 1987.
 tts_source_note_added_at: '2026-12-05T17:36:08.540Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.266Z'
 ---
 Tulisan tahun 1987 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 6 Juni 1987.
+
+# Renungan Setelah Kemenangan FC Porto
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Pertandingan final Champions Cup di Wina menjelang Lebaran pekan lalu memang mengasyikkan Pertandingan antara FC Bayern Munchen dan FC Porto di Stadion Pratar di Wina itu bukan hanya berupa pertarungan kebolehan memainkan bola oleh para pemain saja, tapi lebih-lebih lagi adalah pertempuran dua strategi yang disusun oleh para manajer masing-masing. Adu otak antara dua manajer yang satu mewakili juara Jerman Barat dan yang satunya lagi mencerminkan kepintaran merancang pertandingan oleh manajer kesebelasan juara Portugal tahun lalu.
 

@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Duta Masyarakat, 8 Juli 2002.
 tts_source_note_added_at: '2026-12-05T17:36:08.504Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.156Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Duta Masyarakat, 8 Juli 2002.
+
+# Islam dan Formalisme Ajarannya
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Dalam sejarah umat manusia, selalu terdapat kesenjangan antara teori dan praktik. Terkadang kesenjangan itu sangatlah besar, dan kadang kecil. Apa yang oleh paham komunisme dirumuskan dengan kata rakyat, dalam teori dimaksudkan untuk membela kepentingan orang kecil; tapi dalam praktik justru yang dibela terbanyak adalah kepentingan kaum aparatchik. Itu pun berlaku dalam orientasi paham tersebut, yang lebih banyak membela kepentingan penguasa daripada kepentingan rakyat kebanyakan. Karena itu, kita harus berhati-hati dalam merumuskan orientasi paham keislaman, agar tidak mengalami nasib seperti paham komunisme tersebut.
 

@@ -26,8 +26,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kedaulatan Rakyat, 28 Oktober 2003.
 tts_source_note_added_at: '2026-12-05T17:36:08.637Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.579Z'
 ---
 Tulisan tahun 2003 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kedaulatan Rakyat, 28 Oktober 2003.
+
+# Syariatisasi Hukum Nasional
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Dalam sebuah dialog antaragama di Tana Toraja pada Senin kemarin, oleh seorang mahasiswi Sekolah Tinggi Teologi di Rante Pao penulis ditanya pandangannya tentang beberapa keputusan syariatisasi hukum oleh beberapa Dewan Perwakilan Rakyat Daerah. Penulis menjawab bahwa dalam sebuah sidang kabinet sebelum ia lengser, diputuskan bahwa proses itu tidak boleh bertentangan dengan konstitusi/Undang-Undang Dasar yang kita miliki, dengan kata lain yang terjadi adalah proses menasionalisasikan sebagian dari hukum syariah. Dan proses syariatisasi hukum nasional itu berarti tetap adanya pemihakan kepada konstitusi, walaupun nama syariah masih dipakai. Penulis mengatakan, William Shakespeare pernah menyatakan: apa artinya sebuah nama (what is name)?
 

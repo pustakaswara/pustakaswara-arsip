@@ -29,8 +29,14 @@ tts_source_note_text: >-
   website GusDur.Net 2000; website seputar nu dan gus dur upload tgl 5 Februari
   2010.
 tts_source_note_added_at: '2026-12-05T17:36:08.522Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.187Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di website GusDur.Net 2000; website seputar nu dan gus dur upload tgl 5 Februari 2010.
+
+# Kekuasaan Manusia dan Kekuasaan Allah
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Dalam sebuah pengkajian di muka kamera Televisi Republik Indonesia, penulis ditanya melalui telpon, mengapakah Indonesia yang Loh jinawi (memiliki kekayaan alam yang luar biasa) sampai dianggap negara ke-6 di dunia yang paling banyak koruptornya? Dalam memberikan jawaban, penulis menunjuk kepada sistim pemerintah yang salah, sebagaimana yang kita miliki saat ini. Karenanya yang harus di lakukan dalam hal ini, adalah menciptakan sistim pemerintah yang sesuai dengan kebutuhan kita sebagai bangsa, ini adalah jawaban sederhana, yang ingin dikupas lebih jauh dalam tulisan ini kekurangan inilah yang harus diperbaiki untuk kepentingan kita sendiri di masa depan.
 

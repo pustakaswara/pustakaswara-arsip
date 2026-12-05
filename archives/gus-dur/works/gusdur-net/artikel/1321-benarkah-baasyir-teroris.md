@@ -31,8 +31,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Duta Masyarakat, Agustus 2006.
 tts_source_note_added_at: '2026-12-05T17:36:08.519Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.182Z'
 ---
 Tulisan tahun 2006 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Duta Masyarakat, Agustus 2006.
+
+# Benarkah Ba’asyir Teroris?
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Laporan dari berbagai pihak, baik intelejen maupun bukan, menunjukkan bahwa Abu Bakar Ba’asyir termasuk pimpinan Jama’ah Islamiah (JI) di kawasan Asia Tenggara. Dewan Keamanan (DK) Perserikatan Bangsa-Bangsa (PBB) telah memasukkan JI tersebut ke dalam daftar organisasi terorisme intemasional sebagai perkumpulan ke-88. Tetapi kesimpulan tersebut disanggah oleh berbagai kalangan, termasuk para pengamat yang menulis sebuah analisis tentang keputusan DK-PBB itu. Manakah yang benar antara kedua pandangan tersebut? Kita perlu berhati-hati, walaupun pihak Departemen Luar Negeri Departemen Pertahanan-Kepolisian Negara telah mencapai kesimpulan dan mendukung Resolusi DK PBB itu.
 

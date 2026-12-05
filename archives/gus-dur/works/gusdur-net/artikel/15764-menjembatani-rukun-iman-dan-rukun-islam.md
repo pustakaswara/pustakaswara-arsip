@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Majalah Amanah No.89, 1-4 Desember 1989.
 tts_source_note_added_at: '2026-12-05T17:36:08.542Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.272Z'
 ---
 Tulisan tahun 1989 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Amanah No.89, 1-4 Desember 1989.
+
+# Menjembatani Rukun Iman dan Rukun Islam
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Kenapa umat Islam tidak begitu peduli dengan masalah-masalah sosial, padahal ayat-ayat tentang itu demikian banyak dan jelas? Mengapa misalnya perjuangan dengan harta tidak banyak dilakukan, padahal hampir dalam semua ayat tentang jihad, perjuangan dengan harta benda disebut lebih dahulu sebelum jihad dengan jiwa (perang)? Pertanyaan ini juga perlu direnungkan kalangan NU.
 

@@ -29,8 +29,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Media Indonesia, 12 Desember 1998.
 tts_source_note_added_at: '2026-12-05T17:36:08.588Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.445Z'
 ---
 Tulisan tahun 1998 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Media Indonesia, 12 Desember 1998.
+
+# Fundamentalisme
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Kata fundamentalisme, sebenarnya telah berkembang dari artinya semula. Berangkat dari pengertian Kristen, ia berhenti pada pengertian untuk semua agama. Dalam pengertian semula, kata ini berarti gerakan-gerakan yang menunjukkan fanatisme agama dan militansi terhadap ajaran-ajaran kitab suci.
 

@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Kompas, 14 September 1991.
 tts_source_note_added_at: '2026-12-05T17:36:08.580Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.388Z'
 ---
 Tulisan tahun 1991 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Kompas, 14 September 1991.
+
+# Kisah Tiga Berita: ABRI dan Islam dalam Dialog Politik
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Berita adalah fakta, dalam arti kejadian yang dilaporkan secara apa adanya oleh sang pelapor. Sebaliknya, kisah adalah sesuatu yang tidak terjadi dalam kenyataan. Namun, sering juga terjadi bahwa pemberitaan dilakukan begitu rupa, sehingga yang dimengerti oleh pendengar atau pembaca berita menjadi sangat jauh dari yang terjadi sebenarnya. Dalam hal ini, medium penyampai berita memikul tanggung jawab besar, agar jangan sampai pemberitaan yang dilakukannya menyimpang dari kenyataan. Jika terlalu banyak hal itu dilakukan, baik karena kelalaian maupun kesengajaan, kredibilitas medium itu sendirilah yang akan menjadi taruhan.
 

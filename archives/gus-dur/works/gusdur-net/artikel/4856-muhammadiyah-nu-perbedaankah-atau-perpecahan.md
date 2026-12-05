@@ -31,8 +31,14 @@ tts_source_note_text: >-
   Buku Kumpulan Kolom dan Artikel KH. Abdurrahman Wahid Selama Era Lengser
   (2002).
 tts_source_note_added_at: '2026-12-05T17:36:08.597Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.480Z'
 ---
 Tulisan tahun 2002 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Buku Kumpulan Kolom dan Artikel KH. Abdurrahman Wahid Selama Era Lengser (2002).
+
+# Muhammadiyah-NU: Perbedaankah atau Perpecahan?
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Ketika Muhammadiyah didirikan pada tahun 1912, KH. M. Hasyim Asy’ari dari Tebuireng, Jombang, menanyakan siapa pendirinya. Mendengar jawaban KH. Ahmad Dahlan, beliau ganti bertanya, adakah orang itu santri yang bersama beliau mengaji pada KH. Sholeh Darat (Semarang)? Ketika memperoleh kepastian bahwa KH. Ahmad Dahlan itu adalah orang yang dimaksud tersebut, beliau mengatakan tentu Muhammadiyah organisasi yang baik, karena tokoh pendiri tersebut adalah orang baik. Hal ini dapat kita benarkan, kalau kita ikuti sejarah Muhammadiyah. Tekanan pada pendidikan, kesehatan dan kegiatan-kegiatan sosial menunjukkan hal itu dengan nyata.
 

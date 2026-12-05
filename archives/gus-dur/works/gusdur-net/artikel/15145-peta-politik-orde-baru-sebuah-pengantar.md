@@ -28,8 +28,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Harian Media Indonesia, 1994.
 tts_source_note_added_at: '2026-12-05T17:36:08.539Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.264Z'
 ---
 Tulisan tahun 1994 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Harian Media Indonesia, 1994.
+
+# Peta Politik Orde Baru: Sebuah Pengantar
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Dalam dua dekade terakhir ini, demikian berlimpah produksi teori yang tumbuh-berkembang dan berlomba memberi nama jenis otoriterisme yang sedang berlangsung (jaman Orde Baru, red) di negeri ini. Orang membuat model dan skenario, mencoba memprediksi berdasarkan variabel-variabel ekonomi-politik, kemana arah dan akhir otoriterisme itu. Tidak satupun yang sukses. Pertarungan ideologis, pertengkaran akademis yang terus berlangsung untuk menerangkan perangai Orde Baru, yaitu antara mereka yang menelusuri lewat jalur persitensi budaya, dan mereka yang memintasnya lewat jalur negara dan kelas, tidak juga mampu menambah pengertian kita tentang peta politik.
 

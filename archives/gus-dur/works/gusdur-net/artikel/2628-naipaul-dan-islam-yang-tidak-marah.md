@@ -32,8 +32,14 @@ tts_source_note_text: >-
   Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di
   Majalah Tempo No.49 Th.XI, 6 Februari 1982.
 tts_source_note_added_at: '2026-12-05T17:36:08.567Z'
+body_formatted: true
+body_formatted_at: '2026-12-05T17:53:15.340Z'
 ---
 Tulisan tahun 1982 Masehi ini ditulis oleh K.H. Abdurrahman Wahid (Gus Dur), Presiden RI ke-4 (1999-2001 M), dari arsip GusDur.Net, pertama kali dimuat di Majalah Tempo No.49 Th.XI, 6 Februari 1982.
+
+# Naipaul dan Islam yang Tidak Marah
+
+Oleh: K.H. Abdurrahman Wahid (Presiden RI ke-4, 1940-2009 M)
 
 Kunjungan V.S. Naipaul ke tempat “bangsa muslim” Asia di tahun 1979 ternyata membawanya pada sesuatu yang dicari sejak semula: Islam yang marah.
 
