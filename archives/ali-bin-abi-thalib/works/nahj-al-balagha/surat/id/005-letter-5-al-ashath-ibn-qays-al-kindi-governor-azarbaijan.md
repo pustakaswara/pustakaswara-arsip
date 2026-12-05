@@ -26,14 +26,16 @@ translated_at: '2026-12-04T10:47:20.025Z'
 arabic_stripped: true
 arabic_stripped_at: '2026-12-04T11:02:57.159Z'
 tts_source_note: true
-tts_source_note_added_at: '2026-12-05T15:40:45.697Z'
+tts_source_note_added_at: '2026-12-05T16:02:37.988Z'
 tts_source_note_text: >-
-  Surat ini ditulis oleh Ali bin Abi Thalib pada abad ke-7 Masehi atau abad ke-1
-  Hijriah, kemudian dikumpulkan oleh Syarif ar-Radhi dalam kitab Nahj al-Balagha
-  yang diselesaikan pada bulan Rajab tahun 400 Hijriah atau sekitar tahun 1010
-  Masehi, pada akhir abad ke-4 Hijriah atau abad ke-10 hingga ke-11 Masehi.
+  Surat ini ditulis oleh Ali bin Abi Thalib pada masa kekhalifahannya sebagai
+  Khalifah ke-4, yaitu tahun 35 sampai 40 Hijriah atau 656 sampai 661 Masehi,
+  abad ke-7 Masehi atau pertengahan abad ke-1 Hijriah, kemudian dikumpulkan oleh
+  Syarif ar-Radhi dalam kitab Nahj al-Balagha yang diselesaikan pada bulan Rajab
+  tahun 400 Hijriah atau sekitar tahun 1010 Masehi, pada akhir abad ke-4 Hijriah
+  atau abad ke-10 hingga ke-11 Masehi.
 ---
-Surat ini ditulis oleh Ali bin Abi Thalib pada abad ke-7 Masehi atau abad ke-1 Hijriah, kemudian dikumpulkan oleh Syarif ar-Radhi dalam kitab Nahj al-Balagha yang diselesaikan pada bulan Rajab tahun 400 Hijriah atau sekitar tahun 1010 Masehi, pada akhir abad ke-4 Hijriah atau abad ke-10 hingga ke-11 Masehi.
+Surat ini ditulis oleh Ali bin Abi Thalib pada masa kekhalifahannya sebagai Khalifah ke-4, yaitu tahun 35 sampai 40 Hijriah atau 656 sampai 661 Masehi, abad ke-7 Masehi atau pertengahan abad ke-1 Hijriah, kemudian dikumpulkan oleh Syarif ar-Radhi dalam kitab Nahj al-Balagha yang diselesaikan pada bulan Rajab tahun 400 Hijriah atau sekitar tahun 1010 Masehi, pada akhir abad ke-4 Hijriah atau abad ke-10 hingga ke-11 Masehi.
 
 Tentu saja, tugas Anda 1 bukanlah sedikit pun bagi Anda, tetapi itu adalah amanah yang ada di leher Anda, dan Anda telah dipercayakan untuk melindungi (rakyat) atas nama atasan Anda. Bukanlah hak Anda untuk bersikap menindas terhadap penguasa, atau mengambil risiko kecuali atas dasar yang kuat. Di tanganmu kamu mempunyai dana yang merupakan milik Allah, Yang Maha Kuasa dan Maha Mulia, dan kamu memegang tanggung jawabnya sampai kamu menyerahkannya kepadaku. Mungkin, saya tidak akan menjadi salah satu penguasa yang buruk bagi Anda, dan masalah ini sudah berakhir.
 

@@ -66,18 +66,23 @@ function stripU(obj: any): any {
 
 // Default notes per known source × category. Each note carries BOTH time
 // periods the user asked for:
-//   1. When Ali bin Abi Thalib said/wrote the work (his lifetime = abad ke-7
-//      Masehi / abad ke-1 Hijriah; he lived ~599-661 CE / 23 BH-40 AH).
-//   2. When Syarif ar-Radhi compiled Nahj al-Balagha (completed Rajab 400 H
-//      / ~1010 CE; ar-Radhi lived 970-1015 CE / 359-406 H).
+//   1. When Ali bin Abi Thalib said/wrote the work — using his caliphate
+//      period (35-40 AH / 656-661 CE) as the default. This is historically
+//      accurate: the vast majority of his sermons, letters, and sayings in
+//      Nahj al-Balagha date from his time as the 4th Caliph. (A small number
+//      may predate his caliphate, but using the caliphate window is far more
+//      accurate than the misleading "abad ke-1 Hijriah" which covers the
+//      Prophet's lifetime, when Ali was not yet producing these works.)
+//   2. When Syarif ar-Radhi compiled Nahj al-Balagha (completed Rajab 400 AH
+//      / ~1010 CE; ar-Radhi lived 970-1015 CE / 359-406 AH).
 // Both periods include Hijri year, Masehi year, and abad (century).
 const DEFAULT_NOTES: Record<string, Record<string, string>> = {
   'Nahj al-Balagha': {
-    khutbah: 'Khutbah ini disampaikan oleh Ali bin Abi Thalib pada abad ke-7 Masehi atau abad ke-1 Hijriah, kemudian dikumpulkan oleh Syarif ar-Radhi dalam kitab Nahj al-Balagha yang diselesaikan pada bulan Rajab tahun 400 Hijriah atau sekitar tahun 1010 Masehi, pada akhir abad ke-4 Hijriah atau abad ke-10 hingga ke-11 Masehi.',
-    surat: 'Surat ini ditulis oleh Ali bin Abi Thalib pada abad ke-7 Masehi atau abad ke-1 Hijriah, kemudian dikumpulkan oleh Syarif ar-Radhi dalam kitab Nahj al-Balagha yang diselesaikan pada bulan Rajab tahun 400 Hijriah atau sekitar tahun 1010 Masehi, pada akhir abad ke-4 Hijriah atau abad ke-10 hingga ke-11 Masehi.',
-    hikmah: 'Hikmah ini diucapkan oleh Ali bin Abi Thalib pada abad ke-7 Masehi atau abad ke-1 Hijriah, kemudian dikumpulkan oleh Syarif ar-Radhi dalam kitab Nahj al-Balagha yang diselesaikan pada bulan Rajab tahun 400 Hijriah atau sekitar tahun 1010 Masehi, pada akhir abad ke-4 Hijriah atau abad ke-10 hingga ke-11 Masehi.',
-    quotes: 'Kumpulan kutipan ini diucapkan oleh Ali bin Abi Thalib pada abad ke-7 Masehi atau abad ke-1 Hijriah, kemudian dikumpulkan oleh Syarif ar-Radhi dalam kitab Nahj al-Balagha yang diselesaikan pada bulan Rajab tahun 400 Hijriah atau sekitar tahun 1010 Masehi, pada akhir abad ke-4 Hijriah atau abad ke-10 hingga ke-11 Masehi.',
-    default: 'Karya ini berasal dari Ali bin Abi Thalib pada abad ke-7 Masehi atau abad ke-1 Hijriah, kemudian dikumpulkan oleh Syarif ar-Radhi dalam kitab Nahj al-Balagha yang diselesaikan pada bulan Rajab tahun 400 Hijriah atau sekitar tahun 1010 Masehi, pada akhir abad ke-4 Hijriah atau abad ke-10 hingga ke-11 Masehi.',
+    khutbah: 'Khutbah ini disampaikan oleh Ali bin Abi Thalib pada masa kekhalifahannya sebagai Khalifah ke-4, yaitu tahun 35 sampai 40 Hijriah atau 656 sampai 661 Masehi, abad ke-7 Masehi atau pertengahan abad ke-1 Hijriah, kemudian dikumpulkan oleh Syarif ar-Radhi dalam kitab Nahj al-Balagha yang diselesaikan pada bulan Rajab tahun 400 Hijriah atau sekitar tahun 1010 Masehi, pada akhir abad ke-4 Hijriah atau abad ke-10 hingga ke-11 Masehi.',
+    surat: 'Surat ini ditulis oleh Ali bin Abi Thalib pada masa kekhalifahannya sebagai Khalifah ke-4, yaitu tahun 35 sampai 40 Hijriah atau 656 sampai 661 Masehi, abad ke-7 Masehi atau pertengahan abad ke-1 Hijriah, kemudian dikumpulkan oleh Syarif ar-Radhi dalam kitab Nahj al-Balagha yang diselesaikan pada bulan Rajab tahun 400 Hijriah atau sekitar tahun 1010 Masehi, pada akhir abad ke-4 Hijriah atau abad ke-10 hingga ke-11 Masehi.',
+    hikmah: 'Hikmah ini diucapkan oleh Ali bin Abi Thalib pada masa kekhalifahannya sebagai Khalifah ke-4, yaitu tahun 35 sampai 40 Hijriah atau 656 sampai 661 Masehi, abad ke-7 Masehi atau pertengahan abad ke-1 Hijriah, kemudian dikumpulkan oleh Syarif ar-Radhi dalam kitab Nahj al-Balagha yang diselesaikan pada bulan Rajab tahun 400 Hijriah atau sekitar tahun 1010 Masehi, pada akhir abad ke-4 Hijriah atau abad ke-10 hingga ke-11 Masehi.',
+    quotes: 'Kumpulan kutipan ini diucapkan oleh Ali bin Abi Thalib pada masa kekhalifahannya sebagai Khalifah ke-4, yaitu tahun 35 sampai 40 Hijriah atau 656 sampai 661 Masehi, abad ke-7 Masehi atau pertengahan abad ke-1 Hijriah, kemudian dikumpulkan oleh Syarif ar-Radhi dalam kitab Nahj al-Balagha yang diselesaikan pada bulan Rajab tahun 400 Hijriah atau sekitar tahun 1010 Masehi, pada akhir abad ke-4 Hijriah atau abad ke-10 hingga ke-11 Masehi.',
+    default: 'Karya ini berasal dari Ali bin Abi Thalib pada masa kekhalifahannya sebagai Khalifah ke-4, yaitu tahun 35 sampai 40 Hijriah atau 656 sampai 661 Masehi, abad ke-7 Masehi atau pertengahan abad ke-1 Hijriah, kemudian dikumpulkan oleh Syarif ar-Radhi dalam kitab Nahj al-Balagha yang diselesaikan pada bulan Rajab tahun 400 Hijriah atau sekitar tahun 1010 Masehi, pada akhir abad ke-4 Hijriah atau abad ke-10 hingga ke-11 Masehi.',
   },
 };
 
@@ -85,7 +90,7 @@ const DEFAULT_NOTES: Record<string, Record<string, string>> = {
 // re-runs idempotent: we strip any of these from the start of the body before
 // prepending the new note, so --force never produces duplicate notes.
 const LEGACY_NOTES_TO_STRIP: string[] = [
-  // v1 (century only)
+  // v1 (century only, no Ali period)
   'Khutbah ini berasal dari kitab Nahj al-Balagha, yang dikumpulkan oleh Syarif ar-Radhi pada abad ke-10 Masehi.',
   'Surat ini berasal dari kitab Nahj al-Balagha, yang dikumpulkan oleh Syarif ar-Radhi pada abad ke-10 Masehi.',
   'Hikmah ini berasal dari kitab Nahj al-Balagha, yang dikumpulkan oleh Syarif ar-Radhi pada abad ke-10 Masehi.',
@@ -97,6 +102,12 @@ const LEGACY_NOTES_TO_STRIP: string[] = [
   'Hikmah ini berasal dari kitab Nahj al-Balagha, yang dikumpulkan oleh Syarif ar-Radhi, diselesaikan pada bulan Rajab tahun 400 Hijriah atau sekitar tahun 1010 Masehi.',
   'Kumpulan kutipan ini berasal dari kitab Nahj al-Balagha, yang dikumpulkan oleh Syarif ar-Radhi, diselesaikan pada bulan Rajab tahun 400 Hijriah atau sekitar tahun 1010 Masehi.',
   'Karya ini berasal dari kitab Nahj al-Balagha, yang dikumpulkan oleh Syarif ar-Radhi, diselesaikan pada bulan Rajab tahun 400 Hijriah atau sekitar tahun 1010 Masehi.',
+  // v3 (had Ali period but misleading "abad ke-1 Hijriah" without caliphate context)
+  'Khutbah ini disampaikan oleh Ali bin Abi Thalib pada abad ke-7 Masehi atau abad ke-1 Hijriah, kemudian dikumpulkan oleh Syarif ar-Radhi dalam kitab Nahj al-Balagha yang diselesaikan pada bulan Rajab tahun 400 Hijriah atau sekitar tahun 1010 Masehi, pada akhir abad ke-4 Hijriah atau abad ke-10 hingga ke-11 Masehi.',
+  'Surat ini ditulis oleh Ali bin Abi Thalib pada abad ke-7 Masehi atau abad ke-1 Hijriah, kemudian dikumpulkan oleh Syarif ar-Radhi dalam kitab Nahj al-Balagha yang diselesaikan pada bulan Rajab tahun 400 Hijriah atau sekitar tahun 1010 Masehi, pada akhir abad ke-4 Hijriah atau abad ke-10 hingga ke-11 Masehi.',
+  'Hikmah ini diucapkan oleh Ali bin Abi Thalib pada abad ke-7 Masehi atau abad ke-1 Hijriah, kemudian dikumpulkan oleh Syarif ar-Radhi dalam kitab Nahj al-Balagha yang diselesaikan pada bulan Rajab tahun 400 Hijriah atau sekitar tahun 1010 Masehi, pada akhir abad ke-4 Hijriah atau abad ke-10 hingga ke-11 Masehi.',
+  'Kumpulan kutipan ini diucapkan oleh Ali bin Abi Thalib pada abad ke-7 Masehi atau abad ke-1 Hijriah, kemudian dikumpulkan oleh Syarif ar-Radhi dalam kitab Nahj al-Balagha yang diselesaikan pada bulan Rajab tahun 400 Hijriah atau sekitar tahun 1010 Masehi, pada akhir abad ke-4 Hijriah atau abad ke-10 hingga ke-11 Masehi.',
+  'Karya ini berasal dari Ali bin Abi Thalib pada abad ke-7 Masehi atau abad ke-1 Hijriah, kemudian dikumpulkan oleh Syarif ar-Radhi dalam kitab Nahj al-Balagha yang diselesaikan pada bulan Rajab tahun 400 Hijriah atau sekitar tahun 1010 Masehi, pada akhir abad ke-4 Hijriah atau abad ke-10 hingga ke-11 Masehi.',
   // Also include current notes (for when re-running to refresh)
   ...Object.values(DEFAULT_NOTES['Nahj al-Balagha'] || {}),
 ];

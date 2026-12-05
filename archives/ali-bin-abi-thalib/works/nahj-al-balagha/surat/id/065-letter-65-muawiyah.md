@@ -26,14 +26,16 @@ translated_at: '2026-12-04T10:50:15.859Z'
 arabic_stripped: true
 arabic_stripped_at: '2026-12-04T11:02:57.188Z'
 tts_source_note: true
-tts_source_note_added_at: '2026-12-05T15:40:45.716Z'
+tts_source_note_added_at: '2026-12-05T16:02:38.017Z'
 tts_source_note_text: >-
-  Surat ini ditulis oleh Ali bin Abi Thalib pada abad ke-7 Masehi atau abad ke-1
-  Hijriah, kemudian dikumpulkan oleh Syarif ar-Radhi dalam kitab Nahj al-Balagha
-  yang diselesaikan pada bulan Rajab tahun 400 Hijriah atau sekitar tahun 1010
-  Masehi, pada akhir abad ke-4 Hijriah atau abad ke-10 hingga ke-11 Masehi.
+  Surat ini ditulis oleh Ali bin Abi Thalib pada masa kekhalifahannya sebagai
+  Khalifah ke-4, yaitu tahun 35 sampai 40 Hijriah atau 656 sampai 661 Masehi,
+  abad ke-7 Masehi atau pertengahan abad ke-1 Hijriah, kemudian dikumpulkan oleh
+  Syarif ar-Radhi dalam kitab Nahj al-Balagha yang diselesaikan pada bulan Rajab
+  tahun 400 Hijriah atau sekitar tahun 1010 Masehi, pada akhir abad ke-4 Hijriah
+  atau abad ke-10 hingga ke-11 Masehi.
 ---
-Surat ini ditulis oleh Ali bin Abi Thalib pada abad ke-7 Masehi atau abad ke-1 Hijriah, kemudian dikumpulkan oleh Syarif ar-Radhi dalam kitab Nahj al-Balagha yang diselesaikan pada bulan Rajab tahun 400 Hijriah atau sekitar tahun 1010 Masehi, pada akhir abad ke-4 Hijriah atau abad ke-10 hingga ke-11 Masehi.
+Surat ini ditulis oleh Ali bin Abi Thalib pada masa kekhalifahannya sebagai Khalifah ke-4, yaitu tahun 35 sampai 40 Hijriah atau 656 sampai 661 Masehi, abad ke-7 Masehi atau pertengahan abad ke-1 Hijriah, kemudian dikumpulkan oleh Syarif ar-Radhi dalam kitab Nahj al-Balagha yang diselesaikan pada bulan Rajab tahun 400 Hijriah atau sekitar tahun 1010 Masehi, pada akhir abad ke-4 Hijriah atau abad ke-10 hingga ke-11 Masehi.
 
 Sekaranglah saatnya kalian mengambil manfaat dengan melihat secara jernih perkara-perkara yang pokok, karena kalian telah menempuh jejak nenek moyang kalian dengan membuat pernyataan-pernyataan yang salah, menyebarkan gagasan-gagasan yang salah dan tidak benar, mengklaim bagi diri kalian sendiri apa yang jauh di atas kalian dan menuntut apa yang tidak diperuntukkan bagi kalian, karena kalian ingin lari dari kebenaran dan memberontak terhadap apa yang lebih lekat pada daging dan darah kalian, yaitu apa yang didengar oleh telinga kalian yang paling dalam dan yang memenuhi dada kalian. Dan setelah meninggalkan hak, tidak ada yang tersisa kecuali kesesatan yang nyata, dan setelah mengabaikan pernyataan (yang jelas), tidak ada apa pun kecuali kebingungan. Oleh karena itu hendaknya kamu menjaga (dirimu sendiri) terhadap keragu-raguan dan akibat-akibat buruk dari kebingungan, karena sudah lama kenakalan telah menyingkap tabirnya dan kesuramannya telah membutakan matamu.
 

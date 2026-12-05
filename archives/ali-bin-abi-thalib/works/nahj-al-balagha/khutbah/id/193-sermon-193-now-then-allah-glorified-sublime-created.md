@@ -26,15 +26,16 @@ translated_at: '2026-12-04T10:44:52.297Z'
 arabic_stripped: true
 arabic_stripped_at: '2026-12-04T11:02:57.083Z'
 tts_source_note: true
-tts_source_note_added_at: '2026-12-05T15:40:45.604Z'
+tts_source_note_added_at: '2026-12-05T16:02:37.894Z'
 tts_source_note_text: >-
-  Khutbah ini disampaikan oleh Ali bin Abi Thalib pada abad ke-7 Masehi atau
-  abad ke-1 Hijriah, kemudian dikumpulkan oleh Syarif ar-Radhi dalam kitab Nahj
-  al-Balagha yang diselesaikan pada bulan Rajab tahun 400 Hijriah atau sekitar
-  tahun 1010 Masehi, pada akhir abad ke-4 Hijriah atau abad ke-10 hingga ke-11
-  Masehi.
+  Khutbah ini disampaikan oleh Ali bin Abi Thalib pada masa kekhalifahannya
+  sebagai Khalifah ke-4, yaitu tahun 35 sampai 40 Hijriah atau 656 sampai 661
+  Masehi, abad ke-7 Masehi atau pertengahan abad ke-1 Hijriah, kemudian
+  dikumpulkan oleh Syarif ar-Radhi dalam kitab Nahj al-Balagha yang diselesaikan
+  pada bulan Rajab tahun 400 Hijriah atau sekitar tahun 1010 Masehi, pada akhir
+  abad ke-4 Hijriah atau abad ke-10 hingga ke-11 Masehi.
 ---
-Khutbah ini disampaikan oleh Ali bin Abi Thalib pada abad ke-7 Masehi atau abad ke-1 Hijriah, kemudian dikumpulkan oleh Syarif ar-Radhi dalam kitab Nahj al-Balagha yang diselesaikan pada bulan Rajab tahun 400 Hijriah atau sekitar tahun 1010 Masehi, pada akhir abad ke-4 Hijriah atau abad ke-10 hingga ke-11 Masehi.
+Khutbah ini disampaikan oleh Ali bin Abi Thalib pada masa kekhalifahannya sebagai Khalifah ke-4, yaitu tahun 35 sampai 40 Hijriah atau 656 sampai 661 Masehi, abad ke-7 Masehi atau pertengahan abad ke-1 Hijriah, kemudian dikumpulkan oleh Syarif ar-Radhi dalam kitab Nahj al-Balagha yang diselesaikan pada bulan Rajab tahun 400 Hijriah atau sekitar tahun 1010 Masehi, pada akhir abad ke-4 Hijriah atau abad ke-10 hingga ke-11 Masehi.
 
 Diriwayatkan bahwa seorang sahabat Amirul Mukminin bernama Hammam1 yang merupakan seorang laki-laki yang taat beribadah berkata kepadanya, “Wahai Amirul Mu’minin, gambarkan kepadaku orang yang bertakwa itu sedemikian rupa seolah-olah aku melihat mereka.” Amir al-Mu’minin menghindari jawaban tersebut dan berkata, “Wahai Hammam, bertakwalah kepada Allah dan berbuatlah yang baik karena ‘Sesungguhnya Allah beserta orang-orang yang menjaga (dirinya dari kejahatan), dan orang-orang yang berbuat baik (kepada orang lain)’” (Qur'an, 16:128). Hammam tidak puas dengan hal ini dan mendorongnya untuk berbicara. Setelah itu, Amirul Mukminin memuji Allah dan mengagungkan-Nya serta memohon rahmat-Nya kepada Nabi Muhammad SAW lalu bersabda:
 

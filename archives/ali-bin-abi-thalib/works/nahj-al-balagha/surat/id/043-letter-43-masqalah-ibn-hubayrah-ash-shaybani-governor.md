@@ -28,14 +28,16 @@ translated_at: '2026-12-04T10:49:52.575Z'
 arabic_stripped: true
 arabic_stripped_at: '2026-12-04T11:02:57.182Z'
 tts_source_note: true
-tts_source_note_added_at: '2026-12-05T15:40:45.711Z'
+tts_source_note_added_at: '2026-12-05T16:02:38.012Z'
 tts_source_note_text: >-
-  Surat ini ditulis oleh Ali bin Abi Thalib pada abad ke-7 Masehi atau abad ke-1
-  Hijriah, kemudian dikumpulkan oleh Syarif ar-Radhi dalam kitab Nahj al-Balagha
-  yang diselesaikan pada bulan Rajab tahun 400 Hijriah atau sekitar tahun 1010
-  Masehi, pada akhir abad ke-4 Hijriah atau abad ke-10 hingga ke-11 Masehi.
+  Surat ini ditulis oleh Ali bin Abi Thalib pada masa kekhalifahannya sebagai
+  Khalifah ke-4, yaitu tahun 35 sampai 40 Hijriah atau 656 sampai 661 Masehi,
+  abad ke-7 Masehi atau pertengahan abad ke-1 Hijriah, kemudian dikumpulkan oleh
+  Syarif ar-Radhi dalam kitab Nahj al-Balagha yang diselesaikan pada bulan Rajab
+  tahun 400 Hijriah atau sekitar tahun 1010 Masehi, pada akhir abad ke-4 Hijriah
+  atau abad ke-10 hingga ke-11 Masehi.
 ---
-Surat ini ditulis oleh Ali bin Abi Thalib pada abad ke-7 Masehi atau abad ke-1 Hijriah, kemudian dikumpulkan oleh Syarif ar-Radhi dalam kitab Nahj al-Balagha yang diselesaikan pada bulan Rajab tahun 400 Hijriah atau sekitar tahun 1010 Masehi, pada akhir abad ke-4 Hijriah atau abad ke-10 hingga ke-11 Masehi.
+Surat ini ditulis oleh Ali bin Abi Thalib pada masa kekhalifahannya sebagai Khalifah ke-4, yaitu tahun 35 sampai 40 Hijriah atau 656 sampai 661 Masehi, abad ke-7 Masehi atau pertengahan abad ke-1 Hijriah, kemudian dikumpulkan oleh Syarif ar-Radhi dalam kitab Nahj al-Balagha yang diselesaikan pada bulan Rajab tahun 400 Hijriah atau sekitar tahun 1010 Masehi, pada akhir abad ke-4 Hijriah atau abad ke-10 hingga ke-11 Masehi.
 
 Aku mengetahui tentang kamu suatu perkara yang jika kamu melakukannya, kamu telah membuat Allahmu murka dan tidak menaati Imammu. Anda membagi-bagikan kepada orang-orang Arab (Badui) sanak saudara Anda yang cenderung kepada Anda harta milik umat Islam yang mereka kumpulkan dari sisa tombak dan kuda mereka dan yang menjadi darah mereka tertumpah. Demi Allah yang menumbuhkan benih dan menciptakan makhluk hidup, jika ini benar, kamu akan direndahkan dalam pandanganku dan kamu akan menjadi ringan. Oleh karena itu, janganlah kamu meremehkan kewajiban Tuhanmu dan janganlah kamu mereformasi duniamu dengan merusak agamamu, karena dengan demikian kamu akan termasuk orang-orang yang merugi dalam perbuatan (kamu).
 

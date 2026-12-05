@@ -26,13 +26,15 @@ translated_at: '2026-12-04T10:50:03.837Z'
 arabic_stripped: true
 arabic_stripped_at: '2026-12-04T11:02:57.183Z'
 tts_source_note: true
-tts_source_note_added_at: '2026-12-05T15:40:45.713Z'
+tts_source_note_added_at: '2026-12-05T16:02:38.014Z'
 tts_source_note_text: >-
-  Surat ini ditulis oleh Ali bin Abi Thalib pada abad ke-7 Masehi atau abad ke-1
-  Hijriah, kemudian dikumpulkan oleh Syarif ar-Radhi dalam kitab Nahj al-Balagha
-  yang diselesaikan pada bulan Rajab tahun 400 Hijriah atau sekitar tahun 1010
-  Masehi, pada akhir abad ke-4 Hijriah atau abad ke-10 hingga ke-11 Masehi.
+  Surat ini ditulis oleh Ali bin Abi Thalib pada masa kekhalifahannya sebagai
+  Khalifah ke-4, yaitu tahun 35 sampai 40 Hijriah atau 656 sampai 661 Masehi,
+  abad ke-7 Masehi atau pertengahan abad ke-1 Hijriah, kemudian dikumpulkan oleh
+  Syarif ar-Radhi dalam kitab Nahj al-Balagha yang diselesaikan pada bulan Rajab
+  tahun 400 Hijriah atau sekitar tahun 1010 Masehi, pada akhir abad ke-4 Hijriah
+  atau abad ke-10 hingga ke-11 Masehi.
 ---
-Surat ini ditulis oleh Ali bin Abi Thalib pada abad ke-7 Masehi atau abad ke-1 Hijriah, kemudian dikumpulkan oleh Syarif ar-Radhi dalam kitab Nahj al-Balagha yang diselesaikan pada bulan Rajab tahun 400 Hijriah atau sekitar tahun 1010 Masehi, pada akhir abad ke-4 Hijriah atau abad ke-10 hingga ke-11 Masehi.
+Surat ini ditulis oleh Ali bin Abi Thalib pada masa kekhalifahannya sebagai Khalifah ke-4, yaitu tahun 35 sampai 40 Hijriah atau 656 sampai 661 Masehi, abad ke-7 Masehi atau pertengahan abad ke-1 Hijriah, kemudian dikumpulkan oleh Syarif ar-Radhi dalam kitab Nahj al-Balagha yang diselesaikan pada bulan Rajab tahun 400 Hijriah atau sekitar tahun 1010 Masehi, pada akhir abad ke-4 Hijriah atau abad ke-10 hingga ke-11 Masehi.
 
 Sekarang, salat Zuhur bersama orang-orang dilakukan ketika naungan dinding kandang kambing sama dengan dinding. Sholat ashar bersama mereka dilakukan saat matahari masih bersinar pada siang hari yang cukup untuk menempuh jarak dua farsakh (sekitar enam mil). Ucapkan salat maghrib ketika orang yang berpuasa mengakhiri puasanya dan jamaah bergegas (dari `Arafat) ke Mina. Ucapkanlah salat `isha' (malam) bersama mereka ketika senja telah hilang dan hingga sepertiga malam. Ucapkanlah salat subuh bersama mereka ketika seorang laki-laki dapat mengenali wajah temannya. Sholatlah bersama-sama dengan orang-orang sebagaimana yang dilakukan oleh orang-orang yang paling lemah dan tidak menjadi sumber masalah bagi mereka.

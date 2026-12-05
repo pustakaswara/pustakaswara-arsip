@@ -26,14 +26,16 @@ translated_at: '2026-12-04T10:48:50.405Z'
 arabic_stripped: true
 arabic_stripped_at: '2026-12-04T11:02:57.157Z'
 tts_source_note: true
-tts_source_note_added_at: '2026-12-05T15:40:45.696Z'
+tts_source_note_added_at: '2026-12-05T16:02:37.986Z'
 tts_source_note_text: >-
-  Surat ini ditulis oleh Ali bin Abi Thalib pada abad ke-7 Masehi atau abad ke-1
-  Hijriah, kemudian dikumpulkan oleh Syarif ar-Radhi dalam kitab Nahj al-Balagha
-  yang diselesaikan pada bulan Rajab tahun 400 Hijriah atau sekitar tahun 1010
-  Masehi, pada akhir abad ke-4 Hijriah atau abad ke-10 hingga ke-11 Masehi.
+  Surat ini ditulis oleh Ali bin Abi Thalib pada masa kekhalifahannya sebagai
+  Khalifah ke-4, yaitu tahun 35 sampai 40 Hijriah atau 656 sampai 661 Masehi,
+  abad ke-7 Masehi atau pertengahan abad ke-1 Hijriah, kemudian dikumpulkan oleh
+  Syarif ar-Radhi dalam kitab Nahj al-Balagha yang diselesaikan pada bulan Rajab
+  tahun 400 Hijriah atau sekitar tahun 1010 Masehi, pada akhir abad ke-4 Hijriah
+  atau abad ke-10 hingga ke-11 Masehi.
 ---
-Surat ini ditulis oleh Ali bin Abi Thalib pada abad ke-7 Masehi atau abad ke-1 Hijriah, kemudian dikumpulkan oleh Syarif ar-Radhi dalam kitab Nahj al-Balagha yang diselesaikan pada bulan Rajab tahun 400 Hijriah atau sekitar tahun 1010 Masehi, pada akhir abad ke-4 Hijriah atau abad ke-10 hingga ke-11 Masehi.
+Surat ini ditulis oleh Ali bin Abi Thalib pada masa kekhalifahannya sebagai Khalifah ke-4, yaitu tahun 35 sampai 40 Hijriah atau 656 sampai 661 Masehi, abad ke-7 Masehi atau pertengahan abad ke-1 Hijriah, kemudian dikumpulkan oleh Syarif ar-Radhi dalam kitab Nahj al-Balagha yang diselesaikan pada bulan Rajab tahun 400 Hijriah atau sekitar tahun 1010 Masehi, pada akhir abad ke-4 Hijriah atau abad ke-10 hingga ke-11 Masehi.
 
 Jika mereka kembali ke payung ketaatan maka inilah yang kita inginkan. Namun jika kondisi orang-orang tersebut mengarah pada gangguan dan kemaksiatan, maka bawalah bersamamu orang-orang yang menaatimu, buru-burulah menyerang orang-orang yang durhaka, dan selagi ada orang-orang yang mengikutimu bersamamu, jangan khawatir terhadap orang-orang yang menahan diri darimu, karena ketidakhadiran orang yang setengah hati lebih baik daripada kehadirannya, dan duduknya lebih baik daripada dia bangun.
 
