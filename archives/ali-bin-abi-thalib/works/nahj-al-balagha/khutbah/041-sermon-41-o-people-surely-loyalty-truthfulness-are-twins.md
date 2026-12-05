@@ -1,0 +1,44 @@
+---
+id: ali-bin-abi-thalib-nahj-al-balagha-khutbah-041
+title: 'Sermon 41: O people, surely loyalty and truthfulness are twins ...'
+title_original: ومن خطبة له (عليه السلام) وفيها ينهى عن الغدر ويحذر منه
+slug: sermon-41-o-people-surely-loyalty-truthfulness-are-twins
+author: Ali bin Abi Thalib
+author_arabic: علي بن أبي طالب
+author_role: Khalifah ke-4
+author_dates: 599-661 CE
+source_url: >-
+  https://www.al-islam.org/nahjul-balagha-part-1-sermons/sermon-41-o-people-surely-loyalty-truthfulness-are-twins
+source_name: Nahj al-Balagha
+source_collector: Syarif ar-Radhi
+source_section: ''
+source_publisher: al-islam.org
+category: khutbah
+language: en
+language_original: ar
+topics: []
+scraped_at: '2026-12-04T10:04:52.356Z'
+scraper_version: '1.0'
+content_hash: 'sha256:b397fbe9d2ffbd14'
+word_count: 143
+char_count_arabic: 486
+entry_number: 41
+section_original: ومن خطبة له (عليه السلام)
+---
+*In condemnation of treason*
+
+> ومن خطبة له (عليه السلام)
+
+> وفيها ينهى عن الغدر ويحذر منه
+
+O people! Surely loyalty (fulfilment of pledge) and truthfulness are twins. I do not know a better shield (against the assaults of sin) than it. One who realises the reality of return (to the next world) never betrays. We are in a period when most of the people regard betrayal as wisdom. In these days the ignorants call it excellence of cunning. What is the matter with them? Allah may destroy them.
+
+One who has been through thick and thin of life finds the excuses to be preventing him from orders and prohibitions of Allah but he disregards them despite capability (to succumb to them and follows the commands of Allah), while one who has no restraints of religion seizes the opportunity (and accepts the excuses for not following the commands of Allah).
+
+> إِنَّ الْوَفَاءَ تَوْأَمُ الصِّدْقِ، وَلاَ أَعْلَمُ جُنَّةً أوْقَى مِنْهُ، وَمَا يَغْدِرُ مَنْ عَلِمَ كَيْفَ الْمَرْجِعُ، وَلَقَدْ أَصْبَحْنا في زَمَان اتَّخَذَ أَكْثَرُ أَهْلِهِ الْغَدْرَ كَيْساً، وَنَسَبَهُمْ أَهْلُ الْجَهْلِ فِيهِ إِلى حُسْنِ الْحِيلَةِ، مَا لَهُمْ! قَاتَلَهُمُ اللهُ! قَدْ يَرَى الْحُوَّلُ الْقُلَّبُ وَجْهَ الْحِيلَةِ وَدُونَهَا مَانِعٌ مِنْ أَمْرِ اللهِ وَنَهْيِهِ، فَيَدَعُهَا رَأْيَ عَيْن بَعْدَ الْقُدْرَةِ عَلَيْهَا، وَيَنْتَهِزُ فُرْصَتَهَا مَنْ لاَ حَرِيجَةَ لَهُ فِي الدِّينِ.
+
+## Alternative Sources for Sermon 41 {#alternative-sources-sermon-41}
+
+(1) Ibn Talhah, Matalib, I, 170;
+
+(2) al-Jahiz, Rasa'il, 125.

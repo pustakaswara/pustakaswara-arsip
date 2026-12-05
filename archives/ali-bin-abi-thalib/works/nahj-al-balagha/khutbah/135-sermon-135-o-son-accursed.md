@@ -1,0 +1,41 @@
+---
+id: ali-bin-abi-thalib-nahj-al-balagha-khutbah-135
+title: 'Sermon 135: O son of the accursed…..'
+slug: sermon-135-o-son-accursed
+author: Ali bin Abi Thalib
+author_arabic: علي بن أبي طالب
+author_role: Khalifah ke-4
+author_dates: 599-661 CE
+source_url: >-
+  https://www.al-islam.org/nahjul-balagha-part-1-sermons/sermon-135-o-son-accursed
+source_name: Nahj al-Balagha
+source_collector: Syarif ar-Radhi
+source_section: ''
+source_publisher: al-islam.org
+category: khutbah
+language: en
+language_original: ar
+topics: []
+scraped_at: '2026-12-04T10:09:47.855Z'
+scraper_version: '1.0'
+content_hash: 'sha256:e45f5bc08cd1c99e'
+word_count: 218
+char_count_arabic: 376
+entry_number: 135
+section_original: ومن كلام له (عليه السلام)
+---
+There was some exchange of words between ‘Uthman ibn ‘Affan and Amir al-Mu’minin when al-Mughirah ibn al-Akhnas 1 said to ‘Uthman that he would deal with Amir al-Mu’minin on his behalf whereupon Amir al-Mu’minin said to al-Mughirah:
+
+> ومن كلام له (عليه السلام)
+
+> وقد وقعت مشاجرة بينه وبين عثمان، فقال المغيرة بن الاخنس لعثمان: أنا أكِفيكَه، فقال أميرالمؤمنين صلوات الله عليه للمغيرة:
+
+O son of the accursed and issueless, and of a tree which has neither root nor branch. Will you deal with me? By Allah, Allah will not grant victory to him whom you support, nor will he be able to stand up whom you raise. Get away from us. Allah may keep you away from your purpose. Then do whatever you like. Allah may not have mercy on you if you have pity on me.
+
+> يَابْنَ اللَّعِينِ الاْبْتَرِ، وَالشَّجَرَةِ الَّتي لاَ أَصْلَ لَهَا وَلاَ فَرْعَ، أَنْتَ تَكْفِينِي، فَوَاللهِ مَاأَعَزَّ اللهُ مَنْ أَنْتَ نَاصِرُهُ، وَلاَ قَامَ مَنْ أَنْتَ مُنْهِضُه، اخْرُجْ عَنَّا أَبْعَدَ اللهُ نَوَاكَ، ثُمَّ ابْلُغْ جَهْدَك، فَلاَ أَبْقَى اللهُ عَلَيْكَ إِنْ أَبْقَيْتَ!
+
+## Alternative Sources for Sermon 135 {#alternative-sources-sermon-135}
+
+(1) Ibn A’tham al-Kufi, al-Futuh, II, 165.
+
+1. Al-Mughirah ibn al-Akhnas ath-Thaqafi was among the wellwishers of `Uthman ibn `Affan and the son of his paternal aunt. His brother Abu'l Hakam ibn al-Akhnas was killed at the hands of Amir al-mu'minin in the battle of Uhud, because of which he bore malice against Amir al-mu'minin. His father was one of those people who accepted Islam at the time of the fall of Mecca but retained heresy and hypocrisy in heart. That is why Amir al-mu'minin called him accursed, and he called him issueless because he who has a son like al-Mughirah deserves to be called issueless.

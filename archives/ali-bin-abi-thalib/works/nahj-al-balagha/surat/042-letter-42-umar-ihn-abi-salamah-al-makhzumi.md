@@ -1,0 +1,37 @@
+---
+id: ali-bin-abi-thalib-nahj-al-balagha-surat-042
+title: 'Letter 42: To `Umar ihn Abi Salamah al-Makhzumi'
+slug: letter-42-umar-ihn-abi-salamah-al-makhzumi
+author: Ali bin Abi Thalib
+author_arabic: علي بن أبي طالب
+author_role: Khalifah ke-4
+author_dates: 599-661 CE
+source_url: >-
+  https://www.al-islam.org/nahjul-balagha-part-2-letters-and-sayings/letter-42-umar-ihn-abi-salamah-al-makhzumi
+source_name: Nahj al-Balagha
+source_collector: Syarif ar-Radhi
+source_section: ''
+source_publisher: al-islam.org
+category: surat
+language: en
+language_original: ar
+topics: []
+scraped_at: '2026-12-04T10:07:14.970Z'
+scraper_version: '1.0'
+content_hash: 'sha256:4914018138afad79'
+word_count: 91
+char_count_arabic: 539
+entry_number: 42
+section_original: ومن كتاب له (عليه السلام)
+---
+*To `Umar ihn Abi Salamah al-Makhzumi (foster son of the Holy Prophet from Umm al-mu'minin, Umm Salamah) who was Amir al-mu'minin's Governor of Bahrain, hut whom he removed and replaced by an- Nu'man ibn Ajlan az-Zuraqi.*
+
+> ومن كتاب له (عليه السلام)
+
+> إلى عمر بن أبي سلمة المخزومي
+
+> وكان عامله على البحرين، فعزله، واستعمل النعمان بن عجلان الزّرقي مكانه:
+
+Now, I have posted an-Nu'man ibn `Ajlan az-Zuraqi at Bahrain and have released you from that position without any blame or or reproach on you, because you managed the governorship well and discharged the obligations. Therefore, proceed to me while you are neither suspected nor rebuked, neither blamed nor guilty. I have just intended to proceed towards the recalcitrant of Syria and desired that you should be with me because you are among those on whom I rely in fighting the enemy and erecting the pillars of religion, if Allah wills.
+
+> أَمَّا بَعْدُ، فَإِنِّي قَدْ وَلَّيْتُ النُعْمَانَ بْنَ عَجْلاَنَ الزُّرَقيَّ عَلَى الْبَحْرَيْنِ، وَنَزَعْتُ يَدَكَ، بِلاَ ذَمٍّ لَكَ، وَلاَ تَثْرِيب عَلَيْكَ، فَلَقَدْ أَحْسَنْتَ الْوِلاَيَةَ، وَأَدَّيْتَ الاْمَانَةَ، فَأَقْبِلْ غَيْرَ ظَنِين، وَلاَ مَلُوم، وَلاَ مُتَّهَم، وَلاَ مَأْثُوم، فَقَدْ أَرَدْتُ الْمَسِيرَ إِلَى ظَلَمَةِ أَهْلِ الشَّامِ، وَأَحْبَبْتُ أَنْ تَشْهَدَ مَعِي، فَإِنَّكَ مِمَّنْ أَسْتَظْهِرُ بِهِ عَلَى جِهَادِ الْعَدُوِّ، وَإِقَامَةِ عَمُودِ الدِّيِنِ، إِنْ شَاءَ اللهُ.

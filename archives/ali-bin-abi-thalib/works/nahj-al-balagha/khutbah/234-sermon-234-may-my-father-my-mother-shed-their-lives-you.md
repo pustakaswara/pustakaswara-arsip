@@ -1,0 +1,60 @@
+---
+id: ali-bin-abi-thalib-nahj-al-balagha-khutbah-234
+title: 'Sermon 234: May my father and my mother shed their lives for you…'
+title_original: >-
+  ومن كلام له (عليه السلام) قاله وهو يلي غسل رسول الله (صلى الله عليه وآله)
+  وتجهيزه
+slug: sermon-234-may-my-father-my-mother-shed-their-lives-you
+author: Ali bin Abi Thalib
+author_arabic: علي بن أبي طالب
+author_role: Khalifah ke-4
+author_dates: 599-661 CE
+source_url: >-
+  https://www.al-islam.org/nahjul-balagha-part-1-sermons/sermon-234-may-my-father-my-mother-shed-their-lives-you
+source_name: Nahj al-Balagha
+source_collector: Syarif ar-Radhi
+source_section: ''
+source_publisher: al-islam.org
+category: khutbah
+language: en
+language_original: ar
+topics: []
+scraped_at: '2026-12-04T10:12:47.415Z'
+scraper_version: '1.0'
+content_hash: 'sha256:e5a1b115ebebcf53'
+word_count: 217
+char_count_arabic: 556
+entry_number: 234
+section_original: ومن كلام له (عليه السلام)
+---
+*Spoken when Amir al-Mu’minin was busy in the funeral ablution (ghusl) of the Holy Prophet and shrouding him*
+
+> ومن كلام له (عليه السلام)
+
+> قاله وهو يلي غسل رسول الله (صلى الله عليه وآله) وتجهيزه
+
+May my father and my mother shed their lives for you. O Messenger of Allah! With your death the process of prophethood, revelation and heavenly messages has stopped, which had not stopped at the death of others (prophets). Your position with us (members of your family) is so special that your grief has become a source of consolation (to us) as against the grief of all others; your grief is also common so that all Muslims share it equally.
+
+If you had not ordered endurance and prevented us from bewailing, we would have produced a store of tears and even then the pain would not have subsided, and this grief would not have ended, and they would have been too little of our grief for you. But this (death) is a matter that cannot be reversed nor is it possible to repulse it. May my father and my mother die for you; do remember us with Allah and take care of us.
+
+> بِأَبِي أَنْتَ وأُمِّي، لَقَدِ انْقَطَعَ بِمَوْتِكَ مَا لَمْ يَنْقَطِعْ بِمَوْتِ غَيْرِكَ مِنَ النُّبُوَّةِ وَالاْنْبَاءِ وأَخْبَارِ السَّماءِ، خَصَصْتَ حَتَّى صِرْتَ مُسَلِّياً عَمَّنْ سِوَاكَ، وَعَمَمْتَ حَتّى صَارَ النَّاسُ فِيكَ سَواءً، وَلَوْ لاَ أَنَّكَ أَمَرْتَ بِالصَّبْرِ، وَنَهَيْتَ عَنِ الْجَزَعِ، لاَنْفَدْنَا عَلَيْكَ مَاءَ الشُّؤُونِ، وَلَكَانَ الدَّاءُ مُمَاطِلاً، وَالْكَمَدُ مُحَالِفاً، وَقَلاَّ لَكَ! وَلكِنَّهُ مَا لاَ يُمْلَكُ رَدُّهُ، وَلاَ يُسْتَطَاعُ دَفْعُهُ!
+
+> بِأَبِي أَنْتَ وَأُمّي! اذْكُرْنَا عِنْدَ رَبِّكَ، وَاجْعَلْنَا مِنْ بَالِكَ!
+
+## Alternative Sources for Sermon 234 {#alternative-sources-sermon-234}
+
+(1) Al-Mufid, al-'Amali, 60;
+
+(2) Ibn al-'Athir, al-Nihayah, III, 143 (t.y.b);
+
+(3) Muhammad ibn Habib, al-'Amali, 112;
+
+(4) Ahmad ibn Hanbal, Musnad, hadith 228;
+
+(5) Ibn Hisham, al-Sirat al-Nabawiyyah, IV, 213;
+
+(6) al-Baladhuri, Ansab, I, 571;
+
+(7) Abu Ishaq Ibrahim ibn al-Sari ibn Sahl al-Nahwi, al-'Amali;
+
+For (3) & (4) see ‘Abd al-Zahra', III, 182.

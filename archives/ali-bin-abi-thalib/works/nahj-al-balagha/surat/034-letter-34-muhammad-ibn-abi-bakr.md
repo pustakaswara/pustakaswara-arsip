@@ -1,0 +1,42 @@
+---
+id: ali-bin-abi-thalib-nahj-al-balagha-surat-034
+title: 'Letter 34: To Muhammad ibn Abi Bakr'
+title_original: ومن كتاب له (عليه السلام)
+slug: letter-34-muhammad-ibn-abi-bakr
+author: Ali bin Abi Thalib
+author_arabic: علي بن أبي طالب
+author_role: Khalifah ke-4
+author_dates: 599-661 CE
+source_url: >-
+  https://www.al-islam.org/nahjul-balagha-part-2-letters-and-sayings/letter-34-muhammad-ibn-abi-bakr
+source_name: Nahj al-Balagha
+source_collector: Syarif ar-Radhi
+source_section: ''
+source_publisher: al-islam.org
+category: surat
+language: en
+language_original: ar
+topics: []
+scraped_at: '2026-12-04T10:07:02.320Z'
+scraper_version: '1.0'
+content_hash: 'sha256:208db20d2525dbff'
+word_count: 168
+char_count_arabic: 820
+entry_number: 34
+section_original: ومن كتاب له (عليه السلام)
+---
+*To Muhammad ibn Abi Bakr, when Amir al-mu’minin, peace be on him, heard that he was grieved at being replaced as Governor of Egypt by (Malik) al-Ashtar; then al-Ashtar died on his way to Egypt.*
+
+> ومن كتاب له (عليه السلام)
+
+> إلى محمد بن أبي بكر
+
+> لما بلغه توجّده من عزله بالاشتر عن مصر، ثم توفي الاشتر في توجهه إلى هناك قبل وصوله إليها
+
+I have come to know of your anger at the posting of al-Ashtar in your place, but I did not do so because of any shortcoming on your part or to get you to increase your efforts, but when I had taken away what was under your authority I would have placed you at a position which would have been less exacting and more attractive to you.
+
+> أما بعد، وَقَدْ بَلَغَنِي مَوْجِدَتُكَ مِنْ تَسْرِيحِ الاْشْتَرِ إِلَى عَمَلِكَ وَإِنِّي لَمْ أَفْعَلْ ذلِكَ اسْتِبْطَاءً لَكَ فِي الجَهْدِ، وَلاَ ازدِياداً لَكَ فِي الْجِدِّ، وَلَوْ نَزَعْتُ مَا تَحْتَ يَدِكَ مِنْ سُلْطَانِكَ، لَوَلَّيْتُكَ مَا هُوَ أَيْسَرُ عَلَيْكَ مَؤُونَةً، وَأَعْجَبُ إِلَيْكَ وِلاَيَةً
+
+The man whom I have made Governor of Egypt was my well-wisher, and very severe and vengeful towards our enemies. May Allah have mercy on him, as he has finished his days and met his death. I am quite pleased with him. May Allah too accord him His pleasure, and multiply his reward. Now get ready for your enemy and act according to your intelligence. Prepare for fighting him who fights you and calling to the path of Allah. Seek Allah's help exceedingly. If Allah wills He will assist you in what worries you and help you with what befalls you.
+
+> إِنَّ الرَّجُلَ الَّذِي كُنْتُ وَلَّيْتُهُ أَمْرَ مِصْرَ كَانَ رَجُلاً لَنَا نَاصِحاً، وَعَلَى عَدُوِّنَا شَدِيداً نَاقِماً فَرَحِمَهُ اللهُ! فَلَقَدِ اسْتَكْمَلَ أَيَّامَهُ، وَلاَقَى حِمَامَهُ وَنَحْنُ عَنْهُ رَاضونَ، أَوْلاَهُ اللهُ رِضْوَانَهُ، وَضَاعَفَ الثَّوَابَ لَهُ. فَأَصْحِرْـ لِعَدُوِّكَ، وَامْضِ عَلَى بَصيرَتِكَ، وَشَمِّرْ لِحَرْبِ مَنْ حَارَبَكَ، وَادْعُ إِلَى سَبِيلِ رَبِّكَ، وَأَكْثِرِ الاِسْتِعَانَةَ بِاللهِ يَكْفِكَ مَا أَهَمَّكَ، وَيُعِنْكَ عَلَى مَا يُنْزِلُ بِكَ، إِنْ شَاءَ اللهُ.

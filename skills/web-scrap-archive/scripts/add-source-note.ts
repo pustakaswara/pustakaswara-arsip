@@ -1,0 +1,216 @@
+#!/usr/bin/env bun
+// add-source-note.ts — Insert a short source + year note at the top of the
+// Markdown body (above the content), so text-to-speech engines read it aloud
+// as part of the spoken text. The note lives OUTSIDE the YAML frontmatter by
+// design — TTS engines skip YAML, so putting it in the body is what makes it
+// audible.
+//
+// The note is auto-detected from the file's frontmatter (source_name +
+// source_collector + category). You can override with --note "..." per run.
+//
+// Idempotent: skips files that already have tts_source_note: true in their
+// frontmatter, unless --force is passed.
+//
+// Usage:
+//   bun run skills/web-scrap-archive/scripts/add-source-note.ts \
+//     --input archives/ali-bin-abi-thalib/works/nahj-al-balagha/khutbah/id
+//
+//   bun run skills/web-scrap-archive/scripts/add-source-note.ts \
+//     --file path.md --note "Custom note sentence."
+
+import * as fs from 'fs';
+import * as path from 'path';
+import matter from 'gray-matter';
+
+interface Args {
+  input?: string;
+  file?: string;
+  note?: string;
+  force?: boolean;
+}
+
+function parseArgs(argv: string[]): Args {
+  const out: Args = {};
+  let i = 0;
+  while (i < argv.length) {
+    const a = argv[i];
+    if (a.startsWith('--')) {
+      const key = a.slice(2).replace(/-([a-z])/g, (_, c) => c.toUpperCase());
+      const next = argv[i + 1];
+      if (next === undefined || next.startsWith('--')) {
+        (out as any)[key] = true;
+        i++;
+      } else {
+        (out as any)[key] = next;
+        i += 2;
+      }
+    } else {
+      i++;
+    }
+  }
+  return out;
+}
+
+function stripU(obj: any): any {
+  if (Array.isArray(obj)) return obj.map(stripU);
+  if (obj && typeof obj === 'object') {
+    const o: Record<string, unknown> = {};
+    for (const [k, v] of Object.entries(obj)) {
+      if (v === undefined) continue;
+      o[k] = stripU(v);
+    }
+    return o;
+  }
+  return obj;
+}
+
+// Default notes per known source × category. Each note carries BOTH time
+// periods the user asked for:
+//   1. When Ali bin Abi Thalib said/wrote the work (his lifetime = abad ke-7
+//      Masehi / abad ke-1 Hijriah; he lived ~599-661 CE / 23 BH-40 AH).
+//   2. When Syarif ar-Radhi compiled Nahj al-Balagha (completed Rajab 400 H
+//      / ~1010 CE; ar-Radhi lived 970-1015 CE / 359-406 H).
+// Both periods include Hijri year, Masehi year, and abad (century).
+const DEFAULT_NOTES: Record<string, Record<string, string>> = {
+  'Nahj al-Balagha': {
+    khutbah: 'Khutbah ini disampaikan oleh Ali bin Abi Thalib pada abad ke-7 Masehi atau abad ke-1 Hijriah, kemudian dikumpulkan oleh Syarif ar-Radhi dalam kitab Nahj al-Balagha yang diselesaikan pada bulan Rajab tahun 400 Hijriah atau sekitar tahun 1010 Masehi, pada akhir abad ke-4 Hijriah atau abad ke-10 hingga ke-11 Masehi.',
+    surat: 'Surat ini ditulis oleh Ali bin Abi Thalib pada abad ke-7 Masehi atau abad ke-1 Hijriah, kemudian dikumpulkan oleh Syarif ar-Radhi dalam kitab Nahj al-Balagha yang diselesaikan pada bulan Rajab tahun 400 Hijriah atau sekitar tahun 1010 Masehi, pada akhir abad ke-4 Hijriah atau abad ke-10 hingga ke-11 Masehi.',
+    hikmah: 'Hikmah ini diucapkan oleh Ali bin Abi Thalib pada abad ke-7 Masehi atau abad ke-1 Hijriah, kemudian dikumpulkan oleh Syarif ar-Radhi dalam kitab Nahj al-Balagha yang diselesaikan pada bulan Rajab tahun 400 Hijriah atau sekitar tahun 1010 Masehi, pada akhir abad ke-4 Hijriah atau abad ke-10 hingga ke-11 Masehi.',
+    quotes: 'Kumpulan kutipan ini diucapkan oleh Ali bin Abi Thalib pada abad ke-7 Masehi atau abad ke-1 Hijriah, kemudian dikumpulkan oleh Syarif ar-Radhi dalam kitab Nahj al-Balagha yang diselesaikan pada bulan Rajab tahun 400 Hijriah atau sekitar tahun 1010 Masehi, pada akhir abad ke-4 Hijriah atau abad ke-10 hingga ke-11 Masehi.',
+    default: 'Karya ini berasal dari Ali bin Abi Thalib pada abad ke-7 Masehi atau abad ke-1 Hijriah, kemudian dikumpulkan oleh Syarif ar-Radhi dalam kitab Nahj al-Balagha yang diselesaikan pada bulan Rajab tahun 400 Hijriah atau sekitar tahun 1010 Masehi, pada akhir abad ke-4 Hijriah atau abad ke-10 hingga ke-11 Masehi.',
+  },
+};
+
+// Previous note versions that this script may have written. Used to make
+// re-runs idempotent: we strip any of these from the start of the body before
+// prepending the new note, so --force never produces duplicate notes.
+const LEGACY_NOTES_TO_STRIP: string[] = [
+  // v1 (century only)
+  'Khutbah ini berasal dari kitab Nahj al-Balagha, yang dikumpulkan oleh Syarif ar-Radhi pada abad ke-10 Masehi.',
+  'Surat ini berasal dari kitab Nahj al-Balagha, yang dikumpulkan oleh Syarif ar-Radhi pada abad ke-10 Masehi.',
+  'Hikmah ini berasal dari kitab Nahj al-Balagha, yang dikumpulkan oleh Syarif ar-Radhi pada abad ke-10 Masehi.',
+  'Karya ini berasal dari kitab Nahj al-Balagha, yang dikumpulkan oleh Syarif ar-Radhi pada abad ke-10 Masehi.',
+  'Kumpulan kutipan ini berasal dari kitab Nahj al-Balagha, yang dikumpulkan oleh Syarif ar-Radhi pada abad ke-10 Masehi.',
+  // v2 (year only, no Ali period)
+  'Khutbah ini berasal dari kitab Nahj al-Balagha, yang dikumpulkan oleh Syarif ar-Radhi, diselesaikan pada bulan Rajab tahun 400 Hijriah atau sekitar tahun 1010 Masehi.',
+  'Surat ini berasal dari kitab Nahj al-Balagha, yang dikumpulkan oleh Syarif ar-Radhi, diselesaikan pada bulan Rajab tahun 400 Hijriah atau sekitar tahun 1010 Masehi.',
+  'Hikmah ini berasal dari kitab Nahj al-Balagha, yang dikumpulkan oleh Syarif ar-Radhi, diselesaikan pada bulan Rajab tahun 400 Hijriah atau sekitar tahun 1010 Masehi.',
+  'Kumpulan kutipan ini berasal dari kitab Nahj al-Balagha, yang dikumpulkan oleh Syarif ar-Radhi, diselesaikan pada bulan Rajab tahun 400 Hijriah atau sekitar tahun 1010 Masehi.',
+  'Karya ini berasal dari kitab Nahj al-Balagha, yang dikumpulkan oleh Syarif ar-Radhi, diselesaikan pada bulan Rajab tahun 400 Hijriah atau sekitar tahun 1010 Masehi.',
+  // Also include current notes (for when re-running to refresh)
+  ...Object.values(DEFAULT_NOTES['Nahj al-Balagha'] || {}),
+];
+
+function pickNote(fm: Record<string, any>, override?: string): string | null {
+  if (override) return override;
+  const sourceName = String(fm.source_name || '');
+  const category = String(fm.category || 'default');
+  const table = DEFAULT_NOTES[sourceName];
+  if (!table) return null;
+  return table[category] || table.default;
+}
+
+function processFile(filePath: string, noteOverride: string | undefined, force: boolean): { ok: boolean; action: 'added' | 'skipped'; error?: string } {
+  const raw = fs.readFileSync(filePath, 'utf8');
+  let parsed;
+  try {
+    parsed = matter(raw);
+  } catch (e) {
+    return { ok: false, action: 'skipped', error: `YAML parse: ${(e as Error).message}` };
+  }
+
+  const fm: Record<string, any> = { ...(parsed.data || {}) };
+  if (fm.tts_source_note && !force) {
+    return { ok: true, action: 'skipped' };
+  }
+
+  const note = pickNote(fm, noteOverride);
+  if (!note) {
+    return { ok: true, action: 'skipped' }; // unknown source, nothing to add
+  }
+
+  // Idempotency: strip any existing note(s) from the start of the body before
+  // prepending the new one. We check two sources:
+  //   1. The note text stored in frontmatter (tts_source_note_text) — set by
+  //      this script on a previous run.
+  //   2. A list of legacy note strings (LEGACY_NOTES_TO_STRIP) — covers notes
+  //      written by older versions of this script before tts_source_note_text
+  //      was tracked.
+  // We loop because earlier buggy versions of this script could stack multiple
+  // notes at the top of the body; we want to strip ALL of them, not just one.
+  // This makes --force safe to re-run: it replaces, never duplicates.
+  let body = parsed.content;
+  const candidatesToStrip: string[] = [];
+  if (typeof fm.tts_source_note_text === 'string') candidatesToStrip.push(fm.tts_source_note_text);
+  for (const legacy of LEGACY_NOTES_TO_STRIP) candidatesToStrip.push(legacy);
+  // Sort by length desc so the longest matching prefix wins (avoids partial
+  // strips when one note is a prefix of another).
+  candidatesToStrip.sort((a, b) => b.length - a.length);
+  let stripped = true;
+  while (stripped) {
+    stripped = false;
+    for (const cand of candidatesToStrip) {
+      if (body.startsWith(cand)) {
+        body = body.slice(cand.length).replace(/^\n+/, '');
+        stripped = true;
+        break; // restart the while loop to re-check with the new body prefix
+      }
+    }
+  }
+
+  // Prepend note as a plain paragraph at the top of the body. Plain text (not
+  // italic, not heading) so TTS reads it as a normal declarative sentence.
+  const newBody = `${note}\n\n${body.trim()}\n`;
+
+  fm.tts_source_note = true;
+  fm.tts_source_note_text = note;
+  fm.tts_source_note_added_at = new Date().toISOString();
+
+  const md = matter.stringify(newBody, stripU(fm));
+  fs.writeFileSync(filePath, md, 'utf8');
+  return { ok: true, action: 'added' };
+}
+
+async function main(): Promise<void> {
+  const args = parseArgs(process.argv.slice(2));
+
+  let files: string[] = [];
+  if (args.file) {
+    files = [args.file];
+  } else if (args.input) {
+    const walk = (dir: string) => {
+      for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
+        const full = path.join(dir, e.name);
+        if (e.isDirectory()) walk(full);
+        else if (e.name.endsWith('.md')) files.push(full);
+      }
+    };
+    walk(args.input);
+  } else {
+    console.error('Usage: add-source-note.ts --input <dir> | --file <path> [--note "..."] [--force]');
+    process.exit(1);
+  }
+
+  files.sort();
+  console.log(`[add-source-note] ${files.length} files${args.note ? ' | custom note: ' + args.note : ' | auto-detect from frontmatter'}`);
+
+  let added = 0, skipped = 0, failed = 0;
+  for (let i = 0; i < files.length; i++) {
+    const f = files[i];
+    try {
+      const r = processFile(f, args.note, !!args.force);
+      if (r.action === 'added') added++;
+      else if (r.ok) skipped++;
+      else failed++;
+      if ((i + 1) % 30 === 0 || i === files.length - 1) {
+        console.log(`[${i + 1}/${files.length}] added=${added} skipped=${skipped} failed=${failed}`);
+      }
+    } catch (e) {
+      failed++;
+      console.error(`[${i + 1}/${files.length}] [fail] ${f}: ${(e as Error).message}`);
+    }
+  }
+  console.log(`\n[add-source-note] done. added=${added} skipped=${skipped} failed=${failed}`);
+}
+
+main();

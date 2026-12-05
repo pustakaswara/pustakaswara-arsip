@@ -1,0 +1,54 @@
+---
+id: ali-bin-abi-thalib-nahj-al-balagha-khutbah-142
+title: 'Sermon 142: He who shows generosity….'
+title_original: ومن كلام له (عليه السلام) المعروف في غير أهله
+slug: sermon-142-he-who-shows-generosity
+author: Ali bin Abi Thalib
+author_arabic: علي بن أبي طالب
+author_role: Khalifah ke-4
+author_dates: 599-661 CE
+source_url: >-
+  https://www.al-islam.org/nahjul-balagha-part-1-sermons/sermon-142-he-who-shows-generosity
+source_name: Nahj al-Balagha
+source_collector: Syarif ar-Radhi
+source_section: ''
+source_publisher: al-islam.org
+category: khutbah
+language: en
+language_original: ar
+topics: []
+scraped_at: '2026-12-04T10:10:00.991Z'
+scraper_version: '1.0'
+content_hash: 'sha256:983e8ec44638d887'
+word_count: 161
+char_count_arabic: 607
+entry_number: 142
+section_original: ومن كلام له (عليه السلام)
+---
+*Against misplaced generosity*
+
+> ومن كلام له (عليه السلام)
+
+> المعروف في غير أهله
+
+He who shows generosity to those who have no claim to it or who are not fit for it would not earn anything except the praise of the ignoble and appreciation of bad persons, although as long s he continues giving, the ignorant will say how generous his hand is, even though in the affairs of Allah he is a miser.
+
+> وَلَيْسَ لِوَاضِعِ الْمَعْرُوفِ فِي غَيْرِ حَقِّهِ، وَعِنْدَ غَيْرِ أَهْلِهِ، مِنَ الْحَظِّ فِيَما أَتى إِلاَّ مَحْمَدَةُ اللِّئَامِ، وَثَنَاءُ الاْشْرَارِ، وَمَقَالَةُ الْجُهَّالِ، مَا دَامَ مُنْعِماً عَلَيْهِمْ، مَا أَجْوَدَ يَدَهُ! وَهُوَ عَنْ ذَاتِ اللهِ بَخِيلٌ!
+
+## Deserving recepients of generosity {#deserving-recepients-generosity}
+
+> مواضع المعروف
+
+Therefore, to whosoever Allah gives wealth he should use it in extending good behaviour to his kinsmen, in entertaining, in releasing prisoners and the afflicted; in giving to the poor and to debtors, and he should endure (the troubles arising out of) the fulfilment of rights (of others) and hardships in expectation of reward. Certainly, the achievement of these qualities is the height of greatness in this world and achievement of the distinctions of the next world; if Allah so wills.
+
+> فَمَنْ آتَاهُ اللهُ مَالاً فَلْيَصِلْ بِهِ الْقَرَابَةَ، وَلْيُحْسِنْ مِنْهُ الضِّيَافَةَ، وَلْيَفُكَّ بِهِ الاْسِيرَ وَالْعَانِيَ، وَلْيُعْطِ مَنْهُ الْفَقِيرَ وَالْغَارِمَ، وَلْيَصْبِرْ نَفْسَهُ عَلَى الْحُقُوقِ وَالنَّوَائِبِ، ابْتِغَاءَ الثَّوَابِ; فَإِنَّ فَوْزاً بِهذِهِ الْخِصَالِ شَرَفُ مَكَارِمِ الدُّنْيَا، وَدَرْكُ فَضَائِلِ الاْخِرَةِ، إِنْ شَاءَ اللهُ.
+
+## Alternative Sources for Sermon 142 {#alternative-sources-sermon-142}
+
+(1) Nasr, Siffin, 235;
+
+(2) al-Tabari, Ta'rikh, VI, 9;
+
+(3) al-Kulayni, al-Kafi, V,39;
+
+(4) Ibn A’tham, al-Futuh, III, 73.

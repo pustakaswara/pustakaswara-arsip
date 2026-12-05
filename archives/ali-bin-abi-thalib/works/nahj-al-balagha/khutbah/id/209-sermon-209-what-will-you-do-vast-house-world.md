@@ -1,0 +1,71 @@
+---
+id: ali-bin-abi-thalib-nahj-al-balagha-khutbah-209
+title: 'Sermon 209: What will you do with this vast house in this world…'
+slug: sermon-209-what-will-you-do-vast-house-world
+author: Ali bin Abi Thalib
+author_role: Khalifah ke-4
+author_dates: 599-661 CE
+source_url: >-
+  https://www.al-islam.org/nahjul-balagha-part-1-sermons/sermon-209-what-will-you-do-vast-house-world
+source_name: Nahj al-Balagha
+source_collector: Syarif ar-Radhi
+source_section: ''
+source_publisher: al-islam.org
+category: khutbah
+language: id
+language_original: ar
+topics: []
+scraped_at: '2026-12-04T10:12:02.318Z'
+scraper_version: '1.0'
+content_hash: 'sha256:e530be5f8f272a3c'
+word_count: 2012
+entry_number: 209
+translated_from: en
+translation_method: google-translate-free (clients5)
+translated_at: '2026-12-04T10:45:51.223Z'
+arabic_stripped: true
+arabic_stripped_at: '2026-12-04T11:02:57.086Z'
+tts_source_note: true
+tts_source_note_added_at: '2026-12-05T15:40:45.629Z'
+tts_source_note_text: >-
+  Khutbah ini disampaikan oleh Ali bin Abi Thalib pada abad ke-7 Masehi atau
+  abad ke-1 Hijriah, kemudian dikumpulkan oleh Syarif ar-Radhi dalam kitab Nahj
+  al-Balagha yang diselesaikan pada bulan Rajab tahun 400 Hijriah atau sekitar
+  tahun 1010 Masehi, pada akhir abad ke-4 Hijriah atau abad ke-10 hingga ke-11
+  Masehi.
+---
+Khutbah ini disampaikan oleh Ali bin Abi Thalib pada abad ke-7 Masehi atau abad ke-1 Hijriah, kemudian dikumpulkan oleh Syarif ar-Radhi dalam kitab Nahj al-Balagha yang diselesaikan pada bulan Rajab tahun 400 Hijriah atau sekitar tahun 1010 Masehi, pada akhir abad ke-4 Hijriah atau abad ke-10 hingga ke-11 Masehi.
+
+Amir al-Mu’minin pergi menanyakan kesehatan sahabatnya al-’Ala’ ibn Ziyad al-Harithi dan ketika dia melihat luasnya rumahnya dia berkata:
+
+Apa yang akan kamu lakukan dengan rumah luas ini di dunia ini, padahal kamu lebih membutuhkan rumah ini di dunia selanjutnya. Jika kamu ingin membawanya ke akhirat, kamu dapat menjamu tamu-tamu di dalamnya dan menghormati kekerabatan dan melaksanakan semua kewajiban (kamu) sesuai dengan penghasilan mereka. Dengan cara ini Anda akan bisa membawanya ke dunia berikutnya.
+
+Kemudian al-'Ala' berkata kepadanya: Wahai Amir al-Mu'minin, aku ingin mengadu kepadamu tentang saudaraku 'Asim ibn Ziyad.
+
+Amirul Mukminin bertanya: Ada apa dengan dia?
+
+al-'Ala' berkata: Dia mengenakan mantel wol dan menjauhkan diri dari dunia.
+
+Amirul Mukminin berkata: Berikan dia kepadaku.
+
+Ketika dia datang Amirul Mukminin berkata: Wahai musuh dirimu sendiri. Sesungguhnya setan (setan) telah menyesatkan kamu. Apakah Anda tidak merasa kasihan pada istri dan anak-anak Anda? Percayakah kamu jika kamu menggunakan sesuatu yang dihalalkan Allah untukmu, niscaya Dia tidak akan menyukaimu? Anda terlalu tidak penting bagi Allah untuk melakukan hal itu.
+
+Dia berkata: Wahai Amirul Mukminin, kamu juga mengenakan pakaian kasar dan makan makanan kasar.
+
+Kemudian dia menjawab: Celakalah kamu, aku tidak seperti kamu. Sesungguhnya Allah SWT telah mewajibkan para pemimpin sejati untuk menjaga diri mereka pada tingkatan orang-orang rendahan agar orang-orang miskin tidak menangisi kemiskinannya. 1
+
+## Sumber Alternatif Khotbah 209 {#alternative-sources-khotbah-209}
+
+(1) Abu Thalib al-Makki, Qut, I, 531;
+
+(2) Ibnu ‘Abd Rabbih, al-’Iqd, I, 329;
+
+(3) al-Kulayni, al-Kafi, I, 410;
+
+(4) al-Zamakhshari, Rabi’, IV, bab al-lahw wa al-ladhdhat;
+
+(5) al-Mufid, al-'Ikhtisas, 152;
+
+(6) Ibnu al-Jawzi, Talbis Iblis, 194.
+
+1. Sejak dahulu kala, asketisme dan penolakan terhadap keterikatan duniawi telah dianggap sebagai sarana pemurnian jiwa dan penting bagi karakter. Akibatnya, mereka yang ingin menjalani kehidupan berpantang dan bermeditasi biasanya pergi ke luar kota, tinggal di hutan dan gua di pegunungan dan tinggal di sana dengan berkonsentrasi kepada Allah sesuai dengan konsepsi mereka sendiri. Mereka hanya akan makan jika seorang musafir biasa atau penghuni tempat tinggal di dekatnya memberi mereka sesuatu untuk dimakan, jika tidak, mereka akan tetap puas dengan buah-buahan dari pohon-pohon liar dan air sungai, dan dengan demikian mereka melewatkan hidup mereka. Cara beribadah ini dimulai dengan cara yang dipaksakan oleh penindasan dan kesulitan para penguasa. Orang-orang tertentu meninggalkan rumah mereka dan, untuk menghindari cengkeraman mereka, bersembunyi di hutan belantara atau gua di gunung, menyibukkan diri dalam ibadah dan pengabdian kepada Allah. Belakangan, asketisme yang dipaksakan ini mengambil bentuk sukarela dan orang-orang mulai mengasingkan diri ke gua-gua dan lubang-lubang atas kemauan mereka sendiri. Oleh karena itu, menjadi sebuah cara yang diterima bahwa siapa pun yang bertujuan untuk pengembangan spiritual akan pensiun ke suatu sudut setelah memutuskan dirinya dari semua ikatan duniawi. Metode ini tetap populer selama berabad-abad dan bahkan sekarang beberapa jejak dari cara beribadah ini ditemukan di kalangan umat Buddha dan Kristen. Namun pandangan Islam yang moderat tidak sesuai dengan kehidupan monastik, karena untuk mencapai perkembangan spiritual, pandangan ini tidak menganjurkan untuk meninggalkan kenikmatan dan kesuksesan duniawi, juga tidak memandang dengan persetujuan bahwa seorang Muslim harus meninggalkan rumah dan sesamanya dan menyibukkan diri dalam ibadah formal, bersembunyi di sudut tertentu. Konsepsi ibadah dalam Islam tidak terbatas pada beberapa ritual tertentu saja, namun memandang penghidupan seseorang melalui cara-cara yang halal, rasa saling simpati dan perilaku yang baik, serta kerja sama dan bantuan juga menjadi unsur penting dalam ibadah. Jika seseorang mengabaikan hak-hak dan kewajiban-kewajiban duniawi serta tidak menunaikan tanggung jawabnya terhadap istri dan anak-anaknya, atau menyibukkan diri dalam upaya mencari penghidupan, namun terus-menerus bermeditasi, maka ia menghancurkan kehidupannya dan tidak memenuhi tujuan hidup. Jika ini adalah tujuan Allah, apa perlunya menciptakan dan menghuni dunia ketika sudah ada kategori makhluk yang sepanjang waktu terlibat dalam ibadah dan pemujaan. Alam telah menjadikan manusia untuk berdiri di persimpangan jalan yang mana jalan tengah menjadi pusat petunjuknya. Jika dia menyimpang dari titik moderat ini, meskipun sedikit saja, dengan cara ini atau itu, maka ada kesesatan baginya. Jalan tengahnya adalah ia tidak boleh condong ke arah dunia ini sedemikian rupa hingga mengabaikan kehidupan berikutnya, mengabdikan dirinya sepenuhnya pada kehidupan ini, dan ia juga tidak boleh menjauhkan diri dari dunia ini agar tidak ada kaitannya dengan apa pun di dunia ini, mengurung diri di sudut tertentu, meninggalkan segala sesuatu yang lain. Karena Allah telah menciptakan manusia di dunia ini maka hendaknya ia mengikuti aturan hidup dalam hidup di dunia ini, dan hendaknya menikmati kenyamanan dan kesenangan yang dianugerahkan Allah dalam batas wajar. Memakan dan menggunakan sesuatu yang dihalalkan oleh Allah tidak bertentangan dengan ibadah kepada Allah, namun Allah menciptakan hal-hal tersebut dengan tujuan agar dapat dimanfaatkan. Itulah sebabnya orang-orang pilihan Allah hidup di dunia ini bersama orang lain dan makan serta minum seperti orang lain. Mereka tidak merasa perlu memalingkan muka dari orang-orang di dunia, dan memilih hutan belantara atau gua-gua di pegunungan sebagai tempat tinggal mereka, atau tinggal di tempat yang jauh. Di sisi lain mereka mengingat Allah, tetap melepaskan diri dari urusan duniawi, dan tidak melupakan kematian meskipun ada kesenangan dan kenyamanan hidup. Kehidupan asketisme terkadang menghasilkan kejahatan yang dapat merusak kehidupan selanjutnya dan juga kehidupan ini, dan individu seperti itu terbukti merupakan gambaran sebenarnya dari "orang yang kalah dalam kehidupan ini dan juga kehidupan berikutnya". Ketika dorongan-dorongan alam tidak terpuaskan dengan cara yang halal dan sah, pikiran berubah menjadi pusat gagasan jahat dan menjadi tidak mampu melaksanakan ibadah dengan damai dan konsentrasi; dan terkadang nafsu menguasai sang petapa sehingga mematahkan semua belenggu moral, ia mengabdikan dirinya sepenuhnya untuk kepuasan belenggu tersebut dan akibatnya jatuh ke dalam jurang kehancuran yang mustahil untuk dikeluarkan dari dirinya. Itulah sebabnya hukum agama lebih menempatkan ibadah yang dilakukan oleh laki-laki yang berkeluarga dibandingkan dengan laki-laki yang tidak berkeluarga, karena yang pertama dapat melatih ketenangan jiwa dan konsentrasi dalam beribadah dan ritualnya. Orang-orang yang mengenakan jubah tasawuf dan dengan lantang menunjukkan keagungan spiritual mereka, terputus dari jalan Islam dan tidak mengetahui ajaran-ajarannya yang luas. Mereka telah disesatkan oleh Iblis dan, dengan mengandalkan konsepsi yang mereka buat sendiri, menempuh jalan yang salah. Akhirnya kesesatan mereka menjadi begitu serius sehingga mereka mulai menganggap para pemimpin mereka telah mencapai suatu tingkatan sehingga perkataan mereka adalah perkataan Allah dan perbuatan mereka adalah perbuatan Allah. Kadang-kadang mereka menganggap diri mereka melampaui segala batas dan batasan hukum agama dan menganggap setiap perbuatan jahat adalah halal bagi mereka. Penyimpangan dari keimanan dan ketidakberagamaan ini disebut tasawuf (pengabdian penuh kepada Allah). Prinsip-prinsipnya yang melanggar hukum disebut "at-tariqah" (cara mencapai persekutuan dengan Allah) dan para pengikut aliran sesat ini dikenal sebagai sufi. Pertama-tama Abu Hashim al-Kufi dan Shami mengadopsi julukan ini. Dia keturunan Bani Umayyah dan seorang fatalis (percaya bahwa manusia terikat untuk bertindak sebagaimana telah ditentukan sebelumnya oleh Allah). Alasan memberinya nama ini adalah karena untuk menunjukkan asketisme dan rasa takutnya kepada Allah, ia mengenakan jubah wol. Belakangan julukan ini menjadi umum dan berbagai alasan dikemukakan sebagai dasar nama ini. Misalnya, salah satu alasannya adalah 'Sufi' memiliki tiga huruf, "sad", "waw" dan "fa'". "sedih" berarti "sabr" (ketahanan), "sidq" (kejujuran), dan "safa" (kesucian hati); "waw" berarti "wudd" (cinta), "wirid" (mengulangi nama Allah) dan "wafa'" (kesetiaan kepada Allah), dan "fa'" berarti "fardhu" (kesatuan), "faqr" (kemiskinan) dan "fana'" (kematian atau penyerapan dalam Diri Allah). Pendapat kedua, berasal dari kata "as-Suffah", yaitu sebuah panggung di dekat Masjid Nabawi yang dilapisi dengan daun kurma. Mereka yang tinggal di sana disebut Ashabu'Suffah (orang-orang mimbar). Pendapat ketiga, bahwa nama nenek moyang suatu suku Arab adalah Sufah, dan suku ini menjalankan tugas melayani jamaah haji dan Ka`bah, dan sehubungan dengan hubungannya dengan suku inilah maka orang-orang tersebut disebut sufi. Kelompok ini terbagi ke dalam berbagai sekte tetapi sekte dasarnya hanya tujuh. 1) al-Wahdatiyyah (unitarian): Aliran ini percaya pada kesatuan seluruh keberadaan. Keyakinan mereka adalah bahwa segala sesuatu di dunia ini adalah Allah, sedemikian rupa sehingga mereka bahkan memberikan kedudukan yang sama kepada benda-benda yang tercemar sekalipun. Mereka mengibaratkan Allah dengan sungai dan ombak yang timbul di dalamnya, dan berpendapat bahwa ombak yang kadang naik dan kadang turun tidak mempunyai wujud tersendiri selain sungai, namun keberadaannya sama persis dengan keberadaan sungai. Oleh karena itu, tidak ada sesuatu pun yang dapat dipisahkan dari keberadaannya sendiri. 2) al-Ittihadiyyah (kaum unitis): Mereka meyakini bahwa mereka telah bersatu dengan Allah dan Allah telah bersatu dengan mereka. Mereka menyamakan Allah dengan api dan diri mereka sendiri dengan besi yang berada di dalam api dan memperoleh bentuk dan sifat-sifatnya. 3) al-Hululiyyah (kaum formis): Keyakinan mereka adalah bahwa Allah berwujud orang-orang yang mengaku mengenal-Nya dan orang-orang yang sempurna, dan tubuh mereka adalah tempat tinggal-Nya. Dengan cara ini, mereka kelihatannya laki-laki tetapi sebenarnya Allah. 4) al-Wasiliyyah (yang menggabungkan): Aliran ini menganggap dirinya telah menyatu dengan Allah. Keyakinan mereka adalah bahwa hukum-hukum syariat merupakan sarana pengembangan kepribadian dan karakter manusia, dan ketika diri manusia menyatu dengan Allah maka tidak diperlukan lagi penyempurnaan atau pengembangan. Akibatnya, bagi para “wasilin”, ibadah dan ritual menjadi sia-sia, karena mereka berpandangan bahwa ketika kebenaran dan realitas tercapai maka syariat tidak ada gunanya. Oleh karena itu, mereka boleh berbuat apa saja dan tidak boleh ditanyai. 5) az-Zarraqiyyah (yang bersuka ria): Aliran ini menganggap musik vokal dan instrumental sebagai ibadah, dan memperoleh kenikmatan dunia melalui pertunjukan zuhud dan meminta-minta dari rumah ke rumah. Mereka selalu menceritakan kisah-kisah yang dibuat-buat tentang penampilan ajaib para pemimpin mereka agar membuat rakyat jelata terkagum-kagum. 6) al-`Ushshaqiyyah (para pecinta): Teori sekte ini adalah bahwa penampakan adalah sarana menuju kenyataan, artinya cinta jasmani adalah sarana untuk mencapai cinta kepada Allah. Maksudnya, untuk mencapai tahap cinta Allah diperlukan cinta dengan keindahan yang dimiliki manusia. Namun cinta yang mereka anggap sebagai cinta kepada Allah hanyalah produk dari gangguan mental yang menyebabkan sang pecinta condong pada satu individu dengan seluruh perhatiannya dan tujuan akhirnya adalah untuk memiliki akses terhadap yang dicintai. Cinta ini bisa mengarah pada jalan keburukan dan keburukan, namun tidak ada kaitannya dengan cinta kepada Allah. Sebuah bait dalam bahasa Persia mengatakan: Kenyataannya adalah bahwa cinta duniawi itu seperti jin dan jin tidak dapat memberi Anda petunjuk. 7) at-Talqiniyyah (para perjumpa): Menurut aliran ini, membaca ilmu-ilmu agama dan kitab-kitab keilmuan sama sekali haram. Sebaliknya, kedudukan yang dicapai dengan satu jam upaya spiritual para sufi tidak dapat dicapai dengan tujuh puluh tahun membaca buku. Menurut `Ulama' Syi`ah semua sekte ini berada di jalan yang salah dan keluar dari Islam. Dalam hubungan ini, banyak ucapan para Imam yang terkait. Dalam khotbah ini juga Amirul Mukminin menganggap kepergian `Asim ibn Ziyad dari dunia ini sebagai kenakalan Setan, dan ia dengan tegas melarangnya mengambil tindakan tersebut. (Untuk kajian lebih lanjut lihat Sharh Nahjul Balaghah, al-Hajj Mirza Habibu'llah al-Khu'i, vol. 13, pp. 132-417; vol. 14, pp. 2-22).

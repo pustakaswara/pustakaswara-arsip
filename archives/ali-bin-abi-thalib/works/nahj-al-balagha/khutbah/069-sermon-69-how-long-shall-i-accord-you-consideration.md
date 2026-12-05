@@ -1,0 +1,52 @@
+---
+id: ali-bin-abi-thalib-nahj-al-balagha-khutbah-069
+title: 'Sermon 69: How long shall I accord to you the consideration ...'
+title_original: ومن كلام له (عليه السلام) في ذمّ أصحابه
+slug: sermon-69-how-long-shall-i-accord-you-consideration
+author: Ali bin Abi Thalib
+author_arabic: علي بن أبي طالب
+author_role: Khalifah ke-4
+author_dates: 599-661 CE
+source_url: >-
+  https://www.al-islam.org/nahjul-balagha-part-1-sermons/sermon-69-how-long-shall-i-accord-you-consideration
+source_name: Nahj al-Balagha
+source_collector: Syarif ar-Radhi
+source_section: ''
+source_publisher: al-islam.org
+category: khutbah
+language: en
+language_original: ar
+topics: []
+scraped_at: '2026-12-04T10:07:49.406Z'
+scraper_version: '1.0'
+content_hash: 'sha256:ec0673640825849d'
+word_count: 191
+char_count_arabic: 711
+entry_number: 69
+section_original: ومن كلام له (عليه السلام)
+---
+*Admonishing his companions about careless behaviour Amir al-Mu’minin said:*
+
+> ومن كلام له (عليه السلام)
+
+> في ذمّ أصحابه
+
+How long shall I accord you consideration that is accorded to camels with hollow hump, or to worn clothes which when stitched on one side give way on the other. Whenever a vanguard force of Syria (ash-Sham) hovers over you, everyone of you shuts his door and hides himself like the lizard in its hole or a badger it its den.
+
+By Allah, he whom people like you support must suffer disgrace and he who throws arrows with your support is as if he throws arrows that are broken both at head and tail. By Allah, within the courtyard you are quite numerous but under the banner you are only a few.
+
+Certainly, I know what can improve you and how your crookedness can be straightened. But I shall not improve your condition by marring myself. Allah may disgrace your faces and destroy you. You do not understand the right as you understand the wrong and do not crush the wrong as you crush the right.
+
+> كَمْ أُدَارِيكُمْ كَمَا تُدَارَى الْبِكَارُ الْعَمِدَةُ وَالثِّيَابُ الْمتَدَاعِيَةُ! كُلَّما حِيصَتْا مِنْ جَانِبٍ تَهَتَّكَتْ مِنْ آخَرَ، كُلَّما أَطَلَّ عَلَيْكُمْ مَنْسِرٌمِنْ مَنَاسِرِ أَهْلِ الشَّامِ أَغْلَقَ كُلُّ رَجُلٍ مِنْكُمْ بَابَهُ، وَانْجَحَرَانْجِحَارَ الضَّبَّةِ في جُحْرِهَا، وَالضَّبُعِ فِي وِجَارِهَا. الذَّلِيلُ وَاللهِ مَنْ نَصَرْتُمُوهُ! وَمَنْ رُمِيَ بِكُمْ فَقَدْ رُمِيَ بِأَفْوَقَ نَاصِلٍ
+
+> إِنَّكُمْ ـ وَاللهِ ـ لَكَثِيرٌ فِي الْبَاحَاتِ قَليِلٌ تَحْتَ الرَّايَاتِ، وَإِنِّي لَعَالِمٌ بِمَا يُصْلِحُكُمْ، وَيُقِيمُ أَوَدَكُمْ وَلكِنِّي واللهِ لاَ أَرى إِصْلاَحَكُمْ بَإِفْسَادِ نَفْسِي. أَضْرَعَ اللهُ خُدُودَكُمْ وَأَتْعَسَ جُدُودَكُمْ لاَ تَعْرِفُونَ الْحَقَّ كَمَعْرِفَتِكُمُ الْبَاطِلَ، وَلاَ تُبْطِلُونَ الْبَاطِلَ كَإِبطَالِكُمُ الْحَقَّ!
+
+## Alternative Sources for Sermon 69 {#alternative-sources-sermon-69}
+
+(1) Al-Baladhuri, Ansab, II, 438, 458;
+
+(2) al-Ya’qubi, Ta'rikh, II, 184;
+
+(3) al-Thaqafi, al-Gharat;
+
+(4) al-Tabari, Ta'rikh,* VI, 3444, 3445, chronicles of the year 39.

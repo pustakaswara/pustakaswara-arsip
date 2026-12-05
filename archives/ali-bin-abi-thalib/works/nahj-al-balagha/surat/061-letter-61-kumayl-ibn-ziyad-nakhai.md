@@ -1,0 +1,37 @@
+---
+id: ali-bin-abi-thalib-nahj-al-balagha-surat-061
+title: 'Letter 61: To Kumayl ibn Ziyad an-Nakha`i'
+slug: letter-61-kumayl-ibn-ziyad-nakhai
+author: Ali bin Abi Thalib
+author_arabic: علي بن أبي طالب
+author_role: Khalifah ke-4
+author_dates: 599-661 CE
+source_url: >-
+  https://www.al-islam.org/nahjul-balagha-part-2-letters-and-sayings/letter-61-kumayl-ibn-ziyad-nakhai
+source_name: Nahj al-Balagha
+source_collector: Syarif ar-Radhi
+source_section: ''
+source_publisher: al-islam.org
+category: surat
+language: en
+language_original: ar
+topics: []
+scraped_at: '2026-12-04T10:07:45.521Z'
+scraper_version: '1.0'
+content_hash: 'sha256:2f46d58518f7a5ad'
+word_count: 127
+char_count_arabic: 594
+entry_number: 61
+section_original: ومن كتاب له (عليه السلام)
+---
+*To Kumayl ibn Ziyad an-Nakha`i, the Governor of Hit expressing displeasure on his inability to prevent the enemy forces that passed through his area from marauding*
+
+> ومن كتاب له (عليه السلام)
+
+> إلى كميل بن زياد النخعي
+
+> وهو عامله على هيت، يُنكر عليه تركه دفع من يجتاز به من جيش العدو طالباً الغارة
+
+Now, the neglecting by a man of what he has been made responsible for and doing what is to be done by others is a manifest weakness and a ruinous sight. Certainly, your advance on the people of Qarqisiya, and your leaving the arsenals over which we had set you, without anyone to protect them or to repulse the enemy force, savoured of shattered thinking. In this way, you served like a bridge for the enemy who came marauding on your allies while your arms were weak, you had no awe around you; you could not prevent the enemy from advancing; you could not break his might; you could not defend the people of your area and you could not discharge functions on behalf of your Imam.
+
+> أَمَّا بَعْدُ، فَإِنَّ تَضْيِيعَ الْمَرْءِ مَا وُلِّيَ، وَتَكَلُّفَهُ مَا كُفِيَ، لَعَجْزٌ حَاضِرٌ، وَرَأْيٌ مُتَبَّرٌ، وَإِنَّ تَعَاطِيَكَ الْغَارَةَ عَلَى أَهْلِ قِرْقِيسِيَا، وَتَعْطِيلَكَ مَسَالِحَكَ الَّتي وَلَّيْنَاكَ ـ لَيْسَ بِهَا مَنْ يَمْنعُهَا، وَلاَ يَرُدُّ الْجَيْشَ عَنْهَا ـ لَرَأْيٌ شَعَاعٌ. فَقَدْ صِرْتَ جِسرْاً لِمَنْ أَرَادَ الْغَارَةَ مِنْ أَعْدَائِكَ عَلَى أَوْلِيَائِكَ، غَيْرَ شَدِيدِ الْمَنْكِبِ، وَلاَ مَهِيبِ الْجَانِبِ، وَلاَ سَادٍّ ثُغْرَةً، وَلاَ كَاسر لِعَدُوّ شَوْكَةً، وَلاَ مُغْن عَنْ أَهْلِ مِصْرِهِ، وَلاَ مُجْز عَنْ أَميِرِهِ.

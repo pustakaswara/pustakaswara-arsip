@@ -1,0 +1,28 @@
+# Pustakaswara Arsip — Whitelist .gitignore
+# Only track archives/, the web-scrap-archive skill, and documentation.
+# Everything else (Next.js app, node_modules, .env, logs) is ignored.
+
+# Ignore everything by default
+*
+
+# --- Whitelist: archives ---
+!/archives/
+!/archives/**
+
+# --- Whitelist: web-scrap-archive skill (the tool that generates archives) ---
+!/skills/
+!/skills/web-scrap-archive/
+!/skills/web-scrap-archive/**
+
+# --- Whitelist: documentation ---
+!/README.md
+!/WORKFLOW.md
+!/.gitignore
+
+# --- Hard exclusions (never track these, even inside whitelisted dirs) ---
+node_modules/
+*.log
+.env*
+.DS_Store
+*.tsbuildinfo
+next-env.d.ts

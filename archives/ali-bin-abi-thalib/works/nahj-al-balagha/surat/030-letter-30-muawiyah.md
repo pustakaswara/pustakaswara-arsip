@@ -1,0 +1,36 @@
+---
+id: ali-bin-abi-thalib-nahj-al-balagha-surat-030
+title: 'Letter 30: To Mu''awiyah'
+title_original: ومن كتاب له (عليه السلام)إلى معاوية
+slug: letter-30-muawiyah
+author: Ali bin Abi Thalib
+author_arabic: علي بن أبي طالب
+author_role: Khalifah ke-4
+author_dates: 599-661 CE
+source_url: >-
+  https://www.al-islam.org/nahjul-balagha-part-2-letters-and-sayings/letter-30-muawiyah
+source_name: Nahj al-Balagha
+source_collector: Syarif ar-Radhi
+source_section: ''
+source_publisher: al-islam.org
+category: surat
+language: en
+language_original: ar
+topics: []
+scraped_at: '2026-12-04T10:06:55.609Z'
+scraper_version: '1.0'
+content_hash: 'sha256:04e7fdcde7e4af6c'
+word_count: 141
+char_count_arabic: 632
+entry_number: 30
+section_original: ومن كتاب له (عليه السلام)
+---
+> ومن كتاب له (عليه السلام)
+
+> إلى معاوية
+
+Fear Allah regarding what you have amassed and find out your true right therein, and turn to understand for what you will not be excused on the grounds of ignorance. Certainly, for (following the path of) obedience there are clear signs, shining ways, straight highways and a fixed aim.
+
+The shrewd proceed towards them while the mean turn away from them. Whoever turns his face from them deviates from the right and gropes in bewilderment. Allah takes away His bounty from him and afflicts him with His chastisement. Therefore, beware of yourself. Allah has already shown you your way and the end where your affairs will terminate. You are speeding towards the aim of loss and the position of unbelief. Your ego has pushed you towards evil, thrown you into misguidance conveyed you to destruction and created difficulties in your way.
+
+> فَاتَّقِ اللهَ فِيَما لَدَيْكَ، وَانْظُرْ في حَقِّهِ عَلَيْكَ، وَارْجِعْ إِلَى مَعْرِفَةِ مَا لاَ تُعْذَرُ بَجَهَالَتِهِ، فَإِنَّ لِلطَّاعَةِ أَعْلاَماً وَاضِحَةً، وَسُبُلاً نَيِّرَةً، وَمَحَجَّةً نَهْجَةً، وَغَايَةً مُطَّلَبَةً، يَرِدُهَا الاْكْيَاسُ، وَيُخَالِفُهَا الاْنْكَاسُ، مَنْ نَكَبَ عَنْهَا جَارَ عَنِ الْحَقِّ، وَخَبَطَ فِي التِّيهِ، وَغَيَّرَ اللهُ نِعْمَتَهُ، وَأحَلَّ بِهِ نِقْمَتَهُ. فَنَفْسَكَ نَفْسَكَ! فَقَدْ بَيَّنَ اللهُ لَكَ سَبِيلَكَ، وَحَيْثُ تَنَاهَتْ بِكَ أُمُورُكَ، فَقَدْ أَجْرَيْتَ إِلَى غَايَةِ خُسْر، وَمَحَلَّةِ كُفْر، وَإِنَّ نَفْسَكَ قَدْ أَوْحَلَتْكَ شَرّاً، وَأَقْحَمَتْكَ غَيّاً، وَأَوْرَدَتْكَ الْمَهَالِكَ، وَأَوْعَرَتْ عَلَيْكَ الْمَسَالِكَ.

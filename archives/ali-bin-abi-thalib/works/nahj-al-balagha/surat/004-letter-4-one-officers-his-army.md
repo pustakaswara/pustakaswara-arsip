@@ -1,0 +1,35 @@
+---
+id: ali-bin-abi-thalib-nahj-al-balagha-surat-004
+title: 'Letter 4: To one of the officers of his army'
+slug: letter-4-one-officers-his-army
+author: Ali bin Abi Thalib
+author_arabic: علي بن أبي طالب
+author_role: Khalifah ke-4
+author_dates: 599-661 CE
+source_url: >-
+  https://www.al-islam.org/nahjul-balagha-part-2-letters-and-sayings/letter-4-one-officers-his-army
+source_name: Nahj al-Balagha
+source_collector: Syarif ar-Radhi
+source_section: ''
+source_publisher: al-islam.org
+category: surat
+language: en
+language_original: ar
+topics: []
+scraped_at: '2026-12-04T10:06:12.446Z'
+scraper_version: '1.0'
+content_hash: 'sha256:a3f3534d7a0e3f46'
+word_count: 209
+char_count_arabic: 331
+entry_number: 4
+section_original: ومن كتاب كتبه (عليه السلام)
+---
+> ومن كتاب كتبه (عليه السلام)
+
+> إلى بعض أُمراء جيشه
+
+If they 1 return to the umbrella of obedience then this is all that we want. But if the condition of these people points out towards disruption and disobedience then, taking with you those who obey you, rush upon those who disobey you, and while you have those with you who follow you do not worry about those who hold back from you, because the absence of a halfhearted man is better than his presence, and his sitting down is better than his rising up.
+
+> فَإِنْ عَادُوا إِلَى ظِلِّ الطَّاعَةِ فَذَاكَ الَّذِي نُحِبُّ، وَإِنْ تَوَافَتِ الاْمُورُ بِالْقَوْمِ إِلَى الشِّقَاقِ وَالْعِصْيَانِ فَانْهَدْ بِمَنْ أَطاعَكَ إِلَى مَنْ عَصَاكَ، وَاسْتَغْنِ بِمَنِ انْقَادَ مَعَكَ عَمَّنْ تَقَاعَسَ عَنْكَ، فَإِنَّ الْمُتَكَارِهَ مَغِيبُهُ خَيْرٌ مِنْ شُهُودِهِ، وَقُعُودُهُ أَغْنَى مِنْ نُهُوضِهِ.
+
+1. When `Uthman ibn Hunayf, the Governor of Basrah informed Amir al-mu 'minin of the arrival of Talhah and az-Zubayr in Basrah and of their intentions, Amir al-mu 'minin wrote this letter to him, wherein he has instructed him that in case the enemy was bent on fighting, when facing him he should not enlist on his side those who on the one hand showed consideration for the personalities of `A'ishah, Talhah and az-Zubayr and who on the other hand had agreed to fight against them merely by persuasion, because such people could not be expected to fight steadfastly nor could they be depended upon. Rather, such people would try to dishearten others too. Therefore, it was only good to leave aside such people.

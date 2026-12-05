@@ -1,0 +1,67 @@
+---
+id: ali-bin-abi-thalib-nahj-al-balagha-khutbah-035
+title: 'Sermon 35: Praise belongs to God, even though ...'
+slug: sermon-35-praise-belongs-god-even-though
+author: Ali bin Abi Thalib
+author_role: Khalifah ke-4
+author_dates: 599-661 CE
+source_url: >-
+  https://www.al-islam.org/nahjul-balagha-part-1-sermons/sermon-35-praise-belongs-god-even-though
+source_name: Nahj al-Balagha
+source_collector: Syarif ar-Radhi
+source_section: ''
+source_publisher: al-islam.org
+category: khutbah
+language: id
+language_original: ar
+topics: []
+scraped_at: '2026-12-04T10:04:41.387Z'
+scraper_version: '1.0'
+content_hash: 'sha256:23296e0197621015'
+word_count: 1945
+entry_number: 35
+translated_from: en
+translation_method: google-translate-free (clients5)
+translated_at: '2026-12-04T10:35:22.703Z'
+arabic_stripped: true
+arabic_stripped_at: '2026-12-04T11:02:57.009Z'
+tts_source_note: true
+tts_source_note_added_at: '2026-12-05T15:40:45.557Z'
+tts_source_note_text: >-
+  Khutbah ini disampaikan oleh Ali bin Abi Thalib pada abad ke-7 Masehi atau
+  abad ke-1 Hijriah, kemudian dikumpulkan oleh Syarif ar-Radhi dalam kitab Nahj
+  al-Balagha yang diselesaikan pada bulan Rajab tahun 400 Hijriah atau sekitar
+  tahun 1010 Masehi, pada akhir abad ke-4 Hijriah atau abad ke-10 hingga ke-11
+  Masehi.
+---
+Khutbah ini disampaikan oleh Ali bin Abi Thalib pada abad ke-7 Masehi atau abad ke-1 Hijriah, kemudian dikumpulkan oleh Syarif ar-Radhi dalam kitab Nahj al-Balagha yang diselesaikan pada bulan Rajab tahun 400 Hijriah atau sekitar tahun 1010 Masehi, pada akhir abad ke-4 Hijriah atau abad ke-10 hingga ke-11 Masehi.
+
+kata Amir al-Mu’minin usai Arbitrase. 1
+
+Segala puji bagi Allah walaupun waktu telah mendatangkan (bagi kita) musibah yang dahsyat dan kejadian yang besar. Dan aku bersaksi bahwa tidak ada Tuhan selain Allah Yang Maha Esa, tidak ada sekutu bagi-Nya, dan tidak ada Tuhan lain selain diri-Nya, dan bahwa Muhammad adalah hamba-Nya dan Nabi-Nya (semoga Allah memberkati dia dan keturunannya).
+
+Maka sekarang, tentu saja ketidaktaatan konselor simpatik yang berpengetahuan dan berpengalaman mendatangkan kekecewaan dan berujung pada pertobatan. Aku telah memberikan kepadamu perintahku mengenai arbitrase ini dan mengemukakan pandangan tersembunyiku kepadamu, jika perintah Qasir dipenuhi tetapi kamu menolaknya (perintahku) seperti lawan yang kasar dan pemberontak yang tidak taat sampai penasihatnya sendiri menjadi ragu terhadap nasihatnya dan batu api (kecerdasannya) berhenti berkobar. Akibatnya, posisi saya dan Anda menjadi seperti yang dikatakan penyair Hawazin:
+
+Aku telah memberikan perintahku kepadamu di Mun'araji'l-liwa, tetapi kamu tidak melihat manfaat nasihatku sampai siang hari berikutnya (ketika sudah terlambat)3.
+
+## Sumber Alternatif Khotbah 35 {#sumber-alternatif-khotbah-35}
+
+(1) al-Baladhuri, Ansab, 365;
+
+(2) al-Tabari, Ta'rikh, VI, 43;
+
+(3) Ibnu Qutaybah, al-'Imamah, I, 119, 141;
+
+(4) Nasr, Siffin, lihat Ibnu Abi al-Hadid, I, 110;
+
+(5) Saudara, Tadhkirah, 103;
+
+(6) Abu al-Faraj, al-'Aghani, IX, 5;
+
+(7) al-Mas'udi, Muruj, II, 412;
+
+(8) Ibnu al-'Atsir, al-Kamil, II, 171;
+
+(9) Ibnu Katsir, al-Bidayah, VII, 286.
+
+1. Ketika semangat orang-orang Siria dipatahkan oleh pedang berdarah orang-orang Irak, dan serangan yang tiada henti pada malam al-Harir menurunkan semangat mereka dan mengakhiri aspirasi mereka, `Amr ibn al-`As menyarankan kepada Mu`awiyah sebuah trik agar Al-Qur'an harus ditombak dan didesak untuk memperlakukannya sebagai penengah. Dampaknya adalah sebagian orang akan berusaha menghentikan perang dan sebagian lainnya ingin melanjutkannya. Dengan demikian, kami akan memecah belah mereka dan dapat menunda perang untuk kesempatan lain. Akibatnya, salinan Al-Qur'an ditusukkan ke atas tombak. Hasilnya adalah beberapa orang yang tidak berotak menimbulkan keributan dan menciptakan perpecahan dan gangguan dalam angkatan bersenjata dan upaya kaum Muslim biasa menjadi lambat setelah hampir meraih kemenangan. Tanpa memahami apa pun mereka mulai berteriak bahwa mereka harus lebih memilih keputusan Al-Qur'an daripada perang. Ketika Amirul Mukminin melihat Al-Qur'an sebagai instrumen kegiatan mereka, beliau berkata: "Wahai sekalian manusia, janganlah kamu jatuh ke dalam perangkap penipuan dan tipu daya ini. Mereka memasang alat ini hanya untuk menghindari aib kekalahan. Saya tahu karakter masing-masing dari mereka. Mereka bukan penganut Al-Qur'an dan tidak ada hubungannya dengan keimanan atau agama. Tujuan utama dari perjuangan kami adalah agar mereka mengikuti Al-Qur'an dan bertindak berdasarkan perintah-perintahnya. Sebab Demi Allah, janganlah kamu jatuh dalam tipu muslihat mereka. Majulah dengan tekad dan keberanian dan berhentilah hanya setelah mengalahkan musuh yang sedang sekarat.” Meskipun demikian, alat penipuan yang salah telah berhasil. Orang-orang melakukan ketidaktaatan dan pemberontakan. Mis`ar ibn Fadaki at-Tamimi dan Zayd ibn Husain at-Ta'i masing-masing dengan dua puluh ribu orang maju ke depan dan berkata kepada Amir al-Mu'minin, 'Wahai' `Ali, jika kamu tidak menanggapi seruan Al-Qur'an, kami akan memperlakukan kamu dengan cara yang sama seperti yang kami lakukan terhadap `Utsman. Anda segera mengakhiri pertempuran dan tunduk pada keputusan Al-Qur'an. Amirul Mukminin berusaha sekuat tenaga untuk membuat mereka mengerti namun Setan berdiri di hadapan mereka dengan mengenakan jubah Al-Qur'an. Dia tidak mengizinkan mereka melakukan hal itu, dan mereka memaksa Amir al-Mu'minin agar dia mengirim seseorang untuk memanggil Malik ibn al-Harith al-Ashtar dari medan perang. Karena terpaksa, Amirul Mukminin mengutus Yazid bin Hani untuk memanggil Malik kembali. Ketika Malik mendengar perintah ini dia menjadi bingung dan berkata, "Tolong beritahu dia bahwa ini bukan saat yang tepat untuk meninggalkan jabatannya. Dia mungkin menunggu sebentar maka saya akan menemuinya dengan membawa kabar kemenangan." Hani menyampaikan pesan ini ketika kembali tetapi orang-orang berteriak bahwa Amirul Mukminin pasti mengirim pesan kepadanya secara diam-diam untuk melanjutkan. Amirul Mukminin mengatakan beliau tidak pernah mendapat kesempatan untuk mengirim pesan rahasia apapun kepadanya. Apapun yang dia katakan telah diucapkan di hadapan mereka. Orang-orang mengatakan dia harus diutus lagi dan jika Malik menunda kepulangannya, Amirul Mukminin harus meninggalkan nyawanya. Amirul Mukminin kembali mengutus Yazid bin Hani dan menyampaikan kabar bahwa telah terjadi pemberontakan, ia harus kembali dalam kondisi apapun ia berada. Jadi Hani pergi dan berkata kepada Malik, "Kamu sayang kemenangan atau nyawa Amirul Mukminin. Jika nyawanya berharga kamu harus angkat tangan dari pertempuran dan temui dia." Meninggalkan peluang kemenangan Malik berdiri dan mendatangi hadirin Amirul Mukminin dengan penuh kesedihan dan kekecewaan. Kekacauan berkecamuk di sana. Dia sangat menegur orang-orang itu, namun keadaan sudah berubah sedemikian rupa sehingga tidak dapat diperbaiki. Kemudian diputuskan bahwa salah satu pihak harus menunjuk seorang arbiter sehingga mereka dapat menyelesaikan (masalah) Kekhalifahan sesuai dengan Al-Qur'an. Dari pihak Mu`awiyah dipilihlah `Amr ibn al-`As dan dari pihak Amir al Mu'minin orang mengusulkan nama Abu Musa al-Ash`ari. Melihat pilihan yang salah ini Amir al-Mu'minin berkata, "Karena Anda belum menerima perintah saya tentang arbitrase setidaknya sekarang setuju bahwa jangan jadikan Abu Musa sebagai arbiter. Dia bukan orang yang amanah. Ini adalah `Abdullah ibn `Abbas dan ini adalah Malik al-Ashtar. Pilih salah satu dari mereka." Namun mereka sama sekali tidak mendengarkannya dan tetap berpegang pada namanya. Amirul Mukminin berkata, "Baiklah, lakukanlah sesukamu. Harinya tidak lama lagi kamu akan memotong tanganmu sendiri karena kelakuan burukmu." Setelah pencalonan arbiter ketika akta perjanjian sedang ditulis, maka pada masa Ali bin Abi Thalib (p.b.u.h.) ditulis pula kata Amir al-mu'minin. `Amr ibn al-`As berkata, "Ini harus dihapuskan. Jika kita menganggapnya Amir al-Mu'minin mengapa peperangan ini harus dilakukan?" Pada awalnya Amirul Mukminin menolak untuk menghapusnya, namun ketika mereka tidak setuju, ia menghapusnya dan berkata, “Peristiwa ini mirip dengan yang terjadi di al-Hudaybiyah ketika orang-orang kafir terjebak pada titik bahwa kata-kata ‘Nabi Allah’ dengan nama Nabi harus dihapus dan Nabi memang menghapusnya.” Mendengar hal ini `Amr ibn al-`As menjadi marah dan berkata, "Apakah kamu memperlakukan kami sebagai orang kafir?" Amirul Mukminin berkata, “Pada hari apa kamu berhubungan dengan orang-orang mukmin dan kapan kamu menjadi pendukung mereka?” Namun, setelah penyelesaian ini, masyarakat membubarkan diri, dan setelah saling berkonsultasi, kedua arbiter ini memutuskan bahwa dengan menyingkirkan Ali dan Mu`awiyah dari kekhalifahan, masyarakat harus diberikan kekuasaan untuk memilih siapa pun yang mereka inginkan. Ketika tiba saatnya pengumumannya, diadakan pertemuan di Dumatu'l-Jandal, sebuah tempat antara Irak dan Suriah, dan kemudian dua orang arbiter juga sampai di sana untuk mengumumkan keputusan atas nasib umat Islam. Bertindak licik `Amr ibn al-`As berkata kepada Abu Musa, "Aku menganggap tidak baik jika mendahuluimu. Kamu semakin tua dalam hal usia, jadi pertama-tama kamu membuat pengumuman." Abu Musa menyerah pada sanjungannya dan keluar dengan bangga dan berdiri di depan pertemuan itu. Kepada mereka beliau berkata, “Wahai umat Islam, kami telah bersama-sama sepakat bahwa `Ali ibn Abi Thalib dan Mu`awiyah harus disingkirkan dan hak untuk memilih Khalifah diberikan kepada umat Islam. Mereka harus memilih siapa pun yang mereka sukai.” Mengatakan ini dia duduk. Sekarang giliran `Amr ibn al-`As dan dia berkata, “Wahai umat Islam, kalian telah mendengar bahwa Abu Musa memecat `Ali ibn Abi Thalib. Tidak lama setelah dia mengatakan ini, terdengar tangisan di mana-mana. Abu Musa berseru dengan suara serak bahwa itu adalah tipuan, sebuah tipu daya dan berkata kepada `Amr ibn al-`As bahwa, “Kamu telah mempermainkan dia, dan perumpamaanmu adalah seekor anjing yang jika kamu memasukkan sesuatu dia akan terkesiap, atau meninggalkannya dia akan terkesiap.” `Amr ibn al-`As berkata, “Perumpamaanmu seperti keledai yang dimuati kitab-kitab.” Namun tipuan `Amr ibn al-`As efektif dan gemetar kaki Mu`awiyah kembali stabil. Demikian sketsa singkat Arbitrase yang landasannya diletakkan pada Al-Qur'an dan sunnah. Namun apakah hal tersebut merupakan keputusan Al-Qur'an atau hasil dari tipu muslihat yang dilakukan orang-orang di dunia ini untuk mempertahankan otoritas mereka? Mungkinkah halaman-halaman sejarah ini dijadikan obor panduan masa depan dan Al-Qur'an serta sunnah tidak digunakan sebagai alat untuk mengamankan otoritas atau sebagai instrumen keuntungan duniawi. Ketika Amirul Mukminin mendapat kabar mengenai hasil arbitrase yang menyedihkan ini, dia naik ke atas mimbar dan menyampaikan khotbah ini, yang setiap kata-katanya mengandung kesedihan dan kesedihannya dan pada saat yang sama menyoroti kesehatan pemikirannya, kebenaran pendapatnya, dan kebijaksanaannya yang dapat melihat ke depan. 2. Ini adalah peribahasa yang digunakan pada saat nasehat seorang penasihat ditolak dan kemudian disesatkan. Faktanya, penguasa al-Hirah yaitu Jadhimah al-Abrash membunuh penguasa al-Jazirah bernama `Amr ibn Zarib yang kemudian putrinya az-Zabba' diangkat menjadi penguasa al-Jazirah. Segera setelah naik takhta, dia memikirkan rencana untuk membalas darah ayahnya, bahwa dia mengirim pesan kepada Jadhimah bahwa dia tidak bisa sendirian menjalankan urusan negara dan bahwa jika dia bisa menjadi pelindungnya dengan menerimanya sebagai istrinya, dia akan berterima kasih. Jadhimah sangat sombong dengan usulan ini, dan mempersiapkan dirinya untuk berangkat ke al-Jazirah dengan seribu penunggang kuda. Budaknya, Qasir, banyak menasihatinya bahwa ini hanyalah tipuan dan tipu daya dan bahwa dia tidak boleh menempatkan dirinya dalam bahaya ini; namun akalnya telah begitu dibutakan sehingga dia tidak dapat memikirkan mengapa az-Zabba' harus memilih Pembunuh ayahnya sebagai teman hidupnya. Bagaimanapun, dia berangkat dan ketika dia mencapai perbatasan al-Jazirah meskipun tentara az-Zabba hadir untuk menyambutnya tetapi dia tidak memberikan sambutan khusus atau sambutan hangat. Melihat keadaan ini Qasir kembali curiga dan ia menyarankan Jadhimah untuk kembali, namun kedekatannya dengan tujuan semakin mengipasi semangatnya. Dia tidak mempedulikan dan melangkah lebih jauh memasuki kota. Segera setibanya di sana dia dibunuh. Ketika Qasir melihat hal ini dia berkata, “Seandainya nasihat Qasir diikuti.” Sejak saat itu pepatah ini menjadi populer. 3. Penyair Hawazin menyiratkan Durayd bin as-Simmah. Dia menulis bait ini setelah kematian saudaranya `Abdullah ibn as-Simmah. Faktanya, `Abdullah bersama saudaranya memimpin penyerangan terhadap dua kelompok Bani Jusham dan Bani Nasr yang keduanya berasal dari Hawazin, dan mengusir banyak unta. Sekembalinya ketika mereka hendak beristirahat di Mun`araji'l-liwa, Durayd berkata bahwa tidak disarankan untuk tinggal di sana karena takut musuh menyerang dari belakang, namun `Abdullah tidak setuju dan tetap tinggal di sana. Akibatnya, begitu fajar menyingsing, musuh menyerang dan membunuh `Abdullah di tempat. Durayd juga menerima luka namun dia lolos hidup-hidup, dan setelah itu dia menulis beberapa bait yang mana salah satu baitnya adalah ini dimana dia mengacu pada kehancuran akibat nasihatnya yang ditolak.

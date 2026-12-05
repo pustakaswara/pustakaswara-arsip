@@ -1,0 +1,35 @@
+---
+id: ali-bin-abi-thalib-nahj-al-balagha-surat-008
+title: 'Letter 8: To Jarir ibn `Abdillah al-Bajali'
+slug: letter-8-jarir-ibn-abdillah-al-bajali
+author: Ali bin Abi Thalib
+author_arabic: علي بن أبي طالب
+author_role: Khalifah ke-4
+author_dates: 599-661 CE
+source_url: >-
+  https://www.al-islam.org/nahjul-balagha-part-2-letters-and-sayings/letter-8-jarir-ibn-abdillah-al-bajali
+source_name: Nahj al-Balagha
+source_collector: Syarif ar-Radhi
+source_section: ''
+source_publisher: al-islam.org
+category: surat
+language: en
+language_original: ar
+topics: []
+scraped_at: '2026-12-04T10:06:18.979Z'
+scraper_version: '1.0'
+content_hash: 'sha256:1532c0f0c66c236e'
+word_count: 59
+char_count_arabic: 303
+entry_number: 8
+section_original: ومن كتاب له (عليه السلام)
+---
+*Jarir bin Abdullah Bajali was sent to Damascus. He was carrying a letter for Mu'awiya. Some delay occurred in his return. Imam Ali (a) felt anxious about his safety and wrote the following letter to him:*
+
+> ومن كتاب له (عليه السلام)
+
+> إلى جرير بن عبدالله البجلي لما أرسله إلى معاوية
+
+Now then, when you receive this letter of mine ask Mu'awiyah to take a final decision and to follow a determined course.Then ask him to choose either war that exiles him from home or ignoble peace. If he chooses war leave him alone, but if he chooses peace secure his allegiance; and that is an end to the matter.
+
+> أَمَّا بَعْدُ، فَإِذَا أَتَاكَ كِتَابِي فَاحْمِلْ مُعَاوِيَةَ عَلَى الْفَصْلِ، وَخُذْهُ بَالاْمْرِ الْجَزْمِ، ثُمَّ خَيِّرْهُ بَيْنَ حَرْب مُجْلِيَة، أَوْ سِلْم مُخْزِيَة، فَإِنِ اخْتَارَ الْحَرْبَ فَانْبِذْ إِلَيْهِ، وَإِنِ اخْتَارَ السِّلْمَ فَخُذْ بَيْعَتَهُ، وَالسَّلاَمُ.
